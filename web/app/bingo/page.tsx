@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import Board from "../Board";
+import { Flag } from "@/lib/flags";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
 type Crit = { kind: "club" | "country"; value: string };
@@ -13,7 +14,7 @@ async function post<T>(url: string, body?: unknown) {
   const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body ?? {}) });
   return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
 }
-const label = (c: Crit) => (c.kind === "club" ? "🛡️ " : "🌍 ") + c.value;
+const label = (c: Crit) => (c.kind === "club" ? <>🛡️ {c.value}</> : <><Flag country={c.value} /> {c.value}</>);
 
 export default function Bingo() {
   const [st, setSt] = useState<State | null>(null);

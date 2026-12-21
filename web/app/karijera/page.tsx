@@ -1,5 +1,7 @@
 "use client";
 import Board from "../Board";
+import PlayerCard from "../PlayerCard";
+import { Flag } from "@/lib/flags";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 type GuessView = {
@@ -102,8 +104,7 @@ export default function Karijera() {
         <div className={"result " + (st.won ? "win" : "lose")} role="status">
           <div className="emo">{st.won ? "🏆" : "😅"}</div>
           <div className="mut">{st.won ? `Pogođeno u ${used}. pokušaju` : "Nije ovaj put. Traženi igrač je bio"}</div>
-          <div className="who">{st.answer?.name}</div>
-          <div className="mut">{st.answer?.country} · {st.answer?.position} · {st.answer?.born}.</div>
+          {st.answer && <PlayerCard name={st.answer.name} country={st.answer.country} position={st.answer.position} born={st.answer.born} />}
           <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>
             {copied ? "Kopirano ✓" : "Kopiraj rezultat"}
           </button>
@@ -172,7 +173,7 @@ export default function Karijera() {
               <div className="guess" key={g.name + i}>
                 <span className="nm">{g.correct ? "✅ " : ""}{g.name}</span>
                 <div className="chips">
-                  <span className={"chip" + (g.countryOk ? " ok" : "")}>🌍 {g.country}</span>
+                  <span className={"chip" + (g.countryOk ? " ok" : "")}><Flag country={g.country} /> {g.country}</span>
                   <span className={"chip" + (g.positionOk ? " ok" : "")}>📍 {g.position}</span>
                   <span className={"chip" + (diff === "=" ? " ok" : "")}>🎂 {g.born}. {diff === "up" ? "↑ kasnije" : diff === "down" ? "↓ ranije" : ""}</span>
                   <span className={"chip" + (g.shared > 0 ? " near" : "")}>🔗 zajedničkih klubova: {g.shared}</span>

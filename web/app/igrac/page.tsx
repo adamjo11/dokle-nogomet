@@ -1,6 +1,8 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import Board from "../Board";
+import PlayerCard from "../PlayerCard";
+import { Flag } from "@/lib/flags";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
 type State = {
@@ -68,8 +70,7 @@ export default function Igrac() {
         <div className={"result " + (st.won ? "win" : "lose")} role="status">
           <div className="emo">{st.won ? "🏆" : "😅"}</div>
           <div className="mut">{st.won ? `Pogođeno u ${used}. pokušaju` : "Nije ovaj put. Traženi igrač je bio"}</div>
-          <div className="who">{st.answer.name}</div>
-          <div className="mut">{st.answer.clubs.join(" → ")}</div>
+          <PlayerCard name={st.answer.name} country={st.answer.country} position={st.answer.position} born={st.answer.born} clubs={st.answer.clubs} />
           <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>{copied ? "Kopirano ✓" : "Kopiraj rezultat"}</button>
           <p className="mut" style={{ marginBottom: 0 }}>Novi igrač za <b style={{ fontVariantNumeric: "tabular-nums" }}>{clock}</b></p>
         </div>
@@ -81,7 +82,7 @@ export default function Igrac() {
           {st.clues.map((c, i) => (
             <div key={i} className={"clue" + (c ? "" : " lock")} style={c ? { animationDelay: `${i * 40}ms` } : undefined}>
               <span className="k">{c ? c.label : `Trag ${i + 1}`}</span>
-              <span className="v">{c ? c.value : "🔒"}</span>
+              <span className="v">{c ? (c.label === "Država" ? <><Flag country={c.value} /> {c.value}</> : c.value) : "🔒"}</span>
             </div>
           ))}
         </div>

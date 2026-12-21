@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { Flag } from "@/lib/flags";
 
 export type Item = { id: number; name: string; country: string };
 
@@ -42,7 +43,7 @@ export default function PlayerPicker({ onPick, busy, label = "Pogodi", exclude =
           <div className="menu" role="listbox">
             {items.map((it, i) => (
               <button type="button" key={it.id} role="option" aria-selected={i === hi} className={i === hi ? "hi" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => pick(it)}>
-                <span>{it.name}</span><small>{it.country}</small>
+                <span>{it.name}</span><small><Flag country={it.country} />{it.country}</small>
               </button>
             ))}
           </div>

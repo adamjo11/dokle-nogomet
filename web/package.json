@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "country-flag-icons": "^1.6.20",
     "next": "^16.5.3",
     "pg": "^8.23.1",
     "react": "^19.3.1",

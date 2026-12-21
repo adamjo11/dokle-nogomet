@@ -129,8 +129,8 @@ button.small{white-space:nowrap}
 .clue .v{font-weight:800;text-align:right}
 .clue.lock{background:repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 8px,rgba(255,255,255,.02) 8px 16px);border:1px dashed rgba(255,255,255,.18);animation:none}
 .clue.lock .v{color:#5f7568}
-.bingo{display:grid;grid-template-columns:minmax(84px,.95fr) repeat(3,1fr);gap:6px}
-.bh{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;font-size:12px;font-weight:800;color:var(--b);background:rgba(52,232,160,.07);border:1px solid rgba(52,232,160,.2);border-radius:12px;line-height:1.2;overflow-wrap:normal;word-break:normal}
+.bingo{display:grid;grid-template-columns:minmax(84px,.95fr) repeat(3,minmax(0,1fr));gap:6px}
+.bh{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;font-size:12px;font-weight:800;color:var(--b);background:rgba(52,232,160,.07);border:1px solid rgba(52,232,160,.2);border-radius:12px;line-height:1.2;overflow-wrap:anywhere;word-break:normal;min-width:0}
 .bh.side{color:var(--c);background:rgba(245,197,66,.07);border-color:rgba(245,197,66,.22)}
 .bc{margin:0;width:100%;aspect-ratio:1;min-height:76px;padding:6px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.15;border-radius:14px;background:var(--card2);color:var(--mut);box-shadow:inset 0 0 0 1px var(--line);word-break:break-word;font-weight:800}
 .bc:hover:not(:disabled){filter:none;background:rgba(255,255,255,.11)}
@@ -193,3 +193,19 @@ button.small{white-space:nowrap}
 @media(max-width:700px){.nav-in{position:relative}.me-chip{position:absolute;right:12px}.me-chip span{display:none}.me-chip{padding:4px}}
 .prof-link{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--fg)}
 .prof-link:hover{background:var(--card2)}
+/* zastave i kartica igrača */
+.flag{display:inline-block;width:22px;height:15px;border-radius:3px;vertical-align:-2px;box-shadow:0 0 0 1px rgba(255,255,255,.18);object-fit:cover}
+.pcard{--ph:150;display:flex;gap:16px;align-items:center;text-align:left;margin:14px 0 6px;padding:14px;border-radius:20px;background:linear-gradient(135deg,hsla(var(--ph),80%,50%,.18),rgba(255,255,255,.03));border:1px solid hsla(var(--ph),70%,60%,.35)}
+.pface{position:relative;flex:none;display:grid;place-items:center;width:84px;height:96px;border-radius:18px 18px 28px 28px;background:linear-gradient(160deg,hsl(var(--ph),70%,48%),hsl(var(--ph),75%,24%));box-shadow:0 10px 24px rgba(0,0,0,.4),inset 0 0 0 1px rgba(255,255,255,.2);overflow:hidden}
+.pface::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 10px,transparent 10px 20px)}
+.pface span{position:relative;font-size:34px;font-weight:900;letter-spacing:-1px;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.pbadge{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);width:34px;height:23px}
+.pinfo{min-width:0;display:flex;flex-direction:column;gap:3px}
+.pname{font-size:clamp(20px,5vw,26px);font-weight:900;letter-spacing:-.6px;line-height:1.1}
+.pmeta{color:var(--mut);font-size:14px;display:flex;align-items:center;gap:7px}
+.ppos{color:hsl(var(--ph),85%,72%)}
+.pclubs{margin-top:4px;color:var(--mut);font-size:12.5px;line-height:1.4}
+.chip .flag,.bh .flag,.menu .flag,.clue .flag{margin-right:4px}
+.menu button small{display:flex;align-items:center;gap:6px}
+.bh .flag{display:block;margin:0 auto 4px}
+.bh{flex-direction:column}
