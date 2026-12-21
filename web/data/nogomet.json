@@ -9008,6 +9008,9824 @@
 "weight": 22
 }
 ]
+},
+{
+"slug": "igrac-real-madrida-sadasnji-ili-bivsi",
+"name": "Igrač Real Madrida (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Cristiano Ronaldo",
+"aliases": [
+"cristiano ronaldo",
+"cr7",
+"ronaldo"
+],
+"weight": 1000
+},
+{
+"display": "Zinedine Zidane",
+"aliases": [
+"zinedine zidane",
+"zidane"
+],
+"weight": 500
+},
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 333
+},
+{
+"display": "Raúl",
+"aliases": [
+"raul"
+],
+"weight": 250
+},
+{
+"display": "Sergio Ramos",
+"aliases": [
+"sergio ramos",
+"ramos"
+],
+"weight": 200
+},
+{
+"display": "Karim Benzema",
+"aliases": [
+"karim benzema",
+"benzema"
+],
+"weight": 167
+},
+{
+"display": "Iker Casillas",
+"aliases": [
+"iker casillas",
+"casillas"
+],
+"weight": 143
+},
+{
+"display": "Roberto Carlos",
+"aliases": [
+"roberto carlos",
+"carlos"
+],
+"weight": 125
+},
+{
+"display": "Luís Figo",
+"aliases": [
+"luis figo",
+"figo"
+],
+"weight": 111
+},
+{
+"display": "David Beckham",
+"aliases": [
+"david beckham",
+"beckham"
+],
+"weight": 100
+},
+{
+"display": "Gareth Bale",
+"aliases": [
+"gareth bale",
+"bale"
+],
+"weight": 91
+},
+{
+"display": "Toni Kroos",
+"aliases": [
+"toni kroos",
+"kroos"
+],
+"weight": 83
+},
+{
+"display": "Casemiro",
+"aliases": [
+"casemiro"
+],
+"weight": 77
+},
+{
+"display": "Marcelo",
+"aliases": [
+"marcelo"
+],
+"weight": 71
+},
+{
+"display": "Ronaldo Nazário",
+"aliases": [
+"ronaldo nazario",
+"ronaldo fenomen"
+],
+"weight": 67
+},
+{
+"display": "Alfredo Di Stéfano",
+"aliases": [
+"alfredo di stefano",
+"di stefano",
+"stefano"
+],
+"weight": 62
+},
+{
+"display": "Ferenc Puskás",
+"aliases": [
+"ferenc puskas",
+"puskas"
+],
+"weight": 59
+},
+{
+"display": "Francisco Gento",
+"aliases": [
+"francisco gento",
+"gento"
+],
+"weight": 56
+},
+{
+"display": "Fernando Hierro",
+"aliases": [
+"fernando hierro",
+"hierro"
+],
+"weight": 53
+},
+{
+"display": "Míchel",
+"aliases": [
+"michel"
+],
+"weight": 50
+},
+{
+"display": "Emilio Butragueño",
+"aliases": [
+"emilio butragueno",
+"butragueno"
+],
+"weight": 48
+},
+{
+"display": "Hugo Sánchez",
+"aliases": [
+"hugo sanchez",
+"sanchez"
+],
+"weight": 45
+},
+{
+"display": "Fabio Cannavaro",
+"aliases": [
+"fabio cannavaro",
+"cannavaro"
+],
+"weight": 43
+},
+{
+"display": "Claude Makélélé",
+"aliases": [
+"claude makelele",
+"makelele"
+],
+"weight": 42
+},
+{
+"display": "Guti",
+"aliases": [
+"guti"
+],
+"weight": 40
+},
+{
+"display": "Xabi Alonso",
+"aliases": [
+"xabi alonso",
+"alonso"
+],
+"weight": 38
+},
+{
+"display": "Mesut Özil",
+"aliases": [
+"mesut ozil",
+"ozil"
+],
+"weight": 37
+},
+{
+"display": "Ángel Di María",
+"aliases": [
+"angel di maria",
+"di maria",
+"maria"
+],
+"weight": 36
+},
+{
+"display": "Gonzalo Higuaín",
+"aliases": [
+"gonzalo higuain",
+"higuain"
+],
+"weight": 34
+},
+{
+"display": "Kaká",
+"aliases": [
+"kaka"
+],
+"weight": 33
+},
+{
+"display": "Robinho",
+"aliases": [
+"robinho"
+],
+"weight": 32
+},
+{
+"display": "Arjen Robben",
+"aliases": [
+"arjen robben",
+"robben"
+],
+"weight": 31
+},
+{
+"display": "Rafael van der Vaart",
+"aliases": [
+"rafael van der vaart",
+"van der vaart",
+"vaart"
+],
+"weight": 30
+},
+{
+"display": "Wesley Sneijder",
+"aliases": [
+"wesley sneijder",
+"sneijder"
+],
+"weight": 29
+},
+{
+"display": "Ruud van Nistelrooy",
+"aliases": [
+"ruud van nistelrooy",
+"van nistelrooy",
+"nistelrooy"
+],
+"weight": 29
+},
+{
+"display": "Michael Owen",
+"aliases": [
+"michael owen",
+"owen"
+],
+"weight": 28
+},
+{
+"display": "Thibaut Courtois",
+"aliases": [
+"thibaut courtois",
+"courtois"
+],
+"weight": 27
+},
+{
+"display": "Dani Carvajal",
+"aliases": [
+"dani carvajal",
+"carvajal"
+],
+"weight": 26
+},
+{
+"display": "Raphaël Varane",
+"aliases": [
+"raphael varane",
+"varane"
+],
+"weight": 26
+},
+{
+"display": "Isco",
+"aliases": [
+"isco"
+],
+"weight": 25
+},
+{
+"display": "Marco Asensio",
+"aliases": [
+"marco asensio",
+"asensio"
+],
+"weight": 24
+},
+{
+"display": "Lucas Vázquez",
+"aliases": [
+"lucas vazquez",
+"vazquez"
+],
+"weight": 24
+},
+{
+"display": "Nacho",
+"aliases": [
+"nacho"
+],
+"weight": 23
+},
+{
+"display": "James Rodríguez",
+"aliases": [
+"james rodriguez",
+"james",
+"rodriguez"
+],
+"weight": 23
+},
+{
+"display": "Álvaro Morata",
+"aliases": [
+"alvaro morata",
+"morata"
+],
+"weight": 22
+},
+{
+"display": "Vinícius Júnior",
+"aliases": [
+"vinicius junior",
+"vinicius",
+"vini jr",
+"junior"
+],
+"weight": 22
+},
+{
+"display": "Jude Bellingham",
+"aliases": [
+"jude bellingham",
+"bellingham"
+],
+"weight": 21
+},
+{
+"display": "Federico Valverde",
+"aliases": [
+"federico valverde",
+"valverde"
+],
+"weight": 21
+},
+{
+"display": "Eduardo Camavinga",
+"aliases": [
+"eduardo camavinga",
+"camavinga"
+],
+"weight": 20
+},
+{
+"display": "Aurélien Tchouaméni",
+"aliases": [
+"aurelien tchouameni",
+"tchouameni"
+],
+"weight": 20
+},
+{
+"display": "Antonio Rüdiger",
+"aliases": [
+"antonio rudiger",
+"rudiger"
+],
+"weight": 20
+},
+{
+"display": "Rodrygo",
+"aliases": [
+"rodrygo"
+],
+"weight": 19
+},
+{
+"display": "Kylian Mbappé",
+"aliases": [
+"kylian mbappe",
+"mbappe"
+],
+"weight": 19
+},
+{
+"display": "Eden Hazard",
+"aliases": [
+"eden hazard",
+"hazard"
+],
+"weight": 19
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 18
+},
+{
+"display": "Davor Šuker",
+"aliases": [
+"davor suker",
+"suker"
+],
+"weight": 18
+},
+{
+"display": "Predrag Mijatović",
+"aliases": [
+"predrag mijatovic",
+"mijatovic"
+],
+"weight": 18
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki",
+"prosinecki"
+],
+"weight": 17
+},
+{
+"display": "Steve McManaman",
+"aliases": [
+"steve mcmanaman",
+"mcmanaman"
+],
+"weight": 17
+},
+{
+"display": "Jonathan Woodgate",
+"aliases": [
+"jonathan woodgate",
+"woodgate"
+],
+"weight": 17
+},
+{
+"display": "Santiago Solari",
+"aliases": [
+"santiago solari",
+"solari"
+],
+"weight": 16
+},
+{
+"display": "Iván Helguera",
+"aliases": [
+"ivan helguera",
+"helguera"
+],
+"weight": 16
+},
+{
+"display": "Roberto Soldado",
+"aliases": [
+"roberto soldado",
+"soldado"
+],
+"weight": 16
+},
+{
+"display": "Álvaro Arbeloa",
+"aliases": [
+"alvaro arbeloa",
+"arbeloa"
+],
+"weight": 16
+},
+{
+"display": "Pepe",
+"aliases": [
+"pepe"
+],
+"weight": 15
+},
+{
+"display": "Sami Khedira",
+"aliases": [
+"sami khedira",
+"khedira"
+],
+"weight": 15
+},
+{
+"display": "Fábio Coentrão",
+"aliases": [
+"fabio coentrao",
+"coentrao"
+],
+"weight": 15
+},
+{
+"display": "Diego López",
+"aliases": [
+"diego lopez",
+"lopez"
+],
+"weight": 15
+},
+{
+"display": "Keylor Navas",
+"aliases": [
+"keylor navas",
+"navas"
+],
+"weight": 14
+},
+{
+"display": "Danilo",
+"aliases": [
+"danilo"
+],
+"weight": 14
+},
+{
+"display": "Éder Militão",
+"aliases": [
+"eder militao",
+"militao"
+],
+"weight": 14
+},
+{
+"display": "David Alaba",
+"aliases": [
+"david alaba",
+"alaba"
+],
+"weight": 14
+},
+{
+"display": "Dani Ceballos",
+"aliases": [
+"dani ceballos",
+"ceballos"
+],
+"weight": 14
+},
+{
+"display": "Brahim Díaz",
+"aliases": [
+"brahim diaz",
+"brahim",
+"diaz"
+],
+"weight": 14
+},
+{
+"display": "Martin Ødegaard",
+"aliases": [
+"martin odegaard",
+"odegaard"
+],
+"weight": 13
+},
+{
+"display": "Luka Jović",
+"aliases": [
+"luka jovic",
+"jovic"
+],
+"weight": 13
+}
+]
+},
+{
+"slug": "igrac-barcelone-sadasnji-ili-bivsi",
+"name": "Igrač Barcelone (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Lionel Messi",
+"aliases": [
+"lionel messi",
+"messi"
+],
+"weight": 1000
+},
+{
+"display": "Xavi Hernández",
+"aliases": [
+"xavi hernandez",
+"xavi"
+],
+"weight": 500
+},
+{
+"display": "Andrés Iniesta",
+"aliases": [
+"andres iniesta",
+"iniesta"
+],
+"weight": 333
+},
+{
+"display": "Carles Puyol",
+"aliases": [
+"carles puyol",
+"puyol"
+],
+"weight": 250
+},
+{
+"display": "Gerard Piqué",
+"aliases": [
+"gerard pique",
+"pique"
+],
+"weight": 200
+},
+{
+"display": "Sergio Busquets",
+"aliases": [
+"sergio busquets",
+"busquets"
+],
+"weight": 167
+},
+{
+"display": "Ronaldinho",
+"aliases": [
+"ronaldinho"
+],
+"weight": 143
+},
+{
+"display": "Johan Cruyff",
+"aliases": [
+"johan cruyff",
+"cruyff"
+],
+"weight": 125
+},
+{
+"display": "Ronaldo Nazário",
+"aliases": [
+"ronaldo nazario"
+],
+"weight": 111
+},
+{
+"display": "Romário",
+"aliases": [
+"romario"
+],
+"weight": 100
+},
+{
+"display": "Rivaldo",
+"aliases": [
+"rivaldo"
+],
+"weight": 91
+},
+{
+"display": "Luís Figo",
+"aliases": [
+"luis figo",
+"figo"
+],
+"weight": 83
+},
+{
+"display": "Hristo Stoichkov",
+"aliases": [
+"hristo stoichkov",
+"stoichkov",
+"stoickov"
+],
+"weight": 77
+},
+{
+"display": "Pep Guardiola",
+"aliases": [
+"pep guardiola",
+"guardiola"
+],
+"weight": 71
+},
+{
+"display": "Diego Maradona",
+"aliases": [
+"diego maradona",
+"maradona"
+],
+"weight": 67
+},
+{
+"display": "Luis Suárez",
+"aliases": [
+"luis suarez",
+"suarez"
+],
+"weight": 62
+},
+{
+"display": "Neymar",
+"aliases": [
+"neymar"
+],
+"weight": 59
+},
+{
+"display": "David Villa",
+"aliases": [
+"david villa",
+"villa"
+],
+"weight": 56
+},
+{
+"display": "Samuel Eto'o",
+"aliases": [
+"samuel eto o",
+"etoo",
+"eto o"
+],
+"weight": 53
+},
+{
+"display": "Thierry Henry",
+"aliases": [
+"thierry henry",
+"henry"
+],
+"weight": 50
+},
+{
+"display": "Zlatan Ibrahimović",
+"aliases": [
+"zlatan ibrahimovic",
+"ibrahimovic",
+"ibra"
+],
+"weight": 48
+},
+{
+"display": "Dani Alves",
+"aliases": [
+"dani alves",
+"alves"
+],
+"weight": 45
+},
+{
+"display": "Víctor Valdés",
+"aliases": [
+"victor valdes",
+"valdes"
+],
+"weight": 43
+},
+{
+"display": "Jordi Alba",
+"aliases": [
+"jordi alba",
+"alba"
+],
+"weight": 42
+},
+{
+"display": "Marc-André ter Stegen",
+"aliases": [
+"marc andre ter stegen",
+"ter stegen",
+"stegen"
+],
+"weight": 40
+},
+{
+"display": "Ivan Rakitić",
+"aliases": [
+"ivan rakitic",
+"rakitic"
+],
+"weight": 38
+},
+{
+"display": "Philippe Coutinho",
+"aliases": [
+"philippe coutinho",
+"coutinho"
+],
+"weight": 37
+},
+{
+"display": "Antoine Griezmann",
+"aliases": [
+"antoine griezmann",
+"griezmann"
+],
+"weight": 36
+},
+{
+"display": "Ousmane Dembélé",
+"aliases": [
+"ousmane dembele",
+"dembele"
+],
+"weight": 34
+},
+{
+"display": "Robert Lewandowski",
+"aliases": [
+"robert lewandowski",
+"lewandowski"
+],
+"weight": 33
+},
+{
+"display": "Pedri",
+"aliases": [
+"pedri"
+],
+"weight": 32
+},
+{
+"display": "Gavi",
+"aliases": [
+"gavi"
+],
+"weight": 31
+},
+{
+"display": "Lamine Yamal",
+"aliases": [
+"lamine yamal",
+"yamal"
+],
+"weight": 30
+},
+{
+"display": "Frenkie de Jong",
+"aliases": [
+"frenkie de jong",
+"de jong",
+"jong"
+],
+"weight": 29
+},
+{
+"display": "Ansu Fati",
+"aliases": [
+"ansu fati",
+"fati"
+],
+"weight": 29
+},
+{
+"display": "Raphinha",
+"aliases": [
+"raphinha"
+],
+"weight": 28
+},
+{
+"display": "Jules Koundé",
+"aliases": [
+"jules kounde",
+"kounde"
+],
+"weight": 27
+},
+{
+"display": "Ronald Araújo",
+"aliases": [
+"ronald araujo",
+"araujo"
+],
+"weight": 26
+},
+{
+"display": "Marc Bartra",
+"aliases": [
+"marc bartra",
+"bartra"
+],
+"weight": 26
+},
+{
+"display": "Carles Pérez",
+"aliases": [
+"carles perez",
+"perez"
+],
+"weight": 25
+},
+{
+"display": "Cesc Fàbregas",
+"aliases": [
+"cesc fabregas",
+"fabregas"
+],
+"weight": 24
+},
+{
+"display": "Thiago Alcântara",
+"aliases": [
+"thiago alcantara",
+"thiago",
+"alcantara"
+],
+"weight": 24
+},
+{
+"display": "Pedro",
+"aliases": [
+"pedro"
+],
+"weight": 23
+},
+{
+"display": "Bojan Krkić",
+"aliases": [
+"bojan krkic",
+"bojan",
+"krkic"
+],
+"weight": 23
+},
+{
+"display": "Gerard Deulofeu",
+"aliases": [
+"gerard deulofeu",
+"deulofeu"
+],
+"weight": 22
+},
+{
+"display": "Alexis Sánchez",
+"aliases": [
+"alexis sanchez",
+"sanchez"
+],
+"weight": 22
+},
+{
+"display": "Yaya Touré",
+"aliases": [
+"yaya toure",
+"toure"
+],
+"weight": 21
+},
+{
+"display": "Eric Abidal",
+"aliases": [
+"eric abidal",
+"abidal"
+],
+"weight": 21
+},
+{
+"display": "Javier Mascherano",
+"aliases": [
+"javier mascherano",
+"mascherano"
+],
+"weight": 20
+},
+{
+"display": "Maxwell",
+"aliases": [
+"maxwell"
+],
+"weight": 20
+},
+{
+"display": "Dmytro Chygrynskiy",
+"aliases": [
+"dmytro chygrynskiy",
+"chygrynskiy"
+],
+"weight": 20
+},
+{
+"display": "Henrik Larsson",
+"aliases": [
+"henrik larsson",
+"larsson"
+],
+"weight": 19
+},
+{
+"display": "Patrick Kluivert",
+"aliases": [
+"patrick kluivert",
+"kluivert"
+],
+"weight": 19
+},
+{
+"display": "Marc Overmars",
+"aliases": [
+"marc overmars",
+"overmars"
+],
+"weight": 19
+},
+{
+"display": "Michael Laudrup",
+"aliases": [
+"michael laudrup",
+"laudrup"
+],
+"weight": 18
+},
+{
+"display": "Gary Lineker",
+"aliases": [
+"gary lineker",
+"lineker"
+],
+"weight": 18
+},
+{
+"display": "Luis Enrique",
+"aliases": [
+"luis enrique"
+],
+"weight": 18
+},
+{
+"display": "Gheorghe Popescu",
+"aliases": [
+"gheorghe popescu",
+"popescu"
+],
+"weight": 17
+},
+{
+"display": "Giovanni van Bronckhorst",
+"aliases": [
+"giovanni van bronckhorst",
+"van bronckhorst",
+"bronckhorst"
+],
+"weight": 17
+},
+{
+"display": "Edmílson",
+"aliases": [
+"edmilson"
+],
+"weight": 17
+},
+{
+"display": "Juliano Belletti",
+"aliases": [
+"juliano belletti",
+"belletti"
+],
+"weight": 16
+},
+{
+"display": "Deco",
+"aliases": [
+"deco"
+],
+"weight": 16
+},
+{
+"display": "Mark van Bommel",
+"aliases": [
+"mark van bommel",
+"van bommel",
+"bommel"
+],
+"weight": 16
+},
+{
+"display": "Seydou Keita",
+"aliases": [
+"seydou keita",
+"keita"
+],
+"weight": 16
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki"
+],
+"weight": 15
+}
+]
+},
+{
+"slug": "igrac-bayerna-iz-munchena-sadasnji-ili-bivsi",
+"name": "Igrač Bayerna iz Münchena (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Franz Beckenbauer",
+"aliases": [
+"franz beckenbauer",
+"beckenbauer"
+],
+"weight": 1000
+},
+{
+"display": "Gerd Müller",
+"aliases": [
+"gerd muller",
+"muller"
+],
+"weight": 500
+},
+{
+"display": "Thomas Müller",
+"aliases": [
+"thomas muller"
+],
+"weight": 333
+},
+{
+"display": "Manuel Neuer",
+"aliases": [
+"manuel neuer",
+"neuer"
+],
+"weight": 250
+},
+{
+"display": "Philipp Lahm",
+"aliases": [
+"philipp lahm",
+"lahm"
+],
+"weight": 200
+},
+{
+"display": "Bastian Schweinsteiger",
+"aliases": [
+"bastian schweinsteiger",
+"schweinsteiger"
+],
+"weight": 167
+},
+{
+"display": "Robert Lewandowski",
+"aliases": [
+"robert lewandowski",
+"lewandowski"
+],
+"weight": 143
+},
+{
+"display": "Franck Ribéry",
+"aliases": [
+"franck ribery",
+"ribery"
+],
+"weight": 125
+},
+{
+"display": "Arjen Robben",
+"aliases": [
+"arjen robben",
+"robben"
+],
+"weight": 111
+},
+{
+"display": "Oliver Kahn",
+"aliases": [
+"oliver kahn",
+"kahn"
+],
+"weight": 100
+},
+{
+"display": "Lothar Matthäus",
+"aliases": [
+"lothar matthaus",
+"matthaus"
+],
+"weight": 91
+},
+{
+"display": "Karl-Heinz Rummenigge",
+"aliases": [
+"karl heinz rummenigge",
+"rummenigge"
+],
+"weight": 83
+},
+{
+"display": "Sepp Maier",
+"aliases": [
+"sepp maier",
+"maier"
+],
+"weight": 77
+},
+{
+"display": "Paul Breitner",
+"aliases": [
+"paul breitner",
+"breitner"
+],
+"weight": 71
+},
+{
+"display": "Jérôme Boateng",
+"aliases": [
+"jerome boateng",
+"boateng"
+],
+"weight": 67
+},
+{
+"display": "Mats Hummels",
+"aliases": [
+"mats hummels",
+"hummels"
+],
+"weight": 62
+},
+{
+"display": "David Alaba",
+"aliases": [
+"david alaba",
+"alaba"
+],
+"weight": 59
+},
+{
+"display": "Joshua Kimmich",
+"aliases": [
+"joshua kimmich",
+"kimmich"
+],
+"weight": 56
+},
+{
+"display": "Leon Goretzka",
+"aliases": [
+"leon goretzka",
+"goretzka"
+],
+"weight": 53
+},
+{
+"display": "Serge Gnabry",
+"aliases": [
+"serge gnabry",
+"gnabry"
+],
+"weight": 50
+},
+{
+"display": "Kingsley Coman",
+"aliases": [
+"kingsley coman",
+"coman"
+],
+"weight": 48
+},
+{
+"display": "Leroy Sané",
+"aliases": [
+"leroy sane",
+"sane"
+],
+"weight": 45
+},
+{
+"display": "Jamal Musiala",
+"aliases": [
+"jamal musiala",
+"musiala"
+],
+"weight": 43
+},
+{
+"display": "Harry Kane",
+"aliases": [
+"harry kane",
+"kane"
+],
+"weight": 42
+},
+{
+"display": "Alphonso Davies",
+"aliases": [
+"alphonso davies",
+"davies"
+],
+"weight": 40
+},
+{
+"display": "Dayot Upamecano",
+"aliases": [
+"dayot upamecano",
+"upamecano"
+],
+"weight": 38
+},
+{
+"display": "Michael Ballack",
+"aliases": [
+"michael ballack",
+"ballack"
+],
+"weight": 37
+},
+{
+"display": "Mario Mandžukić",
+"aliases": [
+"mario mandzukic",
+"mandzukic"
+],
+"weight": 36
+},
+{
+"display": "Mario Gómez",
+"aliases": [
+"mario gomez",
+"gomez"
+],
+"weight": 34
+},
+{
+"display": "Luca Toni",
+"aliases": [
+"luca toni",
+"toni"
+],
+"weight": 33
+},
+{
+"display": "Miroslav Klose",
+"aliases": [
+"miroslav klose",
+"klose"
+],
+"weight": 32
+},
+{
+"display": "Claudio Pizarro",
+"aliases": [
+"claudio pizarro",
+"pizarro"
+],
+"weight": 31
+},
+{
+"display": "Giovane Élber",
+"aliases": [
+"giovane elber",
+"elber"
+],
+"weight": 30
+},
+{
+"display": "Roy Makaay",
+"aliases": [
+"roy makaay",
+"makaay"
+],
+"weight": 29
+},
+{
+"display": "Lúcio",
+"aliases": [
+"lucio"
+],
+"weight": 29
+},
+{
+"display": "Martin Demichelis",
+"aliases": [
+"martin demichelis",
+"demichelis"
+],
+"weight": 28
+},
+{
+"display": "Owen Hargreaves",
+"aliases": [
+"owen hargreaves",
+"hargreaves"
+],
+"weight": 27
+},
+{
+"display": "Xabi Alonso",
+"aliases": [
+"xabi alonso"
+],
+"weight": 26
+},
+{
+"display": "Thiago Alcântara",
+"aliases": [
+"thiago alcantara",
+"thiago",
+"alcantara"
+],
+"weight": 26
+},
+{
+"display": "Javi Martínez",
+"aliases": [
+"javi martinez",
+"martinez"
+],
+"weight": 25
+},
+{
+"display": "Arturo Vidal",
+"aliases": [
+"arturo vidal",
+"vidal"
+],
+"weight": 24
+},
+{
+"display": "Douglas Costa",
+"aliases": [
+"douglas costa",
+"costa"
+],
+"weight": 24
+},
+{
+"display": "Mehmet Scholl",
+"aliases": [
+"mehmet scholl",
+"scholl"
+],
+"weight": 23
+},
+{
+"display": "Stefan Effenberg",
+"aliases": [
+"stefan effenberg",
+"effenberg"
+],
+"weight": 23
+},
+{
+"display": "Jürgen Klinsmann",
+"aliases": [
+"jurgen klinsmann",
+"klinsmann"
+],
+"weight": 22
+},
+{
+"display": "Andreas Brehme",
+"aliases": [
+"andreas brehme",
+"brehme"
+],
+"weight": 22
+},
+{
+"display": "Zé Roberto",
+"aliases": [
+"ze roberto",
+"roberto"
+],
+"weight": 21
+},
+{
+"display": "Hasan Salihamidžić",
+"aliases": [
+"hasan salihamidzic",
+"salihamidzic"
+],
+"weight": 21
+},
+{
+"display": "Ivica Olić",
+"aliases": [
+"ivica olic",
+"olic"
+],
+"weight": 20
+},
+{
+"display": "Willy Sagnol",
+"aliases": [
+"willy sagnol",
+"sagnol"
+],
+"weight": 20
+},
+{
+"display": "Bixente Lizarazu",
+"aliases": [
+"bixente lizarazu",
+"lizarazu"
+],
+"weight": 20
+},
+{
+"display": "Samuel Kuffour",
+"aliases": [
+"samuel kuffour",
+"kuffour"
+],
+"weight": 19
+},
+{
+"display": "Hans-Georg Schwarzenbeck",
+"aliases": [
+"hans georg schwarzenbeck",
+"schwarzenbeck"
+],
+"weight": 19
+},
+{
+"display": "Uli Hoeneß",
+"aliases": [
+"uli hoeness",
+"hoeness"
+],
+"weight": 19
+},
+{
+"display": "Adolfo Valencia",
+"aliases": [
+"adolfo valencia"
+],
+"weight": 18
+},
+{
+"display": "Paulo Sérgio",
+"aliases": [
+"paulo sergio",
+"sergio"
+],
+"weight": 18
+},
+{
+"display": "Anatoliy Tymoshchuk",
+"aliases": [
+"anatoliy tymoshchuk",
+"tymoshchuk"
+],
+"weight": 18
+},
+{
+"display": "Mark van Bommel",
+"aliases": [
+"mark van bommel",
+"van bommel",
+"bommel"
+],
+"weight": 17
+},
+{
+"display": "Daniel van Buyten",
+"aliases": [
+"daniel van buyten",
+"van buyten",
+"buyten"
+],
+"weight": 17
+},
+{
+"display": "Hamit Altıntop",
+"aliases": [
+"hamit alt ntop",
+"altintop",
+"alt ntop"
+],
+"weight": 17
+},
+{
+"display": "Dante",
+"aliases": [
+"dante"
+],
+"weight": 16
+},
+{
+"display": "Mario Götze",
+"aliases": [
+"mario gotze",
+"gotze"
+],
+"weight": 16
+},
+{
+"display": "Sadio Mané",
+"aliases": [
+"sadio mane",
+"mane"
+],
+"weight": 16
+},
+{
+"display": "Matthijs de Ligt",
+"aliases": [
+"matthijs de ligt",
+"de ligt",
+"ligt"
+],
+"weight": 16
+},
+{
+"display": "Eric Maxim Choupo-Moting",
+"aliases": [
+"eric maxim choupo moting",
+"choupo moting"
+],
+"weight": 15
+},
+{
+"display": "Kim Min-jae",
+"aliases": [
+"kim min jae",
+"kim",
+"min jae"
+],
+"weight": 15
+},
+{
+"display": "Michael Olise",
+"aliases": [
+"michael olise",
+"olise"
+],
+"weight": 15
+},
+{
+"display": "Raphaël Guerreiro",
+"aliases": [
+"raphael guerreiro",
+"guerreiro"
+],
+"weight": 15
+}
+]
+},
+{
+"slug": "igrac-manchester-uniteda-sadasnji-ili-bivsi",
+"name": "Igrač Manchester Uniteda (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Cristiano Ronaldo",
+"aliases": [
+"cristiano ronaldo",
+"cr7",
+"ronaldo"
+],
+"weight": 1000
+},
+{
+"display": "David Beckham",
+"aliases": [
+"david beckham",
+"beckham"
+],
+"weight": 500
+},
+{
+"display": "Wayne Rooney",
+"aliases": [
+"wayne rooney",
+"rooney"
+],
+"weight": 333
+},
+{
+"display": "Ryan Giggs",
+"aliases": [
+"ryan giggs",
+"giggs"
+],
+"weight": 250
+},
+{
+"display": "Paul Scholes",
+"aliases": [
+"paul scholes",
+"scholes"
+],
+"weight": 200
+},
+{
+"display": "Eric Cantona",
+"aliases": [
+"eric cantona",
+"cantona"
+],
+"weight": 167
+},
+{
+"display": "Roy Keane",
+"aliases": [
+"roy keane",
+"keane"
+],
+"weight": 143
+},
+{
+"display": "Peter Schmeichel",
+"aliases": [
+"peter schmeichel",
+"schmeichel"
+],
+"weight": 125
+},
+{
+"display": "George Best",
+"aliases": [
+"george best",
+"best"
+],
+"weight": 111
+},
+{
+"display": "Bobby Charlton",
+"aliases": [
+"bobby charlton",
+"charlton"
+],
+"weight": 100
+},
+{
+"display": "Denis Law",
+"aliases": [
+"denis law",
+"law"
+],
+"weight": 91
+},
+{
+"display": "Bruno Fernandes",
+"aliases": [
+"bruno fernandes",
+"fernandes"
+],
+"weight": 83
+},
+{
+"display": "Marcus Rashford",
+"aliases": [
+"marcus rashford",
+"rashford"
+],
+"weight": 77
+},
+{
+"display": "Nemanja Vidić",
+"aliases": [
+"nemanja vidic",
+"vidic"
+],
+"weight": 71
+},
+{
+"display": "Rio Ferdinand",
+"aliases": [
+"rio ferdinand",
+"ferdinand"
+],
+"weight": 67
+},
+{
+"display": "Gary Neville",
+"aliases": [
+"gary neville",
+"neville"
+],
+"weight": 62
+},
+{
+"display": "Phil Neville",
+"aliases": [
+"phil neville"
+],
+"weight": 59
+},
+{
+"display": "Patrice Evra",
+"aliases": [
+"patrice evra",
+"evra"
+],
+"weight": 56
+},
+{
+"display": "Edwin van der Sar",
+"aliases": [
+"edwin van der sar",
+"van der sar",
+"sar"
+],
+"weight": 53
+},
+{
+"display": "Ruud van Nistelrooy",
+"aliases": [
+"ruud van nistelrooy",
+"van nistelrooy",
+"nistelrooy"
+],
+"weight": 50
+},
+{
+"display": "Dwight Yorke",
+"aliases": [
+"dwight yorke",
+"yorke"
+],
+"weight": 48
+},
+{
+"display": "Andy Cole",
+"aliases": [
+"andy cole",
+"cole"
+],
+"weight": 45
+},
+{
+"display": "Teddy Sheringham",
+"aliases": [
+"teddy sheringham",
+"sheringham"
+],
+"weight": 43
+},
+{
+"display": "Ole Gunnar Solskjær",
+"aliases": [
+"ole gunnar solskjaer",
+"solskjaer"
+],
+"weight": 42
+},
+{
+"display": "Jaap Stam",
+"aliases": [
+"jaap stam",
+"stam"
+],
+"weight": 40
+},
+{
+"display": "Henrik Larsson",
+"aliases": [
+"henrik larsson",
+"larsson"
+],
+"weight": 38
+},
+{
+"display": "Carlos Tévez",
+"aliases": [
+"carlos tevez",
+"tevez"
+],
+"weight": 37
+},
+{
+"display": "Dimitar Berbatov",
+"aliases": [
+"dimitar berbatov",
+"berbatov"
+],
+"weight": 36
+},
+{
+"display": "Robin van Persie",
+"aliases": [
+"robin van persie",
+"van persie",
+"persie"
+],
+"weight": 34
+},
+{
+"display": "Zlatan Ibrahimović",
+"aliases": [
+"zlatan ibrahimovic",
+"ibrahimovic"
+],
+"weight": 33
+},
+{
+"display": "Paul Pogba",
+"aliases": [
+"paul pogba",
+"pogba"
+],
+"weight": 32
+},
+{
+"display": "Romelu Lukaku",
+"aliases": [
+"romelu lukaku",
+"lukaku"
+],
+"weight": 31
+},
+{
+"display": "Anthony Martial",
+"aliases": [
+"anthony martial",
+"martial"
+],
+"weight": 30
+},
+{
+"display": "Juan Mata",
+"aliases": [
+"juan mata",
+"mata"
+],
+"weight": 29
+},
+{
+"display": "Ángel Di María",
+"aliases": [
+"angel di maria",
+"di maria",
+"maria"
+],
+"weight": 29
+},
+{
+"display": "Memphis Depay",
+"aliases": [
+"memphis depay",
+"depay"
+],
+"weight": 28
+},
+{
+"display": "Radamel Falcao",
+"aliases": [
+"radamel falcao",
+"falcao"
+],
+"weight": 27
+},
+{
+"display": "Michael Carrick",
+"aliases": [
+"michael carrick",
+"carrick"
+],
+"weight": 26
+},
+{
+"display": "Darren Fletcher",
+"aliases": [
+"darren fletcher",
+"fletcher"
+],
+"weight": 26
+},
+{
+"display": "John O'Shea",
+"aliases": [
+"john o shea",
+"o shea",
+"oshea"
+],
+"weight": 25
+},
+{
+"display": "Park Ji-sung",
+"aliases": [
+"park ji sung",
+"park",
+"ji sung"
+],
+"weight": 24
+},
+{
+"display": "Luis Nani",
+"aliases": [
+"luis nani",
+"nani"
+],
+"weight": 24
+},
+{
+"display": "Antonio Valencia",
+"aliases": [
+"antonio valencia",
+"valencia"
+],
+"weight": 23
+},
+{
+"display": "Ashley Young",
+"aliases": [
+"ashley young",
+"young"
+],
+"weight": 23
+},
+{
+"display": "Chris Smalling",
+"aliases": [
+"chris smalling",
+"smalling"
+],
+"weight": 22
+},
+{
+"display": "Phil Jones",
+"aliases": [
+"phil jones",
+"jones"
+],
+"weight": 22
+},
+{
+"display": "David de Gea",
+"aliases": [
+"david de gea",
+"de gea",
+"gea"
+],
+"weight": 21
+},
+{
+"display": "Victor Lindelöf",
+"aliases": [
+"victor lindelof",
+"lindelof"
+],
+"weight": 21
+},
+{
+"display": "Harry Maguire",
+"aliases": [
+"harry maguire",
+"maguire"
+],
+"weight": 20
+},
+{
+"display": "Luke Shaw",
+"aliases": [
+"luke shaw",
+"shaw"
+],
+"weight": 20
+},
+{
+"display": "Aaron Wan-Bissaka",
+"aliases": [
+"aaron wan bissaka",
+"wan bissaka"
+],
+"weight": 20
+},
+{
+"display": "Mason Greenwood",
+"aliases": [
+"mason greenwood",
+"greenwood"
+],
+"weight": 19
+},
+{
+"display": "Scott McTominay",
+"aliases": [
+"scott mctominay",
+"mctominay"
+],
+"weight": 19
+},
+{
+"display": "Casemiro",
+"aliases": [
+"casemiro"
+],
+"weight": 19
+},
+{
+"display": "Raphaël Varane",
+"aliases": [
+"raphael varane",
+"varane"
+],
+"weight": 18
+},
+{
+"display": "Lisandro Martínez",
+"aliases": [
+"lisandro martinez",
+"martinez"
+],
+"weight": 18
+},
+{
+"display": "Jadon Sancho",
+"aliases": [
+"jadon sancho",
+"sancho"
+],
+"weight": 18
+},
+{
+"display": "Rasmus Højlund",
+"aliases": [
+"rasmus hojlund",
+"hojlund"
+],
+"weight": 17
+},
+{
+"display": "Alejandro Garnacho",
+"aliases": [
+"alejandro garnacho",
+"garnacho"
+],
+"weight": 17
+},
+{
+"display": "Kobbie Mainoo",
+"aliases": [
+"kobbie mainoo",
+"mainoo"
+],
+"weight": 17
+},
+{
+"display": "Mason Mount",
+"aliases": [
+"mason mount",
+"mount"
+],
+"weight": 16
+},
+{
+"display": "André Onana",
+"aliases": [
+"andre onana",
+"onana"
+],
+"weight": 16
+},
+{
+"display": "Mark Hughes",
+"aliases": [
+"mark hughes",
+"hughes"
+],
+"weight": 16
+},
+{
+"display": "Bryan Robson",
+"aliases": [
+"bryan robson",
+"robson"
+],
+"weight": 16
+},
+{
+"display": "Norman Whiteside",
+"aliases": [
+"norman whiteside",
+"whiteside"
+],
+"weight": 15
+},
+{
+"display": "Steve Bruce",
+"aliases": [
+"steve bruce",
+"bruce"
+],
+"weight": 15
+},
+{
+"display": "Gary Pallister",
+"aliases": [
+"gary pallister",
+"pallister"
+],
+"weight": 15
+},
+{
+"display": "Brian McClair",
+"aliases": [
+"brian mcclair",
+"mcclair"
+],
+"weight": 15
+},
+{
+"display": "Lee Sharpe",
+"aliases": [
+"lee sharpe",
+"sharpe"
+],
+"weight": 14
+},
+{
+"display": "Nicky Butt",
+"aliases": [
+"nicky butt",
+"butt"
+],
+"weight": 14
+},
+{
+"display": "Jordi Cruyff",
+"aliases": [
+"jordi cruyff"
+],
+"weight": 14
+},
+{
+"display": "Laurent Blanc",
+"aliases": [
+"laurent blanc",
+"blanc"
+],
+"weight": 14
+},
+{
+"display": "Juan Sebastián Verón",
+"aliases": [
+"juan sebastian veron",
+"veron"
+],
+"weight": 14
+},
+{
+"display": "Louis Saha",
+"aliases": [
+"louis saha",
+"saha"
+],
+"weight": 14
+},
+{
+"display": "Owen Hargreaves",
+"aliases": [
+"owen hargreaves",
+"hargreaves"
+],
+"weight": 13
+},
+{
+"display": "Nobby Stiles",
+"aliases": [
+"nobby stiles",
+"stiles"
+],
+"weight": 13
+}
+]
+},
+{
+"slug": "igrac-liverpoola-sadasnji-ili-bivsi",
+"name": "Igrač Liverpoola (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Steven Gerrard",
+"aliases": [
+"steven gerrard",
+"gerrard"
+],
+"weight": 1000
+},
+{
+"display": "Mohamed Salah",
+"aliases": [
+"mohamed salah",
+"salah"
+],
+"weight": 500
+},
+{
+"display": "Kenny Dalglish",
+"aliases": [
+"kenny dalglish",
+"dalglish"
+],
+"weight": 333
+},
+{
+"display": "Ian Rush",
+"aliases": [
+"ian rush",
+"rush"
+],
+"weight": 250
+},
+{
+"display": "Jamie Carragher",
+"aliases": [
+"jamie carragher",
+"carragher"
+],
+"weight": 200
+},
+{
+"display": "Virgil van Dijk",
+"aliases": [
+"virgil van dijk",
+"van dijk",
+"dijk"
+],
+"weight": 167
+},
+{
+"display": "Sadio Mané",
+"aliases": [
+"sadio mane",
+"mane"
+],
+"weight": 143
+},
+{
+"display": "Roberto Firmino",
+"aliases": [
+"roberto firmino",
+"firmino"
+],
+"weight": 125
+},
+{
+"display": "Luis Suárez",
+"aliases": [
+"luis suarez",
+"suarez"
+],
+"weight": 111
+},
+{
+"display": "Fernando Torres",
+"aliases": [
+"fernando torres",
+"torres"
+],
+"weight": 100
+},
+{
+"display": "Xabi Alonso",
+"aliases": [
+"xabi alonso",
+"alonso"
+],
+"weight": 91
+},
+{
+"display": "Pepe Reina",
+"aliases": [
+"pepe reina",
+"reina"
+],
+"weight": 83
+},
+{
+"display": "Alisson Becker",
+"aliases": [
+"alisson becker",
+"alisson",
+"becker"
+],
+"weight": 77
+},
+{
+"display": "Trent Alexander-Arnold",
+"aliases": [
+"trent alexander arnold",
+"alexander arnold",
+"trent"
+],
+"weight": 71
+},
+{
+"display": "Andrew Robertson",
+"aliases": [
+"andrew robertson",
+"robertson"
+],
+"weight": 67
+},
+{
+"display": "Jordan Henderson",
+"aliases": [
+"jordan henderson",
+"henderson"
+],
+"weight": 62
+},
+{
+"display": "Georginio Wijnaldum",
+"aliases": [
+"georginio wijnaldum",
+"wijnaldum"
+],
+"weight": 59
+},
+{
+"display": "Philippe Coutinho",
+"aliases": [
+"philippe coutinho",
+"coutinho"
+],
+"weight": 56
+},
+{
+"display": "Raheem Sterling",
+"aliases": [
+"raheem sterling",
+"sterling"
+],
+"weight": 53
+},
+{
+"display": "Daniel Sturridge",
+"aliases": [
+"daniel sturridge",
+"sturridge"
+],
+"weight": 50
+},
+{
+"display": "Michael Owen",
+"aliases": [
+"michael owen",
+"owen"
+],
+"weight": 48
+},
+{
+"display": "Robbie Fowler",
+"aliases": [
+"robbie fowler",
+"fowler"
+],
+"weight": 45
+},
+{
+"display": "Steve McManaman",
+"aliases": [
+"steve mcmanaman",
+"mcmanaman"
+],
+"weight": 43
+},
+{
+"display": "Jamie Redknapp",
+"aliases": [
+"jamie redknapp",
+"redknapp"
+],
+"weight": 42
+},
+{
+"display": "John Barnes",
+"aliases": [
+"john barnes",
+"barnes"
+],
+"weight": 40
+},
+{
+"display": "Alan Hansen",
+"aliases": [
+"alan hansen",
+"hansen"
+],
+"weight": 38
+},
+{
+"display": "Graeme Souness",
+"aliases": [
+"graeme souness",
+"souness"
+],
+"weight": 37
+},
+{
+"display": "Ray Clemence",
+"aliases": [
+"ray clemence",
+"clemence"
+],
+"weight": 36
+},
+{
+"display": "Phil Neal",
+"aliases": [
+"phil neal",
+"neal"
+],
+"weight": 34
+},
+{
+"display": "Emlyn Hughes",
+"aliases": [
+"emlyn hughes",
+"hughes"
+],
+"weight": 33
+},
+{
+"display": "Kevin Keegan",
+"aliases": [
+"kevin keegan",
+"keegan"
+],
+"weight": 32
+},
+{
+"display": "John Aldridge",
+"aliases": [
+"john aldridge",
+"aldridge"
+],
+"weight": 31
+},
+{
+"display": "Peter Beardsley",
+"aliases": [
+"peter beardsley",
+"beardsley"
+],
+"weight": 30
+},
+{
+"display": "Bruce Grobbelaar",
+"aliases": [
+"bruce grobbelaar",
+"grobbelaar"
+],
+"weight": 29
+},
+{
+"display": "Sami Hyypiä",
+"aliases": [
+"sami hyypia",
+"hyypia"
+],
+"weight": 29
+},
+{
+"display": "Dietmar Hamann",
+"aliases": [
+"dietmar hamann",
+"hamann"
+],
+"weight": 28
+},
+{
+"display": "Jerzy Dudek",
+"aliases": [
+"jerzy dudek",
+"dudek"
+],
+"weight": 27
+},
+{
+"display": "Djibril Cissé",
+"aliases": [
+"djibril cisse",
+"cisse"
+],
+"weight": 26
+},
+{
+"display": "Peter Crouch",
+"aliases": [
+"peter crouch",
+"crouch"
+],
+"weight": 26
+},
+{
+"display": "Dirk Kuyt",
+"aliases": [
+"dirk kuyt",
+"kuyt"
+],
+"weight": 25
+},
+{
+"display": "Javier Mascherano",
+"aliases": [
+"javier mascherano",
+"mascherano"
+],
+"weight": 24
+},
+{
+"display": "Maxi Rodríguez",
+"aliases": [
+"maxi rodriguez",
+"rodriguez"
+],
+"weight": 24
+},
+{
+"display": "Glen Johnson",
+"aliases": [
+"glen johnson",
+"johnson"
+],
+"weight": 23
+},
+{
+"display": "Martin Škrtel",
+"aliases": [
+"martin skrtel",
+"skrtel"
+],
+"weight": 23
+},
+{
+"display": "Daniel Agger",
+"aliases": [
+"daniel agger",
+"agger"
+],
+"weight": 22
+},
+{
+"display": "Dejan Lovren",
+"aliases": [
+"dejan lovren",
+"lovren"
+],
+"weight": 22
+},
+{
+"display": "Joel Matip",
+"aliases": [
+"joel matip",
+"matip"
+],
+"weight": 21
+},
+{
+"display": "Joe Gomez",
+"aliases": [
+"joe gomez",
+"gomez"
+],
+"weight": 21
+},
+{
+"display": "Naby Keïta",
+"aliases": [
+"naby keita",
+"keita"
+],
+"weight": 20
+},
+{
+"display": "Fabinho",
+"aliases": [
+"fabinho"
+],
+"weight": 20
+},
+{
+"display": "James Milner",
+"aliases": [
+"james milner",
+"milner"
+],
+"weight": 20
+},
+{
+"display": "Diogo Jota",
+"aliases": [
+"diogo jota",
+"jota"
+],
+"weight": 19
+},
+{
+"display": "Luis Díaz",
+"aliases": [
+"luis diaz",
+"diaz"
+],
+"weight": 19
+},
+{
+"display": "Darwin Núñez",
+"aliases": [
+"darwin nunez",
+"nunez"
+],
+"weight": 19
+},
+{
+"display": "Cody Gakpo",
+"aliases": [
+"cody gakpo",
+"gakpo"
+],
+"weight": 18
+},
+{
+"display": "Dominik Szoboszlai",
+"aliases": [
+"dominik szoboszlai",
+"szoboszlai"
+],
+"weight": 18
+},
+{
+"display": "Alexis Mac Allister",
+"aliases": [
+"alexis mac allister",
+"mac allister",
+"allister"
+],
+"weight": 18
+},
+{
+"display": "Ryan Gravenberch",
+"aliases": [
+"ryan gravenberch",
+"gravenberch"
+],
+"weight": 17
+},
+{
+"display": "Ibrahima Konaté",
+"aliases": [
+"ibrahima konate",
+"konate"
+],
+"weight": 17
+},
+{
+"display": "Curtis Jones",
+"aliases": [
+"curtis jones",
+"jones"
+],
+"weight": 17
+},
+{
+"display": "Harvey Elliott",
+"aliases": [
+"harvey elliott",
+"elliott"
+],
+"weight": 16
+},
+{
+"display": "Caoimhín Kelleher",
+"aliases": [
+"caoimhin kelleher",
+"kelleher"
+],
+"weight": 16
+},
+{
+"display": "Florian Wirtz",
+"aliases": [
+"florian wirtz",
+"wirtz"
+],
+"weight": 16
+},
+{
+"display": "Hugo Ekitiké",
+"aliases": [
+"hugo ekitike",
+"ekitike"
+],
+"weight": 16
+},
+{
+"display": "Alexander Isak",
+"aliases": [
+"alexander isak",
+"isak"
+],
+"weight": 15
+},
+{
+"display": "Jeremie Frimpong",
+"aliases": [
+"jeremie frimpong",
+"frimpong"
+],
+"weight": 15
+},
+{
+"display": "Milos Kerkez",
+"aliases": [
+"milos kerkez",
+"kerkez"
+],
+"weight": 15
+},
+{
+"display": "Giorgi Mamardashvili",
+"aliases": [
+"giorgi mamardashvili",
+"mamardashvili"
+],
+"weight": 15
+},
+{
+"display": "Lucas Leiva",
+"aliases": [
+"lucas leiva",
+"lucas",
+"leiva"
+],
+"weight": 14
+},
+{
+"display": "Mark Gonzalez",
+"aliases": [
+"mark gonzalez",
+"gonzalez"
+],
+"weight": 14
+},
+{
+"display": "Craig Bellamy",
+"aliases": [
+"craig bellamy",
+"bellamy"
+],
+"weight": 14
+},
+{
+"display": "Ryan Babel",
+"aliases": [
+"ryan babel",
+"babel"
+],
+"weight": 14
+},
+{
+"display": "Albert Riera",
+"aliases": [
+"albert riera",
+"riera"
+],
+"weight": 14
+},
+{
+"display": "Fabio Aurelio",
+"aliases": [
+"fabio aurelio",
+"aurelio"
+],
+"weight": 14
+},
+{
+"display": "Alberto Aquilani",
+"aliases": [
+"alberto aquilani",
+"aquilani"
+],
+"weight": 13
+},
+{
+"display": "Mario Balotelli",
+"aliases": [
+"mario balotelli",
+"balotelli"
+],
+"weight": 13
+},
+{
+"display": "Rickie Lambert",
+"aliases": [
+"rickie lambert",
+"lambert"
+],
+"weight": 13
+},
+{
+"display": "Adam Lallana",
+"aliases": [
+"adam lallana",
+"lallana"
+],
+"weight": 13
+},
+{
+"display": "Christian Benteke",
+"aliases": [
+"christian benteke",
+"benteke"
+],
+"weight": 13
+}
+]
+},
+{
+"slug": "igrac-juventusa-sadasnji-ili-bivsi",
+"name": "Igrač Juventusa (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Alessandro Del Piero",
+"aliases": [
+"alessandro del piero",
+"del piero",
+"piero"
+],
+"weight": 1000
+},
+{
+"display": "Gianluigi Buffon",
+"aliases": [
+"gianluigi buffon",
+"buffon"
+],
+"weight": 500
+},
+{
+"display": "Pavel Nedvěd",
+"aliases": [
+"pavel nedved",
+"nedved"
+],
+"weight": 333
+},
+{
+"display": "Zinedine Zidane",
+"aliases": [
+"zinedine zidane",
+"zidane"
+],
+"weight": 250
+},
+{
+"display": "Michel Platini",
+"aliases": [
+"michel platini",
+"platini"
+],
+"weight": 200
+},
+{
+"display": "David Trezeguet",
+"aliases": [
+"david trezeguet",
+"trezeguet"
+],
+"weight": 167
+},
+{
+"display": "Paulo Dybala",
+"aliases": [
+"paulo dybala",
+"dybala"
+],
+"weight": 143
+},
+{
+"display": "Cristiano Ronaldo",
+"aliases": [
+"cristiano ronaldo",
+"cr7",
+"ronaldo"
+],
+"weight": 125
+},
+{
+"display": "Andrea Pirlo",
+"aliases": [
+"andrea pirlo",
+"pirlo"
+],
+"weight": 111
+},
+{
+"display": "Giorgio Chiellini",
+"aliases": [
+"giorgio chiellini",
+"chiellini"
+],
+"weight": 100
+},
+{
+"display": "Leonardo Bonucci",
+"aliases": [
+"leonardo bonucci",
+"bonucci"
+],
+"weight": 91
+},
+{
+"display": "Andrea Barzagli",
+"aliases": [
+"andrea barzagli",
+"barzagli"
+],
+"weight": 83
+},
+{
+"display": "Claudio Marchisio",
+"aliases": [
+"claudio marchisio",
+"marchisio"
+],
+"weight": 77
+},
+{
+"display": "Paul Pogba",
+"aliases": [
+"paul pogba",
+"pogba"
+],
+"weight": 71
+},
+{
+"display": "Arturo Vidal",
+"aliases": [
+"arturo vidal",
+"vidal"
+],
+"weight": 67
+},
+{
+"display": "Carlos Tévez",
+"aliases": [
+"carlos tevez",
+"tevez"
+],
+"weight": 62
+},
+{
+"display": "Gonzalo Higuaín",
+"aliases": [
+"gonzalo higuain",
+"higuain"
+],
+"weight": 59
+},
+{
+"display": "Mario Mandžukić",
+"aliases": [
+"mario mandzukic",
+"mandzukic"
+],
+"weight": 56
+},
+{
+"display": "Fabio Cannavaro",
+"aliases": [
+"fabio cannavaro",
+"cannavaro"
+],
+"weight": 53
+},
+{
+"display": "Lilian Thuram",
+"aliases": [
+"lilian thuram",
+"thuram"
+],
+"weight": 50
+},
+{
+"display": "Gianluca Vialli",
+"aliases": [
+"gianluca vialli",
+"vialli"
+],
+"weight": 48
+},
+{
+"display": "Roberto Baggio",
+"aliases": [
+"roberto baggio",
+"baggio"
+],
+"weight": 45
+},
+{
+"display": "Antonio Conte",
+"aliases": [
+"antonio conte",
+"conte"
+],
+"weight": 43
+},
+{
+"display": "Ciro Ferrara",
+"aliases": [
+"ciro ferrara",
+"ferrara"
+],
+"weight": 42
+},
+{
+"display": "Gaetano Scirea",
+"aliases": [
+"gaetano scirea",
+"scirea"
+],
+"weight": 40
+},
+{
+"display": "Paolo Rossi",
+"aliases": [
+"paolo rossi",
+"rossi"
+],
+"weight": 38
+},
+{
+"display": "Dino Zoff",
+"aliases": [
+"dino zoff",
+"zoff"
+],
+"weight": 37
+},
+{
+"display": "Roberto Bettega",
+"aliases": [
+"roberto bettega",
+"bettega"
+],
+"weight": 36
+},
+{
+"display": "Marco Tardelli",
+"aliases": [
+"marco tardelli",
+"tardelli"
+],
+"weight": 34
+},
+{
+"display": "Antonio Cabrini",
+"aliases": [
+"antonio cabrini",
+"cabrini"
+],
+"weight": 33
+},
+{
+"display": "Salvatore Schillaci",
+"aliases": [
+"salvatore schillaci",
+"schillaci"
+],
+"weight": 32
+},
+{
+"display": "Zbigniew Boniek",
+"aliases": [
+"zbigniew boniek",
+"boniek"
+],
+"weight": 31
+},
+{
+"display": "John Charles",
+"aliases": [
+"john charles",
+"charles"
+],
+"weight": 30
+},
+{
+"display": "Omar Sívori",
+"aliases": [
+"omar sivori",
+"sivori"
+],
+"weight": 29
+},
+{
+"display": "Edgar Davids",
+"aliases": [
+"edgar davids",
+"davids"
+],
+"weight": 29
+},
+{
+"display": "Filippo Inzaghi",
+"aliases": [
+"filippo inzaghi",
+"inzaghi"
+],
+"weight": 28
+},
+{
+"display": "Christian Vieri",
+"aliases": [
+"christian vieri",
+"vieri"
+],
+"weight": 27
+},
+{
+"display": "Alessandro Birindelli",
+"aliases": [
+"alessandro birindelli",
+"birindelli"
+],
+"weight": 26
+},
+{
+"display": "Gianluca Pessotto",
+"aliases": [
+"gianluca pessotto",
+"pessotto"
+],
+"weight": 26
+},
+{
+"display": "Mauro Camoranesi",
+"aliases": [
+"mauro camoranesi",
+"camoranesi"
+],
+"weight": 25
+},
+{
+"display": "Federico Chiesa",
+"aliases": [
+"federico chiesa",
+"chiesa"
+],
+"weight": 24
+},
+{
+"display": "Dušan Vlahović",
+"aliases": [
+"dusan vlahovic",
+"vlahovic"
+],
+"weight": 24
+},
+{
+"display": "Federico Bernardeschi",
+"aliases": [
+"federico bernardeschi",
+"bernardeschi"
+],
+"weight": 23
+},
+{
+"display": "Miralem Pjanić",
+"aliases": [
+"miralem pjanic",
+"pjanic"
+],
+"weight": 23
+},
+{
+"display": "Douglas Costa",
+"aliases": [
+"douglas costa",
+"costa"
+],
+"weight": 22
+},
+{
+"display": "Juan Cuadrado",
+"aliases": [
+"juan cuadrado",
+"cuadrado"
+],
+"weight": 22
+},
+{
+"display": "Sami Khedira",
+"aliases": [
+"sami khedira",
+"khedira"
+],
+"weight": 21
+},
+{
+"display": "Stephan Lichtsteiner",
+"aliases": [
+"stephan lichtsteiner",
+"lichtsteiner"
+],
+"weight": 21
+},
+{
+"display": "Kingsley Coman",
+"aliases": [
+"kingsley coman",
+"coman"
+],
+"weight": 20
+},
+{
+"display": "Patrice Evra",
+"aliases": [
+"patrice evra",
+"evra"
+],
+"weight": 20
+},
+{
+"display": "Alex Sandro",
+"aliases": [
+"alex sandro",
+"sandro"
+],
+"weight": 20
+},
+{
+"display": "Dani Alves",
+"aliases": [
+"dani alves",
+"alves"
+],
+"weight": 19
+},
+{
+"display": "Matthijs de Ligt",
+"aliases": [
+"matthijs de ligt",
+"de ligt",
+"ligt"
+],
+"weight": 19
+},
+{
+"display": "Aaron Ramsey",
+"aliases": [
+"aaron ramsey",
+"ramsey"
+],
+"weight": 19
+},
+{
+"display": "Adrien Rabiot",
+"aliases": [
+"adrien rabiot",
+"rabiot"
+],
+"weight": 18
+},
+{
+"display": "Wojciech Szczęsny",
+"aliases": [
+"wojciech szczesny",
+"szczesny"
+],
+"weight": 18
+},
+{
+"display": "Mattia Perin",
+"aliases": [
+"mattia perin",
+"perin"
+],
+"weight": 18
+},
+{
+"display": "Moise Kean",
+"aliases": [
+"moise kean",
+"kean"
+],
+"weight": 17
+},
+{
+"display": "Weston McKennie",
+"aliases": [
+"weston mckennie",
+"mckennie"
+],
+"weight": 17
+},
+{
+"display": "Dejan Kulusevski",
+"aliases": [
+"dejan kulusevski",
+"kulusevski"
+],
+"weight": 17
+},
+{
+"display": "Rodrigo Bentancur",
+"aliases": [
+"rodrigo bentancur",
+"bentancur"
+],
+"weight": 16
+},
+{
+"display": "Manuel Locatelli",
+"aliases": [
+"manuel locatelli",
+"locatelli"
+],
+"weight": 16
+},
+{
+"display": "Nicolò Fagioli",
+"aliases": [
+"nicolo fagioli",
+"fagioli"
+],
+"weight": 16
+},
+{
+"display": "Kenan Yıldız",
+"aliases": [
+"kenan y ld z",
+"yildiz",
+"y ld z"
+],
+"weight": 16
+},
+{
+"display": "Teun Koopmeiners",
+"aliases": [
+"teun koopmeiners",
+"koopmeiners"
+],
+"weight": 15
+},
+{
+"display": "Gleison Bremer",
+"aliases": [
+"gleison bremer",
+"bremer"
+],
+"weight": 15
+},
+{
+"display": "Zlatan Ibrahimović",
+"aliases": [
+"zlatan ibrahimovic",
+"ibrahimovic",
+"ibra"
+],
+"weight": 15
+},
+{
+"display": "Fabio Capello",
+"aliases": [
+"fabio capello"
+],
+"weight": 15
+},
+{
+"display": "Igor Tudor",
+"aliases": [
+"igor tudor"
+],
+"weight": 14
+},
+{
+"display": "Robert Jarni",
+"aliases": [
+"robert jarni"
+],
+"weight": 14
+}
+]
+},
+{
+"slug": "igrac-ac-milana-sadasnji-ili-bivsi",
+"name": "Igrač AC Milana (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Paolo Maldini",
+"aliases": [
+"paolo maldini",
+"maldini"
+],
+"weight": 1000
+},
+{
+"display": "Franco Baresi",
+"aliases": [
+"franco baresi",
+"baresi"
+],
+"weight": 500
+},
+{
+"display": "Marco van Basten",
+"aliases": [
+"marco van basten",
+"van basten",
+"basten"
+],
+"weight": 333
+},
+{
+"display": "Ruud Gullit",
+"aliases": [
+"ruud gullit",
+"gullit"
+],
+"weight": 250
+},
+{
+"display": "Frank Rijkaard",
+"aliases": [
+"frank rijkaard",
+"rijkaard"
+],
+"weight": 200
+},
+{
+"display": "Kaká",
+"aliases": [
+"kaka"
+],
+"weight": 167
+},
+{
+"display": "Andrea Pirlo",
+"aliases": [
+"andrea pirlo",
+"pirlo"
+],
+"weight": 143
+},
+{
+"display": "Clarence Seedorf",
+"aliases": [
+"clarence seedorf",
+"seedorf"
+],
+"weight": 125
+},
+{
+"display": "Gennaro Gattuso",
+"aliases": [
+"gennaro gattuso",
+"gattuso"
+],
+"weight": 111
+},
+{
+"display": "Andriy Shevchenko",
+"aliases": [
+"andriy shevchenko",
+"shevchenko",
+"sevcenko",
+"sheva"
+],
+"weight": 100
+},
+{
+"display": "Filippo Inzaghi",
+"aliases": [
+"filippo inzaghi",
+"inzaghi"
+],
+"weight": 91
+},
+{
+"display": "Alessandro Nesta",
+"aliases": [
+"alessandro nesta",
+"nesta"
+],
+"weight": 83
+},
+{
+"display": "Cafu",
+"aliases": [
+"cafu"
+],
+"weight": 77
+},
+{
+"display": "Dida",
+"aliases": [
+"dida"
+],
+"weight": 71
+},
+{
+"display": "Alessandro Costacurta",
+"aliases": [
+"alessandro costacurta",
+"costacurta"
+],
+"weight": 67
+},
+{
+"display": "Demetrio Albertini",
+"aliases": [
+"demetrio albertini",
+"albertini"
+],
+"weight": 62
+},
+{
+"display": "Roberto Donadoni",
+"aliases": [
+"roberto donadoni",
+"donadoni"
+],
+"weight": 59
+},
+{
+"display": "George Weah",
+"aliases": [
+"george weah",
+"weah"
+],
+"weight": 56
+},
+{
+"display": "Jean-Pierre Papin",
+"aliases": [
+"jean pierre papin",
+"papin"
+],
+"weight": 53
+},
+{
+"display": "Dejan Savićević",
+"aliases": [
+"dejan savicevic",
+"savicevic"
+],
+"weight": 50
+},
+{
+"display": "Zvonimir Boban",
+"aliases": [
+"zvonimir boban",
+"boban"
+],
+"weight": 48
+},
+{
+"display": "Marcel Desailly",
+"aliases": [
+"marcel desailly",
+"desailly"
+],
+"weight": 45
+},
+{
+"display": "Roberto Baggio",
+"aliases": [
+"roberto baggio",
+"baggio"
+],
+"weight": 43
+},
+{
+"display": "Zlatan Ibrahimović",
+"aliases": [
+"zlatan ibrahimovic",
+"ibrahimovic",
+"ibra"
+],
+"weight": 42
+},
+{
+"display": "Ronaldinho",
+"aliases": [
+"ronaldinho"
+],
+"weight": 40
+},
+{
+"display": "Thiago Silva",
+"aliases": [
+"thiago silva",
+"silva"
+],
+"weight": 38
+},
+{
+"display": "Robinho",
+"aliases": [
+"robinho"
+],
+"weight": 37
+},
+{
+"display": "Alexandre Pato",
+"aliases": [
+"alexandre pato",
+"pato"
+],
+"weight": 36
+},
+{
+"display": "Ricardo Oliveira",
+"aliases": [
+"ricardo oliveira",
+"oliveira"
+],
+"weight": 34
+},
+{
+"display": "Massimo Ambrosini",
+"aliases": [
+"massimo ambrosini",
+"ambrosini"
+],
+"weight": 33
+},
+{
+"display": "Stefano Nava",
+"aliases": [
+"stefano nava",
+"nava"
+],
+"weight": 32
+},
+{
+"display": "Marco Borriello",
+"aliases": [
+"marco borriello",
+"borriello"
+],
+"weight": 31
+},
+{
+"display": "Mario Balotelli",
+"aliases": [
+"mario balotelli",
+"balotelli"
+],
+"weight": 30
+},
+{
+"display": "Stephan El Shaarawy",
+"aliases": [
+"stephan el shaarawy",
+"el shaarawy",
+"shaarawy"
+],
+"weight": 29
+},
+{
+"display": "Giampaolo Pazzini",
+"aliases": [
+"giampaolo pazzini",
+"pazzini"
+],
+"weight": 29
+},
+{
+"display": "Riccardo Montolivo",
+"aliases": [
+"riccardo montolivo",
+"montolivo"
+],
+"weight": 28
+},
+{
+"display": "Mathieu Flamini",
+"aliases": [
+"mathieu flamini",
+"flamini"
+],
+"weight": 27
+},
+{
+"display": "Mark van Bommel",
+"aliases": [
+"mark van bommel",
+"van bommel",
+"bommel"
+],
+"weight": 26
+},
+{
+"display": "Kevin-Prince Boateng",
+"aliases": [
+"kevin prince boateng",
+"boateng"
+],
+"weight": 26
+},
+{
+"display": "Antonio Cassano",
+"aliases": [
+"antonio cassano",
+"cassano"
+],
+"weight": 25
+},
+{
+"display": "Christian Abbiati",
+"aliases": [
+"christian abbiati",
+"abbiati"
+],
+"weight": 24
+},
+{
+"display": "Gianluigi Donnarumma",
+"aliases": [
+"gianluigi donnarumma",
+"donnarumma"
+],
+"weight": 24
+},
+{
+"display": "Hakan Çalhanoğlu",
+"aliases": [
+"hakan calhanoglu",
+"calhanoglu"
+],
+"weight": 23
+},
+{
+"display": "Franck Kessié",
+"aliases": [
+"franck kessie",
+"kessie"
+],
+"weight": 23
+},
+{
+"display": "Ismaël Bennacer",
+"aliases": [
+"ismael bennacer",
+"bennacer"
+],
+"weight": 22
+},
+{
+"display": "Theo Hernández",
+"aliases": [
+"theo hernandez"
+],
+"weight": 22
+},
+{
+"display": "Rafael Leão",
+"aliases": [
+"rafael leao",
+"leao"
+],
+"weight": 21
+},
+{
+"display": "Olivier Giroud",
+"aliases": [
+"olivier giroud",
+"giroud"
+],
+"weight": 21
+},
+{
+"display": "Mike Maignan",
+"aliases": [
+"mike maignan",
+"maignan"
+],
+"weight": 20
+},
+{
+"display": "Fikayo Tomori",
+"aliases": [
+"fikayo tomori",
+"tomori"
+],
+"weight": 20
+},
+{
+"display": "Sandro Tonali",
+"aliases": [
+"sandro tonali",
+"tonali"
+],
+"weight": 20
+},
+{
+"display": "Davide Calabria",
+"aliases": [
+"davide calabria",
+"calabria"
+],
+"weight": 19
+},
+{
+"display": "Alessio Romagnoli",
+"aliases": [
+"alessio romagnoli",
+"romagnoli"
+],
+"weight": 19
+},
+{
+"display": "Christian Pulisic",
+"aliases": [
+"christian pulisic",
+"pulisic"
+],
+"weight": 19
+},
+{
+"display": "Ruben Loftus-Cheek",
+"aliases": [
+"ruben loftus cheek",
+"loftus cheek"
+],
+"weight": 18
+},
+{
+"display": "Álvaro Morata",
+"aliases": [
+"alvaro morata",
+"morata"
+],
+"weight": 18
+},
+{
+"display": "Luka Jović",
+"aliases": [
+"luka jovic"
+],
+"weight": 18
+},
+{
+"display": "Ante Rebić",
+"aliases": [
+"ante rebic"
+],
+"weight": 17
+},
+{
+"display": "Marco Simone",
+"aliases": [
+"marco simone",
+"simone"
+],
+"weight": 17
+},
+{
+"display": "Daniele Massaro",
+"aliases": [
+"daniele massaro",
+"massaro"
+],
+"weight": 17
+},
+{
+"display": "Carlo Ancelotti",
+"aliases": [
+"carlo ancelotti"
+],
+"weight": 16
+},
+{
+"display": "Gianni Rivera",
+"aliases": [
+"gianni rivera",
+"rivera"
+],
+"weight": 16
+},
+{
+"display": "Gunnar Nordahl",
+"aliases": [
+"gunnar nordahl",
+"nordahl"
+],
+"weight": 16
+},
+{
+"display": "Nils Liedholm",
+"aliases": [
+"nils liedholm",
+"liedholm"
+],
+"weight": 16
+},
+{
+"display": "Jose Altafini",
+"aliases": [
+"jose altafini",
+"altafini"
+],
+"weight": 15
+}
+]
+},
+{
+"slug": "igrac-intera-sadasnji-ili-bivsi",
+"name": "Igrač Intera (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Javier Zanetti",
+"aliases": [
+"javier zanetti",
+"zanetti"
+],
+"weight": 1000
+},
+{
+"display": "Giuseppe Meazza",
+"aliases": [
+"giuseppe meazza",
+"meazza"
+],
+"weight": 500
+},
+{
+"display": "Lothar Matthäus",
+"aliases": [
+"lothar matthaus",
+"matthaus"
+],
+"weight": 333
+},
+{
+"display": "Ronaldo Nazário",
+"aliases": [
+"ronaldo nazario"
+],
+"weight": 250
+},
+{
+"display": "Diego Milito",
+"aliases": [
+"diego milito",
+"milito"
+],
+"weight": 200
+},
+{
+"display": "Wesley Sneijder",
+"aliases": [
+"wesley sneijder",
+"sneijder"
+],
+"weight": 167
+},
+{
+"display": "Samuel Eto'o",
+"aliases": [
+"samuel eto o",
+"etoo",
+"eto o"
+],
+"weight": 143
+},
+{
+"display": "Zlatan Ibrahimović",
+"aliases": [
+"zlatan ibrahimovic",
+"ibrahimovic",
+"ibra"
+],
+"weight": 125
+},
+{
+"display": "Esteban Cambiasso",
+"aliases": [
+"esteban cambiasso",
+"cambiasso"
+],
+"weight": 111
+},
+{
+"display": "Walter Samuel",
+"aliases": [
+"walter samuel",
+"samuel"
+],
+"weight": 100
+},
+{
+"display": "Júlio César",
+"aliases": [
+"julio cesar",
+"cesar"
+],
+"weight": 91
+},
+{
+"display": "Maicon",
+"aliases": [
+"maicon"
+],
+"weight": 83
+},
+{
+"display": "Christian Vieri",
+"aliases": [
+"christian vieri",
+"vieri"
+],
+"weight": 77
+},
+{
+"display": "Iván Zamorano",
+"aliases": [
+"ivan zamorano",
+"zamorano"
+],
+"weight": 71
+},
+{
+"display": "Roberto Baggio",
+"aliases": [
+"roberto baggio",
+"baggio"
+],
+"weight": 67
+},
+{
+"display": "Marcelo Brozović",
+"aliases": [
+"marcelo brozovic",
+"brozovic"
+],
+"weight": 62
+},
+{
+"display": "Milan Škriniar",
+"aliases": [
+"milan skriniar",
+"skriniar"
+],
+"weight": 59
+},
+{
+"display": "Lautaro Martínez",
+"aliases": [
+"lautaro martinez",
+"lautaro"
+],
+"weight": 56
+},
+{
+"display": "Romelu Lukaku",
+"aliases": [
+"romelu lukaku",
+"lukaku"
+],
+"weight": 53
+},
+{
+"display": "Mauro Icardi",
+"aliases": [
+"mauro icardi",
+"icardi"
+],
+"weight": 50
+},
+{
+"display": "Alexis Sánchez",
+"aliases": [
+"alexis sanchez",
+"sanchez"
+],
+"weight": 48
+},
+{
+"display": "Nicolò Barella",
+"aliases": [
+"nicolo barella",
+"barella"
+],
+"weight": 45
+},
+{
+"display": "Hakan Çalhanoğlu",
+"aliases": [
+"hakan calhanoglu",
+"calhanoglu"
+],
+"weight": 43
+},
+{
+"display": "Federico Dimarco",
+"aliases": [
+"federico dimarco",
+"dimarco"
+],
+"weight": 42
+},
+{
+"display": "Alessandro Bastoni",
+"aliases": [
+"alessandro bastoni",
+"bastoni"
+],
+"weight": 40
+},
+{
+"display": "Denzel Dumfries",
+"aliases": [
+"denzel dumfries",
+"dumfries"
+],
+"weight": 38
+},
+{
+"display": "Yann Sommer",
+"aliases": [
+"yann sommer",
+"sommer"
+],
+"weight": 37
+},
+{
+"display": "Marcus Thuram",
+"aliases": [
+"marcus thuram",
+"thuram"
+],
+"weight": 36
+},
+{
+"display": "Henrikh Mkhitaryan",
+"aliases": [
+"henrikh mkhitaryan",
+"mkhitaryan"
+],
+"weight": 34
+},
+{
+"display": "Joaquín Correa",
+"aliases": [
+"joaquin correa",
+"correa"
+],
+"weight": 33
+},
+{
+"display": "Ivan Perišić",
+"aliases": [
+"ivan perisic",
+"perisic"
+],
+"weight": 32
+},
+{
+"display": "Samir Handanović",
+"aliases": [
+"samir handanovic",
+"handanovic"
+],
+"weight": 31
+},
+{
+"display": "Andrea Ranocchia",
+"aliases": [
+"andrea ranocchia",
+"ranocchia"
+],
+"weight": 30
+},
+{
+"display": "Marco Materazzi",
+"aliases": [
+"marco materazzi",
+"materazzi"
+],
+"weight": 29
+},
+{
+"display": "Ivan Cordoba",
+"aliases": [
+"ivan cordoba",
+"cordoba"
+],
+"weight": 29
+},
+{
+"display": "Cristian Chivu",
+"aliases": [
+"cristian chivu",
+"chivu"
+],
+"weight": 28
+},
+{
+"display": "Dejan Stanković",
+"aliases": [
+"dejan stankovic",
+"stankovic"
+],
+"weight": 27
+},
+{
+"display": "Sulley Muntari",
+"aliases": [
+"sulley muntari",
+"muntari"
+],
+"weight": 26
+},
+{
+"display": "Thiago Motta",
+"aliases": [
+"thiago motta",
+"motta"
+],
+"weight": 26
+},
+{
+"display": "Goran Pandev",
+"aliases": [
+"goran pandev",
+"pandev"
+],
+"weight": 25
+},
+{
+"display": "Obafemi Martins",
+"aliases": [
+"obafemi martins",
+"martins"
+],
+"weight": 24
+},
+{
+"display": "Adriano",
+"aliases": [
+"adriano"
+],
+"weight": 24
+},
+{
+"display": "Hernán Crespo",
+"aliases": [
+"hernan crespo",
+"crespo"
+],
+"weight": 23
+},
+{
+"display": "Fabio Cannavaro",
+"aliases": [
+"fabio cannavaro",
+"cannavaro"
+],
+"weight": 23
+},
+{
+"display": "Luís Figo",
+"aliases": [
+"luis figo",
+"figo"
+],
+"weight": 22
+},
+{
+"display": "Juan Sebastián Verón",
+"aliases": [
+"juan sebastian veron"
+],
+"weight": 22
+},
+{
+"display": "Álvaro Recoba",
+"aliases": [
+"alvaro recoba",
+"recoba"
+],
+"weight": 21
+},
+{
+"display": "Clarence Seedorf",
+"aliases": [
+"clarence seedorf",
+"seedorf"
+],
+"weight": 21
+},
+{
+"display": "Edgar Davids",
+"aliases": [
+"edgar davids",
+"davids"
+],
+"weight": 20
+},
+{
+"display": "Youri Djorkaeff",
+"aliases": [
+"youri djorkaeff",
+"djorkaeff"
+],
+"weight": 20
+},
+{
+"display": "Jürgen Klinsmann",
+"aliases": [
+"jurgen klinsmann",
+"klinsmann"
+],
+"weight": 20
+},
+{
+"display": "Andreas Brehme",
+"aliases": [
+"andreas brehme",
+"brehme"
+],
+"weight": 19
+},
+{
+"display": "Karl-Heinz Rummenigge",
+"aliases": [
+"karl heinz rummenigge",
+"rummenigge"
+],
+"weight": 19
+},
+{
+"display": "Alessandro Altobelli",
+"aliases": [
+"alessandro altobelli",
+"altobelli"
+],
+"weight": 19
+},
+{
+"display": "Giuseppe Bergomi",
+"aliases": [
+"giuseppe bergomi",
+"bergomi"
+],
+"weight": 18
+},
+{
+"display": "Walter Zenga",
+"aliases": [
+"walter zenga",
+"zenga"
+],
+"weight": 18
+},
+{
+"display": "Armando Picchi",
+"aliases": [
+"armando picchi",
+"picchi"
+],
+"weight": 18
+},
+{
+"display": "Sandro Mazzola",
+"aliases": [
+"sandro mazzola",
+"mazzola"
+],
+"weight": 17
+},
+{
+"display": "Giacinto Facchetti",
+"aliases": [
+"giacinto facchetti",
+"facchetti"
+],
+"weight": 17
+},
+{
+"display": "Rodrigo Palacio",
+"aliases": [
+"rodrigo palacio",
+"palacio"
+],
+"weight": 17
+},
+{
+"display": "Ricardo Quaresma",
+"aliases": [
+"ricardo quaresma",
+"quaresma"
+],
+"weight": 16
+},
+{
+"display": "Maxwell",
+"aliases": [
+"maxwell"
+],
+"weight": 16
+},
+{
+"display": "Julio Ricardo Cruz",
+"aliases": [
+"julio ricardo cruz",
+"julio cruz",
+"cruz"
+],
+"weight": 16
+},
+{
+"display": "Davide Santon",
+"aliases": [
+"davide santon",
+"santon"
+],
+"weight": 16
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic"
+],
+"weight": 15
+},
+{
+"display": "Danilo D'Ambrosio",
+"aliases": [
+"danilo d ambrosio",
+"d ambrosio",
+"dambrosio"
+],
+"weight": 15
+}
+]
+},
+{
+"slug": "igrac-chelseaja-sadasnji-ili-bivsi",
+"name": "Igrač Chelseaja (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Frank Lampard",
+"aliases": [
+"frank lampard",
+"lampard"
+],
+"weight": 1000
+},
+{
+"display": "John Terry",
+"aliases": [
+"john terry",
+"terry"
+],
+"weight": 500
+},
+{
+"display": "Didier Drogba",
+"aliases": [
+"didier drogba",
+"drogba"
+],
+"weight": 333
+},
+{
+"display": "Eden Hazard",
+"aliases": [
+"eden hazard",
+"hazard"
+],
+"weight": 250
+},
+{
+"display": "Petr Čech",
+"aliases": [
+"petr cech",
+"cech"
+],
+"weight": 200
+},
+{
+"display": "Claude Makélélé",
+"aliases": [
+"claude makelele",
+"makelele"
+],
+"weight": 167
+},
+{
+"display": "Ashley Cole",
+"aliases": [
+"ashley cole",
+"cole"
+],
+"weight": 143
+},
+{
+"display": "Gianfranco Zola",
+"aliases": [
+"gianfranco zola",
+"zola"
+],
+"weight": 125
+},
+{
+"display": "Gianluca Vialli",
+"aliases": [
+"gianluca vialli",
+"vialli"
+],
+"weight": 111
+},
+{
+"display": "Marcel Desailly",
+"aliases": [
+"marcel desailly",
+"desailly"
+],
+"weight": 100
+},
+{
+"display": "Roberto Di Matteo",
+"aliases": [
+"roberto di matteo",
+"di matteo",
+"matteo"
+],
+"weight": 91
+},
+{
+"display": "Dennis Wise",
+"aliases": [
+"dennis wise",
+"wise"
+],
+"weight": 83
+},
+{
+"display": "Peter Osgood",
+"aliases": [
+"peter osgood",
+"osgood"
+],
+"weight": 77
+},
+{
+"display": "Gus Poyet",
+"aliases": [
+"gus poyet",
+"poyet"
+],
+"weight": 71
+},
+{
+"display": "Jimmy Floyd Hasselbaink",
+"aliases": [
+"jimmy floyd hasselbaink",
+"hasselbaink"
+],
+"weight": 67
+},
+{
+"display": "Hernán Crespo",
+"aliases": [
+"hernan crespo",
+"crespo"
+],
+"weight": 62
+},
+{
+"display": "Arjen Robben",
+"aliases": [
+"arjen robben",
+"robben"
+],
+"weight": 59
+},
+{
+"display": "Joe Cole",
+"aliases": [
+"joe cole"
+],
+"weight": 56
+},
+{
+"display": "Damien Duff",
+"aliases": [
+"damien duff",
+"duff"
+],
+"weight": 53
+},
+{
+"display": "Michael Ballack",
+"aliases": [
+"michael ballack",
+"ballack"
+],
+"weight": 50
+},
+{
+"display": "Michael Essien",
+"aliases": [
+"michael essien",
+"essien"
+],
+"weight": 48
+},
+{
+"display": "Ricardo Carvalho",
+"aliases": [
+"ricardo carvalho",
+"carvalho"
+],
+"weight": 45
+},
+{
+"display": "Paulo Ferreira",
+"aliases": [
+"paulo ferreira",
+"ferreira"
+],
+"weight": 43
+},
+{
+"display": "Branislav Ivanović",
+"aliases": [
+"branislav ivanovic",
+"ivanovic"
+],
+"weight": 42
+},
+{
+"display": "Nemanja Matić",
+"aliases": [
+"nemanja matic",
+"matic"
+],
+"weight": 40
+},
+{
+"display": "Cesc Fàbregas",
+"aliases": [
+"cesc fabregas",
+"fabregas"
+],
+"weight": 38
+},
+{
+"display": "Diego Costa",
+"aliases": [
+"diego costa",
+"costa"
+],
+"weight": 37
+},
+{
+"display": "Oscar",
+"aliases": [
+"oscar"
+],
+"weight": 36
+},
+{
+"display": "Willian",
+"aliases": [
+"willian"
+],
+"weight": 34
+},
+{
+"display": "David Luiz",
+"aliases": [
+"david luiz",
+"luiz"
+],
+"weight": 33
+},
+{
+"display": "Juan Mata",
+"aliases": [
+"juan mata",
+"mata"
+],
+"weight": 32
+},
+{
+"display": "Fernando Torres",
+"aliases": [
+"fernando torres",
+"torres"
+],
+"weight": 31
+},
+{
+"display": "Nicolas Anelka",
+"aliases": [
+"nicolas anelka",
+"anelka"
+],
+"weight": 30
+},
+{
+"display": "Salomon Kalou",
+"aliases": [
+"salomon kalou",
+"kalou"
+],
+"weight": 29
+},
+{
+"display": "Florent Malouda",
+"aliases": [
+"florent malouda",
+"malouda"
+],
+"weight": 29
+},
+{
+"display": "Yossi Benayoun",
+"aliases": [
+"yossi benayoun",
+"benayoun"
+],
+"weight": 28
+},
+{
+"display": "Daniel Sturridge",
+"aliases": [
+"daniel sturridge",
+"sturridge"
+],
+"weight": 27
+},
+{
+"display": "Romelu Lukaku",
+"aliases": [
+"romelu lukaku",
+"lukaku"
+],
+"weight": 26
+},
+{
+"display": "Thibaut Courtois",
+"aliases": [
+"thibaut courtois",
+"courtois"
+],
+"weight": 26
+},
+{
+"display": "N'Golo Kanté",
+"aliases": [
+"n golo kante",
+"kante"
+],
+"weight": 25
+},
+{
+"display": "Álvaro Morata",
+"aliases": [
+"alvaro morata",
+"morata"
+],
+"weight": 24
+},
+{
+"display": "Pedro",
+"aliases": [
+"pedro"
+],
+"weight": 24
+},
+{
+"display": "César Azpilicueta",
+"aliases": [
+"cesar azpilicueta",
+"azpilicueta"
+],
+"weight": 23
+},
+{
+"display": "Gary Cahill",
+"aliases": [
+"gary cahill",
+"cahill"
+],
+"weight": 23
+},
+{
+"display": "Victor Moses",
+"aliases": [
+"victor moses",
+"moses"
+],
+"weight": 22
+},
+{
+"display": "Marcos Alonso",
+"aliases": [
+"marcos alonso",
+"alonso"
+],
+"weight": 22
+},
+{
+"display": "Antonio Rüdiger",
+"aliases": [
+"antonio rudiger",
+"rudiger"
+],
+"weight": 21
+},
+{
+"display": "Jorginho",
+"aliases": [
+"jorginho"
+],
+"weight": 21
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 20
+},
+{
+"display": "Mason Mount",
+"aliases": [
+"mason mount",
+"mount"
+],
+"weight": 20
+},
+{
+"display": "Reece James",
+"aliases": [
+"reece james",
+"james"
+],
+"weight": 20
+},
+{
+"display": "Ben Chilwell",
+"aliases": [
+"ben chilwell",
+"chilwell"
+],
+"weight": 19
+},
+{
+"display": "Christian Pulisic",
+"aliases": [
+"christian pulisic",
+"pulisic"
+],
+"weight": 19
+},
+{
+"display": "Kai Havertz",
+"aliases": [
+"kai havertz",
+"havertz"
+],
+"weight": 19
+},
+{
+"display": "Timo Werner",
+"aliases": [
+"timo werner",
+"werner"
+],
+"weight": 18
+},
+{
+"display": "Hakim Ziyech",
+"aliases": [
+"hakim ziyech",
+"ziyech"
+],
+"weight": 18
+},
+{
+"display": "Edouard Mendy",
+"aliases": [
+"edouard mendy",
+"mendy"
+],
+"weight": 18
+},
+{
+"display": "Kepa Arrizabalaga",
+"aliases": [
+"kepa arrizabalaga",
+"kepa",
+"arrizabalaga"
+],
+"weight": 17
+},
+{
+"display": "Thiago Silva",
+"aliases": [
+"thiago silva",
+"silva"
+],
+"weight": 17
+},
+{
+"display": "Raheem Sterling",
+"aliases": [
+"raheem sterling",
+"sterling"
+],
+"weight": 17
+},
+{
+"display": "Enzo Fernández",
+"aliases": [
+"enzo fernandez"
+],
+"weight": 16
+},
+{
+"display": "Moisés Caicedo",
+"aliases": [
+"moises caicedo",
+"caicedo"
+],
+"weight": 16
+},
+{
+"display": "Cole Palmer",
+"aliases": [
+"cole palmer",
+"palmer"
+],
+"weight": 16
+},
+{
+"display": "Nicolas Jackson",
+"aliases": [
+"nicolas jackson",
+"jackson"
+],
+"weight": 16
+},
+{
+"display": "Noni Madueke",
+"aliases": [
+"noni madueke",
+"madueke"
+],
+"weight": 15
+},
+{
+"display": "Mykhailo Mudryk",
+"aliases": [
+"mykhailo mudryk",
+"mudryk"
+],
+"weight": 15
+},
+{
+"display": "Christopher Nkunku",
+"aliases": [
+"christopher nkunku",
+"nkunku"
+],
+"weight": 15
+},
+{
+"display": "Wesley Fofana",
+"aliases": [
+"wesley fofana",
+"fofana"
+],
+"weight": 15
+},
+{
+"display": "Levi Colwill",
+"aliases": [
+"levi colwill",
+"colwill"
+],
+"weight": 14
+},
+{
+"display": "Marc Cucurella",
+"aliases": [
+"marc cucurella",
+"cucurella"
+],
+"weight": 14
+},
+{
+"display": "Robert Sánchez",
+"aliases": [
+"robert sanchez",
+"sanchez"
+],
+"weight": 14
+},
+{
+"display": "Joao Felix",
+"aliases": [
+"joao felix",
+"felix"
+],
+"weight": 14
+},
+{
+"display": "Ruud Gullit",
+"aliases": [
+"ruud gullit",
+"gullit"
+],
+"weight": 14
+},
+{
+"display": "Eidur Gudjohnsen",
+"aliases": [
+"eidur gudjohnsen",
+"gudjohnsen"
+],
+"weight": 14
+},
+{
+"display": "Mikael Forssell",
+"aliases": [
+"mikael forssell",
+"forssell"
+],
+"weight": 13
+},
+{
+"display": "Tore André Flo",
+"aliases": [
+"tore andre flo",
+"flo"
+],
+"weight": 13
+},
+{
+"display": "Frank Leboeuf",
+"aliases": [
+"frank leboeuf",
+"leboeuf"
+],
+"weight": 13
+},
+{
+"display": "Mario Stanić",
+"aliases": [
+"mario stanic",
+"stanic"
+],
+"weight": 13
+},
+{
+"display": "Robert Huth",
+"aliases": [
+"robert huth",
+"huth"
+],
+"weight": 13
+},
+{
+"display": "Wayne Bridge",
+"aliases": [
+"wayne bridge",
+"bridge"
+],
+"weight": 12
+},
+{
+"display": "Glen Johnson",
+"aliases": [
+"glen johnson"
+],
+"weight": 12
+},
+{
+"display": "Tiago Mendes",
+"aliases": [
+"tiago mendes",
+"tiago",
+"mendes"
+],
+"weight": 12
+},
+{
+"display": "Mateja Kežman",
+"aliases": [
+"mateja kezman",
+"kezman"
+],
+"weight": 12
+},
+{
+"display": "Shaun Wright-Phillips",
+"aliases": [
+"shaun wright phillips",
+"wright phillips"
+],
+"weight": 12
+},
+{
+"display": "Asier Del Horno",
+"aliases": [
+"asier del horno",
+"del horno",
+"horno"
+],
+"weight": 12
+},
+{
+"display": "Andriy Shevchenko",
+"aliases": [
+"andriy shevchenko",
+"shevchenko"
+],
+"weight": 12
+}
+]
+},
+{
+"slug": "igrac-arsenala-sadasnji-ili-bivsi",
+"name": "Igrač Arsenala (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Thierry Henry",
+"aliases": [
+"thierry henry",
+"henry"
+],
+"weight": 1000
+},
+{
+"display": "Dennis Bergkamp",
+"aliases": [
+"dennis bergkamp",
+"bergkamp"
+],
+"weight": 500
+},
+{
+"display": "Patrick Vieira",
+"aliases": [
+"patrick vieira",
+"vieira"
+],
+"weight": 333
+},
+{
+"display": "Tony Adams",
+"aliases": [
+"tony adams",
+"adams"
+],
+"weight": 250
+},
+{
+"display": "Ian Wright",
+"aliases": [
+"ian wright",
+"wright"
+],
+"weight": 200
+},
+{
+"display": "Cesc Fàbregas",
+"aliases": [
+"cesc fabregas",
+"fabregas"
+],
+"weight": 167
+},
+{
+"display": "Robert Pirès",
+"aliases": [
+"robert pires",
+"pires"
+],
+"weight": 143
+},
+{
+"display": "Freddie Ljungberg",
+"aliases": [
+"freddie ljungberg",
+"ljungberg"
+],
+"weight": 125
+},
+{
+"display": "Sol Campbell",
+"aliases": [
+"sol campbell",
+"campbell"
+],
+"weight": 111
+},
+{
+"display": "Ashley Cole",
+"aliases": [
+"ashley cole",
+"cole"
+],
+"weight": 100
+},
+{
+"display": "Lee Dixon",
+"aliases": [
+"lee dixon",
+"dixon"
+],
+"weight": 91
+},
+{
+"display": "Nigel Winterburn",
+"aliases": [
+"nigel winterburn",
+"winterburn"
+],
+"weight": 83
+},
+{
+"display": "Martin Keown",
+"aliases": [
+"martin keown",
+"keown"
+],
+"weight": 77
+},
+{
+"display": "David Seaman",
+"aliases": [
+"david seaman",
+"seaman"
+],
+"weight": 71
+},
+{
+"display": "Jens Lehmann",
+"aliases": [
+"jens lehmann",
+"lehmann"
+],
+"weight": 67
+},
+{
+"display": "Kolo Touré",
+"aliases": [
+"kolo toure",
+"toure"
+],
+"weight": 62
+},
+{
+"display": "Emmanuel Adebayor",
+"aliases": [
+"emmanuel adebayor",
+"adebayor"
+],
+"weight": 59
+},
+{
+"display": "Robin van Persie",
+"aliases": [
+"robin van persie",
+"van persie",
+"persie"
+],
+"weight": 56
+},
+{
+"display": "Samir Nasri",
+"aliases": [
+"samir nasri",
+"nasri"
+],
+"weight": 53
+},
+{
+"display": "Mesut Özil",
+"aliases": [
+"mesut ozil",
+"ozil"
+],
+"weight": 50
+},
+{
+"display": "Alexis Sánchez",
+"aliases": [
+"alexis sanchez",
+"sanchez"
+],
+"weight": 48
+},
+{
+"display": "Aaron Ramsey",
+"aliases": [
+"aaron ramsey",
+"ramsey"
+],
+"weight": 45
+},
+{
+"display": "Jack Wilshere",
+"aliases": [
+"jack wilshere",
+"wilshere"
+],
+"weight": 43
+},
+{
+"display": "Theo Walcott",
+"aliases": [
+"theo walcott",
+"walcott"
+],
+"weight": 42
+},
+{
+"display": "Santi Cazorla",
+"aliases": [
+"santi cazorla",
+"cazorla"
+],
+"weight": 40
+},
+{
+"display": "Olivier Giroud",
+"aliases": [
+"olivier giroud",
+"giroud"
+],
+"weight": 38
+},
+{
+"display": "Laurent Koscielny",
+"aliases": [
+"laurent koscielny",
+"koscielny"
+],
+"weight": 37
+},
+{
+"display": "Per Mertesacker",
+"aliases": [
+"per mertesacker",
+"mertesacker"
+],
+"weight": 36
+},
+{
+"display": "Pierre-Emerick Aubameyang",
+"aliases": [
+"pierre emerick aubameyang",
+"aubameyang"
+],
+"weight": 34
+},
+{
+"display": "Alexandre Lacazette",
+"aliases": [
+"alexandre lacazette",
+"lacazette"
+],
+"weight": 33
+},
+{
+"display": "Granit Xhaka",
+"aliases": [
+"granit xhaka",
+"xhaka"
+],
+"weight": 32
+},
+{
+"display": "Bukayo Saka",
+"aliases": [
+"bukayo saka",
+"saka"
+],
+"weight": 31
+},
+{
+"display": "Martin Ødegaard",
+"aliases": [
+"martin odegaard",
+"odegaard"
+],
+"weight": 30
+},
+{
+"display": "Declan Rice",
+"aliases": [
+"declan rice",
+"rice"
+],
+"weight": 29
+},
+{
+"display": "Gabriel Jesus",
+"aliases": [
+"gabriel jesus",
+"jesus"
+],
+"weight": 29
+},
+{
+"display": "Gabriel Martinelli",
+"aliases": [
+"gabriel martinelli",
+"martinelli"
+],
+"weight": 28
+},
+{
+"display": "William Saliba",
+"aliases": [
+"william saliba",
+"saliba"
+],
+"weight": 27
+},
+{
+"display": "Gabriel Magalhães",
+"aliases": [
+"gabriel magalhaes",
+"gabriel",
+"magalhaes"
+],
+"weight": 26
+},
+{
+"display": "Ben White",
+"aliases": [
+"ben white",
+"white"
+],
+"weight": 26
+},
+{
+"display": "Kai Havertz",
+"aliases": [
+"kai havertz",
+"havertz"
+],
+"weight": 25
+},
+{
+"display": "Leandro Trossard",
+"aliases": [
+"leandro trossard",
+"trossard"
+],
+"weight": 24
+},
+{
+"display": "Aaron Ramsdale",
+"aliases": [
+"aaron ramsdale",
+"ramsdale"
+],
+"weight": 24
+},
+{
+"display": "David Raya",
+"aliases": [
+"david raya",
+"raya"
+],
+"weight": 23
+},
+{
+"display": "Oleksandr Zinchenko",
+"aliases": [
+"oleksandr zinchenko",
+"zinchenko"
+],
+"weight": 23
+},
+{
+"display": "Thomas Partey",
+"aliases": [
+"thomas partey",
+"partey"
+],
+"weight": 22
+},
+{
+"display": "Takehiro Tomiyasu",
+"aliases": [
+"takehiro tomiyasu",
+"tomiyasu"
+],
+"weight": 22
+},
+{
+"display": "Eddie Nketiah",
+"aliases": [
+"eddie nketiah",
+"nketiah"
+],
+"weight": 21
+},
+{
+"display": "Emile Smith Rowe",
+"aliases": [
+"emile smith rowe",
+"smith rowe",
+"rowe"
+],
+"weight": 21
+},
+{
+"display": "Pat Rice",
+"aliases": [
+"pat rice"
+],
+"weight": 20
+},
+{
+"display": "Charlie George",
+"aliases": [
+"charlie george",
+"george"
+],
+"weight": 20
+},
+{
+"display": "Liam Brady",
+"aliases": [
+"liam brady",
+"brady"
+],
+"weight": 20
+},
+{
+"display": "Frank McLintock",
+"aliases": [
+"frank mclintock",
+"mclintock"
+],
+"weight": 19
+},
+{
+"display": "Pat Jennings",
+"aliases": [
+"pat jennings",
+"jennings"
+],
+"weight": 19
+},
+{
+"display": "Kevin Campbell",
+"aliases": [
+"kevin campbell"
+],
+"weight": 19
+},
+{
+"display": "Paul Merson",
+"aliases": [
+"paul merson",
+"merson"
+],
+"weight": 18
+},
+{
+"display": "Alan Smith",
+"aliases": [
+"alan smith",
+"smith"
+],
+"weight": 18
+},
+{
+"display": "Gilberto Silva",
+"aliases": [
+"gilberto silva",
+"gilberto",
+"silva"
+],
+"weight": 18
+},
+{
+"display": "Ray Parlour",
+"aliases": [
+"ray parlour",
+"parlour"
+],
+"weight": 17
+},
+{
+"display": "Marc Overmars",
+"aliases": [
+"marc overmars",
+"overmars"
+],
+"weight": 17
+},
+{
+"display": "Emmanuel Petit",
+"aliases": [
+"emmanuel petit",
+"petit"
+],
+"weight": 17
+},
+{
+"display": "Nicolas Anelka",
+"aliases": [
+"nicolas anelka",
+"anelka"
+],
+"weight": 16
+},
+{
+"display": "Kanu",
+"aliases": [
+"kanu"
+],
+"weight": 16
+},
+{
+"display": "Sylvain Wiltord",
+"aliases": [
+"sylvain wiltord",
+"wiltord"
+],
+"weight": 16
+},
+{
+"display": "Gaël Clichy",
+"aliases": [
+"gael clichy",
+"clichy"
+],
+"weight": 16
+},
+{
+"display": "Bacary Sagna",
+"aliases": [
+"bacary sagna",
+"sagna"
+],
+"weight": 15
+},
+{
+"display": "Mathieu Flamini",
+"aliases": [
+"mathieu flamini",
+"flamini"
+],
+"weight": 15
+},
+{
+"display": "Alex Song",
+"aliases": [
+"alex song",
+"song"
+],
+"weight": 15
+},
+{
+"display": "Andrey Arshavin",
+"aliases": [
+"andrey arshavin",
+"arshavin"
+],
+"weight": 15
+},
+{
+"display": "Lukas Podolski",
+"aliases": [
+"lukas podolski",
+"podolski"
+],
+"weight": 14
+},
+{
+"display": "Mikel Arteta",
+"aliases": [
+"mikel arteta",
+"arteta"
+],
+"weight": 14
+},
+{
+"display": "Tomáš Rosický",
+"aliases": [
+"tomas rosicky",
+"rosicky"
+],
+"weight": 14
+},
+{
+"display": "José Antonio Reyes",
+"aliases": [
+"jose antonio reyes",
+"reyes"
+],
+"weight": 14
+},
+{
+"display": "Eduardo da Silva",
+"aliases": [
+"eduardo da silva",
+"eduardo"
+],
+"weight": 14
+},
+{
+"display": "Nicklas Bendtner",
+"aliases": [
+"nicklas bendtner",
+"bendtner"
+],
+"weight": 14
+}
+]
+},
+{
+"slug": "igrac-manchester-cityja-sadasnji-ili-bivsi",
+"name": "Igrač Manchester Cityja (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Kevin De Bruyne",
+"aliases": [
+"kevin de bruyne",
+"de bruyne",
+"bruyne"
+],
+"weight": 1000
+},
+{
+"display": "Sergio Agüero",
+"aliases": [
+"sergio aguero",
+"aguero"
+],
+"weight": 500
+},
+{
+"display": "David Silva",
+"aliases": [
+"david silva",
+"silva"
+],
+"weight": 333
+},
+{
+"display": "Vincent Kompany",
+"aliases": [
+"vincent kompany",
+"kompany"
+],
+"weight": 250
+},
+{
+"display": "Yaya Touré",
+"aliases": [
+"yaya toure",
+"toure"
+],
+"weight": 200
+},
+{
+"display": "Joe Hart",
+"aliases": [
+"joe hart",
+"hart"
+],
+"weight": 167
+},
+{
+"display": "Pablo Zabaleta",
+"aliases": [
+"pablo zabaleta",
+"zabaleta"
+],
+"weight": 143
+},
+{
+"display": "Fernandinho",
+"aliases": [
+"fernandinho"
+],
+"weight": 125
+},
+{
+"display": "Raheem Sterling",
+"aliases": [
+"raheem sterling",
+"sterling"
+],
+"weight": 111
+},
+{
+"display": "Erling Haaland",
+"aliases": [
+"erling haaland",
+"haaland"
+],
+"weight": 100
+},
+{
+"display": "Phil Foden",
+"aliases": [
+"phil foden",
+"foden"
+],
+"weight": 91
+},
+{
+"display": "Rodri",
+"aliases": [
+"rodri"
+],
+"weight": 83
+},
+{
+"display": "Bernardo Silva",
+"aliases": [
+"bernardo silva"
+],
+"weight": 77
+},
+{
+"display": "İlkay Gündoğan",
+"aliases": [
+"ilkay gundogan",
+"gundogan"
+],
+"weight": 71
+},
+{
+"display": "Ederson",
+"aliases": [
+"ederson"
+],
+"weight": 67
+},
+{
+"display": "Kyle Walker",
+"aliases": [
+"kyle walker",
+"walker"
+],
+"weight": 62
+},
+{
+"display": "John Stones",
+"aliases": [
+"john stones",
+"stones"
+],
+"weight": 59
+},
+{
+"display": "Rúben Dias",
+"aliases": [
+"ruben dias",
+"dias"
+],
+"weight": 56
+},
+{
+"display": "Aymeric Laporte",
+"aliases": [
+"aymeric laporte",
+"laporte"
+],
+"weight": 53
+},
+{
+"display": "Nicolás Otamendi",
+"aliases": [
+"nicolas otamendi",
+"otamendi"
+],
+"weight": 50
+},
+{
+"display": "Riyad Mahrez",
+"aliases": [
+"riyad mahrez",
+"mahrez"
+],
+"weight": 48
+},
+{
+"display": "Leroy Sané",
+"aliases": [
+"leroy sane",
+"sane"
+],
+"weight": 45
+},
+{
+"display": "Gabriel Jesus",
+"aliases": [
+"gabriel jesus",
+"jesus"
+],
+"weight": 43
+},
+{
+"display": "Jack Grealish",
+"aliases": [
+"jack grealish",
+"grealish"
+],
+"weight": 42
+},
+{
+"display": "Julián Álvarez",
+"aliases": [
+"julian alvarez",
+"alvarez"
+],
+"weight": 40
+},
+{
+"display": "Jérémy Doku",
+"aliases": [
+"jeremy doku",
+"doku"
+],
+"weight": 38
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 37
+},
+{
+"display": "Manuel Akanji",
+"aliases": [
+"manuel akanji",
+"akanji"
+],
+"weight": 36
+},
+{
+"display": "Joško Gvardiol",
+"aliases": [
+"josko gvardiol",
+"gvardiol"
+],
+"weight": 34
+},
+{
+"display": "Nathan Aké",
+"aliases": [
+"nathan ake",
+"ake"
+],
+"weight": 33
+},
+{
+"display": "Kalvin Phillips",
+"aliases": [
+"kalvin phillips",
+"phillips"
+],
+"weight": 32
+},
+{
+"display": "Savinho",
+"aliases": [
+"savinho"
+],
+"weight": 31
+},
+{
+"display": "Matheus Nunes",
+"aliases": [
+"matheus nunes",
+"nunes"
+],
+"weight": 30
+},
+{
+"display": "Omar Marmoush",
+"aliases": [
+"omar marmoush",
+"marmoush"
+],
+"weight": 29
+},
+{
+"display": "Carlos Tévez",
+"aliases": [
+"carlos tevez",
+"tevez"
+],
+"weight": 29
+},
+{
+"display": "Mario Balotelli",
+"aliases": [
+"mario balotelli",
+"balotelli"
+],
+"weight": 28
+},
+{
+"display": "Edin Džeko",
+"aliases": [
+"edin dzeko",
+"dzeko"
+],
+"weight": 27
+},
+{
+"display": "Samir Nasri",
+"aliases": [
+"samir nasri",
+"nasri"
+],
+"weight": 26
+},
+{
+"display": "Gareth Barry",
+"aliases": [
+"gareth barry",
+"barry"
+],
+"weight": 26
+},
+{
+"display": "Micah Richards",
+"aliases": [
+"micah richards",
+"richards"
+],
+"weight": 25
+},
+{
+"display": "Joleon Lescott",
+"aliases": [
+"joleon lescott",
+"lescott"
+],
+"weight": 24
+},
+{
+"display": "Adam Johnson",
+"aliases": [
+"adam johnson",
+"johnson"
+],
+"weight": 24
+},
+{
+"display": "James Milner",
+"aliases": [
+"james milner",
+"milner"
+],
+"weight": 23
+},
+{
+"display": "Emmanuel Adebayor",
+"aliases": [
+"emmanuel adebayor",
+"adebayor"
+],
+"weight": 23
+},
+{
+"display": "Robinho",
+"aliases": [
+"robinho"
+],
+"weight": 22
+},
+{
+"display": "Shaun Wright-Phillips",
+"aliases": [
+"shaun wright phillips",
+"wright phillips"
+],
+"weight": 22
+},
+{
+"display": "Elano",
+"aliases": [
+"elano"
+],
+"weight": 21
+},
+{
+"display": "Stephen Ireland",
+"aliases": [
+"stephen ireland",
+"ireland"
+],
+"weight": 21
+},
+{
+"display": "Martin Petrov",
+"aliases": [
+"martin petrov",
+"petrov"
+],
+"weight": 20
+},
+{
+"display": "Georgi Kinkladze",
+"aliases": [
+"georgi kinkladze",
+"kinkladze"
+],
+"weight": 20
+},
+{
+"display": "Paul Dickov",
+"aliases": [
+"paul dickov",
+"dickov"
+],
+"weight": 20
+},
+{
+"display": "Shaun Goater",
+"aliases": [
+"shaun goater",
+"goater"
+],
+"weight": 19
+},
+{
+"display": "Uwe Rösler",
+"aliases": [
+"uwe rosler",
+"rosler"
+],
+"weight": 19
+},
+{
+"display": "Colin Bell",
+"aliases": [
+"colin bell",
+"bell"
+],
+"weight": 19
+},
+{
+"display": "Francis Lee",
+"aliases": [
+"francis lee",
+"lee"
+],
+"weight": 18
+},
+{
+"display": "Mike Summerbee",
+"aliases": [
+"mike summerbee",
+"summerbee"
+],
+"weight": 18
+},
+{
+"display": "Joe Corrigan",
+"aliases": [
+"joe corrigan",
+"corrigan"
+],
+"weight": 18
+},
+{
+"display": "Trevor Francis",
+"aliases": [
+"trevor francis",
+"francis"
+],
+"weight": 17
+},
+{
+"display": "Peter Schmeichel",
+"aliases": [
+"peter schmeichel",
+"schmeichel"
+],
+"weight": 17
+},
+{
+"display": "Nicolas Anelka",
+"aliases": [
+"nicolas anelka",
+"anelka"
+],
+"weight": 17
+},
+{
+"display": "Claudio Bravo",
+"aliases": [
+"claudio bravo",
+"bravo"
+],
+"weight": 16
+},
+{
+"display": "Willy Caballero",
+"aliases": [
+"willy caballero",
+"caballero"
+],
+"weight": 16
+},
+{
+"display": "Danilo",
+"aliases": [
+"danilo"
+],
+"weight": 16
+},
+{
+"display": "Benjamin Mendy",
+"aliases": [
+"benjamin mendy",
+"mendy"
+],
+"weight": 16
+},
+{
+"display": "Aleksandar Kolarov",
+"aliases": [
+"aleksandar kolarov",
+"kolarov"
+],
+"weight": 15
+},
+{
+"display": "Eliaquim Mangala",
+"aliases": [
+"eliaquim mangala",
+"mangala"
+],
+"weight": 15
+},
+{
+"display": "Wilfried Bony",
+"aliases": [
+"wilfried bony",
+"bony"
+],
+"weight": 15
+},
+{
+"display": "Kelechi Iheanacho",
+"aliases": [
+"kelechi iheanacho",
+"iheanacho"
+],
+"weight": 15
+},
+{
+"display": "Jesús Navas",
+"aliases": [
+"jesus navas",
+"navas"
+],
+"weight": 14
+},
+{
+"display": "Fabian Delph",
+"aliases": [
+"fabian delph",
+"delph"
+],
+"weight": 14
+},
+{
+"display": "Javi García",
+"aliases": [
+"javi garcia",
+"garcia"
+],
+"weight": 14
+},
+{
+"display": "Jack Rodwell",
+"aliases": [
+"jack rodwell",
+"rodwell"
+],
+"weight": 14
+},
+{
+"display": "Scott Sinclair",
+"aliases": [
+"scott sinclair",
+"sinclair"
+],
+"weight": 14
+},
+{
+"display": "Roque Santa Cruz",
+"aliases": [
+"roque santa cruz",
+"santa cruz",
+"cruz"
+],
+"weight": 14
+}
+]
+},
+{
+"slug": "igrac-paris-saint-germaina-sadasnji-ili-bivsi",
+"name": "Igrač Paris Saint-Germaina (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Kylian Mbappé",
+"aliases": [
+"kylian mbappe",
+"mbappe"
+],
+"weight": 1000
+},
+{
+"display": "Neymar",
+"aliases": [
+"neymar"
+],
+"weight": 500
+},
+{
+"display": "Lionel Messi",
+"aliases": [
+"lionel messi",
+"messi"
+],
+"weight": 333
+},
+{
+"display": "Zlatan Ibrahimović",
+"aliases": [
+"zlatan ibrahimovic",
+"ibrahimovic",
+"ibra"
+],
+"weight": 250
+},
+{
+"display": "Ronaldinho",
+"aliases": [
+"ronaldinho"
+],
+"weight": 200
+},
+{
+"display": "Edinson Cavani",
+"aliases": [
+"edinson cavani",
+"cavani"
+],
+"weight": 167
+},
+{
+"display": "Thiago Silva",
+"aliases": [
+"thiago silva",
+"silva"
+],
+"weight": 143
+},
+{
+"display": "Marco Verratti",
+"aliases": [
+"marco verratti",
+"verratti"
+],
+"weight": 125
+},
+{
+"display": "Marquinhos",
+"aliases": [
+"marquinhos"
+],
+"weight": 111
+},
+{
+"display": "Ángel Di María",
+"aliases": [
+"angel di maria",
+"di maria",
+"maria"
+],
+"weight": 100
+},
+{
+"display": "Javier Pastore",
+"aliases": [
+"javier pastore",
+"pastore"
+],
+"weight": 91
+},
+{
+"display": "Thiago Motta",
+"aliases": [
+"thiago motta",
+"motta"
+],
+"weight": 83
+},
+{
+"display": "Gianluigi Donnarumma",
+"aliases": [
+"gianluigi donnarumma",
+"donnarumma"
+],
+"weight": 77
+},
+{
+"display": "Keylor Navas",
+"aliases": [
+"keylor navas",
+"navas"
+],
+"weight": 71
+},
+{
+"display": "Achraf Hakimi",
+"aliases": [
+"achraf hakimi",
+"hakimi"
+],
+"weight": 67
+},
+{
+"display": "Sergio Ramos",
+"aliases": [
+"sergio ramos",
+"ramos"
+],
+"weight": 62
+},
+{
+"display": "Presnel Kimpembe",
+"aliases": [
+"presnel kimpembe",
+"kimpembe"
+],
+"weight": 59
+},
+{
+"display": "Ousmane Dembélé",
+"aliases": [
+"ousmane dembele",
+"dembele"
+],
+"weight": 56
+},
+{
+"display": "Vitinha",
+"aliases": [
+"vitinha"
+],
+"weight": 53
+},
+{
+"display": "Warren Zaïre-Emery",
+"aliases": [
+"warren zaire emery",
+"zaire emery"
+],
+"weight": 50
+},
+{
+"display": "Randal Kolo Muani",
+"aliases": [
+"randal kolo muani",
+"kolo muani",
+"muani"
+],
+"weight": 48
+},
+{
+"display": "Bradley Barcola",
+"aliases": [
+"bradley barcola",
+"barcola"
+],
+"weight": 45
+},
+{
+"display": "Gonçalo Ramos",
+"aliases": [
+"goncalo ramos"
+],
+"weight": 43
+},
+{
+"display": "Lucas Hernández",
+"aliases": [
+"lucas hernandez"
+],
+"weight": 42
+},
+{
+"display": "Nuno Mendes",
+"aliases": [
+"nuno mendes",
+"mendes"
+],
+"weight": 40
+},
+{
+"display": "Fabián Ruiz",
+"aliases": [
+"fabian ruiz",
+"ruiz"
+],
+"weight": 38
+},
+{
+"display": "João Neves",
+"aliases": [
+"joao neves",
+"neves"
+],
+"weight": 37
+},
+{
+"display": "Willian Pacho",
+"aliases": [
+"willian pacho",
+"pacho"
+],
+"weight": 36
+},
+{
+"display": "Désiré Doué",
+"aliases": [
+"desire doue",
+"doue"
+],
+"weight": 34
+},
+{
+"display": "Khvicha Kvaratskhelia",
+"aliases": [
+"khvicha kvaratskhelia",
+"kvaratskhelia"
+],
+"weight": 33
+},
+{
+"display": "Lucas Chevalier",
+"aliases": [
+"lucas chevalier",
+"chevalier"
+],
+"weight": 32
+},
+{
+"display": "Georginio Wijnaldum",
+"aliases": [
+"georginio wijnaldum",
+"wijnaldum"
+],
+"weight": 31
+},
+{
+"display": "Julian Draxler",
+"aliases": [
+"julian draxler",
+"draxler"
+],
+"weight": 30
+},
+{
+"display": "Mauro Icardi",
+"aliases": [
+"mauro icardi",
+"icardi"
+],
+"weight": 29
+},
+{
+"display": "Idrissa Gueye",
+"aliases": [
+"idrissa gueye",
+"gueye"
+],
+"weight": 29
+},
+{
+"display": "Layvin Kurzawa",
+"aliases": [
+"layvin kurzawa",
+"kurzawa"
+],
+"weight": 28
+},
+{
+"display": "Dani Alves",
+"aliases": [
+"dani alves",
+"alves"
+],
+"weight": 27
+},
+{
+"display": "Thomas Meunier",
+"aliases": [
+"thomas meunier",
+"meunier"
+],
+"weight": 26
+},
+{
+"display": "Blaise Matuidi",
+"aliases": [
+"blaise matuidi",
+"matuidi"
+],
+"weight": 26
+},
+{
+"display": "Lucas Moura",
+"aliases": [
+"lucas moura",
+"moura"
+],
+"weight": 25
+},
+{
+"display": "Zoumana Camara",
+"aliases": [
+"zoumana camara",
+"camara"
+],
+"weight": 24
+},
+{
+"display": "Maxwell",
+"aliases": [
+"maxwell"
+],
+"weight": 24
+},
+{
+"display": "Salvatore Sirigu",
+"aliases": [
+"salvatore sirigu",
+"sirigu"
+],
+"weight": 23
+},
+{
+"display": "Ezequiel Lavezzi",
+"aliases": [
+"ezequiel lavezzi",
+"lavezzi"
+],
+"weight": 23
+},
+{
+"display": "David Luiz",
+"aliases": [
+"david luiz",
+"luiz"
+],
+"weight": 22
+},
+{
+"display": "Alex",
+"aliases": [
+"alex"
+],
+"weight": 22
+},
+{
+"display": "Jérémy Ménez",
+"aliases": [
+"jeremy menez",
+"menez"
+],
+"weight": 21
+},
+{
+"display": "Nenê",
+"aliases": [
+"nene"
+],
+"weight": 21
+},
+{
+"display": "Mamadou Sakho",
+"aliases": [
+"mamadou sakho",
+"sakho"
+],
+"weight": 20
+},
+{
+"display": "Clément Chantôme",
+"aliases": [
+"clement chantome",
+"chantome"
+],
+"weight": 20
+},
+{
+"display": "Mathieu Bodmer",
+"aliases": [
+"mathieu bodmer",
+"bodmer"
+],
+"weight": 20
+},
+{
+"display": "George Weah",
+"aliases": [
+"george weah",
+"weah"
+],
+"weight": 19
+},
+{
+"display": "Rai",
+"aliases": [
+"rai"
+],
+"weight": 19
+},
+{
+"display": "Pauleta",
+"aliases": [
+"pauleta"
+],
+"weight": 19
+},
+{
+"display": "Jay-Jay Okocha",
+"aliases": [
+"jay jay okocha",
+"okocha"
+],
+"weight": 18
+},
+{
+"display": "Nicolas Anelka",
+"aliases": [
+"nicolas anelka",
+"anelka"
+],
+"weight": 18
+},
+{
+"display": "Safet Sušić",
+"aliases": [
+"safet susic",
+"susic"
+],
+"weight": 18
+},
+{
+"display": "Dominique Rocheteau",
+"aliases": [
+"dominique rocheteau",
+"rocheteau"
+],
+"weight": 17
+},
+{
+"display": "Carlos Bianchi",
+"aliases": [
+"carlos bianchi",
+"bianchi"
+],
+"weight": 17
+},
+{
+"display": "Youri Djorkaeff",
+"aliases": [
+"youri djorkaeff",
+"djorkaeff"
+],
+"weight": 17
+},
+{
+"display": "Vikash Dhorasoo",
+"aliases": [
+"vikash dhorasoo",
+"dhorasoo"
+],
+"weight": 16
+},
+{
+"display": "Peguy Luyindula",
+"aliases": [
+"peguy luyindula",
+"luyindula"
+],
+"weight": 16
+},
+{
+"display": "Mickaël Landreau",
+"aliases": [
+"mickael landreau",
+"landreau"
+],
+"weight": 16
+},
+{
+"display": "Gabriel Heinze",
+"aliases": [
+"gabriel heinze",
+"heinze"
+],
+"weight": 16
+},
+{
+"display": "Kévin Gameiro",
+"aliases": [
+"kevin gameiro",
+"gameiro"
+],
+"weight": 15
+},
+{
+"display": "Lucas Digne",
+"aliases": [
+"lucas digne",
+"digne"
+],
+"weight": 15
+},
+{
+"display": "Kevin Trapp",
+"aliases": [
+"kevin trapp",
+"trapp"
+],
+"weight": 15
+},
+{
+"display": "Hugo Ekitike",
+"aliases": [
+"hugo ekitike"
+],
+"weight": 15
+}
+]
+},
+{
+"slug": "igrac-dinama-zagreb-sadasnji-ili-bivsi",
+"name": "Igrač Dinama Zagreb (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 1000
+},
+{
+"display": "Davor Šuker",
+"aliases": [
+"davor suker",
+"suker"
+],
+"weight": 500
+},
+{
+"display": "Zvonimir Boban",
+"aliases": [
+"zvonimir boban",
+"boban"
+],
+"weight": 333
+},
+{
+"display": "Dario Šimić",
+"aliases": [
+"dario simic",
+"simic"
+],
+"weight": 250
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki",
+"prosinecki"
+],
+"weight": 200
+},
+{
+"display": "Igor Cvitanović",
+"aliases": [
+"igor cvitanovic",
+"cvitanovic"
+],
+"weight": 167
+},
+{
+"display": "Marko Mlinarić",
+"aliases": [
+"marko mlinaric",
+"mlinaric"
+],
+"weight": 143
+},
+{
+"display": "Dražen Ladić",
+"aliases": [
+"drazen ladic",
+"ladic"
+],
+"weight": 125
+},
+{
+"display": "Zvonimir Soldo",
+"aliases": [
+"zvonimir soldo",
+"soldo"
+],
+"weight": 111
+},
+{
+"display": "Sammir",
+"aliases": [
+"sammir"
+],
+"weight": 100
+},
+{
+"display": "Eduardo da Silva",
+"aliases": [
+"eduardo da silva",
+"eduardo"
+],
+"weight": 91
+},
+{
+"display": "Mario Mandžukić",
+"aliases": [
+"mario mandzukic",
+"mandzukic"
+],
+"weight": 83
+},
+{
+"display": "Dejan Lovren",
+"aliases": [
+"dejan lovren",
+"lovren"
+],
+"weight": 77
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 71
+},
+{
+"display": "Vedran Ćorluka",
+"aliases": [
+"vedran corluka",
+"corluka"
+],
+"weight": 67
+},
+{
+"display": "Domagoj Vida",
+"aliases": [
+"domagoj vida",
+"vida"
+],
+"weight": 62
+},
+{
+"display": "Mislav Oršić",
+"aliases": [
+"mislav orsic",
+"orsic"
+],
+"weight": 59
+},
+{
+"display": "Bruno Petković",
+"aliases": [
+"bruno petkovic",
+"petkovic"
+],
+"weight": 56
+},
+{
+"display": "Dominik Livaković",
+"aliases": [
+"dominik livakovic",
+"livakovic"
+],
+"weight": 53
+},
+{
+"display": "Josip Šutalo",
+"aliases": [
+"josip sutalo",
+"sutalo"
+],
+"weight": 50
+},
+{
+"display": "Joško Gvardiol",
+"aliases": [
+"josko gvardiol",
+"gvardiol"
+],
+"weight": 48
+},
+{
+"display": "Marko Rog",
+"aliases": [
+"marko rog",
+"rog"
+],
+"weight": 45
+},
+{
+"display": "Mario Gavranović",
+"aliases": [
+"mario gavranovic",
+"gavranovic"
+],
+"weight": 43
+},
+{
+"display": "Domagoj Antolić",
+"aliases": [
+"domagoj antolic",
+"antolic"
+],
+"weight": 42
+},
+{
+"display": "Arijan Ademi",
+"aliases": [
+"arijan ademi",
+"ademi"
+],
+"weight": 40
+},
+{
+"display": "Dani Olmo",
+"aliases": [
+"dani olmo",
+"olmo"
+],
+"weight": 38
+},
+{
+"display": "Dino Perić",
+"aliases": [
+"dino peric",
+"peric"
+],
+"weight": 37
+},
+{
+"display": "Ivo Pinto",
+"aliases": [
+"ivo pinto",
+"pinto"
+],
+"weight": 36
+},
+{
+"display": "Josip Pivarić",
+"aliases": [
+"josip pivaric",
+"pivaric"
+],
+"weight": 34
+},
+{
+"display": "Amer Gojak",
+"aliases": [
+"amer gojak",
+"gojak"
+],
+"weight": 33
+},
+{
+"display": "Armin Hodžić",
+"aliases": [
+"armin hodzic",
+"hodzic"
+],
+"weight": 32
+},
+{
+"display": "Lovro Majer",
+"aliases": [
+"lovro majer",
+"majer"
+],
+"weight": 31
+},
+{
+"display": "Luka Ivanušec",
+"aliases": [
+"luka ivanusec",
+"ivanusec"
+],
+"weight": 30
+},
+{
+"display": "Petar Stojanović",
+"aliases": [
+"petar stojanovic",
+"stojanovic"
+],
+"weight": 29
+},
+{
+"display": "Sadegh Moharrami",
+"aliases": [
+"sadegh moharrami",
+"moharrami"
+],
+"weight": 29
+},
+{
+"display": "Kévin Théophile-Catherine",
+"aliases": [
+"kevin theophile catherine",
+"theophile catherine"
+],
+"weight": 28
+},
+{
+"display": "Martin Baturina",
+"aliases": [
+"martin baturina",
+"baturina"
+],
+"weight": 27
+},
+{
+"display": "Monsef Bakrar",
+"aliases": [
+"monsef bakrar",
+"bakrar"
+],
+"weight": 26
+},
+{
+"display": "Sandro Kulenović",
+"aliases": [
+"sandro kulenovic",
+"kulenovic"
+],
+"weight": 26
+},
+{
+"display": "Stefan Ristovski",
+"aliases": [
+"stefan ristovski",
+"ristovski"
+],
+"weight": 25
+},
+{
+"display": "Marko Pjaca",
+"aliases": [
+"marko pjaca",
+"pjaca"
+],
+"weight": 24
+},
+{
+"display": "Ivan Šunjić",
+"aliases": [
+"ivan sunjic",
+"sunjic"
+],
+"weight": 24
+},
+{
+"display": "Milan Badelj",
+"aliases": [
+"milan badelj",
+"badelj"
+],
+"weight": 23
+},
+{
+"display": "Alen Halilović",
+"aliases": [
+"alen halilovic",
+"halilovic"
+],
+"weight": 23
+},
+{
+"display": "Ante Ćorić",
+"aliases": [
+"ante coric",
+"coric"
+],
+"weight": 22
+},
+{
+"display": "Nikola Moro",
+"aliases": [
+"nikola moro",
+"moro"
+],
+"weight": 22
+},
+{
+"display": "Duje Čop",
+"aliases": [
+"duje cop",
+"cop"
+],
+"weight": 21
+},
+{
+"display": "Ivan Krstanović",
+"aliases": [
+"ivan krstanovic",
+"krstanovic"
+],
+"weight": 21
+},
+{
+"display": "Mladen Petrić",
+"aliases": [
+"mladen petric",
+"petric"
+],
+"weight": 20
+},
+{
+"display": "Ognjen Vukojević",
+"aliases": [
+"ognjen vukojevic",
+"vukojevic"
+],
+"weight": 20
+},
+{
+"display": "Niko Kranjčar",
+"aliases": [
+"niko kranjcar"
+],
+"weight": 20
+},
+{
+"display": "Zlatko Kranjčar",
+"aliases": [
+"zlatko kranjcar"
+],
+"weight": 19
+},
+{
+"display": "Tomo Šokota",
+"aliases": [
+"tomo sokota",
+"sokota"
+],
+"weight": 19
+},
+{
+"display": "Boško Balaban",
+"aliases": [
+"bosko balaban",
+"balaban"
+],
+"weight": 19
+},
+{
+"display": "Davor Vugrinec",
+"aliases": [
+"davor vugrinec",
+"vugrinec"
+],
+"weight": 18
+},
+{
+"display": "Zoran Mamić",
+"aliases": [
+"zoran mamic",
+"mamic"
+],
+"weight": 18
+},
+{
+"display": "Dino Drpić",
+"aliases": [
+"dino drpic",
+"drpic"
+],
+"weight": 18
+},
+{
+"display": "Gabriel Vidović",
+"aliases": [
+"gabriel vidovic",
+"vidovic"
+],
+"weight": 17
+},
+{
+"display": "Josip Brekalo",
+"aliases": [
+"josip brekalo",
+"brekalo"
+],
+"weight": 17
+}
+]
+},
+{
+"slug": "igrac-hajduka-split-sadasnji-ili-bivsi",
+"name": "Igrač Hajduka Split (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Zlatko Vujović",
+"aliases": [
+"zlatko vujovic",
+"vujovic"
+],
+"weight": 1000
+},
+{
+"display": "Slaven Bilić",
+"aliases": [
+"slaven bilic",
+"bilic"
+],
+"weight": 500
+},
+{
+"display": "Alen Bokšić",
+"aliases": [
+"alen boksic",
+"boksic"
+],
+"weight": 333
+},
+{
+"display": "Igor Štimac",
+"aliases": [
+"igor stimac",
+"stimac"
+],
+"weight": 250
+},
+{
+"display": "Aljoša Asanović",
+"aliases": [
+"aljosa asanovic",
+"asanovic"
+],
+"weight": 200
+},
+{
+"display": "Goran Vučević",
+"aliases": [
+"goran vucevic",
+"vucevic"
+],
+"weight": 167
+},
+{
+"display": "Robert Jarni",
+"aliases": [
+"robert jarni",
+"jarni"
+],
+"weight": 143
+},
+{
+"display": "Nikola Jerkan",
+"aliases": [
+"nikola jerkan",
+"jerkan"
+],
+"weight": 125
+},
+{
+"display": "Ivica Mornar",
+"aliases": [
+"ivica mornar",
+"mornar"
+],
+"weight": 111
+},
+{
+"display": "Vedran Runje",
+"aliases": [
+"vedran runje",
+"runje"
+],
+"weight": 100
+},
+{
+"display": "Stipe Pletikosa",
+"aliases": [
+"stipe pletikosa",
+"pletikosa"
+],
+"weight": 91
+},
+{
+"display": "Mario Maloča",
+"aliases": [
+"mario maloca",
+"maloca"
+],
+"weight": 83
+},
+{
+"display": "Marko Livaja",
+"aliases": [
+"marko livaja",
+"livaja"
+],
+"weight": 77
+},
+{
+"display": "Darijo Srna",
+"aliases": [
+"darijo srna",
+"srna"
+],
+"weight": 71
+},
+{
+"display": "Hrvoje Čale",
+"aliases": [
+"hrvoje cale",
+"cale"
+],
+"weight": 67
+},
+{
+"display": "Mario Vušković",
+"aliases": [
+"mario vuskovic",
+"vuskovic"
+],
+"weight": 62
+},
+{
+"display": "Josip Elez",
+"aliases": [
+"josip elez",
+"elez"
+],
+"weight": 59
+},
+{
+"display": "Lovre Kalinić",
+"aliases": [
+"lovre kalinic"
+],
+"weight": 56
+},
+{
+"display": "Nikola Kalinić",
+"aliases": [
+"nikola kalinic"
+],
+"weight": 53
+},
+{
+"display": "Danijel Subašić",
+"aliases": [
+"danijel subasic",
+"subasic"
+],
+"weight": 50
+},
+{
+"display": "Josip Šimunić",
+"aliases": [
+"josip simunic",
+"simunic"
+],
+"weight": 48
+},
+{
+"display": "Mijo Caktaš",
+"aliases": [
+"mijo caktas",
+"caktas"
+],
+"weight": 45
+},
+{
+"display": "Marko Futacs",
+"aliases": [
+"marko futacs",
+"futacs"
+],
+"weight": 43
+},
+{
+"display": "Dario Šarić",
+"aliases": [
+"dario saric",
+"saric"
+],
+"weight": 42
+},
+{
+"display": "Zoran Vulić",
+"aliases": [
+"zoran vulic",
+"vulic"
+],
+"weight": 40
+},
+{
+"display": "Joško Jeličić",
+"aliases": [
+"josko jelicic",
+"jelicic"
+],
+"weight": 38
+},
+{
+"display": "Vilson Džoni",
+"aliases": [
+"vilson dzoni",
+"dzoni"
+],
+"weight": 37
+},
+{
+"display": "Dragan Holcer",
+"aliases": [
+"dragan holcer",
+"holcer"
+],
+"weight": 36
+},
+{
+"display": "Boro Primorac",
+"aliases": [
+"boro primorac",
+"primorac"
+],
+"weight": 34
+},
+{
+"display": "Ivica Šurjak",
+"aliases": [
+"ivica surjak",
+"surjak"
+],
+"weight": 33
+},
+{
+"display": "Jurica Jerković",
+"aliases": [
+"jurica jerkovic",
+"jerkovic"
+],
+"weight": 32
+},
+{
+"display": "Slaviša Žungul",
+"aliases": [
+"slavisa zungul",
+"zungul"
+],
+"weight": 31
+},
+{
+"display": "Joško Španjić",
+"aliases": [
+"josko spanjic",
+"spanjic"
+],
+"weight": 30
+},
+{
+"display": "Ivan Katalinić",
+"aliases": [
+"ivan katalinic",
+"katalinic"
+],
+"weight": 29
+},
+{
+"display": "Josip Skoblar",
+"aliases": [
+"josip skoblar",
+"skoblar"
+],
+"weight": 29
+},
+{
+"display": "Bernard Vukas",
+"aliases": [
+"bernard vukas",
+"vukas"
+],
+"weight": 28
+},
+{
+"display": "Frane Matošić",
+"aliases": [
+"frane matosic",
+"matosic"
+],
+"weight": 27
+},
+{
+"display": "Vladimir Beara",
+"aliases": [
+"vladimir beara",
+"beara"
+],
+"weight": 26
+},
+{
+"display": "Mladen Ramljak",
+"aliases": [
+"mladen ramljak",
+"ramljak"
+],
+"weight": 26
+},
+{
+"display": "Andrija Anković",
+"aliases": [
+"andrija ankovic",
+"ankovic"
+],
+"weight": 25
+},
+{
+"display": "Ante Žanetić",
+"aliases": [
+"ante zanetic",
+"zanetic"
+],
+"weight": 24
+},
+{
+"display": "Ivan Rakitić",
+"aliases": [
+"ivan rakitic"
+],
+"weight": 24
+}
+]
+},
+{
+"slug": "igrac-rijeke-sadasnji-ili-bivsi",
+"name": "Igrač Rijeke (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Andrej Kramarić",
+"aliases": [
+"andrej kramaric",
+"kramaric"
+],
+"weight": 1000
+},
+{
+"display": "Mato Jajalo",
+"aliases": [
+"mato jajalo",
+"jajalo"
+],
+"weight": 500
+},
+{
+"display": "Ivan Mocinić",
+"aliases": [
+"ivan mocinic",
+"mocinic"
+],
+"weight": 333
+},
+{
+"display": "Matej Mitrović",
+"aliases": [
+"matej mitrovic",
+"mitrovic"
+],
+"weight": 250
+},
+{
+"display": "Anton Maglica",
+"aliases": [
+"anton maglica",
+"maglica"
+],
+"weight": 200
+},
+{
+"display": "Marin Leovac",
+"aliases": [
+"marin leovac",
+"leovac"
+],
+"weight": 167
+},
+{
+"display": "Roman Bezjak",
+"aliases": [
+"roman bezjak",
+"bezjak"
+],
+"weight": 143
+},
+{
+"display": "Mate Maleš",
+"aliases": [
+"mate males",
+"males"
+],
+"weight": 125
+},
+{
+"display": "Franko Andrijašević",
+"aliases": [
+"franko andrijasevic",
+"andrijasevic"
+],
+"weight": 111
+},
+{
+"display": "Marin Tomasov",
+"aliases": [
+"marin tomasov",
+"tomasov"
+],
+"weight": 100
+},
+{
+"display": "Nikola Pokrivač",
+"aliases": [
+"nikola pokrivac",
+"pokrivac"
+],
+"weight": 91
+},
+{
+"display": "Stjepan Lončar",
+"aliases": [
+"stjepan loncar",
+"loncar"
+],
+"weight": 83
+},
+{
+"display": "Kuzman Kovačević",
+"aliases": [
+"kuzman kovacevic",
+"kovacevic"
+],
+"weight": 77
+},
+{
+"display": "Elvis Brajković",
+"aliases": [
+"elvis brajkovic",
+"brajkovic"
+],
+"weight": 71
+},
+{
+"display": "Admir Hamzagić",
+"aliases": [
+"admir hamzagic",
+"hamzagic"
+],
+"weight": 67
+},
+{
+"display": "Mladen Bartolović",
+"aliases": [
+"mladen bartolovic",
+"bartolovic"
+],
+"weight": 62
+}
+]
+},
+{
+"slug": "igrac-osijeka-sadasnji-ili-bivsi",
+"name": "Igrač Osijeka (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Marko Dabro",
+"aliases": [
+"marko dabro",
+"dabro"
+],
+"weight": 1000
+},
+{
+"display": "Mirko Oremuš",
+"aliases": [
+"mirko oremus",
+"oremus"
+],
+"weight": 500
+},
+{
+"display": "Ivan Šafranko",
+"aliases": [
+"ivan safranko",
+"safranko"
+],
+"weight": 333
+},
+{
+"display": "Marko Dugandžić",
+"aliases": [
+"marko dugandzic",
+"dugandzic"
+],
+"weight": 250
+},
+{
+"display": "Eros Grezda",
+"aliases": [
+"eros grezda",
+"grezda"
+],
+"weight": 200
+},
+{
+"display": "Nermin Haskić",
+"aliases": [
+"nermin haskic",
+"haskic"
+],
+"weight": 167
+},
+{
+"display": "Antonio Mance",
+"aliases": [
+"antonio mance",
+"mance"
+],
+"weight": 143
+},
+{
+"display": "Mile Škorić",
+"aliases": [
+"mile skoric",
+"skoric"
+],
+"weight": 125
+},
+{
+"display": "Domagoj Drožđek",
+"aliases": [
+"domagoj drozdek",
+"drozdek"
+],
+"weight": 111
+},
+{
+"display": "Petar Bockaj",
+"aliases": [
+"petar bockaj",
+"bockaj"
+],
+"weight": 100
+},
+{
+"display": "Marin Pilj",
+"aliases": [
+"marin pilj",
+"pilj"
+],
+"weight": 91
+},
+{
+"display": "Niko Datković",
+"aliases": [
+"niko datkovic",
+"datkovic"
+],
+"weight": 83
+},
+{
+"display": "Anton Krivak",
+"aliases": [
+"anton krivak",
+"krivak"
+],
+"weight": 77
+},
+{
+"display": "Marko Bosnić",
+"aliases": [
+"marko bosnic",
+"bosnic"
+],
+"weight": 71
+},
+{
+"display": "Davor Landeka",
+"aliases": [
+"davor landeka",
+"landeka"
+],
+"weight": 67
+}
+]
+},
+{
+"slug": "hrvatski-nogometni-reprezentativac",
+"name": "Hrvatski nogometni reprezentativac",
+"answers": [
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 1000
+},
+{
+"display": "Davor Šuker",
+"aliases": [
+"davor suker",
+"suker"
+],
+"weight": 500
+},
+{
+"display": "Zvonimir Boban",
+"aliases": [
+"zvonimir boban",
+"boban"
+],
+"weight": 333
+},
+{
+"display": "Ivan Rakitić",
+"aliases": [
+"ivan rakitic",
+"rakitic"
+],
+"weight": 250
+},
+{
+"display": "Mario Mandžukić",
+"aliases": [
+"mario mandzukic",
+"mandzukic"
+],
+"weight": 200
+},
+{
+"display": "Ivan Perišić",
+"aliases": [
+"ivan perisic",
+"perisic"
+],
+"weight": 167
+},
+{
+"display": "Darijo Srna",
+"aliases": [
+"darijo srna",
+"srna"
+],
+"weight": 143
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki",
+"prosinecki"
+],
+"weight": 125
+},
+{
+"display": "Slaven Bilić",
+"aliases": [
+"slaven bilic",
+"bilic"
+],
+"weight": 111
+},
+{
+"display": "Igor Štimac",
+"aliases": [
+"igor stimac",
+"stimac"
+],
+"weight": 100
+},
+{
+"display": "Aljoša Asanović",
+"aliases": [
+"aljosa asanovic",
+"asanovic"
+],
+"weight": 91
+},
+{
+"display": "Dario Šimić",
+"aliases": [
+"dario simic",
+"simic"
+],
+"weight": 83
+},
+{
+"display": "Robert Jarni",
+"aliases": [
+"robert jarni",
+"jarni"
+],
+"weight": 77
+},
+{
+"display": "Igor Tudor",
+"aliases": [
+"igor tudor",
+"tudor"
+],
+"weight": 71
+},
+{
+"display": "Mario Stanić",
+"aliases": [
+"mario stanic",
+"stanic"
+],
+"weight": 67
+},
+{
+"display": "Zvonimir Soldo",
+"aliases": [
+"zvonimir soldo",
+"soldo"
+],
+"weight": 62
+},
+{
+"display": "Robert Kovač",
+"aliases": [
+"robert kovac",
+"kovac"
+],
+"weight": 59
+},
+{
+"display": "Niko Kovač",
+"aliases": [
+"niko kovac"
+],
+"weight": 56
+},
+{
+"display": "Alen Bokšić",
+"aliases": [
+"alen boksic",
+"boksic"
+],
+"weight": 53
+},
+{
+"display": "Goran Vlaović",
+"aliases": [
+"goran vlaovic",
+"vlaovic"
+],
+"weight": 50
+},
+{
+"display": "Ivica Olić",
+"aliases": [
+"ivica olic",
+"olic"
+],
+"weight": 48
+},
+{
+"display": "Niko Kranjčar",
+"aliases": [
+"niko kranjcar",
+"kranjcar"
+],
+"weight": 45
+},
+{
+"display": "Vedran Ćorluka",
+"aliases": [
+"vedran corluka",
+"corluka"
+],
+"weight": 43
+},
+{
+"display": "Dejan Lovren",
+"aliases": [
+"dejan lovren",
+"lovren"
+],
+"weight": 42
+},
+{
+"display": "Domagoj Vida",
+"aliases": [
+"domagoj vida",
+"vida"
+],
+"weight": 40
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 38
+},
+{
+"display": "Marcelo Brozović",
+"aliases": [
+"marcelo brozovic",
+"brozovic"
+],
+"weight": 37
+},
+{
+"display": "Andrej Kramarić",
+"aliases": [
+"andrej kramaric",
+"kramaric"
+],
+"weight": 36
+},
+{
+"display": "Joško Gvardiol",
+"aliases": [
+"josko gvardiol",
+"gvardiol"
+],
+"weight": 34
+},
+{
+"display": "Dominik Livaković",
+"aliases": [
+"dominik livakovic",
+"livakovic"
+],
+"weight": 33
+},
+{
+"display": "Danijel Subašić",
+"aliases": [
+"danijel subasic",
+"subasic"
+],
+"weight": 32
+},
+{
+"display": "Stipe Pletikosa",
+"aliases": [
+"stipe pletikosa",
+"pletikosa"
+],
+"weight": 31
+},
+{
+"display": "Nikola Kalinić",
+"aliases": [
+"nikola kalinic",
+"kalinic"
+],
+"weight": 30
+},
+{
+"display": "Ante Rebić",
+"aliases": [
+"ante rebic",
+"rebic"
+],
+"weight": 29
+},
+{
+"display": "Marko Pjaca",
+"aliases": [
+"marko pjaca",
+"pjaca"
+],
+"weight": 29
+},
+{
+"display": "Šime Vrsaljko",
+"aliases": [
+"sime vrsaljko",
+"vrsaljko"
+],
+"weight": 28
+},
+{
+"display": "Ivan Strinić",
+"aliases": [
+"ivan strinic",
+"strinic"
+],
+"weight": 27
+},
+{
+"display": "Milan Badelj",
+"aliases": [
+"milan badelj",
+"badelj"
+],
+"weight": 26
+},
+{
+"display": "Eduardo da Silva",
+"aliases": [
+"eduardo da silva",
+"eduardo"
+],
+"weight": 26
+},
+{
+"display": "Mladen Petrić",
+"aliases": [
+"mladen petric",
+"petric"
+],
+"weight": 25
+},
+{
+"display": "Ivan Klasnić",
+"aliases": [
+"ivan klasnic",
+"klasnic"
+],
+"weight": 24
+},
+{
+"display": "Ognjen Vukojević",
+"aliases": [
+"ognjen vukojevic",
+"vukojevic"
+],
+"weight": 24
+},
+{
+"display": "Josip Šimunić",
+"aliases": [
+"josip simunic",
+"simunic"
+],
+"weight": 23
+},
+{
+"display": "Stjepan Tomas",
+"aliases": [
+"stjepan tomas",
+"tomas"
+],
+"weight": 23
+},
+{
+"display": "Nikica Jelavić",
+"aliases": [
+"nikica jelavic",
+"jelavic"
+],
+"weight": 22
+},
+{
+"display": "Vedran Runje",
+"aliases": [
+"vedran runje",
+"runje"
+],
+"weight": 22
+},
+{
+"display": "Tomislav Butina",
+"aliases": [
+"tomislav butina",
+"butina"
+],
+"weight": 21
+},
+{
+"display": "Dražen Ladić",
+"aliases": [
+"drazen ladic",
+"ladic"
+],
+"weight": 21
+},
+{
+"display": "Lovro Majer",
+"aliases": [
+"lovro majer",
+"majer"
+],
+"weight": 20
+},
+{
+"display": "Mario Pašalić",
+"aliases": [
+"mario pasalic",
+"pasalic"
+],
+"weight": 20
+},
+{
+"display": "Josip Juranović",
+"aliases": [
+"josip juranovic",
+"juranovic"
+],
+"weight": 20
+},
+{
+"display": "Borna Sosa",
+"aliases": [
+"borna sosa",
+"sosa"
+],
+"weight": 19
+},
+{
+"display": "Josip Stanišić",
+"aliases": [
+"josip stanisic",
+"stanisic"
+],
+"weight": 19
+},
+{
+"display": "Nikola Vlašić",
+"aliases": [
+"nikola vlasic",
+"vlasic"
+],
+"weight": 19
+},
+{
+"display": "Mislav Oršić",
+"aliases": [
+"mislav orsic",
+"orsic"
+],
+"weight": 18
+},
+{
+"display": "Ante Budimir",
+"aliases": [
+"ante budimir",
+"budimir"
+],
+"weight": 18
+},
+{
+"display": "Bruno Petković",
+"aliases": [
+"bruno petkovic",
+"petkovic"
+],
+"weight": 18
+},
+{
+"display": "Josip Šutalo",
+"aliases": [
+"josip sutalo",
+"sutalo"
+],
+"weight": 17
+},
+{
+"display": "Luka Sučić",
+"aliases": [
+"luka sucic",
+"l sucic",
+"sucic"
+],
+"weight": 17
+},
+{
+"display": "Martin Baturina",
+"aliases": [
+"martin baturina",
+"baturina"
+],
+"weight": 17
+},
+{
+"display": "Petar Sučić",
+"aliases": [
+"petar sucic",
+"p sucic"
+],
+"weight": 16
+},
+{
+"display": "Kristijan Jakić",
+"aliases": [
+"kristijan jakic",
+"jakic"
+],
+"weight": 16
+},
+{
+"display": "Marko Livaja",
+"aliases": [
+"marko livaja",
+"livaja"
+],
+"weight": 16
+}
+]
+},
+{
+"slug": "igrac-hrvatske-reprezentacije-na-sp-u-1998",
+"name": "Igrač hrvatske reprezentacije na SP-u 1998.",
+"answers": [
+{
+"display": "Davor Šuker",
+"aliases": [
+"davor suker",
+"suker"
+],
+"weight": 1000
+},
+{
+"display": "Zvonimir Boban",
+"aliases": [
+"zvonimir boban",
+"boban"
+],
+"weight": 500
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki",
+"prosinecki"
+],
+"weight": 333
+},
+{
+"display": "Aljoša Asanović",
+"aliases": [
+"aljosa asanovic",
+"asanovic"
+],
+"weight": 250
+},
+{
+"display": "Slaven Bilić",
+"aliases": [
+"slaven bilic",
+"bilic"
+],
+"weight": 200
+},
+{
+"display": "Igor Štimac",
+"aliases": [
+"igor stimac",
+"stimac"
+],
+"weight": 167
+},
+{
+"display": "Robert Jarni",
+"aliases": [
+"robert jarni",
+"jarni"
+],
+"weight": 143
+},
+{
+"display": "Dario Šimić",
+"aliases": [
+"dario simic",
+"simic"
+],
+"weight": 125
+},
+{
+"display": "Mario Stanić",
+"aliases": [
+"mario stanic",
+"stanic"
+],
+"weight": 111
+},
+{
+"display": "Goran Vlaović",
+"aliases": [
+"goran vlaovic",
+"vlaovic"
+],
+"weight": 100
+},
+{
+"display": "Alen Bokšić",
+"aliases": [
+"alen boksic",
+"boksic"
+],
+"weight": 91
+},
+{
+"display": "Zvonimir Soldo",
+"aliases": [
+"zvonimir soldo",
+"soldo"
+],
+"weight": 83
+},
+{
+"display": "Ivica Mornar",
+"aliases": [
+"ivica mornar",
+"mornar"
+],
+"weight": 77
+},
+{
+"display": "Silvio Marić",
+"aliases": [
+"silvio maric",
+"maric"
+],
+"weight": 71
+},
+{
+"display": "Dražen Ladić",
+"aliases": [
+"drazen ladic",
+"ladic"
+],
+"weight": 67
+},
+{
+"display": "Marijan Mrmić",
+"aliases": [
+"marijan mrmic",
+"mrmic"
+],
+"weight": 62
+},
+{
+"display": "Vladimir Vasilj",
+"aliases": [
+"vladimir vasilj",
+"vasilj"
+],
+"weight": 59
+},
+{
+"display": "Anthony Šerić",
+"aliases": [
+"anthony seric",
+"seric"
+],
+"weight": 56
+},
+{
+"display": "Krunoslav Jurčić",
+"aliases": [
+"krunoslav jurcic",
+"jurcic"
+],
+"weight": 53
+},
+{
+"display": "Petar Krpan",
+"aliases": [
+"petar krpan",
+"krpan"
+],
+"weight": 50
+},
+{
+"display": "Stanko Bubalo",
+"aliases": [
+"stanko bubalo",
+"bubalo"
+],
+"weight": 48
+},
+{
+"display": "Nikola Jurčević",
+"aliases": [
+"nikola jurcevic",
+"jurcevic"
+],
+"weight": 45
+},
+{
+"display": "Igor Cvitanović",
+"aliases": [
+"igor cvitanovic",
+"cvitanovic"
+],
+"weight": 43
+},
+{
+"display": "Miroslav Blažević",
+"aliases": [
+"miroslav blazevic",
+"blazevic"
+],
+"weight": 42
+},
+{
+"display": "Zoran Mamić",
+"aliases": [
+"zoran mamic",
+"mamic"
+],
+"weight": 40
+}
+]
+},
+{
+"slug": "igrac-hrvatske-reprezentacije-na-sp-u-2018",
+"name": "Igrač hrvatske reprezentacije na SP-u 2018.",
+"answers": [
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 1000
+},
+{
+"display": "Ivan Rakitić",
+"aliases": [
+"ivan rakitic",
+"rakitic"
+],
+"weight": 500
+},
+{
+"display": "Mario Mandžukić",
+"aliases": [
+"mario mandzukic",
+"mandzukic"
+],
+"weight": 333
+},
+{
+"display": "Ivan Perišić",
+"aliases": [
+"ivan perisic",
+"perisic"
+],
+"weight": 250
+},
+{
+"display": "Dejan Lovren",
+"aliases": [
+"dejan lovren",
+"lovren"
+],
+"weight": 200
+},
+{
+"display": "Domagoj Vida",
+"aliases": [
+"domagoj vida",
+"vida"
+],
+"weight": 167
+},
+{
+"display": "Ivan Strinić",
+"aliases": [
+"ivan strinic",
+"strinic"
+],
+"weight": 143
+},
+{
+"display": "Šime Vrsaljko",
+"aliases": [
+"sime vrsaljko",
+"vrsaljko"
+],
+"weight": 125
+},
+{
+"display": "Danijel Subašić",
+"aliases": [
+"danijel subasic",
+"subasic"
+],
+"weight": 111
+},
+{
+"display": "Marcelo Brozović",
+"aliases": [
+"marcelo brozovic",
+"brozovic"
+],
+"weight": 100
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 91
+},
+{
+"display": "Andrej Kramarić",
+"aliases": [
+"andrej kramaric",
+"kramaric"
+],
+"weight": 83
+},
+{
+"display": "Ante Rebić",
+"aliases": [
+"ante rebic",
+"rebic"
+],
+"weight": 77
+},
+{
+"display": "Nikola Kalinić",
+"aliases": [
+"nikola kalinic",
+"kalinic"
+],
+"weight": 71
+},
+{
+"display": "Milan Badelj",
+"aliases": [
+"milan badelj",
+"badelj"
+],
+"weight": 67
+},
+{
+"display": "Vedran Ćorluka",
+"aliases": [
+"vedran corluka",
+"corluka"
+],
+"weight": 62
+},
+{
+"display": "Tin Jedvaj",
+"aliases": [
+"tin jedvaj",
+"jedvaj"
+],
+"weight": 59
+},
+{
+"display": "Josip Pivarić",
+"aliases": [
+"josip pivaric",
+"pivaric"
+],
+"weight": 56
+},
+{
+"display": "Duje Ćaleta-Car",
+"aliases": [
+"duje caleta car",
+"caleta car"
+],
+"weight": 53
+},
+{
+"display": "Marko Pjaca",
+"aliases": [
+"marko pjaca",
+"pjaca"
+],
+"weight": 50
+},
+{
+"display": "Filip Bradarić",
+"aliases": [
+"filip bradaric",
+"bradaric"
+],
+"weight": 48
+},
+{
+"display": "Ante Ćorić",
+"aliases": [
+"ante coric",
+"coric"
+],
+"weight": 45
+},
+{
+"display": "Dominik Livaković",
+"aliases": [
+"dominik livakovic",
+"livakovic"
+],
+"weight": 43
+},
+{
+"display": "Lovre Kalinić",
+"aliases": [
+"lovre kalinic"
+],
+"weight": 42
+},
+{
+"display": "Zlatko Dalić",
+"aliases": [
+"zlatko dalic",
+"dalic"
+],
+"weight": 40
+}
+]
+},
+{
+"slug": "igrac-hrvatske-reprezentacije-na-sp-u-2022",
+"name": "Igrač hrvatske reprezentacije na SP-u 2022.",
+"answers": [
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 1000
+},
+{
+"display": "Ivan Perišić",
+"aliases": [
+"ivan perisic",
+"perisic"
+],
+"weight": 500
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 333
+},
+{
+"display": "Marcelo Brozović",
+"aliases": [
+"marcelo brozovic",
+"brozovic"
+],
+"weight": 250
+},
+{
+"display": "Andrej Kramarić",
+"aliases": [
+"andrej kramaric",
+"kramaric"
+],
+"weight": 200
+},
+{
+"display": "Joško Gvardiol",
+"aliases": [
+"josko gvardiol",
+"gvardiol"
+],
+"weight": 167
+},
+{
+"display": "Dominik Livaković",
+"aliases": [
+"dominik livakovic",
+"livakovic"
+],
+"weight": 143
+},
+{
+"display": "Dejan Lovren",
+"aliases": [
+"dejan lovren",
+"lovren"
+],
+"weight": 125
+},
+{
+"display": "Domagoj Vida",
+"aliases": [
+"domagoj vida",
+"vida"
+],
+"weight": 111
+},
+{
+"display": "Borna Sosa",
+"aliases": [
+"borna sosa",
+"sosa"
+],
+"weight": 100
+},
+{
+"display": "Josip Juranović",
+"aliases": [
+"josip juranovic",
+"juranovic"
+],
+"weight": 91
+},
+{
+"display": "Josip Šutalo",
+"aliases": [
+"josip sutalo",
+"sutalo"
+],
+"weight": 83
+},
+{
+"display": "Lovro Majer",
+"aliases": [
+"lovro majer",
+"majer"
+],
+"weight": 77
+},
+{
+"display": "Mario Pašalić",
+"aliases": [
+"mario pasalic",
+"pasalic"
+],
+"weight": 71
+},
+{
+"display": "Nikola Vlašić",
+"aliases": [
+"nikola vlasic",
+"vlasic"
+],
+"weight": 67
+},
+{
+"display": "Bruno Petković",
+"aliases": [
+"bruno petkovic",
+"petkovic"
+],
+"weight": 62
+},
+{
+"display": "Mislav Oršić",
+"aliases": [
+"mislav orsic",
+"orsic"
+],
+"weight": 59
+},
+{
+"display": "Marko Livaja",
+"aliases": [
+"marko livaja",
+"livaja"
+],
+"weight": 56
+},
+{
+"display": "Ante Budimir",
+"aliases": [
+"ante budimir",
+"budimir"
+],
+"weight": 53
+},
+{
+"display": "Josip Stanišić",
+"aliases": [
+"josip stanisic",
+"stanisic"
+],
+"weight": 50
+},
+{
+"display": "Borna Barišić",
+"aliases": [
+"borna barisic",
+"barisic"
+],
+"weight": 48
+},
+{
+"display": "Marko Bulat",
+"aliases": [
+"marko bulat",
+"bulat"
+],
+"weight": 45
+},
+{
+"display": "Nikola Moro",
+"aliases": [
+"nikola moro",
+"moro"
+],
+"weight": 43
+},
+{
+"display": "Kristijan Jakić",
+"aliases": [
+"kristijan jakic",
+"jakic"
+],
+"weight": 42
+},
+{
+"display": "Ivica Ivušić",
+"aliases": [
+"ivica ivusic",
+"ivusic"
+],
+"weight": 40
+},
+{
+"display": "Ivo Grbić",
+"aliases": [
+"ivo grbic",
+"grbic"
+],
+"weight": 38
+},
+{
+"display": "Martin Erlić",
+"aliases": [
+"martin erlic",
+"erlic"
+],
+"weight": 37
+},
+{
+"display": "Luka Ivanušec",
+"aliases": [
+"luka ivanusec",
+"ivanusec"
+],
+"weight": 36
+},
+{
+"display": "Lovre Kalinić",
+"aliases": [
+"lovre kalinic",
+"kalinic"
+],
+"weight": 34
+},
+{
+"display": "Zlatko Dalić",
+"aliases": [
+"zlatko dalic",
+"dalic"
+],
+"weight": 33
+}
+]
+},
+{
+"slug": "hrvatski-nogometni-izbornik-ili-trener",
+"name": "Hrvatski nogometni izbornik ili trener",
+"answers": [
+{
+"display": "Zlatko Dalić",
+"aliases": [
+"zlatko dalic",
+"dalic"
+],
+"weight": 1000
+},
+{
+"display": "Miroslav Blažević",
+"aliases": [
+"miroslav blazevic",
+"blazevic"
+],
+"weight": 500
+},
+{
+"display": "Slaven Bilić",
+"aliases": [
+"slaven bilic",
+"bilic"
+],
+"weight": 333
+},
+{
+"display": "Igor Štimac",
+"aliases": [
+"igor stimac",
+"stimac"
+],
+"weight": 250
+},
+{
+"display": "Niko Kovač",
+"aliases": [
+"niko kovac",
+"kovac"
+],
+"weight": 200
+},
+{
+"display": "Ante Čačić",
+"aliases": [
+"ante cacic",
+"cacic"
+],
+"weight": 167
+},
+{
+"display": "Ante Mladinić",
+"aliases": [
+"ante mladinic",
+"mladinic"
+],
+"weight": 143
+},
+{
+"display": "Otto Barić",
+"aliases": [
+"otto baric",
+"baric"
+],
+"weight": 125
+},
+{
+"display": "Tomislav Ivić",
+"aliases": [
+"tomislav ivic",
+"ivic"
+],
+"weight": 111
+},
+{
+"display": "Vladimir Petković",
+"aliases": [
+"vladimir petkovic",
+"petkovic"
+],
+"weight": 100
+},
+{
+"display": "Branko Ivanković",
+"aliases": [
+"branko ivankovic",
+"ivankovic"
+],
+"weight": 91
+},
+{
+"display": "Zoran Mamić",
+"aliases": [
+"zoran mamic",
+"mamic"
+],
+"weight": 83
+},
+{
+"display": "Nenad Bjelica",
+"aliases": [
+"nenad bjelica",
+"bjelica"
+],
+"weight": 77
+},
+{
+"display": "Sergej Jakirović",
+"aliases": [
+"sergej jakirovic",
+"jakirovic"
+],
+"weight": 71
+},
+{
+"display": "Mario Cvitanović",
+"aliases": [
+"mario cvitanovic",
+"m cvitanovic",
+"cvitanovic"
+],
+"weight": 67
+},
+{
+"display": "Ivan Leko",
+"aliases": [
+"ivan leko",
+"leko"
+],
+"weight": 62
+},
+{
+"display": "Ante Miše",
+"aliases": [
+"ante mise",
+"mise"
+],
+"weight": 59
+},
+{
+"display": "Marijo Tot",
+"aliases": [
+"marijo tot",
+"tot"
+],
+"weight": 56
+},
+{
+"display": "Igor Tudor",
+"aliases": [
+"igor tudor",
+"tudor"
+],
+"weight": 53
+},
+{
+"display": "Stanko Poklepović",
+"aliases": [
+"stanko poklepovic",
+"poklepovic"
+],
+"weight": 50
+},
+{
+"display": "Josip Skoblar",
+"aliases": [
+"josip skoblar",
+"skoblar"
+],
+"weight": 48
+},
+{
+"display": "Dražen Besek",
+"aliases": [
+"drazen besek",
+"besek"
+],
+"weight": 45
+},
+{
+"display": "Vlatko Marković",
+"aliases": [
+"vlatko markovic",
+"markovic"
+],
+"weight": 43
+},
+{
+"display": "Zvonimir Soldo",
+"aliases": [
+"zvonimir soldo",
+"soldo"
+],
+"weight": 42
+},
+{
+"display": "Mirko Jozić",
+"aliases": [
+"mirko jozic",
+"jozic"
+],
+"weight": 40
+},
+{
+"display": "Krunoslav Jurčić",
+"aliases": [
+"krunoslav jurcic",
+"jurcic"
+],
+"weight": 38
+},
+{
+"display": "Ivan Katalinić",
+"aliases": [
+"ivan katalinic",
+"katalinic"
+],
+"weight": 37
+}
+]
+},
+{
+"slug": "hrvatski-vratar",
+"name": "Hrvatski vratar",
+"answers": [
+{
+"display": "Dominik Livaković",
+"aliases": [
+"dominik livakovic",
+"livakovic"
+],
+"weight": 1000
+},
+{
+"display": "Danijel Subašić",
+"aliases": [
+"danijel subasic",
+"subasic"
+],
+"weight": 500
+},
+{
+"display": "Stipe Pletikosa",
+"aliases": [
+"stipe pletikosa",
+"pletikosa"
+],
+"weight": 333
+},
+{
+"display": "Dražen Ladić",
+"aliases": [
+"drazen ladic",
+"ladic"
+],
+"weight": 250
+},
+{
+"display": "Vedran Runje",
+"aliases": [
+"vedran runje",
+"runje"
+],
+"weight": 200
+},
+{
+"display": "Tomislav Butina",
+"aliases": [
+"tomislav butina",
+"butina"
+],
+"weight": 167
+},
+{
+"display": "Ivica Kralj",
+"aliases": [
+"ivica kralj",
+"kralj"
+],
+"weight": 143
+},
+{
+"display": "Lovre Kalinić",
+"aliases": [
+"lovre kalinic",
+"kalinic"
+],
+"weight": 125
+},
+{
+"display": "Ivo Grbić",
+"aliases": [
+"ivo grbic",
+"grbic"
+],
+"weight": 111
+},
+{
+"display": "Ivica Ivušić",
+"aliases": [
+"ivica ivusic",
+"ivusic"
+],
+"weight": 100
+},
+{
+"display": "Josip Posavec",
+"aliases": [
+"josip posavec",
+"posavec"
+],
+"weight": 91
+},
+{
+"display": "Nediljko Labrović",
+"aliases": [
+"nediljko labrovic",
+"labrovic"
+],
+"weight": 83
+},
+{
+"display": "Ivor Pandur",
+"aliases": [
+"ivor pandur",
+"pandur"
+],
+"weight": 77
+},
+{
+"display": "Dominik Kotarski",
+"aliases": [
+"dominik kotarski",
+"kotarski"
+],
+"weight": 71
+},
+{
+"display": "Marijan Mrmić",
+"aliases": [
+"marijan mrmic",
+"mrmic"
+],
+"weight": 67
+},
+{
+"display": "Vladimir Vasilj",
+"aliases": [
+"vladimir vasilj",
+"vasilj"
+],
+"weight": 62
+},
+{
+"display": "Ivan Vargić",
+"aliases": [
+"ivan vargic",
+"vargic"
+],
+"weight": 59
+},
+{
+"display": "Adrian Šemper",
+"aliases": [
+"adrian semper",
+"semper"
+],
+"weight": 56
+},
+{
+"display": "Karlo Letica",
+"aliases": [
+"karlo letica",
+"letica"
+],
+"weight": 53
+}
+]
+},
+{
+"slug": "najbolji-strijelac-hrvatske-reprezentacije",
+"name": "Najbolji strijelac hrvatske reprezentacije",
+"answers": [
+{
+"display": "Davor Šuker",
+"aliases": [
+"davor suker",
+"suker"
+],
+"weight": 1000
+},
+{
+"display": "Mario Mandžukić",
+"aliases": [
+"mario mandzukic",
+"mandzukic"
+],
+"weight": 500
+},
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 333
+},
+{
+"display": "Ivan Perišić",
+"aliases": [
+"ivan perisic",
+"perisic"
+],
+"weight": 250
+},
+{
+"display": "Andrej Kramarić",
+"aliases": [
+"andrej kramaric",
+"kramaric"
+],
+"weight": 200
+},
+{
+"display": "Ivica Olić",
+"aliases": [
+"ivica olic",
+"olic"
+],
+"weight": 167
+},
+{
+"display": "Eduardo da Silva",
+"aliases": [
+"eduardo da silva",
+"eduardo"
+],
+"weight": 143
+},
+{
+"display": "Darijo Srna",
+"aliases": [
+"darijo srna",
+"srna"
+],
+"weight": 125
+},
+{
+"display": "Ivan Rakitić",
+"aliases": [
+"ivan rakitic",
+"rakitic"
+],
+"weight": 111
+},
+{
+"display": "Niko Kranjčar",
+"aliases": [
+"niko kranjcar",
+"kranjcar"
+],
+"weight": 100
+},
+{
+"display": "Alen Bokšić",
+"aliases": [
+"alen boksic",
+"boksic"
+],
+"weight": 91
+},
+{
+"display": "Goran Vlaović",
+"aliases": [
+"goran vlaovic",
+"vlaovic"
+],
+"weight": 83
+},
+{
+"display": "Zvonimir Boban",
+"aliases": [
+"zvonimir boban",
+"boban"
+],
+"weight": 77
+},
+{
+"display": "Mladen Petrić",
+"aliases": [
+"mladen petric",
+"petric"
+],
+"weight": 71
+},
+{
+"display": "Nikica Jelavić",
+"aliases": [
+"nikica jelavic",
+"jelavic"
+],
+"weight": 67
+},
+{
+"display": "Ante Rebić",
+"aliases": [
+"ante rebic",
+"rebic"
+],
+"weight": 62
+},
+{
+"display": "Marko Livaja",
+"aliases": [
+"marko livaja",
+"livaja"
+],
+"weight": 59
+},
+{
+"display": "Bruno Petković",
+"aliases": [
+"bruno petkovic",
+"petkovic"
+],
+"weight": 56
+},
+{
+"display": "Ante Budimir",
+"aliases": [
+"ante budimir",
+"budimir"
+],
+"weight": 53
+},
+{
+"display": "Mario Pašalić",
+"aliases": [
+"mario pasalic",
+"pasalic"
+],
+"weight": 50
+},
+{
+"display": "Nikola Kalinić",
+"aliases": [
+"nikola kalinic",
+"kalinic"
+],
+"weight": 48
+},
+{
+"display": "Ivan Klasnić",
+"aliases": [
+"ivan klasnic",
+"klasnic"
+],
+"weight": 45
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki",
+"prosinecki"
+],
+"weight": 43
+},
+{
+"display": "Josip Šimunić",
+"aliases": [
+"josip simunic",
+"simunic"
+],
+"weight": 42
+},
+{
+"display": "Joško Gvardiol",
+"aliases": [
+"josko gvardiol",
+"gvardiol"
+],
+"weight": 40
+}
+]
 }
 ]
 }

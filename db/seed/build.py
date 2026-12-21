@@ -17,26 +17,38 @@ for f in sorted(glob.glob(f"db/seed/{EDITION}-*.txt")):
     for ln, raw in enumerate(open(f, encoding="utf-8"), 1):
         line = raw.strip()
         if not line or line.startswith("#"): continue
+        if line.startswith("@@"):
+            parts = [x.strip() for x in line[2:].split("|")]
+            slug = re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", norm(parts[0]))).strip("-")
+            cur = {"slug": slug, "name": parts[0], "person": "person" in parts[1:], "answers": [], "seen": {}, "alias_owner": {}}
+            cats.append(cur); continue
+        if line.startswith(">"):
+            items = [x.strip() for x in line[1:].split(";") if x.strip()]
+        else:
+            items = None
         if line.startswith("@"):
             parts = [p.strip() for p in line[1:].split("|")]
             cur = {"slug": parts[0], "name": parts[1], "person": "person" in parts[2:], "answers": [], "seen": {}, "alias_owner": {}}
             cats.append(cur); continue
-        disp, _, al = line.partition("|")
-        disp = disp.strip(); al = [a.strip() for a in al.split(",") if a.strip()]
-        auto = True
-        if "-" in al: al.remove("-"); auto = False
-        n = norm(disp)
-        if not n: warn.append(f"{f}:{ln} prazno"); continue
-        if n in cur["seen"]: warn.append(f"duplikat u {cur['slug']}: {disp}"); continue
-        names = [n] + [norm(a) for a in al]
-        if cur["person"] and auto and len(disp.split()) > 1: names.append(norm(disp.split()[-1]))
-        keep = []
-        for a in dict.fromkeys(x for x in names if x):
-            if a in cur["alias_owner"] and cur["alias_owner"][a] != n:
-                warn.append(f"alias '{a}' ({disp}) već pripada '{cur['alias_owner'][a]}' u {cur['slug']}"); continue
-            cur["alias_owner"][a] = n; keep.append(a)
-        cur["seen"][n] = 1
-        cur["answers"].append({"display": disp, "aliases": keep})
+        for item in (items if items is not None else [line]):
+            disp, _, al = item.partition("|")
+            disp = disp.strip(); al = [x.strip() for x in al.split(",") if x.strip()]
+            auto = True
+            if disp.endswith(" -"): disp = disp[:-2].strip(); auto = False
+            al = [x[:-2].strip() if x.endswith(" -") else x for x in al]
+            if "-" in al: al.remove("-"); auto = False
+            n = norm(disp)
+            if not n: warn.append(f"{f}:{ln} prazno"); continue
+            if n in cur["seen"]: warn.append(f"duplikat u {cur['slug']}: {disp}"); continue
+            names = [n] + [norm(x) for x in al]
+            if cur["person"] and auto and len(disp.split()) > 1: names.append(norm(disp.split()[-1]))
+            keep = []
+            for x in dict.fromkeys(y for y in names if y):
+                if x in cur["alias_owner"] and cur["alias_owner"][x] != n:
+                    warn.append(f"alias '{x}' ({disp}) već pripada '{cur['alias_owner'][x]}' u {cur['slug']}"); continue
+                cur["alias_owner"][x] = n; keep.append(x)
+            cur["seen"][n] = 1
+            cur["answers"].append({"display": disp, "aliases": keep})
 
 out = {"edition": EDITION, "categories": []}
 for c in cats:
