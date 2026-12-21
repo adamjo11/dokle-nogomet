@@ -1,0 +1,103 @@
+# Serija: treneri po klubovima i reprezentacijama, natjecanja
+
+@@ Trener Arsenala | person
+> Arsène Wenger | wenger; Unai Emery | emery; Mikel Arteta | arteta; George Graham | graham; Bruce Rioch | rioch; Herbert Chapman | chapman; Terry Neill | neill; Don Howe | howe; Bertie Mee | mee; Freddie Ljungberg | ljungberg; Pat Rice | rice; Billy Wright | wright
+
+@@ Trener Manchester Cityja | person
+> Pep Guardiola | guardiola; Manuel Pellegrini | pellegrini; Roberto Mancini | mancini; Mark Hughes | hughes; Stuart Pearce | pearce; Kevin Keegan | keegan; Joe Royle | royle; Sven-Göran Eriksson | eriksson; Malcolm Allison | allison; Joe Mercer | mercer; Brian Kidd | kidd
+
+@@ Trener Tottenhama | person
+> Mauricio Pochettino | pochettino; Harry Redknapp | redknapp; Tim Sherwood | sherwood; André Villas-Boas | villas-boas; Antonio Conte | conte; Jose Mourinho | mourinho; Ange Postecoglou | postecoglou; Thomas Frank | frank; Nuno Espírito Santo | nuno; Juande Ramos | ramos; Martin Jol | jol; Glenn Hoddle | hoddle; Christian Gross | gross; George Graham | graham; Bill Nicholson | nicholson; Ossie Ardiles | ardiles; Terry Venables | venables; Gerry Francis | francis; Jacques Santini | santini
+
+@@ Trener Atlético Madrida | person
+> Diego Simeone | simeone; Luis Aragonés | aragones; Gregorio Manzano | manzano; Quique Sánchez Flores | sanchez flores; Abel Resino | resino; Javier Aguirre | aguirre; Gabriel Calderón | calderon; Radomir Antić | antic; Ron Atkinson | atkinson; César Luis Menotti | menotti
+
+@@ Trener Bayerna München | person
+> Pep Guardiola | guardiola; Jupp Heynckes | heynckes; Carlo Ancelotti | ancelotti; Louis van Gaal | van gaal; Ottmar Hitzfeld | hitzfeld; Giovanni Trapattoni | trapattoni; Franz Beckenbauer | beckenbauer; Jürgen Klinsmann | klinsmann; Felix Magath | magath; Hansi Flick | flick; Niko Kovač | kovac; Julian Nagelsmann | nagelsmann; Thomas Tuchel | tuchel; Vincent Kompany | kompany; Udo Lattek | lattek; Dettmar Cramer | cramer; Erich Ribbeck | ribbeck; Branko Zebec | zebec; Zlatko Čajkovski | cajkovski
+
+@@ Trener Juventusa | person
+> Marcello Lippi | lippi; Antonio Conte | conte; Massimiliano Allegri | allegri; Giovanni Trapattoni | trapattoni; Fabio Capello | capello; Carlo Ancelotti | ancelotti; Claudio Ranieri | ranieri; Maurizio Sarri | sarri; Andrea Pirlo | pirlo; Thiago Motta | motta; Igor Tudor | tudor; Luciano Spalletti | spalletti; Didier Deschamps | deschamps; Alberto Zaccheroni | zaccheroni; Ciro Ferrara | ferrara; Zdeněk Zeman | zeman; Gigi Delneri | delneri; Carlo Parola | parola; Heriberto Herrera | herrera; Giampiero Boniperti | boniperti; Vujadin Boškov | boskov; Dino Zoff | zoff; Roberto Mancini | mancini
+
+@@ Trener Milana | person
+> Carlo Ancelotti | ancelotti; Arrigo Sacchi | sacchi; Fabio Capello | capello; Nils Liedholm | liedholm; Alberto Zaccheroni | zaccheroni; Massimiliano Allegri | allegri; Stefano Pioli | pioli; Clarence Seedorf | seedorf; Filippo Inzaghi | inzaghi; Sinisa Mihajlović | mihajlovic; Vincenzo Montella | montella; Gennaro Gattuso | gattuso; Marco Giampaolo | giampaolo; Paulo Fonseca | fonseca; Sérgio Conceição | conceicao; Cesare Maldini | maldini; Giovanni Trapattoni | trapattoni
+
+@@ Trener Intera | person
+> José Mourinho | mourinho; Roberto Mancini | mancini; Giovanni Trapattoni | trapattoni; Helenio Herrera | herrera; Massimo Moratti | moratti; Marcello Lippi | lippi; Hector Cuper | cuper; Walter Zenga | zenga; Luciano Spalletti | spalletti; Antonio Conte | conte; Simone Inzaghi | inzaghi; Cristian Chivu | chivu; Rafael Benítez | benitez; Leonardo | leonardo; Gian Piero Gasperini | gasperini; Claudio Ranieri | ranieri; Andrea Stramaccioni | stramaccioni; Walter Mazzarri | mazzarri; Roy Hodgson | hodgson; Mircea Lucescu | lucescu; Gigi Simoni | simoni; Ottavio Bianchi | bianchi; Rafa Benítez | rafa benitez, -
+
+@@ Trener Paris Saint-Germaina | person
+> Luis Enrique | luis enrique; Unai Emery | emery; Laurent Blanc | blanc; Carlo Ancelotti | ancelotti; Thomas Tuchel | tuchel; Mauricio Pochettino | pochettino; Christophe Galtier | galtier; Antoine Kombouaré | kombouare; Paul Le Guen | le guen; Artur Jorge | jorge; Vahid Halilhodžić | halilhodzic
+
+@@ Trener Borussije Dortmund | person
+> Jürgen Klopp | klopp; Thomas Tuchel | tuchel; Peter Bosz | bosz; Peter Stöger | stoger; Lucien Favre | favre; Edin Terzić | terzic; Marco Rose | rose; Nuri Şahin | sahin; Niko Kovač | kovac; Ottmar Hitzfeld | hitzfeld; Matthias Sammer | sammer; Nevio Scala | scala; Bert van Marwijk | van marwijk; Udo Lattek | lattek; Ernst Happel | happel
+
+@@ Trener Ajaxa | person
+> Rinus Michels | michels; Johan Cruyff | cruyff; Louis van Gaal | van gaal; Ștefan Kovács | kovacs; Frank de Boer | de boer; Ronald Koeman | koeman; Erik ten Hag | ten hag; Co Adriaanse | adriaanse; Martin Jol | jol; Marco van Basten | van basten; Marcel Keizer | keizer; Peter Bosz | bosz; Alfred Schreuder | schreuder; Maurice Steijn | steijn; John van 't Schip | van t schip; Francesco Farioli | farioli
+
+@@ Trener Porta ili Benfice | person
+> José Mourinho | mourinho; André Villas-Boas | villas-boas; Sérgio Conceição | conceicao; Vítor Pereira | pereira; Jesualdo Ferreira | ferreira; Fernando Santos | santos; Artur Jorge | jorge; Bobby Robson | robson; Jorge Jesus | jesus; Rui Vitória | vitoria; Bruno Lage | lage; Roger Schmidt | schmidt; Béla Guttmann | guttmann; Sven-Göran Eriksson | eriksson; Giovanni Trapattoni | trapattoni; Ruben Amorim | amorim; Nuno Espírito Santo | nuno; Julen Lopetegui | lopetegui; Carlos Carvalhal | carvalhal
+
+@@ Izbornik Engleske | person
+> Alf Ramsey | ramsey; Bobby Robson | robson; Terry Venables | venables; Glenn Hoddle | hoddle; Kevin Keegan | keegan; Sven-Göran Eriksson | eriksson; Steve McClaren | mcclaren; Fabio Capello | capello; Roy Hodgson | hodgson; Sam Allardyce | allardyce; Gareth Southgate | southgate; Lee Carsley | carsley; Thomas Tuchel | tuchel; Graham Taylor | taylor; Don Revie | revie; Ron Greenwood | greenwood; Walter Winterbottom | winterbottom; Joe Mercer | mercer; Howard Wilkinson | wilkinson
+
+@@ Izbornik Njemačke | person
+> Joachim Löw | low; Jürgen Klinsmann | klinsmann; Rudi Völler | voller; Berti Vogts | vogts; Franz Beckenbauer | beckenbauer; Helmut Schön | schon; Sepp Herberger | herberger; Erich Ribbeck | ribbeck; Jupp Derwall | derwall; Hansi Flick | flick; Julian Nagelsmann | nagelsmann; Udo Lattek | lattek; Dettmar Cramer | cramer; Hennes Weisweiler | weisweiler; Otto Nerz | nerz
+
+@@ Izbornik Brazila | person
+> Carlos Alberto Parreira | parreira; Luiz Felipe Scolari | scolari; Mário Zagallo | zagallo; Telê Santana | tele santana, santana; Dunga | dunga; Vanderlei Luxemburgo | luxemburgo; Tite | tite; Mano Menezes | mano menezes; Dorival Júnior | dorival; Fernando Diniz | diniz; Carlo Ancelotti | ancelotti; Sebastião Lazaroni | -
+
+@@ Izbornik Italije | person
+> Vittorio Pozzo | pozzo; Enzo Bearzot | bearzot; Arrigo Sacchi | sacchi; Cesare Maldini | maldini; Dino Zoff | zoff; Giovanni Trapattoni | trapattoni; Marcello Lippi | lippi; Roberto Donadoni | donadoni; Cesare Prandelli | prandelli; Antonio Conte | conte; Gian Piero Ventura | ventura; Roberto Mancini | mancini; Luciano Spalletti | spalletti; Gennaro Gattuso | gattuso
+
+@@ Izbornik Francuske | person
+> Didier Deschamps | deschamps; Aimé Jacquet | jacquet; Roger Lemerre | lemerre; Jacques Santini | santini; Raymond Domenech | domenech; Laurent Blanc | blanc; Michel Hidalgo | hidalgo; Michel Platini | platini; Gérard Houllier | houllier; Just Fontaine | fontaine
+
+@@ Izbornik Španjolske | person
+> Luis Aragonés | aragones; Vicente del Bosque | del bosque; Luis Enrique | luis enrique; Julen Lopetegui | lopetegui; Fernando Hierro | hierro; Robert Moreno | moreno; Luis de la Fuente | de la fuente; José Antonio Camacho | camacho; Javier Clemente | clemente; Miguel Muñoz | munoz; Luis Suárez | suarez; Javier Irureta | irureta
+
+@@ Izbornik Argentine ili Urugvaja | person
+> Lionel Scaloni | scaloni; Diego Maradona | maradona; Alejandro Sabella | sabella; Alfio Basile | basile; César Luis Menotti | menotti; Carlos Bilardo | bilardo; Marcelo Bielsa | bielsa; José Pékerman | pekerman; Gerardo Martino | martino; Jorge Sampaoli | sampaoli; Óscar Tabárez | tabarez
+
+@@ Finalist Lige prvaka | person
+> Real Madrid | real; AC Milan | milan; Bayern München | bayern; Liverpool | liverpool; Barcelona | barca, barcelona; Juventus | juve, juventus; Inter | inter; Benfica | benfica; Manchester United | united, man united; Ajax | ajax; Chelsea | chelsea; Borussia Dortmund | dortmund; Atlético Madrid | atletico, atletico madrid; Paris Saint-Germain | psg; Manchester City | city; Valencia | valencia; Bayer Leverkusen | leverkusen; Monaco | monaco; Arsenal | arsenal; Tottenham | tottenham, spurs; Reims | reims; Fiorentina | fiorentina; Eintracht Frankfurt | eintracht; Partizan | partizan; Panathinaikos | panathinaikos; Sampdoria | sampdoria; Roma | roma; Marseille | marseille; Leeds United | leeds; Saint-Étienne | saint etienne; Malmö | malmo; Brugge | brugge; Stade de Reims | stade de reims
+
+@@ Domaćin Europskog prvenstva | person
+> Francuska | francuska; Španjolska | spanjolska; Italija | italija; Jugoslavija | jugoslavija; Belgija | belgija; Nizozemska | nizozemska; Švedska | svedska; Engleska | engleska; Portugal | portugal; Austrija | austrija; Švicarska | svicarska; Poljska | poljska; Ukrajina | ukrajina; Njemačka | njemacka; Zapadna Njemačka | zapadna njemacka; Rusija | rusija
+
+@@ Pobjednik Copa Américe | person
+> Argentina | argentina; Urugvaj | urugvaj; Brazil | brazil; Čile | cile; Peru | peru; Paragvaj | paragvaj; Kolumbija | kolumbija; Bolivija | bolivija
+
+@@ Pobjednik Afričkog kupa nacija | person
+> Egipat | egipat; Kamerun | kamerun; Gana | gana; Nigerija | nigerija; Obala Slonovače | obala slonovace; Alžir | alzir; Zambija | zambija; Maroko | maroko; Tunis | tunis; Kongo | kongo; Senegal | senegal; Sudan | sudan; Etiopija | etiopija; Južnoafrička Republika | juzna afrika, jar
+
+@@ Prvak engleske lige | person
+> Manchester United | united, man united; Liverpool | liverpool; Arsenal | arsenal; Manchester City | city, man city; Chelsea | chelsea; Everton | everton; Aston Villa | aston villa; Sunderland | sunderland; Newcastle United | newcastle; Sheffield Wednesday | sheffield wednesday; Blackburn Rovers | blackburn; Leeds United | leeds; Leicester City | leicester; Nottingham Forest | forest, nottingham forest; Derby County | derby; Tottenham | tottenham, spurs; Wolverhampton | wolves, wolverhampton; Burnley | burnley; Ipswich Town | ipswich; Portsmouth | portsmouth; Huddersfield Town | huddersfield; Preston North End | preston; Sheffield United | sheffield united; West Bromwich Albion | west brom
+
+@@ Prvak Španjolske | person
+> Real Madrid | real; Barcelona | barca, barcelona; Atlético Madrid | atletico; Athletic Bilbao | athletic, bilbao; Valencia | valencia; Real Sociedad | sociedad; Deportivo La Coruña | deportivo, depor; Sevilla | sevilla; Real Betis | betis; Girona | girona
+
+@@ Prvak Italije | person
+> Juventus | juve, juventus; Inter | inter; AC Milan | milan; Genoa | genoa; Torino | torino; Bologna | bologna; Pro Vercelli | pro vercelli; Napoli | napoli; Roma | roma; Lazio | lazio; Fiorentina | fiorentina; Cagliari | cagliari; Hellas Verona | verona; Sampdoria | sampdoria; Casale | casale; Novese | novese
+
+@@ Prvak Njemačke | person
+> Bayern München | bayern; Borussia Dortmund | dortmund; Borussia Mönchengladbach | gladbach; Werder Bremen | werder; Hamburg | hamburg, hsv; Stuttgart | stuttgart; Kaiserslautern | kaiserslautern; Wolfsburg | wolfsburg; Köln | koln, cologne; 1860 München | 1860 munchen; Eintracht Braunschweig | braunschweig; Nürnberg | nurnberg; Schalke 04 | schalke; Bayer Leverkusen | leverkusen; Hertha Berlin | hertha; Fortuna Düsseldorf | fortuna dusseldorf
+
+@@ Prvak Francuske | person
+> Paris Saint-Germain | psg; Olympique Lyon | lyon; Saint-Étienne | saint etienne; Marseille | marseille; Monaco | monaco; Nantes | nantes; Reims | reims; Bordeaux | bordeaux; Lille | lille; Auxerre | auxerre; Nice | nice; Sochaux | sochaux; Lens | lens; Montpellier | montpellier; Strasbourg | strasbourg; Sète | sete
+
+@@ Prvak Nizozemske | person
+> Ajax | ajax; PSV | psv; Feyenoord | feyenoord; AZ | az; Twente | twente; Sparta Rotterdam | sparta; HVV | hvv; Willem II | willem ii; Go Ahead Eagles | go ahead eagles; Heracles | heracles
+
+@@ Prvak Portugala | person
+> Benfica | benfica; Porto | porto; Sporting | sporting; Belenenses | belenenses; Boavista | boavista; Sporting Braga | braga
+
+@@ Prvak Škotske | person
+> Rangers | rangers; Celtic | celtic; Aberdeen | aberdeen; Heart of Midlothian | hearts; Dundee United | dundee united; Kilmarnock | kilmarnock; Dumbarton | dumbarton; Hibernian | hibernian; Motherwell | motherwell; Dundee | dundee
+
+@@ Prvak Hrvatske | person
+> Hajduk Split | hajduk; Croatia Zagreb | croatia; Rijeka | rijeka; Osijek | osijek
+
+@@ Pobjednik Hrvatskog kupa | person
+> Hajduk Split | hajduk; Rijeka | rijeka; Osijek | osijek; Inter Zaprešić | inter zapresic, inter; NK Zagreb | zagreb, nk zagreb; Šibenik | sibenik; Slaven Belupo | slaven belupo, slaven; Varteks | varteks; Cibalia | cibalia
+
+@@ Dobitnik Zlatne kopačke | person
+> Lionel Messi | messi; Cristiano Ronaldo | ronaldo; Luis Suárez | suarez; Robert Lewandowski | lewandowski; Mohamed Salah | salah; Harry Kane | kane; Kylian Mbappé | mbappe; Erling Haaland | haaland; Thierry Henry | henry; Ciro Immobile | immobile; Diego Forlán | forlan; Mario Jardel | jardel; Henrik Larsson | larsson; Francesco Totti | totti; Andriy Shevchenko | shevchenko

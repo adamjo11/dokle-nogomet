@@ -17168,6 +17168,4086 @@
 ]
 },
 {
+"slug": "trener-arsenala",
+"name": "Trener Arsenala",
+"answers": [
+{
+"display": "Arsène Wenger",
+"aliases": [
+"arsene wenger",
+"wenger"
+],
+"weight": 1000
+},
+{
+"display": "Unai Emery",
+"aliases": [
+"unai emery",
+"emery"
+],
+"weight": 500
+},
+{
+"display": "Mikel Arteta",
+"aliases": [
+"mikel arteta",
+"arteta"
+],
+"weight": 333
+},
+{
+"display": "George Graham",
+"aliases": [
+"george graham",
+"graham"
+],
+"weight": 250
+},
+{
+"display": "Bruce Rioch",
+"aliases": [
+"bruce rioch",
+"rioch"
+],
+"weight": 200
+},
+{
+"display": "Herbert Chapman",
+"aliases": [
+"herbert chapman",
+"chapman"
+],
+"weight": 167
+},
+{
+"display": "Terry Neill",
+"aliases": [
+"terry neill",
+"neill"
+],
+"weight": 143
+},
+{
+"display": "Don Howe",
+"aliases": [
+"don howe",
+"howe"
+],
+"weight": 125
+},
+{
+"display": "Bertie Mee",
+"aliases": [
+"bertie mee",
+"mee"
+],
+"weight": 111
+},
+{
+"display": "Freddie Ljungberg",
+"aliases": [
+"freddie ljungberg",
+"ljungberg"
+],
+"weight": 100
+},
+{
+"display": "Pat Rice",
+"aliases": [
+"pat rice",
+"rice"
+],
+"weight": 91
+},
+{
+"display": "Billy Wright",
+"aliases": [
+"billy wright",
+"wright"
+],
+"weight": 83
+}
+]
+},
+{
+"slug": "trener-manchester-cityja",
+"name": "Trener Manchester Cityja",
+"answers": [
+{
+"display": "Pep Guardiola",
+"aliases": [
+"pep guardiola",
+"guardiola"
+],
+"weight": 1000
+},
+{
+"display": "Manuel Pellegrini",
+"aliases": [
+"manuel pellegrini",
+"pellegrini"
+],
+"weight": 500
+},
+{
+"display": "Roberto Mancini",
+"aliases": [
+"roberto mancini",
+"mancini"
+],
+"weight": 333
+},
+{
+"display": "Mark Hughes",
+"aliases": [
+"mark hughes",
+"hughes"
+],
+"weight": 250
+},
+{
+"display": "Stuart Pearce",
+"aliases": [
+"stuart pearce",
+"pearce"
+],
+"weight": 200
+},
+{
+"display": "Kevin Keegan",
+"aliases": [
+"kevin keegan",
+"keegan"
+],
+"weight": 167
+},
+{
+"display": "Joe Royle",
+"aliases": [
+"joe royle",
+"royle"
+],
+"weight": 143
+},
+{
+"display": "Sven-Göran Eriksson",
+"aliases": [
+"sven goran eriksson",
+"eriksson"
+],
+"weight": 125
+},
+{
+"display": "Malcolm Allison",
+"aliases": [
+"malcolm allison",
+"allison"
+],
+"weight": 111
+},
+{
+"display": "Joe Mercer",
+"aliases": [
+"joe mercer",
+"mercer"
+],
+"weight": 100
+},
+{
+"display": "Brian Kidd",
+"aliases": [
+"brian kidd",
+"kidd"
+],
+"weight": 91
+}
+]
+},
+{
+"slug": "trener-tottenhama",
+"name": "Trener Tottenhama",
+"answers": [
+{
+"display": "Mauricio Pochettino",
+"aliases": [
+"mauricio pochettino",
+"pochettino"
+],
+"weight": 1000
+},
+{
+"display": "Harry Redknapp",
+"aliases": [
+"harry redknapp",
+"redknapp"
+],
+"weight": 500
+},
+{
+"display": "Tim Sherwood",
+"aliases": [
+"tim sherwood",
+"sherwood"
+],
+"weight": 333
+},
+{
+"display": "André Villas-Boas",
+"aliases": [
+"andre villas boas",
+"villas boas"
+],
+"weight": 250
+},
+{
+"display": "Antonio Conte",
+"aliases": [
+"antonio conte",
+"conte"
+],
+"weight": 200
+},
+{
+"display": "Jose Mourinho",
+"aliases": [
+"jose mourinho",
+"mourinho"
+],
+"weight": 167
+},
+{
+"display": "Ange Postecoglou",
+"aliases": [
+"ange postecoglou",
+"postecoglou"
+],
+"weight": 143
+},
+{
+"display": "Thomas Frank",
+"aliases": [
+"thomas frank",
+"frank"
+],
+"weight": 125
+},
+{
+"display": "Nuno Espírito Santo",
+"aliases": [
+"nuno espirito santo",
+"nuno",
+"santo"
+],
+"weight": 111
+},
+{
+"display": "Juande Ramos",
+"aliases": [
+"juande ramos",
+"ramos"
+],
+"weight": 100
+},
+{
+"display": "Martin Jol",
+"aliases": [
+"martin jol",
+"jol"
+],
+"weight": 91
+},
+{
+"display": "Glenn Hoddle",
+"aliases": [
+"glenn hoddle",
+"hoddle"
+],
+"weight": 83
+},
+{
+"display": "Christian Gross",
+"aliases": [
+"christian gross",
+"gross"
+],
+"weight": 77
+},
+{
+"display": "George Graham",
+"aliases": [
+"george graham",
+"graham"
+],
+"weight": 71
+},
+{
+"display": "Bill Nicholson",
+"aliases": [
+"bill nicholson",
+"nicholson"
+],
+"weight": 67
+},
+{
+"display": "Ossie Ardiles",
+"aliases": [
+"ossie ardiles",
+"ardiles"
+],
+"weight": 62
+},
+{
+"display": "Terry Venables",
+"aliases": [
+"terry venables",
+"venables"
+],
+"weight": 59
+},
+{
+"display": "Gerry Francis",
+"aliases": [
+"gerry francis",
+"francis"
+],
+"weight": 56
+},
+{
+"display": "Jacques Santini",
+"aliases": [
+"jacques santini",
+"santini"
+],
+"weight": 53
+}
+]
+},
+{
+"slug": "trener-atletico-madrida",
+"name": "Trener Atlético Madrida",
+"answers": [
+{
+"display": "Diego Simeone",
+"aliases": [
+"diego simeone",
+"simeone"
+],
+"weight": 1000
+},
+{
+"display": "Luis Aragonés",
+"aliases": [
+"luis aragones",
+"aragones"
+],
+"weight": 500
+},
+{
+"display": "Gregorio Manzano",
+"aliases": [
+"gregorio manzano",
+"manzano"
+],
+"weight": 333
+},
+{
+"display": "Quique Sánchez Flores",
+"aliases": [
+"quique sanchez flores",
+"sanchez flores",
+"flores"
+],
+"weight": 250
+},
+{
+"display": "Abel Resino",
+"aliases": [
+"abel resino",
+"resino"
+],
+"weight": 200
+},
+{
+"display": "Javier Aguirre",
+"aliases": [
+"javier aguirre",
+"aguirre"
+],
+"weight": 167
+},
+{
+"display": "Gabriel Calderón",
+"aliases": [
+"gabriel calderon",
+"calderon"
+],
+"weight": 143
+},
+{
+"display": "Radomir Antić",
+"aliases": [
+"radomir antic",
+"antic"
+],
+"weight": 125
+},
+{
+"display": "Ron Atkinson",
+"aliases": [
+"ron atkinson",
+"atkinson"
+],
+"weight": 111
+},
+{
+"display": "César Luis Menotti",
+"aliases": [
+"cesar luis menotti",
+"menotti"
+],
+"weight": 100
+}
+]
+},
+{
+"slug": "trener-bayerna-munchen",
+"name": "Trener Bayerna München",
+"answers": [
+{
+"display": "Pep Guardiola",
+"aliases": [
+"pep guardiola",
+"guardiola"
+],
+"weight": 1000
+},
+{
+"display": "Jupp Heynckes",
+"aliases": [
+"jupp heynckes",
+"heynckes"
+],
+"weight": 500
+},
+{
+"display": "Carlo Ancelotti",
+"aliases": [
+"carlo ancelotti",
+"ancelotti"
+],
+"weight": 333
+},
+{
+"display": "Louis van Gaal",
+"aliases": [
+"louis van gaal",
+"van gaal",
+"gaal"
+],
+"weight": 250
+},
+{
+"display": "Ottmar Hitzfeld",
+"aliases": [
+"ottmar hitzfeld",
+"hitzfeld"
+],
+"weight": 200
+},
+{
+"display": "Giovanni Trapattoni",
+"aliases": [
+"giovanni trapattoni",
+"trapattoni"
+],
+"weight": 167
+},
+{
+"display": "Franz Beckenbauer",
+"aliases": [
+"franz beckenbauer",
+"beckenbauer"
+],
+"weight": 143
+},
+{
+"display": "Jürgen Klinsmann",
+"aliases": [
+"jurgen klinsmann",
+"klinsmann"
+],
+"weight": 125
+},
+{
+"display": "Felix Magath",
+"aliases": [
+"felix magath",
+"magath"
+],
+"weight": 111
+},
+{
+"display": "Hansi Flick",
+"aliases": [
+"hansi flick",
+"flick"
+],
+"weight": 100
+},
+{
+"display": "Niko Kovač",
+"aliases": [
+"niko kovac",
+"kovac"
+],
+"weight": 91
+},
+{
+"display": "Julian Nagelsmann",
+"aliases": [
+"julian nagelsmann",
+"nagelsmann"
+],
+"weight": 83
+},
+{
+"display": "Thomas Tuchel",
+"aliases": [
+"thomas tuchel",
+"tuchel"
+],
+"weight": 77
+},
+{
+"display": "Vincent Kompany",
+"aliases": [
+"vincent kompany",
+"kompany"
+],
+"weight": 71
+},
+{
+"display": "Udo Lattek",
+"aliases": [
+"udo lattek",
+"lattek"
+],
+"weight": 67
+},
+{
+"display": "Dettmar Cramer",
+"aliases": [
+"dettmar cramer",
+"cramer"
+],
+"weight": 62
+},
+{
+"display": "Erich Ribbeck",
+"aliases": [
+"erich ribbeck",
+"ribbeck"
+],
+"weight": 59
+},
+{
+"display": "Branko Zebec",
+"aliases": [
+"branko zebec",
+"zebec"
+],
+"weight": 56
+},
+{
+"display": "Zlatko Čajkovski",
+"aliases": [
+"zlatko cajkovski",
+"cajkovski"
+],
+"weight": 53
+}
+]
+},
+{
+"slug": "trener-juventusa",
+"name": "Trener Juventusa",
+"answers": [
+{
+"display": "Marcello Lippi",
+"aliases": [
+"marcello lippi",
+"lippi"
+],
+"weight": 1000
+},
+{
+"display": "Antonio Conte",
+"aliases": [
+"antonio conte",
+"conte"
+],
+"weight": 500
+},
+{
+"display": "Massimiliano Allegri",
+"aliases": [
+"massimiliano allegri",
+"allegri"
+],
+"weight": 333
+},
+{
+"display": "Giovanni Trapattoni",
+"aliases": [
+"giovanni trapattoni",
+"trapattoni"
+],
+"weight": 250
+},
+{
+"display": "Fabio Capello",
+"aliases": [
+"fabio capello",
+"capello"
+],
+"weight": 200
+},
+{
+"display": "Carlo Ancelotti",
+"aliases": [
+"carlo ancelotti",
+"ancelotti"
+],
+"weight": 167
+},
+{
+"display": "Claudio Ranieri",
+"aliases": [
+"claudio ranieri",
+"ranieri"
+],
+"weight": 143
+},
+{
+"display": "Maurizio Sarri",
+"aliases": [
+"maurizio sarri",
+"sarri"
+],
+"weight": 125
+},
+{
+"display": "Andrea Pirlo",
+"aliases": [
+"andrea pirlo",
+"pirlo"
+],
+"weight": 111
+},
+{
+"display": "Thiago Motta",
+"aliases": [
+"thiago motta",
+"motta"
+],
+"weight": 100
+},
+{
+"display": "Igor Tudor",
+"aliases": [
+"igor tudor",
+"tudor"
+],
+"weight": 91
+},
+{
+"display": "Luciano Spalletti",
+"aliases": [
+"luciano spalletti",
+"spalletti"
+],
+"weight": 83
+},
+{
+"display": "Didier Deschamps",
+"aliases": [
+"didier deschamps",
+"deschamps"
+],
+"weight": 77
+},
+{
+"display": "Alberto Zaccheroni",
+"aliases": [
+"alberto zaccheroni",
+"zaccheroni"
+],
+"weight": 71
+},
+{
+"display": "Ciro Ferrara",
+"aliases": [
+"ciro ferrara",
+"ferrara"
+],
+"weight": 67
+},
+{
+"display": "Zdeněk Zeman",
+"aliases": [
+"zdenek zeman",
+"zeman"
+],
+"weight": 62
+},
+{
+"display": "Gigi Delneri",
+"aliases": [
+"gigi delneri",
+"delneri"
+],
+"weight": 59
+},
+{
+"display": "Carlo Parola",
+"aliases": [
+"carlo parola",
+"parola"
+],
+"weight": 56
+},
+{
+"display": "Heriberto Herrera",
+"aliases": [
+"heriberto herrera",
+"herrera"
+],
+"weight": 53
+},
+{
+"display": "Giampiero Boniperti",
+"aliases": [
+"giampiero boniperti",
+"boniperti"
+],
+"weight": 50
+},
+{
+"display": "Vujadin Boškov",
+"aliases": [
+"vujadin boskov",
+"boskov"
+],
+"weight": 48
+},
+{
+"display": "Dino Zoff",
+"aliases": [
+"dino zoff",
+"zoff"
+],
+"weight": 45
+},
+{
+"display": "Roberto Mancini",
+"aliases": [
+"roberto mancini",
+"mancini"
+],
+"weight": 43
+}
+]
+},
+{
+"slug": "trener-milana",
+"name": "Trener Milana",
+"answers": [
+{
+"display": "Carlo Ancelotti",
+"aliases": [
+"carlo ancelotti",
+"ancelotti"
+],
+"weight": 1000
+},
+{
+"display": "Arrigo Sacchi",
+"aliases": [
+"arrigo sacchi",
+"sacchi"
+],
+"weight": 500
+},
+{
+"display": "Fabio Capello",
+"aliases": [
+"fabio capello",
+"capello"
+],
+"weight": 333
+},
+{
+"display": "Nils Liedholm",
+"aliases": [
+"nils liedholm",
+"liedholm"
+],
+"weight": 250
+},
+{
+"display": "Alberto Zaccheroni",
+"aliases": [
+"alberto zaccheroni",
+"zaccheroni"
+],
+"weight": 200
+},
+{
+"display": "Massimiliano Allegri",
+"aliases": [
+"massimiliano allegri",
+"allegri"
+],
+"weight": 167
+},
+{
+"display": "Stefano Pioli",
+"aliases": [
+"stefano pioli",
+"pioli"
+],
+"weight": 143
+},
+{
+"display": "Clarence Seedorf",
+"aliases": [
+"clarence seedorf",
+"seedorf"
+],
+"weight": 125
+},
+{
+"display": "Filippo Inzaghi",
+"aliases": [
+"filippo inzaghi",
+"inzaghi"
+],
+"weight": 111
+},
+{
+"display": "Sinisa Mihajlović",
+"aliases": [
+"sinisa mihajlovic",
+"mihajlovic"
+],
+"weight": 100
+},
+{
+"display": "Vincenzo Montella",
+"aliases": [
+"vincenzo montella",
+"montella"
+],
+"weight": 91
+},
+{
+"display": "Gennaro Gattuso",
+"aliases": [
+"gennaro gattuso",
+"gattuso"
+],
+"weight": 83
+},
+{
+"display": "Marco Giampaolo",
+"aliases": [
+"marco giampaolo",
+"giampaolo"
+],
+"weight": 77
+},
+{
+"display": "Paulo Fonseca",
+"aliases": [
+"paulo fonseca",
+"fonseca"
+],
+"weight": 71
+},
+{
+"display": "Sérgio Conceição",
+"aliases": [
+"sergio conceicao",
+"conceicao"
+],
+"weight": 67
+},
+{
+"display": "Cesare Maldini",
+"aliases": [
+"cesare maldini",
+"maldini"
+],
+"weight": 62
+},
+{
+"display": "Giovanni Trapattoni",
+"aliases": [
+"giovanni trapattoni",
+"trapattoni"
+],
+"weight": 59
+}
+]
+},
+{
+"slug": "trener-intera",
+"name": "Trener Intera",
+"answers": [
+{
+"display": "José Mourinho",
+"aliases": [
+"jose mourinho",
+"mourinho"
+],
+"weight": 1000
+},
+{
+"display": "Roberto Mancini",
+"aliases": [
+"roberto mancini",
+"mancini"
+],
+"weight": 500
+},
+{
+"display": "Giovanni Trapattoni",
+"aliases": [
+"giovanni trapattoni",
+"trapattoni"
+],
+"weight": 333
+},
+{
+"display": "Helenio Herrera",
+"aliases": [
+"helenio herrera",
+"herrera"
+],
+"weight": 250
+},
+{
+"display": "Massimo Moratti",
+"aliases": [
+"massimo moratti",
+"moratti"
+],
+"weight": 200
+},
+{
+"display": "Marcello Lippi",
+"aliases": [
+"marcello lippi",
+"lippi"
+],
+"weight": 167
+},
+{
+"display": "Hector Cuper",
+"aliases": [
+"hector cuper",
+"cuper"
+],
+"weight": 143
+},
+{
+"display": "Walter Zenga",
+"aliases": [
+"walter zenga",
+"zenga"
+],
+"weight": 125
+},
+{
+"display": "Luciano Spalletti",
+"aliases": [
+"luciano spalletti",
+"spalletti"
+],
+"weight": 111
+},
+{
+"display": "Antonio Conte",
+"aliases": [
+"antonio conte",
+"conte"
+],
+"weight": 100
+},
+{
+"display": "Simone Inzaghi",
+"aliases": [
+"simone inzaghi",
+"inzaghi"
+],
+"weight": 91
+},
+{
+"display": "Cristian Chivu",
+"aliases": [
+"cristian chivu",
+"chivu"
+],
+"weight": 83
+},
+{
+"display": "Rafael Benítez",
+"aliases": [
+"rafael benitez",
+"benitez"
+],
+"weight": 77
+},
+{
+"display": "Leonardo",
+"aliases": [
+"leonardo"
+],
+"weight": 71
+},
+{
+"display": "Gian Piero Gasperini",
+"aliases": [
+"gian piero gasperini",
+"gasperini"
+],
+"weight": 67
+},
+{
+"display": "Claudio Ranieri",
+"aliases": [
+"claudio ranieri",
+"ranieri"
+],
+"weight": 62
+},
+{
+"display": "Andrea Stramaccioni",
+"aliases": [
+"andrea stramaccioni",
+"stramaccioni"
+],
+"weight": 59
+},
+{
+"display": "Walter Mazzarri",
+"aliases": [
+"walter mazzarri",
+"mazzarri"
+],
+"weight": 56
+},
+{
+"display": "Roy Hodgson",
+"aliases": [
+"roy hodgson",
+"hodgson"
+],
+"weight": 53
+},
+{
+"display": "Mircea Lucescu",
+"aliases": [
+"mircea lucescu",
+"lucescu"
+],
+"weight": 50
+},
+{
+"display": "Gigi Simoni",
+"aliases": [
+"gigi simoni",
+"simoni"
+],
+"weight": 48
+},
+{
+"display": "Ottavio Bianchi",
+"aliases": [
+"ottavio bianchi",
+"bianchi"
+],
+"weight": 45
+},
+{
+"display": "Rafa Benítez",
+"aliases": [
+"rafa benitez"
+],
+"weight": 43
+}
+]
+},
+{
+"slug": "trener-paris-saint-germaina",
+"name": "Trener Paris Saint-Germaina",
+"answers": [
+{
+"display": "Luis Enrique",
+"aliases": [
+"luis enrique",
+"enrique"
+],
+"weight": 1000
+},
+{
+"display": "Unai Emery",
+"aliases": [
+"unai emery",
+"emery"
+],
+"weight": 500
+},
+{
+"display": "Laurent Blanc",
+"aliases": [
+"laurent blanc",
+"blanc"
+],
+"weight": 333
+},
+{
+"display": "Carlo Ancelotti",
+"aliases": [
+"carlo ancelotti",
+"ancelotti"
+],
+"weight": 250
+},
+{
+"display": "Thomas Tuchel",
+"aliases": [
+"thomas tuchel",
+"tuchel"
+],
+"weight": 200
+},
+{
+"display": "Mauricio Pochettino",
+"aliases": [
+"mauricio pochettino",
+"pochettino"
+],
+"weight": 167
+},
+{
+"display": "Christophe Galtier",
+"aliases": [
+"christophe galtier",
+"galtier"
+],
+"weight": 143
+},
+{
+"display": "Antoine Kombouaré",
+"aliases": [
+"antoine kombouare",
+"kombouare"
+],
+"weight": 125
+},
+{
+"display": "Paul Le Guen",
+"aliases": [
+"paul le guen",
+"le guen",
+"guen"
+],
+"weight": 111
+},
+{
+"display": "Artur Jorge",
+"aliases": [
+"artur jorge",
+"jorge"
+],
+"weight": 100
+},
+{
+"display": "Vahid Halilhodžić",
+"aliases": [
+"vahid halilhodzic",
+"halilhodzic"
+],
+"weight": 91
+}
+]
+},
+{
+"slug": "trener-borussije-dortmund",
+"name": "Trener Borussije Dortmund",
+"answers": [
+{
+"display": "Jürgen Klopp",
+"aliases": [
+"jurgen klopp",
+"klopp"
+],
+"weight": 1000
+},
+{
+"display": "Thomas Tuchel",
+"aliases": [
+"thomas tuchel",
+"tuchel"
+],
+"weight": 500
+},
+{
+"display": "Peter Bosz",
+"aliases": [
+"peter bosz",
+"bosz"
+],
+"weight": 333
+},
+{
+"display": "Peter Stöger",
+"aliases": [
+"peter stoger",
+"stoger"
+],
+"weight": 250
+},
+{
+"display": "Lucien Favre",
+"aliases": [
+"lucien favre",
+"favre"
+],
+"weight": 200
+},
+{
+"display": "Edin Terzić",
+"aliases": [
+"edin terzic",
+"terzic"
+],
+"weight": 167
+},
+{
+"display": "Marco Rose",
+"aliases": [
+"marco rose",
+"rose"
+],
+"weight": 143
+},
+{
+"display": "Nuri Şahin",
+"aliases": [
+"nuri sahin",
+"sahin"
+],
+"weight": 125
+},
+{
+"display": "Niko Kovač",
+"aliases": [
+"niko kovac",
+"kovac"
+],
+"weight": 111
+},
+{
+"display": "Ottmar Hitzfeld",
+"aliases": [
+"ottmar hitzfeld",
+"hitzfeld"
+],
+"weight": 100
+},
+{
+"display": "Matthias Sammer",
+"aliases": [
+"matthias sammer",
+"sammer"
+],
+"weight": 91
+},
+{
+"display": "Nevio Scala",
+"aliases": [
+"nevio scala",
+"scala"
+],
+"weight": 83
+},
+{
+"display": "Bert van Marwijk",
+"aliases": [
+"bert van marwijk",
+"van marwijk",
+"marwijk"
+],
+"weight": 77
+},
+{
+"display": "Udo Lattek",
+"aliases": [
+"udo lattek",
+"lattek"
+],
+"weight": 71
+},
+{
+"display": "Ernst Happel",
+"aliases": [
+"ernst happel",
+"happel"
+],
+"weight": 67
+}
+]
+},
+{
+"slug": "trener-ajaxa",
+"name": "Trener Ajaxa",
+"answers": [
+{
+"display": "Rinus Michels",
+"aliases": [
+"rinus michels",
+"michels"
+],
+"weight": 1000
+},
+{
+"display": "Johan Cruyff",
+"aliases": [
+"johan cruyff",
+"cruyff"
+],
+"weight": 500
+},
+{
+"display": "Louis van Gaal",
+"aliases": [
+"louis van gaal",
+"van gaal",
+"gaal"
+],
+"weight": 333
+},
+{
+"display": "Ștefan Kovács",
+"aliases": [
+"stefan kovacs",
+"kovacs"
+],
+"weight": 250
+},
+{
+"display": "Frank de Boer",
+"aliases": [
+"frank de boer",
+"de boer",
+"boer"
+],
+"weight": 200
+},
+{
+"display": "Ronald Koeman",
+"aliases": [
+"ronald koeman",
+"koeman"
+],
+"weight": 167
+},
+{
+"display": "Erik ten Hag",
+"aliases": [
+"erik ten hag",
+"ten hag",
+"hag"
+],
+"weight": 143
+},
+{
+"display": "Co Adriaanse",
+"aliases": [
+"co adriaanse",
+"adriaanse"
+],
+"weight": 125
+},
+{
+"display": "Martin Jol",
+"aliases": [
+"martin jol",
+"jol"
+],
+"weight": 111
+},
+{
+"display": "Marco van Basten",
+"aliases": [
+"marco van basten",
+"van basten",
+"basten"
+],
+"weight": 100
+},
+{
+"display": "Marcel Keizer",
+"aliases": [
+"marcel keizer",
+"keizer"
+],
+"weight": 91
+},
+{
+"display": "Peter Bosz",
+"aliases": [
+"peter bosz",
+"bosz"
+],
+"weight": 83
+},
+{
+"display": "Alfred Schreuder",
+"aliases": [
+"alfred schreuder",
+"schreuder"
+],
+"weight": 77
+},
+{
+"display": "Maurice Steijn",
+"aliases": [
+"maurice steijn",
+"steijn"
+],
+"weight": 71
+},
+{
+"display": "John van 't Schip",
+"aliases": [
+"john van t schip",
+"van t schip",
+"schip"
+],
+"weight": 67
+},
+{
+"display": "Francesco Farioli",
+"aliases": [
+"francesco farioli",
+"farioli"
+],
+"weight": 62
+}
+]
+},
+{
+"slug": "trener-porta-ili-benfice",
+"name": "Trener Porta ili Benfice",
+"answers": [
+{
+"display": "José Mourinho",
+"aliases": [
+"jose mourinho",
+"mourinho"
+],
+"weight": 1000
+},
+{
+"display": "André Villas-Boas",
+"aliases": [
+"andre villas boas",
+"villas boas"
+],
+"weight": 500
+},
+{
+"display": "Sérgio Conceição",
+"aliases": [
+"sergio conceicao",
+"conceicao"
+],
+"weight": 333
+},
+{
+"display": "Vítor Pereira",
+"aliases": [
+"vitor pereira",
+"pereira"
+],
+"weight": 250
+},
+{
+"display": "Jesualdo Ferreira",
+"aliases": [
+"jesualdo ferreira",
+"ferreira"
+],
+"weight": 200
+},
+{
+"display": "Fernando Santos",
+"aliases": [
+"fernando santos",
+"santos"
+],
+"weight": 167
+},
+{
+"display": "Artur Jorge",
+"aliases": [
+"artur jorge",
+"jorge"
+],
+"weight": 143
+},
+{
+"display": "Bobby Robson",
+"aliases": [
+"bobby robson",
+"robson"
+],
+"weight": 125
+},
+{
+"display": "Jorge Jesus",
+"aliases": [
+"jorge jesus",
+"jesus"
+],
+"weight": 111
+},
+{
+"display": "Rui Vitória",
+"aliases": [
+"rui vitoria",
+"vitoria"
+],
+"weight": 100
+},
+{
+"display": "Bruno Lage",
+"aliases": [
+"bruno lage",
+"lage"
+],
+"weight": 91
+},
+{
+"display": "Roger Schmidt",
+"aliases": [
+"roger schmidt",
+"schmidt"
+],
+"weight": 83
+},
+{
+"display": "Béla Guttmann",
+"aliases": [
+"bela guttmann",
+"guttmann"
+],
+"weight": 77
+},
+{
+"display": "Sven-Göran Eriksson",
+"aliases": [
+"sven goran eriksson",
+"eriksson"
+],
+"weight": 71
+},
+{
+"display": "Giovanni Trapattoni",
+"aliases": [
+"giovanni trapattoni",
+"trapattoni"
+],
+"weight": 67
+},
+{
+"display": "Ruben Amorim",
+"aliases": [
+"ruben amorim",
+"amorim"
+],
+"weight": 62
+},
+{
+"display": "Nuno Espírito Santo",
+"aliases": [
+"nuno espirito santo",
+"nuno",
+"santo"
+],
+"weight": 59
+},
+{
+"display": "Julen Lopetegui",
+"aliases": [
+"julen lopetegui",
+"lopetegui"
+],
+"weight": 56
+},
+{
+"display": "Carlos Carvalhal",
+"aliases": [
+"carlos carvalhal",
+"carvalhal"
+],
+"weight": 53
+}
+]
+},
+{
+"slug": "izbornik-engleske",
+"name": "Izbornik Engleske",
+"answers": [
+{
+"display": "Alf Ramsey",
+"aliases": [
+"alf ramsey",
+"ramsey"
+],
+"weight": 1000
+},
+{
+"display": "Bobby Robson",
+"aliases": [
+"bobby robson",
+"robson"
+],
+"weight": 500
+},
+{
+"display": "Terry Venables",
+"aliases": [
+"terry venables",
+"venables"
+],
+"weight": 333
+},
+{
+"display": "Glenn Hoddle",
+"aliases": [
+"glenn hoddle",
+"hoddle"
+],
+"weight": 250
+},
+{
+"display": "Kevin Keegan",
+"aliases": [
+"kevin keegan",
+"keegan"
+],
+"weight": 200
+},
+{
+"display": "Sven-Göran Eriksson",
+"aliases": [
+"sven goran eriksson",
+"eriksson"
+],
+"weight": 167
+},
+{
+"display": "Steve McClaren",
+"aliases": [
+"steve mcclaren",
+"mcclaren"
+],
+"weight": 143
+},
+{
+"display": "Fabio Capello",
+"aliases": [
+"fabio capello",
+"capello"
+],
+"weight": 125
+},
+{
+"display": "Roy Hodgson",
+"aliases": [
+"roy hodgson",
+"hodgson"
+],
+"weight": 111
+},
+{
+"display": "Sam Allardyce",
+"aliases": [
+"sam allardyce",
+"allardyce"
+],
+"weight": 100
+},
+{
+"display": "Gareth Southgate",
+"aliases": [
+"gareth southgate",
+"southgate"
+],
+"weight": 91
+},
+{
+"display": "Lee Carsley",
+"aliases": [
+"lee carsley",
+"carsley"
+],
+"weight": 83
+},
+{
+"display": "Thomas Tuchel",
+"aliases": [
+"thomas tuchel",
+"tuchel"
+],
+"weight": 77
+},
+{
+"display": "Graham Taylor",
+"aliases": [
+"graham taylor",
+"taylor"
+],
+"weight": 71
+},
+{
+"display": "Don Revie",
+"aliases": [
+"don revie",
+"revie"
+],
+"weight": 67
+},
+{
+"display": "Ron Greenwood",
+"aliases": [
+"ron greenwood",
+"greenwood"
+],
+"weight": 62
+},
+{
+"display": "Walter Winterbottom",
+"aliases": [
+"walter winterbottom",
+"winterbottom"
+],
+"weight": 59
+},
+{
+"display": "Joe Mercer",
+"aliases": [
+"joe mercer",
+"mercer"
+],
+"weight": 56
+},
+{
+"display": "Howard Wilkinson",
+"aliases": [
+"howard wilkinson",
+"wilkinson"
+],
+"weight": 53
+}
+]
+},
+{
+"slug": "izbornik-njemacke",
+"name": "Izbornik Njemačke",
+"answers": [
+{
+"display": "Joachim Löw",
+"aliases": [
+"joachim low",
+"low"
+],
+"weight": 1000
+},
+{
+"display": "Jürgen Klinsmann",
+"aliases": [
+"jurgen klinsmann",
+"klinsmann"
+],
+"weight": 500
+},
+{
+"display": "Rudi Völler",
+"aliases": [
+"rudi voller",
+"voller"
+],
+"weight": 333
+},
+{
+"display": "Berti Vogts",
+"aliases": [
+"berti vogts",
+"vogts"
+],
+"weight": 250
+},
+{
+"display": "Franz Beckenbauer",
+"aliases": [
+"franz beckenbauer",
+"beckenbauer"
+],
+"weight": 200
+},
+{
+"display": "Helmut Schön",
+"aliases": [
+"helmut schon",
+"schon"
+],
+"weight": 167
+},
+{
+"display": "Sepp Herberger",
+"aliases": [
+"sepp herberger",
+"herberger"
+],
+"weight": 143
+},
+{
+"display": "Erich Ribbeck",
+"aliases": [
+"erich ribbeck",
+"ribbeck"
+],
+"weight": 125
+},
+{
+"display": "Jupp Derwall",
+"aliases": [
+"jupp derwall",
+"derwall"
+],
+"weight": 111
+},
+{
+"display": "Hansi Flick",
+"aliases": [
+"hansi flick",
+"flick"
+],
+"weight": 100
+},
+{
+"display": "Julian Nagelsmann",
+"aliases": [
+"julian nagelsmann",
+"nagelsmann"
+],
+"weight": 91
+},
+{
+"display": "Udo Lattek",
+"aliases": [
+"udo lattek",
+"lattek"
+],
+"weight": 83
+},
+{
+"display": "Dettmar Cramer",
+"aliases": [
+"dettmar cramer",
+"cramer"
+],
+"weight": 77
+},
+{
+"display": "Hennes Weisweiler",
+"aliases": [
+"hennes weisweiler",
+"weisweiler"
+],
+"weight": 71
+},
+{
+"display": "Otto Nerz",
+"aliases": [
+"otto nerz",
+"nerz"
+],
+"weight": 67
+}
+]
+},
+{
+"slug": "izbornik-brazila",
+"name": "Izbornik Brazila",
+"answers": [
+{
+"display": "Carlos Alberto Parreira",
+"aliases": [
+"carlos alberto parreira",
+"parreira"
+],
+"weight": 1000
+},
+{
+"display": "Luiz Felipe Scolari",
+"aliases": [
+"luiz felipe scolari",
+"scolari"
+],
+"weight": 500
+},
+{
+"display": "Mário Zagallo",
+"aliases": [
+"mario zagallo",
+"zagallo"
+],
+"weight": 333
+},
+{
+"display": "Telê Santana",
+"aliases": [
+"tele santana",
+"santana"
+],
+"weight": 250
+},
+{
+"display": "Dunga",
+"aliases": [
+"dunga"
+],
+"weight": 200
+},
+{
+"display": "Vanderlei Luxemburgo",
+"aliases": [
+"vanderlei luxemburgo",
+"luxemburgo"
+],
+"weight": 167
+},
+{
+"display": "Tite",
+"aliases": [
+"tite"
+],
+"weight": 143
+},
+{
+"display": "Mano Menezes",
+"aliases": [
+"mano menezes",
+"menezes"
+],
+"weight": 125
+},
+{
+"display": "Dorival Júnior",
+"aliases": [
+"dorival junior",
+"dorival",
+"junior"
+],
+"weight": 111
+},
+{
+"display": "Fernando Diniz",
+"aliases": [
+"fernando diniz",
+"diniz"
+],
+"weight": 100
+},
+{
+"display": "Carlo Ancelotti",
+"aliases": [
+"carlo ancelotti",
+"ancelotti"
+],
+"weight": 91
+},
+{
+"display": "Sebastião Lazaroni",
+"aliases": [
+"sebastiao lazaroni"
+],
+"weight": 83
+}
+]
+},
+{
+"slug": "izbornik-italije",
+"name": "Izbornik Italije",
+"answers": [
+{
+"display": "Vittorio Pozzo",
+"aliases": [
+"vittorio pozzo",
+"pozzo"
+],
+"weight": 1000
+},
+{
+"display": "Enzo Bearzot",
+"aliases": [
+"enzo bearzot",
+"bearzot"
+],
+"weight": 500
+},
+{
+"display": "Arrigo Sacchi",
+"aliases": [
+"arrigo sacchi",
+"sacchi"
+],
+"weight": 333
+},
+{
+"display": "Cesare Maldini",
+"aliases": [
+"cesare maldini",
+"maldini"
+],
+"weight": 250
+},
+{
+"display": "Dino Zoff",
+"aliases": [
+"dino zoff",
+"zoff"
+],
+"weight": 200
+},
+{
+"display": "Giovanni Trapattoni",
+"aliases": [
+"giovanni trapattoni",
+"trapattoni"
+],
+"weight": 167
+},
+{
+"display": "Marcello Lippi",
+"aliases": [
+"marcello lippi",
+"lippi"
+],
+"weight": 143
+},
+{
+"display": "Roberto Donadoni",
+"aliases": [
+"roberto donadoni",
+"donadoni"
+],
+"weight": 125
+},
+{
+"display": "Cesare Prandelli",
+"aliases": [
+"cesare prandelli",
+"prandelli"
+],
+"weight": 111
+},
+{
+"display": "Antonio Conte",
+"aliases": [
+"antonio conte",
+"conte"
+],
+"weight": 100
+},
+{
+"display": "Gian Piero Ventura",
+"aliases": [
+"gian piero ventura",
+"ventura"
+],
+"weight": 91
+},
+{
+"display": "Roberto Mancini",
+"aliases": [
+"roberto mancini",
+"mancini"
+],
+"weight": 83
+},
+{
+"display": "Luciano Spalletti",
+"aliases": [
+"luciano spalletti",
+"spalletti"
+],
+"weight": 77
+},
+{
+"display": "Gennaro Gattuso",
+"aliases": [
+"gennaro gattuso",
+"gattuso"
+],
+"weight": 71
+}
+]
+},
+{
+"slug": "izbornik-francuske",
+"name": "Izbornik Francuske",
+"answers": [
+{
+"display": "Didier Deschamps",
+"aliases": [
+"didier deschamps",
+"deschamps"
+],
+"weight": 1000
+},
+{
+"display": "Aimé Jacquet",
+"aliases": [
+"aime jacquet",
+"jacquet"
+],
+"weight": 500
+},
+{
+"display": "Roger Lemerre",
+"aliases": [
+"roger lemerre",
+"lemerre"
+],
+"weight": 333
+},
+{
+"display": "Jacques Santini",
+"aliases": [
+"jacques santini",
+"santini"
+],
+"weight": 250
+},
+{
+"display": "Raymond Domenech",
+"aliases": [
+"raymond domenech",
+"domenech"
+],
+"weight": 200
+},
+{
+"display": "Laurent Blanc",
+"aliases": [
+"laurent blanc",
+"blanc"
+],
+"weight": 167
+},
+{
+"display": "Michel Hidalgo",
+"aliases": [
+"michel hidalgo",
+"hidalgo"
+],
+"weight": 143
+},
+{
+"display": "Michel Platini",
+"aliases": [
+"michel platini",
+"platini"
+],
+"weight": 125
+},
+{
+"display": "Gérard Houllier",
+"aliases": [
+"gerard houllier",
+"houllier"
+],
+"weight": 111
+},
+{
+"display": "Just Fontaine",
+"aliases": [
+"just fontaine",
+"fontaine"
+],
+"weight": 100
+}
+]
+},
+{
+"slug": "izbornik-spanjolske",
+"name": "Izbornik Španjolske",
+"answers": [
+{
+"display": "Luis Aragonés",
+"aliases": [
+"luis aragones",
+"aragones"
+],
+"weight": 1000
+},
+{
+"display": "Vicente del Bosque",
+"aliases": [
+"vicente del bosque",
+"del bosque",
+"bosque"
+],
+"weight": 500
+},
+{
+"display": "Luis Enrique",
+"aliases": [
+"luis enrique",
+"enrique"
+],
+"weight": 333
+},
+{
+"display": "Julen Lopetegui",
+"aliases": [
+"julen lopetegui",
+"lopetegui"
+],
+"weight": 250
+},
+{
+"display": "Fernando Hierro",
+"aliases": [
+"fernando hierro",
+"hierro"
+],
+"weight": 200
+},
+{
+"display": "Robert Moreno",
+"aliases": [
+"robert moreno",
+"moreno"
+],
+"weight": 167
+},
+{
+"display": "Luis de la Fuente",
+"aliases": [
+"luis de la fuente",
+"de la fuente",
+"fuente"
+],
+"weight": 143
+},
+{
+"display": "José Antonio Camacho",
+"aliases": [
+"jose antonio camacho",
+"camacho"
+],
+"weight": 125
+},
+{
+"display": "Javier Clemente",
+"aliases": [
+"javier clemente",
+"clemente"
+],
+"weight": 111
+},
+{
+"display": "Miguel Muñoz",
+"aliases": [
+"miguel munoz",
+"munoz"
+],
+"weight": 100
+},
+{
+"display": "Luis Suárez",
+"aliases": [
+"luis suarez",
+"suarez"
+],
+"weight": 91
+},
+{
+"display": "Javier Irureta",
+"aliases": [
+"javier irureta",
+"irureta"
+],
+"weight": 83
+}
+]
+},
+{
+"slug": "izbornik-argentine-ili-urugvaja",
+"name": "Izbornik Argentine ili Urugvaja",
+"answers": [
+{
+"display": "Lionel Scaloni",
+"aliases": [
+"lionel scaloni",
+"scaloni"
+],
+"weight": 1000
+},
+{
+"display": "Diego Maradona",
+"aliases": [
+"diego maradona",
+"maradona"
+],
+"weight": 500
+},
+{
+"display": "Alejandro Sabella",
+"aliases": [
+"alejandro sabella",
+"sabella"
+],
+"weight": 333
+},
+{
+"display": "Alfio Basile",
+"aliases": [
+"alfio basile",
+"basile"
+],
+"weight": 250
+},
+{
+"display": "César Luis Menotti",
+"aliases": [
+"cesar luis menotti",
+"menotti"
+],
+"weight": 200
+},
+{
+"display": "Carlos Bilardo",
+"aliases": [
+"carlos bilardo",
+"bilardo"
+],
+"weight": 167
+},
+{
+"display": "Marcelo Bielsa",
+"aliases": [
+"marcelo bielsa",
+"bielsa"
+],
+"weight": 143
+},
+{
+"display": "José Pékerman",
+"aliases": [
+"jose pekerman",
+"pekerman"
+],
+"weight": 125
+},
+{
+"display": "Gerardo Martino",
+"aliases": [
+"gerardo martino",
+"martino"
+],
+"weight": 111
+},
+{
+"display": "Jorge Sampaoli",
+"aliases": [
+"jorge sampaoli",
+"sampaoli"
+],
+"weight": 100
+},
+{
+"display": "Óscar Tabárez",
+"aliases": [
+"oscar tabarez",
+"tabarez"
+],
+"weight": 91
+}
+]
+},
+{
+"slug": "finalist-lige-prvaka",
+"name": "Finalist Lige prvaka",
+"answers": [
+{
+"display": "Real Madrid",
+"aliases": [
+"real madrid",
+"real",
+"madrid"
+],
+"weight": 1000
+},
+{
+"display": "AC Milan",
+"aliases": [
+"ac milan",
+"milan"
+],
+"weight": 500
+},
+{
+"display": "Bayern München",
+"aliases": [
+"bayern munchen",
+"bayern",
+"munchen"
+],
+"weight": 333
+},
+{
+"display": "Liverpool",
+"aliases": [
+"liverpool"
+],
+"weight": 250
+},
+{
+"display": "Barcelona",
+"aliases": [
+"barcelona",
+"barca"
+],
+"weight": 200
+},
+{
+"display": "Juventus",
+"aliases": [
+"juventus",
+"juve"
+],
+"weight": 167
+},
+{
+"display": "Inter",
+"aliases": [
+"inter"
+],
+"weight": 143
+},
+{
+"display": "Benfica",
+"aliases": [
+"benfica"
+],
+"weight": 125
+},
+{
+"display": "Manchester United",
+"aliases": [
+"manchester united",
+"united",
+"man united"
+],
+"weight": 111
+},
+{
+"display": "Ajax",
+"aliases": [
+"ajax"
+],
+"weight": 100
+},
+{
+"display": "Chelsea",
+"aliases": [
+"chelsea"
+],
+"weight": 91
+},
+{
+"display": "Borussia Dortmund",
+"aliases": [
+"borussia dortmund",
+"dortmund"
+],
+"weight": 83
+},
+{
+"display": "Atlético Madrid",
+"aliases": [
+"atletico madrid",
+"atletico"
+],
+"weight": 77
+},
+{
+"display": "Paris Saint-Germain",
+"aliases": [
+"paris saint germain",
+"psg",
+"saint germain"
+],
+"weight": 71
+},
+{
+"display": "Manchester City",
+"aliases": [
+"manchester city",
+"city"
+],
+"weight": 67
+},
+{
+"display": "Valencia",
+"aliases": [
+"valencia"
+],
+"weight": 62
+},
+{
+"display": "Bayer Leverkusen",
+"aliases": [
+"bayer leverkusen",
+"leverkusen"
+],
+"weight": 59
+},
+{
+"display": "Monaco",
+"aliases": [
+"monaco"
+],
+"weight": 56
+},
+{
+"display": "Arsenal",
+"aliases": [
+"arsenal"
+],
+"weight": 53
+},
+{
+"display": "Tottenham",
+"aliases": [
+"tottenham",
+"spurs"
+],
+"weight": 50
+},
+{
+"display": "Reims",
+"aliases": [
+"reims"
+],
+"weight": 48
+},
+{
+"display": "Fiorentina",
+"aliases": [
+"fiorentina"
+],
+"weight": 45
+},
+{
+"display": "Eintracht Frankfurt",
+"aliases": [
+"eintracht frankfurt",
+"eintracht",
+"frankfurt"
+],
+"weight": 43
+},
+{
+"display": "Partizan",
+"aliases": [
+"partizan"
+],
+"weight": 42
+},
+{
+"display": "Panathinaikos",
+"aliases": [
+"panathinaikos"
+],
+"weight": 40
+},
+{
+"display": "Sampdoria",
+"aliases": [
+"sampdoria"
+],
+"weight": 38
+},
+{
+"display": "Roma",
+"aliases": [
+"roma"
+],
+"weight": 37
+},
+{
+"display": "Marseille",
+"aliases": [
+"marseille"
+],
+"weight": 36
+},
+{
+"display": "Leeds United",
+"aliases": [
+"leeds united",
+"leeds"
+],
+"weight": 34
+},
+{
+"display": "Saint-Étienne",
+"aliases": [
+"saint etienne"
+],
+"weight": 33
+},
+{
+"display": "Malmö",
+"aliases": [
+"malmo"
+],
+"weight": 32
+},
+{
+"display": "Brugge",
+"aliases": [
+"brugge"
+],
+"weight": 31
+},
+{
+"display": "Stade de Reims",
+"aliases": [
+"stade de reims"
+],
+"weight": 30
+}
+]
+},
+{
+"slug": "domacin-europskog-prvenstva",
+"name": "Domaćin Europskog prvenstva",
+"answers": [
+{
+"display": "Francuska",
+"aliases": [
+"francuska"
+],
+"weight": 1000
+},
+{
+"display": "Španjolska",
+"aliases": [
+"spanjolska"
+],
+"weight": 500
+},
+{
+"display": "Italija",
+"aliases": [
+"italija"
+],
+"weight": 333
+},
+{
+"display": "Jugoslavija",
+"aliases": [
+"jugoslavija"
+],
+"weight": 250
+},
+{
+"display": "Belgija",
+"aliases": [
+"belgija"
+],
+"weight": 200
+},
+{
+"display": "Nizozemska",
+"aliases": [
+"nizozemska"
+],
+"weight": 167
+},
+{
+"display": "Švedska",
+"aliases": [
+"svedska"
+],
+"weight": 143
+},
+{
+"display": "Engleska",
+"aliases": [
+"engleska"
+],
+"weight": 125
+},
+{
+"display": "Portugal",
+"aliases": [
+"portugal"
+],
+"weight": 111
+},
+{
+"display": "Austrija",
+"aliases": [
+"austrija"
+],
+"weight": 100
+},
+{
+"display": "Švicarska",
+"aliases": [
+"svicarska"
+],
+"weight": 91
+},
+{
+"display": "Poljska",
+"aliases": [
+"poljska"
+],
+"weight": 83
+},
+{
+"display": "Ukrajina",
+"aliases": [
+"ukrajina"
+],
+"weight": 77
+},
+{
+"display": "Njemačka",
+"aliases": [
+"njemacka"
+],
+"weight": 71
+},
+{
+"display": "Zapadna Njemačka",
+"aliases": [
+"zapadna njemacka"
+],
+"weight": 67
+},
+{
+"display": "Rusija",
+"aliases": [
+"rusija"
+],
+"weight": 62
+}
+]
+},
+{
+"slug": "pobjednik-copa-americe",
+"name": "Pobjednik Copa Américe",
+"answers": [
+{
+"display": "Argentina",
+"aliases": [
+"argentina"
+],
+"weight": 1000
+},
+{
+"display": "Urugvaj",
+"aliases": [
+"urugvaj"
+],
+"weight": 500
+},
+{
+"display": "Brazil",
+"aliases": [
+"brazil"
+],
+"weight": 333
+},
+{
+"display": "Čile",
+"aliases": [
+"cile"
+],
+"weight": 250
+},
+{
+"display": "Peru",
+"aliases": [
+"peru"
+],
+"weight": 200
+},
+{
+"display": "Paragvaj",
+"aliases": [
+"paragvaj"
+],
+"weight": 167
+},
+{
+"display": "Kolumbija",
+"aliases": [
+"kolumbija"
+],
+"weight": 143
+},
+{
+"display": "Bolivija",
+"aliases": [
+"bolivija"
+],
+"weight": 125
+}
+]
+},
+{
+"slug": "pobjednik-africkog-kupa-nacija",
+"name": "Pobjednik Afričkog kupa nacija",
+"answers": [
+{
+"display": "Egipat",
+"aliases": [
+"egipat"
+],
+"weight": 1000
+},
+{
+"display": "Kamerun",
+"aliases": [
+"kamerun"
+],
+"weight": 500
+},
+{
+"display": "Gana",
+"aliases": [
+"gana"
+],
+"weight": 333
+},
+{
+"display": "Nigerija",
+"aliases": [
+"nigerija"
+],
+"weight": 250
+},
+{
+"display": "Obala Slonovače",
+"aliases": [
+"obala slonovace",
+"slonovace"
+],
+"weight": 200
+},
+{
+"display": "Alžir",
+"aliases": [
+"alzir"
+],
+"weight": 167
+},
+{
+"display": "Zambija",
+"aliases": [
+"zambija"
+],
+"weight": 143
+},
+{
+"display": "Maroko",
+"aliases": [
+"maroko"
+],
+"weight": 125
+},
+{
+"display": "Tunis",
+"aliases": [
+"tunis"
+],
+"weight": 111
+},
+{
+"display": "Kongo",
+"aliases": [
+"kongo"
+],
+"weight": 100
+},
+{
+"display": "Senegal",
+"aliases": [
+"senegal"
+],
+"weight": 91
+},
+{
+"display": "Sudan",
+"aliases": [
+"sudan"
+],
+"weight": 83
+},
+{
+"display": "Etiopija",
+"aliases": [
+"etiopija"
+],
+"weight": 77
+},
+{
+"display": "Južnoafrička Republika",
+"aliases": [
+"juznoafricka republika",
+"juzna afrika",
+"jar",
+"republika"
+],
+"weight": 71
+}
+]
+},
+{
+"slug": "prvak-engleske-lige",
+"name": "Prvak engleske lige",
+"answers": [
+{
+"display": "Manchester United",
+"aliases": [
+"manchester united",
+"united",
+"man united"
+],
+"weight": 1000
+},
+{
+"display": "Liverpool",
+"aliases": [
+"liverpool"
+],
+"weight": 500
+},
+{
+"display": "Arsenal",
+"aliases": [
+"arsenal"
+],
+"weight": 333
+},
+{
+"display": "Manchester City",
+"aliases": [
+"manchester city",
+"city",
+"man city"
+],
+"weight": 250
+},
+{
+"display": "Chelsea",
+"aliases": [
+"chelsea"
+],
+"weight": 200
+},
+{
+"display": "Everton",
+"aliases": [
+"everton"
+],
+"weight": 167
+},
+{
+"display": "Aston Villa",
+"aliases": [
+"aston villa",
+"villa"
+],
+"weight": 143
+},
+{
+"display": "Sunderland",
+"aliases": [
+"sunderland"
+],
+"weight": 125
+},
+{
+"display": "Newcastle United",
+"aliases": [
+"newcastle united",
+"newcastle"
+],
+"weight": 111
+},
+{
+"display": "Sheffield Wednesday",
+"aliases": [
+"sheffield wednesday",
+"wednesday"
+],
+"weight": 100
+},
+{
+"display": "Blackburn Rovers",
+"aliases": [
+"blackburn rovers",
+"blackburn",
+"rovers"
+],
+"weight": 91
+},
+{
+"display": "Leeds United",
+"aliases": [
+"leeds united",
+"leeds"
+],
+"weight": 83
+},
+{
+"display": "Leicester City",
+"aliases": [
+"leicester city",
+"leicester"
+],
+"weight": 77
+},
+{
+"display": "Nottingham Forest",
+"aliases": [
+"nottingham forest",
+"forest"
+],
+"weight": 71
+},
+{
+"display": "Derby County",
+"aliases": [
+"derby county",
+"derby",
+"county"
+],
+"weight": 67
+},
+{
+"display": "Tottenham",
+"aliases": [
+"tottenham",
+"spurs"
+],
+"weight": 62
+},
+{
+"display": "Wolverhampton",
+"aliases": [
+"wolverhampton",
+"wolves"
+],
+"weight": 59
+},
+{
+"display": "Burnley",
+"aliases": [
+"burnley"
+],
+"weight": 56
+},
+{
+"display": "Ipswich Town",
+"aliases": [
+"ipswich town",
+"ipswich",
+"town"
+],
+"weight": 53
+},
+{
+"display": "Portsmouth",
+"aliases": [
+"portsmouth"
+],
+"weight": 50
+},
+{
+"display": "Huddersfield Town",
+"aliases": [
+"huddersfield town",
+"huddersfield"
+],
+"weight": 48
+},
+{
+"display": "Preston North End",
+"aliases": [
+"preston north end",
+"preston",
+"end"
+],
+"weight": 45
+},
+{
+"display": "Sheffield United",
+"aliases": [
+"sheffield united"
+],
+"weight": 43
+},
+{
+"display": "West Bromwich Albion",
+"aliases": [
+"west bromwich albion",
+"west brom",
+"albion"
+],
+"weight": 42
+}
+]
+},
+{
+"slug": "prvak-spanjolske",
+"name": "Prvak Španjolske",
+"answers": [
+{
+"display": "Real Madrid",
+"aliases": [
+"real madrid",
+"real",
+"madrid"
+],
+"weight": 1000
+},
+{
+"display": "Barcelona",
+"aliases": [
+"barcelona",
+"barca"
+],
+"weight": 500
+},
+{
+"display": "Atlético Madrid",
+"aliases": [
+"atletico madrid",
+"atletico"
+],
+"weight": 333
+},
+{
+"display": "Athletic Bilbao",
+"aliases": [
+"athletic bilbao",
+"athletic",
+"bilbao"
+],
+"weight": 250
+},
+{
+"display": "Valencia",
+"aliases": [
+"valencia"
+],
+"weight": 200
+},
+{
+"display": "Real Sociedad",
+"aliases": [
+"real sociedad",
+"sociedad"
+],
+"weight": 167
+},
+{
+"display": "Deportivo La Coruña",
+"aliases": [
+"deportivo la coruna",
+"deportivo",
+"depor",
+"coruna"
+],
+"weight": 143
+},
+{
+"display": "Sevilla",
+"aliases": [
+"sevilla"
+],
+"weight": 125
+},
+{
+"display": "Real Betis",
+"aliases": [
+"real betis",
+"betis"
+],
+"weight": 111
+},
+{
+"display": "Girona",
+"aliases": [
+"girona"
+],
+"weight": 100
+}
+]
+},
+{
+"slug": "prvak-italije",
+"name": "Prvak Italije",
+"answers": [
+{
+"display": "Juventus",
+"aliases": [
+"juventus",
+"juve"
+],
+"weight": 1000
+},
+{
+"display": "Inter",
+"aliases": [
+"inter"
+],
+"weight": 500
+},
+{
+"display": "AC Milan",
+"aliases": [
+"ac milan",
+"milan"
+],
+"weight": 333
+},
+{
+"display": "Genoa",
+"aliases": [
+"genoa"
+],
+"weight": 250
+},
+{
+"display": "Torino",
+"aliases": [
+"torino"
+],
+"weight": 200
+},
+{
+"display": "Bologna",
+"aliases": [
+"bologna"
+],
+"weight": 167
+},
+{
+"display": "Pro Vercelli",
+"aliases": [
+"pro vercelli",
+"vercelli"
+],
+"weight": 143
+},
+{
+"display": "Napoli",
+"aliases": [
+"napoli"
+],
+"weight": 125
+},
+{
+"display": "Roma",
+"aliases": [
+"roma"
+],
+"weight": 111
+},
+{
+"display": "Lazio",
+"aliases": [
+"lazio"
+],
+"weight": 100
+},
+{
+"display": "Fiorentina",
+"aliases": [
+"fiorentina"
+],
+"weight": 91
+},
+{
+"display": "Cagliari",
+"aliases": [
+"cagliari"
+],
+"weight": 83
+},
+{
+"display": "Hellas Verona",
+"aliases": [
+"hellas verona",
+"verona"
+],
+"weight": 77
+},
+{
+"display": "Sampdoria",
+"aliases": [
+"sampdoria"
+],
+"weight": 71
+},
+{
+"display": "Casale",
+"aliases": [
+"casale"
+],
+"weight": 67
+},
+{
+"display": "Novese",
+"aliases": [
+"novese"
+],
+"weight": 62
+}
+]
+},
+{
+"slug": "prvak-njemacke",
+"name": "Prvak Njemačke",
+"answers": [
+{
+"display": "Bayern München",
+"aliases": [
+"bayern munchen",
+"bayern",
+"munchen"
+],
+"weight": 1000
+},
+{
+"display": "Borussia Dortmund",
+"aliases": [
+"borussia dortmund",
+"dortmund"
+],
+"weight": 500
+},
+{
+"display": "Borussia Mönchengladbach",
+"aliases": [
+"borussia monchengladbach",
+"gladbach",
+"monchengladbach"
+],
+"weight": 333
+},
+{
+"display": "Werder Bremen",
+"aliases": [
+"werder bremen",
+"werder",
+"bremen"
+],
+"weight": 250
+},
+{
+"display": "Hamburg",
+"aliases": [
+"hamburg",
+"hsv"
+],
+"weight": 200
+},
+{
+"display": "Stuttgart",
+"aliases": [
+"stuttgart"
+],
+"weight": 167
+},
+{
+"display": "Kaiserslautern",
+"aliases": [
+"kaiserslautern"
+],
+"weight": 143
+},
+{
+"display": "Wolfsburg",
+"aliases": [
+"wolfsburg"
+],
+"weight": 125
+},
+{
+"display": "Köln",
+"aliases": [
+"koln",
+"cologne"
+],
+"weight": 111
+},
+{
+"display": "1860 München",
+"aliases": [
+"1860 munchen"
+],
+"weight": 100
+},
+{
+"display": "Eintracht Braunschweig",
+"aliases": [
+"eintracht braunschweig",
+"braunschweig"
+],
+"weight": 91
+},
+{
+"display": "Nürnberg",
+"aliases": [
+"nurnberg"
+],
+"weight": 83
+},
+{
+"display": "Schalke 04",
+"aliases": [
+"schalke 04",
+"schalke",
+"04"
+],
+"weight": 77
+},
+{
+"display": "Bayer Leverkusen",
+"aliases": [
+"bayer leverkusen",
+"leverkusen"
+],
+"weight": 71
+},
+{
+"display": "Hertha Berlin",
+"aliases": [
+"hertha berlin",
+"hertha",
+"berlin"
+],
+"weight": 67
+},
+{
+"display": "Fortuna Düsseldorf",
+"aliases": [
+"fortuna dusseldorf",
+"dusseldorf"
+],
+"weight": 62
+}
+]
+},
+{
+"slug": "prvak-francuske",
+"name": "Prvak Francuske",
+"answers": [
+{
+"display": "Paris Saint-Germain",
+"aliases": [
+"paris saint germain",
+"psg",
+"saint germain"
+],
+"weight": 1000
+},
+{
+"display": "Olympique Lyon",
+"aliases": [
+"olympique lyon",
+"lyon"
+],
+"weight": 500
+},
+{
+"display": "Saint-Étienne",
+"aliases": [
+"saint etienne"
+],
+"weight": 333
+},
+{
+"display": "Marseille",
+"aliases": [
+"marseille"
+],
+"weight": 250
+},
+{
+"display": "Monaco",
+"aliases": [
+"monaco"
+],
+"weight": 200
+},
+{
+"display": "Nantes",
+"aliases": [
+"nantes"
+],
+"weight": 167
+},
+{
+"display": "Reims",
+"aliases": [
+"reims"
+],
+"weight": 143
+},
+{
+"display": "Bordeaux",
+"aliases": [
+"bordeaux"
+],
+"weight": 125
+},
+{
+"display": "Lille",
+"aliases": [
+"lille"
+],
+"weight": 111
+},
+{
+"display": "Auxerre",
+"aliases": [
+"auxerre"
+],
+"weight": 100
+},
+{
+"display": "Nice",
+"aliases": [
+"nice"
+],
+"weight": 91
+},
+{
+"display": "Sochaux",
+"aliases": [
+"sochaux"
+],
+"weight": 83
+},
+{
+"display": "Lens",
+"aliases": [
+"lens"
+],
+"weight": 77
+},
+{
+"display": "Montpellier",
+"aliases": [
+"montpellier"
+],
+"weight": 71
+},
+{
+"display": "Strasbourg",
+"aliases": [
+"strasbourg"
+],
+"weight": 67
+},
+{
+"display": "Sète",
+"aliases": [
+"sete"
+],
+"weight": 62
+}
+]
+},
+{
+"slug": "prvak-nizozemske",
+"name": "Prvak Nizozemske",
+"answers": [
+{
+"display": "Ajax",
+"aliases": [
+"ajax"
+],
+"weight": 1000
+},
+{
+"display": "PSV",
+"aliases": [
+"psv"
+],
+"weight": 500
+},
+{
+"display": "Feyenoord",
+"aliases": [
+"feyenoord"
+],
+"weight": 333
+},
+{
+"display": "AZ",
+"aliases": [
+"az"
+],
+"weight": 250
+},
+{
+"display": "Twente",
+"aliases": [
+"twente"
+],
+"weight": 200
+},
+{
+"display": "Sparta Rotterdam",
+"aliases": [
+"sparta rotterdam",
+"sparta",
+"rotterdam"
+],
+"weight": 167
+},
+{
+"display": "HVV",
+"aliases": [
+"hvv"
+],
+"weight": 143
+},
+{
+"display": "Willem II",
+"aliases": [
+"willem ii",
+"ii"
+],
+"weight": 125
+},
+{
+"display": "Go Ahead Eagles",
+"aliases": [
+"go ahead eagles",
+"eagles"
+],
+"weight": 111
+},
+{
+"display": "Heracles",
+"aliases": [
+"heracles"
+],
+"weight": 100
+}
+]
+},
+{
+"slug": "prvak-portugala",
+"name": "Prvak Portugala",
+"answers": [
+{
+"display": "Benfica",
+"aliases": [
+"benfica"
+],
+"weight": 1000
+},
+{
+"display": "Porto",
+"aliases": [
+"porto"
+],
+"weight": 500
+},
+{
+"display": "Sporting",
+"aliases": [
+"sporting"
+],
+"weight": 333
+},
+{
+"display": "Belenenses",
+"aliases": [
+"belenenses"
+],
+"weight": 250
+},
+{
+"display": "Boavista",
+"aliases": [
+"boavista"
+],
+"weight": 200
+},
+{
+"display": "Sporting Braga",
+"aliases": [
+"sporting braga",
+"braga"
+],
+"weight": 167
+}
+]
+},
+{
+"slug": "prvak-skotske",
+"name": "Prvak Škotske",
+"answers": [
+{
+"display": "Rangers",
+"aliases": [
+"rangers"
+],
+"weight": 1000
+},
+{
+"display": "Celtic",
+"aliases": [
+"celtic"
+],
+"weight": 500
+},
+{
+"display": "Aberdeen",
+"aliases": [
+"aberdeen"
+],
+"weight": 333
+},
+{
+"display": "Heart of Midlothian",
+"aliases": [
+"heart of midlothian",
+"hearts",
+"midlothian"
+],
+"weight": 250
+},
+{
+"display": "Dundee United",
+"aliases": [
+"dundee united",
+"united"
+],
+"weight": 200
+},
+{
+"display": "Kilmarnock",
+"aliases": [
+"kilmarnock"
+],
+"weight": 167
+},
+{
+"display": "Dumbarton",
+"aliases": [
+"dumbarton"
+],
+"weight": 143
+},
+{
+"display": "Hibernian",
+"aliases": [
+"hibernian"
+],
+"weight": 125
+},
+{
+"display": "Motherwell",
+"aliases": [
+"motherwell"
+],
+"weight": 111
+},
+{
+"display": "Dundee",
+"aliases": [
+"dundee"
+],
+"weight": 100
+}
+]
+},
+{
+"slug": "prvak-hrvatske",
+"name": "Prvak Hrvatske",
+"answers": [
+{
+"display": "Hajduk Split",
+"aliases": [
+"hajduk split",
+"hajduk",
+"split"
+],
+"weight": 1000
+},
+{
+"display": "Croatia Zagreb",
+"aliases": [
+"croatia zagreb",
+"croatia",
+"zagreb"
+],
+"weight": 500
+},
+{
+"display": "Rijeka",
+"aliases": [
+"rijeka"
+],
+"weight": 333
+},
+{
+"display": "Osijek",
+"aliases": [
+"osijek"
+],
+"weight": 250
+}
+]
+},
+{
+"slug": "pobjednik-hrvatskog-kupa",
+"name": "Pobjednik Hrvatskog kupa",
+"answers": [
+{
+"display": "Hajduk Split",
+"aliases": [
+"hajduk split",
+"hajduk",
+"split"
+],
+"weight": 1000
+},
+{
+"display": "Rijeka",
+"aliases": [
+"rijeka"
+],
+"weight": 500
+},
+{
+"display": "Osijek",
+"aliases": [
+"osijek"
+],
+"weight": 333
+},
+{
+"display": "Inter Zaprešić",
+"aliases": [
+"inter zapresic",
+"inter",
+"zapresic"
+],
+"weight": 250
+},
+{
+"display": "NK Zagreb",
+"aliases": [
+"nk zagreb",
+"zagreb"
+],
+"weight": 200
+},
+{
+"display": "Šibenik",
+"aliases": [
+"sibenik"
+],
+"weight": 167
+},
+{
+"display": "Slaven Belupo",
+"aliases": [
+"slaven belupo",
+"slaven",
+"belupo"
+],
+"weight": 143
+},
+{
+"display": "Varteks",
+"aliases": [
+"varteks"
+],
+"weight": 125
+},
+{
+"display": "Cibalia",
+"aliases": [
+"cibalia"
+],
+"weight": 111
+}
+]
+},
+{
+"slug": "dobitnik-zlatne-kopacke",
+"name": "Dobitnik Zlatne kopačke",
+"answers": [
+{
+"display": "Lionel Messi",
+"aliases": [
+"lionel messi",
+"messi"
+],
+"weight": 1000
+},
+{
+"display": "Cristiano Ronaldo",
+"aliases": [
+"cristiano ronaldo",
+"ronaldo"
+],
+"weight": 500
+},
+{
+"display": "Luis Suárez",
+"aliases": [
+"luis suarez",
+"suarez"
+],
+"weight": 333
+},
+{
+"display": "Robert Lewandowski",
+"aliases": [
+"robert lewandowski",
+"lewandowski"
+],
+"weight": 250
+},
+{
+"display": "Mohamed Salah",
+"aliases": [
+"mohamed salah",
+"salah"
+],
+"weight": 200
+},
+{
+"display": "Harry Kane",
+"aliases": [
+"harry kane",
+"kane"
+],
+"weight": 167
+},
+{
+"display": "Kylian Mbappé",
+"aliases": [
+"kylian mbappe",
+"mbappe"
+],
+"weight": 143
+},
+{
+"display": "Erling Haaland",
+"aliases": [
+"erling haaland",
+"haaland"
+],
+"weight": 125
+},
+{
+"display": "Thierry Henry",
+"aliases": [
+"thierry henry",
+"henry"
+],
+"weight": 111
+},
+{
+"display": "Ciro Immobile",
+"aliases": [
+"ciro immobile",
+"immobile"
+],
+"weight": 100
+},
+{
+"display": "Diego Forlán",
+"aliases": [
+"diego forlan",
+"forlan"
+],
+"weight": 91
+},
+{
+"display": "Mario Jardel",
+"aliases": [
+"mario jardel",
+"jardel"
+],
+"weight": 83
+},
+{
+"display": "Henrik Larsson",
+"aliases": [
+"henrik larsson",
+"larsson"
+],
+"weight": 77
+},
+{
+"display": "Francesco Totti",
+"aliases": [
+"francesco totti",
+"totti"
+],
+"weight": 71
+},
+{
+"display": "Andriy Shevchenko",
+"aliases": [
+"andriy shevchenko",
+"shevchenko"
+],
+"weight": 67
+}
+]
+},
+{
 "slug": "nogometni-stadion",
 "name": "Nogometni stadion",
 "answers": [
