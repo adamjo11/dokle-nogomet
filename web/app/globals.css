@@ -140,3 +140,6 @@ button.small{white-space:nowrap}
 .bc em{font-style:normal;color:#ffb3ba}
 .bc:disabled{opacity:1;cursor:default}
 @media(max-width:420px){.bh{font-size:10.5px;padding:6px 2px}.bc{font-size:11.5px;min-height:68px}}
+.seg{display:flex;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:3px}
+.seg button{all:unset;cursor:pointer;padding:6px 12px;border-radius:9px;font-size:13px;font-weight:800;color:var(--mut)}
+.seg button.on{background:var(--card2);color:var(--fg);box-shadow:inset 0 0 0 1px var(--line)}

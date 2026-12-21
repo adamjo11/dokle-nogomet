@@ -127,7 +127,7 @@ export async function bingoGuess(userId: string, cell: number, playerId: number)
   const mistakes = play.mistakes + (ok ? 0 : 1);
   const finished = mistakes >= MAX_MISTAKES || cells.every(Boolean);
   await q(
-    "update bingo_plays set cells = $2::int[], mistakes = $3, finished = $4 where user_id = $1 and play_date = today_hr() and not finished and cells = $5::int[]",
+    "update bingo_plays set cells = $2::int[], mistakes = $3, finished = $4, finished_at = case when $4 then now() end where user_id = $1 and play_date = today_hr() and not finished and cells = $5::int[]",
     [userId, cells, mistakes, finished, play.cells],
   );
   return ok ? "ok" : "wrong";
@@ -135,5 +135,5 @@ export async function bingoGuess(userId: string, cell: number, playerId: number)
 
 export async function bingoGiveUp(userId: string) {
   await ensure(userId);
-  await q("update bingo_plays set finished = true where user_id = $1 and play_date = today_hr()", [userId]);
+  await q("update bingo_plays set finished = true, finished_at = now() where user_id = $1 and play_date = today_hr() and not finished", [userId]);
 }

@@ -98,7 +98,8 @@ export async function submitGuess(userId: string, playerId: number): Promise<"ok
   const finished = won || play.guesses.length + 1 >= MAX_GUESSES;
   // uvjet finished=false čuva od utrke dvaju paralelnih zahtjeva
   await q(
-    `update career_plays set guesses = guesses || $2::int, finished = $3, won = $4
+    `update career_plays set guesses = guesses || $2::int, finished = $3, won = $4,
+            finished_at = case when $3 then now() end
       where user_id = $1 and play_date = today_hr() and not finished and cardinality(guesses) = $5`,
     [userId, playerId, finished, won, play.guesses.length],
   );

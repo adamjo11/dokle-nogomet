@@ -970,3 +970,7 @@ create table if not exists bingo_plays (
   primary key (user_id, play_date)
 );
 create index if not exists bingo_plays_date_idx on bingo_plays (play_date);
+-- Vrijeme završetka partije (za poredak pri jednakom rezultatu) u svim novim igrama.
+alter table career_plays add column if not exists finished_at timestamptz;
+alter table clue_plays   add column if not exists finished_at timestamptz;
+alter table bingo_plays  add column if not exists finished_at timestamptz;

@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import Board from "../Board";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
 type State = {
@@ -107,6 +108,7 @@ export default function Igrac() {
           </ul>
         </div>
       )}
+      <Board game="igrac" refresh={`${st.guesses.length}${st.finished}`} />
     </main>
   );
 }

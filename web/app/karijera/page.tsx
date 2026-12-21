@@ -1,4 +1,5 @@
 "use client";
+import Board from "../Board";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 type GuessView = {
@@ -181,6 +182,7 @@ export default function Karijera() {
           })}
         </div>
       )}
+      <Board game="karijera" refresh={`${st.guesses.length}${st.finished}`} />
     </main>
   );
 }

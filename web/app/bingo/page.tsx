@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import Board from "../Board";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
 type Crit = { kind: "club" | "country"; value: string };
@@ -108,6 +109,7 @@ export default function Bingo() {
           </div>
         )}
       </div>
+      <Board game="bingo" refresh={`${st.filled}${st.finished}`} />
     </main>
   );
 }
