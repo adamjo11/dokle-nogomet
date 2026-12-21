@@ -31,3 +31,8 @@ button.small{width:auto;padding:8px 12px;font-size:14px;margin:0}
 .linkbtn{display:inline-block;font-size:14px;font-weight:700;padding:8px 12px;border-radius:12px;background:var(--b);color:#fff;text-decoration:none}
 a{color:var(--b)}code{background:var(--line);padding:1px 5px;border-radius:5px;font-size:.9em}
 button.linklike{all:unset;cursor:pointer;color:var(--mut);text-decoration:underline;font-size:13px}
+
+.pts{border-top:1px solid var(--line);padding:6px 0}
+.pts-head{display:flex!important;justify-content:space-between;gap:8px;width:100%;text-decoration:none!important;color:var(--fg)!important;font-size:15px!important;padding:6px 0}
+.pts-head b{color:var(--b)}
+.list li .mut{margin-left:auto;margin-right:12px}

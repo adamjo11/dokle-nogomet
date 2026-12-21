@@ -1,0 +1,281 @@
+# Popisi odgovora za edicija "nogomet". Redoslijed = procijenjena popularnost (1. je najčešći odgovor).
+# Format kategorije:  @slug | Naziv kategorije | person (neobavezno: automatski dodaje prezime kao alias)
+# Format odgovora:    Prikazano ime | alias1, alias2   (alias je neobavezan; dijakritike i velika slova nisu bitni)
+
+@hrvatski-nogometas-sadasnji-ili-bivsi | Hrvatski nogometaš (sadašnji ili bivši) | person
+Luka Modrić
+Davor Šuker
+Mario Mandžukić
+Ivan Rakitić
+Ivan Perišić
+Andrej Kramarić
+Joško Gvardiol
+Zvonimir Boban
+Robert Prosinečki | prosinecki
+Darijo Srna
+Domagoj Vida
+Dejan Lovren
+Marcelo Brozović
+Mateo Kovačić
+Ivica Olić
+Eduardo da Silva | eduardo
+Vedran Ćorluka
+Robert Jarni
+Aljoša Asanović
+Mario Stanić
+Zvonimir Soldo
+Niko Kranjčar | niko kranjcar, -
+Igor Štimac
+Slaven Bilić
+Dario Šimić
+Stjepan Tomas
+Davor Vugrinec
+Milan Rapaić
+Mladen Petrić
+Nikola Kalinić
+Nikica Jelavić
+Ivan Klasnić
+Ante Rebić
+Marko Livaja
+Ante Budimir
+Lovro Majer
+Mario Pašalić
+Josip Juranović
+Nikola Vlašić
+Mislav Oršić
+Bruno Petković
+Josip Šutalo
+Borna Sosa
+Josip Stanišić
+Luka Ivanušec
+Marko Pjaca
+Dominik Livaković
+Danijel Subašić
+Stipe Pletikosa
+Robert Kovač | kovac, robert kovac
+Josip Šimunić
+Vedran Runje
+Goran Vlaović
+Alen Bokšić | boksic
+Zlatko Kranjčar | zlatko kranjcar, -
+Ivica Mornar
+Igor Bišćan
+Tomislav Butina
+Ognjen Vukojević
+Eduardo Gonçalves | goncalves
+Ivan Strinić
+Šime Vrsaljko
+Mateo Pavlović | pavlovic
+Duje Ćaleta-Car | caleta car, caleta-car
+Martin Erlić | erlic
+Petar Sučić | sucic
+Martin Baturina
+Kristijan Jakić | jakic
+Luka Stojković | stojkovic
+
+@svjetski-nogometni-klub | Svjetski nogometni klub
+Real Madrid | real
+Barcelona | barca, fc barcelona
+Bayern München | bayern, bayern munchen, bayern munich
+Manchester United | man united, manchester utd, united
+Liverpool
+Juventus | juve
+AC Milan | milan
+Chelsea
+Arsenal
+Paris Saint-Germain | psg, paris
+Inter | inter milan, internazionale
+Manchester City | man city, city
+Atlético Madrid | atletico, atletico madrid
+Borussia Dortmund | dortmund, bvb
+Ajax
+Porto | fc porto
+Benfica
+Napoli
+Roma | as roma
+Tottenham | spurs, tottenham hotspur
+Celtic
+Galatasaray
+Sevilla
+Valencia
+Bayer Leverkusen | leverkusen
+Lazio
+Everton
+Olympiacos | olimpijakos
+Sporting | sporting lisabon, sporting cp
+Villarreal
+Fenerbahçe | fenerbahce
+Besiktas | beşiktaş
+Rangers | glasgow rangers
+Red Star Belgrade | crvena zvezda, zvezda
+Partizan
+Shakhtar Donetsk | sahtar, shakhtar
+Dinamo Kijev | dynamo kyiv, dynamo kiev
+Anderlecht
+Club Brugge | brugge
+PSV | psv eindhoven
+Feyenoord
+Marseille | olympique marseille
+Lyon | olympique lyon
+Monaco | as monaco
+Newcastle | newcastle united
+West Ham | west ham united
+Aston Villa
+Leeds | leeds united
+Atalanta
+Fiorentina
+Sampdoria
+Real Sociedad
+Athletic Bilbao | athletic club
+Betis | real betis
+Boca Juniors | boca
+River Plate | river
+Flamengo
+Santos
+Corinthians
+Schalke | schalke 04
+Werder Bremen | werder
+Hamburg | hamburger sv, hsv
+RB Leipzig | leipzig
+Eintracht Frankfurt | frankfurt
+Wolfsburg
+Zenit | zenit sankt peterburg
+Spartak Moskva | spartak
+Lokomotiv Moskva | lokomotiv
+CSKA Moskva | cska
+Rapid Wien | rapid
+Basel | fc basel
+Copenhagen | kobenhavn
+Ludogorets
+Maccabi Tel Aviv | maccabi
+Al Nassr
+Inter Miami
+LA Galaxy | galaxy
+
+@hrvatski-klub | Hrvatski klub
+Dinamo | gnk dinamo, dinamo zagreb
+Hajduk | hnk hajduk, hajduk split
+Rijeka | hnk rijeka
+Osijek | nk osijek
+Lokomotiva | lokomotiva zagreb
+Istra 1961 | istra
+Gorica | hnk gorica, velika gorica
+Slaven Belupo | slaven, koprivnica
+Varaždin | nk varazdin
+Cibalia | vinkovci
+Zagreb | nk zagreb
+Inter Zaprešić | inter
+Šibenik | hnk sibenik
+Zadar | nk zadar
+Split | rnk split
+Pula | nk pula
+Međimurje | nk medimurje, cakovec
+Kamen Ingrad
+Vukovar 1991 | vukovar
+Karlovac | nk karlovac
+Dubrovnik | gosk dubrovnik, gosk
+Solin | nk solin
+Marsonia | slavonski brod
+Rudeš | nk rudes
+Hrvatski dragovoljac | dragovoljac
+Dugopolje | nk dugopolje
+Segesta | segesta sisak
+Sesvete | nk sesvete
+Opatija
+Orijent | nk orijent
+Mosor
+Junak Sinj | junak
+Zrinski Jurjevac | zrinski
+Slavonija Požega | slavonija
+Croatia Zmijavci | zmijavci
+Primorac Stobreč | primorac
+Novigrad
+Bistra
+Jarun
+Lučko
+Moslavina | moslavina kutina
+Podravina Virovitica | podravina
+Bjelovar | nk bjelovar
+Papuk Orahovica | papuk
+Imotski
+Neretva Metković | neretva
+Uskok Klis | uskok
+Trogir | nk trogir
+Sloga Mravince | sloga
+Vinogradar | vinogradar lokosin dol
+Belišće | nk belisce
+Kustošija
+Tehničar Cvetkovec | tehnicar
+Zagora Unešić | zagora
+Mladost Ždralovi | mladost zdralovi
+
+@nogometni-trener | Nogometni trener | person
+Pep Guardiola
+José Mourinho | mourinho
+Jürgen Klopp | klopp
+Carlo Ancelotti | ancelotti
+Alex Ferguson | sir alex, ferguson
+Zinedine Zidane | zidane
+Zlatko Dalić | dalic
+Arsène Wenger | wenger
+Diego Simeone | simeone
+Antonio Conte | conte
+Miroslav Blažević | ciro, ćiro, blazevic
+Slaven Bilić | bilic
+Mikel Arteta | arteta
+Thomas Tuchel | tuchel
+Hansi Flick | flick
+Xavi Hernández | xavi
+Erik ten Hag | ten hag
+Mauricio Pochettino | pochettino
+Vicente del Bosque | del bosque
+Joachim Löw | low
+Fabio Capello | capello
+Luiz Felipe Scolari | scolari
+Arrigo Sacchi | sacchi
+Ante Čačić | cacic
+Mirko Jozić
+Niko Kovač | niko kovac
+Ivica Osim | osim
+Roberto Mancini | mancini
+Luis Enrique
+Rafael Benítez | benitez
+Louis van Gaal | van gaal
+Ottmar Hitzfeld | hitzfeld
+Jupp Heynckes | heynckes
+Marcello Lippi | lippi
+Massimiliano Allegri | allegri
+Luciano Spalletti | spalletti
+Gian Piero Gasperini | gasperini
+Unai Emery | emery
+Julen Lopetegui | lopetegui
+Ralf Rangnick | rangnick
+Julian Nagelsmann | nagelsmann
+Vladimir Petković | petkovic
+Branko Ivanković | ivankovic
+Otto Barić | baric
+Tomislav Ivić | ivic
+Ante Miše | mise
+Igor Štimac | stimac
+Zoran Mamić | mamic
+Nenad Bjelica | bjelica
+Sergej Jakirović | jakirovic
+Mario Cvitanović | cvitanovic
+Kasper Hjulmand | hjulmand
+Gareth Southgate | southgate
+Didier Deschamps | deschamps
+Roy Hodgson | hodgson
+Harry Redknapp | redknapp
+Sven-Göran Eriksson | eriksson
+Walter Mazzarri
+Leonardo Jardim
+Marcelo Bielsa | bielsa
+Manuel Pellegrini | pellegrini
+Mircea Lucescu | lucescu
+Valeri Lobanovski | lobanovski
+Johan Cruyff | cruyff
+Rinus Michels | michels
+Brian Clough | clough
+Bob Paisley | paisley
+Bill Shankly | shankly
+Matt Busby | busby

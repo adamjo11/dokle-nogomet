@@ -42,3 +42,14 @@ Odgovor koji nije na popisu dobiva status `pending` i privremenih 25 koraka (da 
 - Ograničenje broja zahtjeva i spojni korisnik baze samo s pravom izvršavanja ovih funkcija.
 - Pregled dijakritika u `003_seed.sql` i proširenje popisa odgovora (cilj 50+ po kategoriji).
 - Cron koji svaki dan unaprijed poziva `generate_daily_game('nogomet', current_date + 1)`.
+
+
+## Popisi odgovora (izvor istine)
+
+Odgovori se ne pišu ručno u bazu. Urede se datoteke `db/seed/nogomet-*.txt` (redoslijed = popularnost, 1. je najčešći odgovor), pa:
+
+```
+python3 db/seed/build.py nogomet     # piše web/data/nogomet.json
+```
+
+Zatim se u adminu klikne "Učitaj popis u bazu" (poziva `sync_edition`, migracija `008_sync.sql`). Sinkronizacija je idempotentna, ništa ne briše, a pogoci igrača (`hits`) ostaju.

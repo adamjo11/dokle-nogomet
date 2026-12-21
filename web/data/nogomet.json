@@ -1,0 +1,9013 @@
+{
+"edition": "nogomet",
+"categories": [
+{
+"slug": "hrvatski-nogometas-sadasnji-ili-bivsi",
+"name": "Hrvatski nogometaš (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 1000
+},
+{
+"display": "Davor Šuker",
+"aliases": [
+"davor suker",
+"suker"
+],
+"weight": 500
+},
+{
+"display": "Mario Mandžukić",
+"aliases": [
+"mario mandzukic",
+"mandzukic"
+],
+"weight": 333
+},
+{
+"display": "Ivan Rakitić",
+"aliases": [
+"ivan rakitic",
+"rakitic"
+],
+"weight": 250
+},
+{
+"display": "Ivan Perišić",
+"aliases": [
+"ivan perisic",
+"perisic"
+],
+"weight": 200
+},
+{
+"display": "Andrej Kramarić",
+"aliases": [
+"andrej kramaric",
+"kramaric"
+],
+"weight": 167
+},
+{
+"display": "Joško Gvardiol",
+"aliases": [
+"josko gvardiol",
+"gvardiol"
+],
+"weight": 143
+},
+{
+"display": "Zvonimir Boban",
+"aliases": [
+"zvonimir boban",
+"boban"
+],
+"weight": 125
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki",
+"prosinecki"
+],
+"weight": 111
+},
+{
+"display": "Darijo Srna",
+"aliases": [
+"darijo srna",
+"srna"
+],
+"weight": 100
+},
+{
+"display": "Domagoj Vida",
+"aliases": [
+"domagoj vida",
+"vida"
+],
+"weight": 91
+},
+{
+"display": "Dejan Lovren",
+"aliases": [
+"dejan lovren",
+"lovren"
+],
+"weight": 83
+},
+{
+"display": "Marcelo Brozović",
+"aliases": [
+"marcelo brozovic",
+"brozovic"
+],
+"weight": 77
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 71
+},
+{
+"display": "Ivica Olić",
+"aliases": [
+"ivica olic",
+"olic"
+],
+"weight": 67
+},
+{
+"display": "Eduardo da Silva",
+"aliases": [
+"eduardo da silva",
+"eduardo",
+"silva"
+],
+"weight": 62
+},
+{
+"display": "Vedran Ćorluka",
+"aliases": [
+"vedran corluka",
+"corluka"
+],
+"weight": 59
+},
+{
+"display": "Robert Jarni",
+"aliases": [
+"robert jarni",
+"jarni"
+],
+"weight": 56
+},
+{
+"display": "Aljoša Asanović",
+"aliases": [
+"aljosa asanovic",
+"asanovic"
+],
+"weight": 53
+},
+{
+"display": "Mario Stanić",
+"aliases": [
+"mario stanic",
+"stanic"
+],
+"weight": 50
+},
+{
+"display": "Zvonimir Soldo",
+"aliases": [
+"zvonimir soldo",
+"soldo"
+],
+"weight": 48
+},
+{
+"display": "Niko Kranjčar",
+"aliases": [
+"niko kranjcar"
+],
+"weight": 45
+},
+{
+"display": "Igor Štimac",
+"aliases": [
+"igor stimac",
+"stimac"
+],
+"weight": 43
+},
+{
+"display": "Slaven Bilić",
+"aliases": [
+"slaven bilic",
+"bilic"
+],
+"weight": 42
+},
+{
+"display": "Dario Šimić",
+"aliases": [
+"dario simic",
+"simic"
+],
+"weight": 40
+},
+{
+"display": "Stjepan Tomas",
+"aliases": [
+"stjepan tomas",
+"tomas"
+],
+"weight": 38
+},
+{
+"display": "Davor Vugrinec",
+"aliases": [
+"davor vugrinec",
+"vugrinec"
+],
+"weight": 37
+},
+{
+"display": "Milan Rapaić",
+"aliases": [
+"milan rapaic",
+"rapaic"
+],
+"weight": 36
+},
+{
+"display": "Mladen Petrić",
+"aliases": [
+"mladen petric",
+"petric"
+],
+"weight": 34
+},
+{
+"display": "Nikola Kalinić",
+"aliases": [
+"nikola kalinic",
+"kalinic"
+],
+"weight": 33
+},
+{
+"display": "Nikica Jelavić",
+"aliases": [
+"nikica jelavic",
+"jelavic"
+],
+"weight": 32
+},
+{
+"display": "Ivan Klasnić",
+"aliases": [
+"ivan klasnic",
+"klasnic"
+],
+"weight": 31
+},
+{
+"display": "Ante Rebić",
+"aliases": [
+"ante rebic",
+"rebic"
+],
+"weight": 30
+},
+{
+"display": "Marko Livaja",
+"aliases": [
+"marko livaja",
+"livaja"
+],
+"weight": 29
+},
+{
+"display": "Ante Budimir",
+"aliases": [
+"ante budimir",
+"budimir"
+],
+"weight": 29
+},
+{
+"display": "Lovro Majer",
+"aliases": [
+"lovro majer",
+"majer"
+],
+"weight": 28
+},
+{
+"display": "Mario Pašalić",
+"aliases": [
+"mario pasalic",
+"pasalic"
+],
+"weight": 27
+},
+{
+"display": "Josip Juranović",
+"aliases": [
+"josip juranovic",
+"juranovic"
+],
+"weight": 26
+},
+{
+"display": "Nikola Vlašić",
+"aliases": [
+"nikola vlasic",
+"vlasic"
+],
+"weight": 26
+},
+{
+"display": "Mislav Oršić",
+"aliases": [
+"mislav orsic",
+"orsic"
+],
+"weight": 25
+},
+{
+"display": "Bruno Petković",
+"aliases": [
+"bruno petkovic",
+"petkovic"
+],
+"weight": 24
+},
+{
+"display": "Josip Šutalo",
+"aliases": [
+"josip sutalo",
+"sutalo"
+],
+"weight": 24
+},
+{
+"display": "Borna Sosa",
+"aliases": [
+"borna sosa",
+"sosa"
+],
+"weight": 23
+},
+{
+"display": "Josip Stanišić",
+"aliases": [
+"josip stanisic",
+"stanisic"
+],
+"weight": 23
+},
+{
+"display": "Luka Ivanušec",
+"aliases": [
+"luka ivanusec",
+"ivanusec"
+],
+"weight": 22
+},
+{
+"display": "Marko Pjaca",
+"aliases": [
+"marko pjaca",
+"pjaca"
+],
+"weight": 22
+},
+{
+"display": "Dominik Livaković",
+"aliases": [
+"dominik livakovic",
+"livakovic"
+],
+"weight": 21
+},
+{
+"display": "Danijel Subašić",
+"aliases": [
+"danijel subasic",
+"subasic"
+],
+"weight": 21
+},
+{
+"display": "Stipe Pletikosa",
+"aliases": [
+"stipe pletikosa",
+"pletikosa"
+],
+"weight": 20
+},
+{
+"display": "Robert Kovač",
+"aliases": [
+"robert kovac",
+"kovac"
+],
+"weight": 20
+},
+{
+"display": "Josip Šimunić",
+"aliases": [
+"josip simunic",
+"simunic"
+],
+"weight": 20
+},
+{
+"display": "Vedran Runje",
+"aliases": [
+"vedran runje",
+"runje"
+],
+"weight": 19
+},
+{
+"display": "Goran Vlaović",
+"aliases": [
+"goran vlaovic",
+"vlaovic"
+],
+"weight": 19
+},
+{
+"display": "Alen Bokšić",
+"aliases": [
+"alen boksic",
+"boksic"
+],
+"weight": 19
+},
+{
+"display": "Zlatko Kranjčar",
+"aliases": [
+"zlatko kranjcar"
+],
+"weight": 18
+},
+{
+"display": "Ivica Mornar",
+"aliases": [
+"ivica mornar",
+"mornar"
+],
+"weight": 18
+},
+{
+"display": "Igor Bišćan",
+"aliases": [
+"igor biscan",
+"biscan"
+],
+"weight": 18
+},
+{
+"display": "Tomislav Butina",
+"aliases": [
+"tomislav butina",
+"butina"
+],
+"weight": 17
+},
+{
+"display": "Ognjen Vukojević",
+"aliases": [
+"ognjen vukojevic",
+"vukojevic"
+],
+"weight": 17
+},
+{
+"display": "Eduardo Gonçalves",
+"aliases": [
+"eduardo goncalves",
+"goncalves"
+],
+"weight": 17
+},
+{
+"display": "Ivan Strinić",
+"aliases": [
+"ivan strinic",
+"strinic"
+],
+"weight": 16
+},
+{
+"display": "Šime Vrsaljko",
+"aliases": [
+"sime vrsaljko",
+"vrsaljko"
+],
+"weight": 16
+},
+{
+"display": "Mateo Pavlović",
+"aliases": [
+"mateo pavlovic",
+"pavlovic"
+],
+"weight": 16
+},
+{
+"display": "Duje Ćaleta-Car",
+"aliases": [
+"duje caleta car",
+"caleta car"
+],
+"weight": 16
+},
+{
+"display": "Martin Erlić",
+"aliases": [
+"martin erlic",
+"erlic"
+],
+"weight": 15
+},
+{
+"display": "Petar Sučić",
+"aliases": [
+"petar sucic",
+"sucic"
+],
+"weight": 15
+},
+{
+"display": "Martin Baturina",
+"aliases": [
+"martin baturina",
+"baturina"
+],
+"weight": 15
+},
+{
+"display": "Kristijan Jakić",
+"aliases": [
+"kristijan jakic",
+"jakic"
+],
+"weight": 15
+},
+{
+"display": "Luka Stojković",
+"aliases": [
+"luka stojkovic",
+"stojkovic"
+],
+"weight": 14
+}
+]
+},
+{
+"slug": "svjetski-nogometni-klub",
+"name": "Svjetski nogometni klub",
+"answers": [
+{
+"display": "Real Madrid",
+"aliases": [
+"real madrid",
+"real"
+],
+"weight": 1000
+},
+{
+"display": "Barcelona",
+"aliases": [
+"barcelona",
+"barca",
+"fc barcelona"
+],
+"weight": 500
+},
+{
+"display": "Bayern München",
+"aliases": [
+"bayern munchen",
+"bayern",
+"bayern munich"
+],
+"weight": 333
+},
+{
+"display": "Manchester United",
+"aliases": [
+"manchester united",
+"man united",
+"manchester utd",
+"united"
+],
+"weight": 250
+},
+{
+"display": "Liverpool",
+"aliases": [
+"liverpool"
+],
+"weight": 200
+},
+{
+"display": "Juventus",
+"aliases": [
+"juventus",
+"juve"
+],
+"weight": 167
+},
+{
+"display": "AC Milan",
+"aliases": [
+"ac milan",
+"milan"
+],
+"weight": 143
+},
+{
+"display": "Chelsea",
+"aliases": [
+"chelsea"
+],
+"weight": 125
+},
+{
+"display": "Arsenal",
+"aliases": [
+"arsenal"
+],
+"weight": 111
+},
+{
+"display": "Paris Saint-Germain",
+"aliases": [
+"paris saint germain",
+"psg",
+"paris"
+],
+"weight": 100
+},
+{
+"display": "Inter",
+"aliases": [
+"inter",
+"inter milan",
+"internazionale"
+],
+"weight": 91
+},
+{
+"display": "Manchester City",
+"aliases": [
+"manchester city",
+"man city",
+"city"
+],
+"weight": 83
+},
+{
+"display": "Atlético Madrid",
+"aliases": [
+"atletico madrid",
+"atletico"
+],
+"weight": 77
+},
+{
+"display": "Borussia Dortmund",
+"aliases": [
+"borussia dortmund",
+"dortmund",
+"bvb"
+],
+"weight": 71
+},
+{
+"display": "Ajax",
+"aliases": [
+"ajax"
+],
+"weight": 67
+},
+{
+"display": "Porto",
+"aliases": [
+"porto",
+"fc porto"
+],
+"weight": 62
+},
+{
+"display": "Benfica",
+"aliases": [
+"benfica"
+],
+"weight": 59
+},
+{
+"display": "Napoli",
+"aliases": [
+"napoli"
+],
+"weight": 56
+},
+{
+"display": "Roma",
+"aliases": [
+"roma",
+"as roma"
+],
+"weight": 53
+},
+{
+"display": "Tottenham",
+"aliases": [
+"tottenham",
+"spurs",
+"tottenham hotspur"
+],
+"weight": 50
+},
+{
+"display": "Celtic",
+"aliases": [
+"celtic"
+],
+"weight": 48
+},
+{
+"display": "Galatasaray",
+"aliases": [
+"galatasaray"
+],
+"weight": 45
+},
+{
+"display": "Sevilla",
+"aliases": [
+"sevilla"
+],
+"weight": 43
+},
+{
+"display": "Valencia",
+"aliases": [
+"valencia"
+],
+"weight": 42
+},
+{
+"display": "Bayer Leverkusen",
+"aliases": [
+"bayer leverkusen",
+"leverkusen"
+],
+"weight": 40
+},
+{
+"display": "Lazio",
+"aliases": [
+"lazio"
+],
+"weight": 38
+},
+{
+"display": "Everton",
+"aliases": [
+"everton"
+],
+"weight": 37
+},
+{
+"display": "Olympiacos",
+"aliases": [
+"olympiacos",
+"olimpijakos"
+],
+"weight": 36
+},
+{
+"display": "Sporting",
+"aliases": [
+"sporting",
+"sporting lisabon",
+"sporting cp"
+],
+"weight": 34
+},
+{
+"display": "Villarreal",
+"aliases": [
+"villarreal"
+],
+"weight": 33
+},
+{
+"display": "Fenerbahçe",
+"aliases": [
+"fenerbahce"
+],
+"weight": 32
+},
+{
+"display": "Besiktas",
+"aliases": [
+"besiktas"
+],
+"weight": 31
+},
+{
+"display": "Rangers",
+"aliases": [
+"rangers",
+"glasgow rangers"
+],
+"weight": 30
+},
+{
+"display": "Red Star Belgrade",
+"aliases": [
+"red star belgrade",
+"crvena zvezda",
+"zvezda"
+],
+"weight": 29
+},
+{
+"display": "Partizan",
+"aliases": [
+"partizan"
+],
+"weight": 29
+},
+{
+"display": "Shakhtar Donetsk",
+"aliases": [
+"shakhtar donetsk",
+"sahtar",
+"shakhtar"
+],
+"weight": 28
+},
+{
+"display": "Dinamo Kijev",
+"aliases": [
+"dinamo kijev",
+"dynamo kyiv",
+"dynamo kiev"
+],
+"weight": 27
+},
+{
+"display": "Anderlecht",
+"aliases": [
+"anderlecht"
+],
+"weight": 26
+},
+{
+"display": "Club Brugge",
+"aliases": [
+"club brugge",
+"brugge"
+],
+"weight": 26
+},
+{
+"display": "PSV",
+"aliases": [
+"psv",
+"psv eindhoven"
+],
+"weight": 25
+},
+{
+"display": "Feyenoord",
+"aliases": [
+"feyenoord"
+],
+"weight": 24
+},
+{
+"display": "Marseille",
+"aliases": [
+"marseille",
+"olympique marseille"
+],
+"weight": 24
+},
+{
+"display": "Lyon",
+"aliases": [
+"lyon",
+"olympique lyon"
+],
+"weight": 23
+},
+{
+"display": "Monaco",
+"aliases": [
+"monaco",
+"as monaco"
+],
+"weight": 23
+},
+{
+"display": "Newcastle",
+"aliases": [
+"newcastle",
+"newcastle united"
+],
+"weight": 22
+},
+{
+"display": "West Ham",
+"aliases": [
+"west ham",
+"west ham united"
+],
+"weight": 22
+},
+{
+"display": "Aston Villa",
+"aliases": [
+"aston villa"
+],
+"weight": 21
+},
+{
+"display": "Leeds",
+"aliases": [
+"leeds",
+"leeds united"
+],
+"weight": 21
+},
+{
+"display": "Atalanta",
+"aliases": [
+"atalanta"
+],
+"weight": 20
+},
+{
+"display": "Fiorentina",
+"aliases": [
+"fiorentina"
+],
+"weight": 20
+},
+{
+"display": "Sampdoria",
+"aliases": [
+"sampdoria"
+],
+"weight": 20
+},
+{
+"display": "Real Sociedad",
+"aliases": [
+"real sociedad"
+],
+"weight": 19
+},
+{
+"display": "Athletic Bilbao",
+"aliases": [
+"athletic bilbao",
+"athletic club"
+],
+"weight": 19
+},
+{
+"display": "Betis",
+"aliases": [
+"betis",
+"real betis"
+],
+"weight": 19
+},
+{
+"display": "Boca Juniors",
+"aliases": [
+"boca juniors",
+"boca"
+],
+"weight": 18
+},
+{
+"display": "River Plate",
+"aliases": [
+"river plate",
+"river"
+],
+"weight": 18
+},
+{
+"display": "Flamengo",
+"aliases": [
+"flamengo"
+],
+"weight": 18
+},
+{
+"display": "Santos",
+"aliases": [
+"santos"
+],
+"weight": 17
+},
+{
+"display": "Corinthians",
+"aliases": [
+"corinthians"
+],
+"weight": 17
+},
+{
+"display": "Schalke",
+"aliases": [
+"schalke",
+"schalke 04"
+],
+"weight": 17
+},
+{
+"display": "Werder Bremen",
+"aliases": [
+"werder bremen",
+"werder"
+],
+"weight": 16
+},
+{
+"display": "Hamburg",
+"aliases": [
+"hamburg",
+"hamburger sv",
+"hsv"
+],
+"weight": 16
+},
+{
+"display": "RB Leipzig",
+"aliases": [
+"rb leipzig",
+"leipzig"
+],
+"weight": 16
+},
+{
+"display": "Eintracht Frankfurt",
+"aliases": [
+"eintracht frankfurt",
+"frankfurt"
+],
+"weight": 16
+},
+{
+"display": "Wolfsburg",
+"aliases": [
+"wolfsburg"
+],
+"weight": 15
+},
+{
+"display": "Zenit",
+"aliases": [
+"zenit",
+"zenit sankt peterburg"
+],
+"weight": 15
+},
+{
+"display": "Spartak Moskva",
+"aliases": [
+"spartak moskva",
+"spartak"
+],
+"weight": 15
+},
+{
+"display": "Lokomotiv Moskva",
+"aliases": [
+"lokomotiv moskva",
+"lokomotiv"
+],
+"weight": 15
+},
+{
+"display": "CSKA Moskva",
+"aliases": [
+"cska moskva",
+"cska"
+],
+"weight": 14
+},
+{
+"display": "Rapid Wien",
+"aliases": [
+"rapid wien",
+"rapid"
+],
+"weight": 14
+},
+{
+"display": "Basel",
+"aliases": [
+"basel",
+"fc basel"
+],
+"weight": 14
+},
+{
+"display": "Copenhagen",
+"aliases": [
+"copenhagen",
+"kobenhavn"
+],
+"weight": 14
+},
+{
+"display": "Ludogorets",
+"aliases": [
+"ludogorets"
+],
+"weight": 14
+},
+{
+"display": "Maccabi Tel Aviv",
+"aliases": [
+"maccabi tel aviv",
+"maccabi"
+],
+"weight": 14
+},
+{
+"display": "Al Nassr",
+"aliases": [
+"al nassr"
+],
+"weight": 13
+},
+{
+"display": "Inter Miami",
+"aliases": [
+"inter miami"
+],
+"weight": 13
+},
+{
+"display": "LA Galaxy",
+"aliases": [
+"la galaxy",
+"galaxy"
+],
+"weight": 13
+}
+]
+},
+{
+"slug": "hrvatski-klub",
+"name": "Hrvatski klub",
+"answers": [
+{
+"display": "Dinamo",
+"aliases": [
+"dinamo",
+"gnk dinamo",
+"dinamo zagreb"
+],
+"weight": 1000
+},
+{
+"display": "Hajduk",
+"aliases": [
+"hajduk",
+"hnk hajduk",
+"hajduk split"
+],
+"weight": 500
+},
+{
+"display": "Rijeka",
+"aliases": [
+"rijeka",
+"hnk rijeka"
+],
+"weight": 333
+},
+{
+"display": "Osijek",
+"aliases": [
+"osijek",
+"nk osijek"
+],
+"weight": 250
+},
+{
+"display": "Lokomotiva",
+"aliases": [
+"lokomotiva",
+"lokomotiva zagreb"
+],
+"weight": 200
+},
+{
+"display": "Istra 1961",
+"aliases": [
+"istra 1961",
+"istra"
+],
+"weight": 167
+},
+{
+"display": "Gorica",
+"aliases": [
+"gorica",
+"hnk gorica",
+"velika gorica"
+],
+"weight": 143
+},
+{
+"display": "Slaven Belupo",
+"aliases": [
+"slaven belupo",
+"slaven",
+"koprivnica"
+],
+"weight": 125
+},
+{
+"display": "Varaždin",
+"aliases": [
+"varazdin",
+"nk varazdin"
+],
+"weight": 111
+},
+{
+"display": "Cibalia",
+"aliases": [
+"cibalia",
+"vinkovci"
+],
+"weight": 100
+},
+{
+"display": "Zagreb",
+"aliases": [
+"zagreb",
+"nk zagreb"
+],
+"weight": 91
+},
+{
+"display": "Inter Zaprešić",
+"aliases": [
+"inter zapresic",
+"inter"
+],
+"weight": 83
+},
+{
+"display": "Šibenik",
+"aliases": [
+"sibenik",
+"hnk sibenik"
+],
+"weight": 77
+},
+{
+"display": "Zadar",
+"aliases": [
+"zadar",
+"nk zadar"
+],
+"weight": 71
+},
+{
+"display": "Split",
+"aliases": [
+"split",
+"rnk split"
+],
+"weight": 67
+},
+{
+"display": "Pula",
+"aliases": [
+"pula",
+"nk pula"
+],
+"weight": 62
+},
+{
+"display": "Međimurje",
+"aliases": [
+"medimurje",
+"nk medimurje",
+"cakovec"
+],
+"weight": 59
+},
+{
+"display": "Kamen Ingrad",
+"aliases": [
+"kamen ingrad"
+],
+"weight": 56
+},
+{
+"display": "Vukovar 1991",
+"aliases": [
+"vukovar 1991",
+"vukovar"
+],
+"weight": 53
+},
+{
+"display": "Karlovac",
+"aliases": [
+"karlovac",
+"nk karlovac"
+],
+"weight": 50
+},
+{
+"display": "Dubrovnik",
+"aliases": [
+"dubrovnik",
+"gosk dubrovnik",
+"gosk"
+],
+"weight": 48
+},
+{
+"display": "Solin",
+"aliases": [
+"solin",
+"nk solin"
+],
+"weight": 45
+},
+{
+"display": "Marsonia",
+"aliases": [
+"marsonia",
+"slavonski brod"
+],
+"weight": 43
+},
+{
+"display": "Rudeš",
+"aliases": [
+"rudes",
+"nk rudes"
+],
+"weight": 42
+},
+{
+"display": "Hrvatski dragovoljac",
+"aliases": [
+"hrvatski dragovoljac",
+"dragovoljac"
+],
+"weight": 40
+},
+{
+"display": "Dugopolje",
+"aliases": [
+"dugopolje",
+"nk dugopolje"
+],
+"weight": 38
+},
+{
+"display": "Segesta",
+"aliases": [
+"segesta",
+"segesta sisak"
+],
+"weight": 37
+},
+{
+"display": "Sesvete",
+"aliases": [
+"sesvete",
+"nk sesvete"
+],
+"weight": 36
+},
+{
+"display": "Opatija",
+"aliases": [
+"opatija"
+],
+"weight": 34
+},
+{
+"display": "Orijent",
+"aliases": [
+"orijent",
+"nk orijent"
+],
+"weight": 33
+},
+{
+"display": "Mosor",
+"aliases": [
+"mosor"
+],
+"weight": 32
+},
+{
+"display": "Junak Sinj",
+"aliases": [
+"junak sinj",
+"junak"
+],
+"weight": 31
+},
+{
+"display": "Zrinski Jurjevac",
+"aliases": [
+"zrinski jurjevac",
+"zrinski"
+],
+"weight": 30
+},
+{
+"display": "Slavonija Požega",
+"aliases": [
+"slavonija pozega",
+"slavonija"
+],
+"weight": 29
+},
+{
+"display": "Croatia Zmijavci",
+"aliases": [
+"croatia zmijavci",
+"zmijavci"
+],
+"weight": 29
+},
+{
+"display": "Primorac Stobreč",
+"aliases": [
+"primorac stobrec",
+"primorac"
+],
+"weight": 28
+},
+{
+"display": "Novigrad",
+"aliases": [
+"novigrad"
+],
+"weight": 27
+},
+{
+"display": "Bistra",
+"aliases": [
+"bistra"
+],
+"weight": 26
+},
+{
+"display": "Jarun",
+"aliases": [
+"jarun"
+],
+"weight": 26
+},
+{
+"display": "Lučko",
+"aliases": [
+"lucko"
+],
+"weight": 25
+},
+{
+"display": "Moslavina",
+"aliases": [
+"moslavina",
+"moslavina kutina"
+],
+"weight": 24
+},
+{
+"display": "Podravina Virovitica",
+"aliases": [
+"podravina virovitica",
+"podravina"
+],
+"weight": 24
+},
+{
+"display": "Bjelovar",
+"aliases": [
+"bjelovar",
+"nk bjelovar"
+],
+"weight": 23
+},
+{
+"display": "Papuk Orahovica",
+"aliases": [
+"papuk orahovica",
+"papuk"
+],
+"weight": 23
+},
+{
+"display": "Imotski",
+"aliases": [
+"imotski"
+],
+"weight": 22
+},
+{
+"display": "Neretva Metković",
+"aliases": [
+"neretva metkovic",
+"neretva"
+],
+"weight": 22
+},
+{
+"display": "Uskok Klis",
+"aliases": [
+"uskok klis",
+"uskok"
+],
+"weight": 21
+},
+{
+"display": "Trogir",
+"aliases": [
+"trogir",
+"nk trogir"
+],
+"weight": 21
+},
+{
+"display": "Sloga Mravince",
+"aliases": [
+"sloga mravince",
+"sloga"
+],
+"weight": 20
+},
+{
+"display": "Vinogradar",
+"aliases": [
+"vinogradar",
+"vinogradar lokosin dol"
+],
+"weight": 20
+},
+{
+"display": "Belišće",
+"aliases": [
+"belisce",
+"nk belisce"
+],
+"weight": 20
+},
+{
+"display": "Kustošija",
+"aliases": [
+"kustosija"
+],
+"weight": 19
+},
+{
+"display": "Tehničar Cvetkovec",
+"aliases": [
+"tehnicar cvetkovec",
+"tehnicar"
+],
+"weight": 19
+},
+{
+"display": "Zagora Unešić",
+"aliases": [
+"zagora unesic",
+"zagora"
+],
+"weight": 19
+},
+{
+"display": "Mladost Ždralovi",
+"aliases": [
+"mladost zdralovi"
+],
+"weight": 18
+}
+]
+},
+{
+"slug": "nogometni-trener",
+"name": "Nogometni trener",
+"answers": [
+{
+"display": "Pep Guardiola",
+"aliases": [
+"pep guardiola",
+"guardiola"
+],
+"weight": 1000
+},
+{
+"display": "José Mourinho",
+"aliases": [
+"jose mourinho",
+"mourinho"
+],
+"weight": 500
+},
+{
+"display": "Jürgen Klopp",
+"aliases": [
+"jurgen klopp",
+"klopp"
+],
+"weight": 333
+},
+{
+"display": "Carlo Ancelotti",
+"aliases": [
+"carlo ancelotti",
+"ancelotti"
+],
+"weight": 250
+},
+{
+"display": "Alex Ferguson",
+"aliases": [
+"alex ferguson",
+"sir alex",
+"ferguson"
+],
+"weight": 200
+},
+{
+"display": "Zinedine Zidane",
+"aliases": [
+"zinedine zidane",
+"zidane"
+],
+"weight": 167
+},
+{
+"display": "Zlatko Dalić",
+"aliases": [
+"zlatko dalic",
+"dalic"
+],
+"weight": 143
+},
+{
+"display": "Arsène Wenger",
+"aliases": [
+"arsene wenger",
+"wenger"
+],
+"weight": 125
+},
+{
+"display": "Diego Simeone",
+"aliases": [
+"diego simeone",
+"simeone"
+],
+"weight": 111
+},
+{
+"display": "Antonio Conte",
+"aliases": [
+"antonio conte",
+"conte"
+],
+"weight": 100
+},
+{
+"display": "Miroslav Blažević",
+"aliases": [
+"miroslav blazevic",
+"ciro",
+"blazevic"
+],
+"weight": 91
+},
+{
+"display": "Slaven Bilić",
+"aliases": [
+"slaven bilic",
+"bilic"
+],
+"weight": 83
+},
+{
+"display": "Mikel Arteta",
+"aliases": [
+"mikel arteta",
+"arteta"
+],
+"weight": 77
+},
+{
+"display": "Thomas Tuchel",
+"aliases": [
+"thomas tuchel",
+"tuchel"
+],
+"weight": 71
+},
+{
+"display": "Hansi Flick",
+"aliases": [
+"hansi flick",
+"flick"
+],
+"weight": 67
+},
+{
+"display": "Xavi Hernández",
+"aliases": [
+"xavi hernandez",
+"xavi",
+"hernandez"
+],
+"weight": 62
+},
+{
+"display": "Erik ten Hag",
+"aliases": [
+"erik ten hag",
+"ten hag",
+"hag"
+],
+"weight": 59
+},
+{
+"display": "Mauricio Pochettino",
+"aliases": [
+"mauricio pochettino",
+"pochettino"
+],
+"weight": 56
+},
+{
+"display": "Vicente del Bosque",
+"aliases": [
+"vicente del bosque",
+"del bosque",
+"bosque"
+],
+"weight": 53
+},
+{
+"display": "Joachim Löw",
+"aliases": [
+"joachim low",
+"low"
+],
+"weight": 50
+},
+{
+"display": "Fabio Capello",
+"aliases": [
+"fabio capello",
+"capello"
+],
+"weight": 48
+},
+{
+"display": "Luiz Felipe Scolari",
+"aliases": [
+"luiz felipe scolari",
+"scolari"
+],
+"weight": 45
+},
+{
+"display": "Arrigo Sacchi",
+"aliases": [
+"arrigo sacchi",
+"sacchi"
+],
+"weight": 43
+},
+{
+"display": "Ante Čačić",
+"aliases": [
+"ante cacic",
+"cacic"
+],
+"weight": 42
+},
+{
+"display": "Mirko Jozić",
+"aliases": [
+"mirko jozic",
+"jozic"
+],
+"weight": 40
+},
+{
+"display": "Niko Kovač",
+"aliases": [
+"niko kovac",
+"kovac"
+],
+"weight": 38
+},
+{
+"display": "Ivica Osim",
+"aliases": [
+"ivica osim",
+"osim"
+],
+"weight": 37
+},
+{
+"display": "Roberto Mancini",
+"aliases": [
+"roberto mancini",
+"mancini"
+],
+"weight": 36
+},
+{
+"display": "Luis Enrique",
+"aliases": [
+"luis enrique",
+"enrique"
+],
+"weight": 34
+},
+{
+"display": "Rafael Benítez",
+"aliases": [
+"rafael benitez",
+"benitez"
+],
+"weight": 33
+},
+{
+"display": "Louis van Gaal",
+"aliases": [
+"louis van gaal",
+"van gaal",
+"gaal"
+],
+"weight": 32
+},
+{
+"display": "Ottmar Hitzfeld",
+"aliases": [
+"ottmar hitzfeld",
+"hitzfeld"
+],
+"weight": 31
+},
+{
+"display": "Jupp Heynckes",
+"aliases": [
+"jupp heynckes",
+"heynckes"
+],
+"weight": 30
+},
+{
+"display": "Marcello Lippi",
+"aliases": [
+"marcello lippi",
+"lippi"
+],
+"weight": 29
+},
+{
+"display": "Massimiliano Allegri",
+"aliases": [
+"massimiliano allegri",
+"allegri"
+],
+"weight": 29
+},
+{
+"display": "Luciano Spalletti",
+"aliases": [
+"luciano spalletti",
+"spalletti"
+],
+"weight": 28
+},
+{
+"display": "Gian Piero Gasperini",
+"aliases": [
+"gian piero gasperini",
+"gasperini"
+],
+"weight": 27
+},
+{
+"display": "Unai Emery",
+"aliases": [
+"unai emery",
+"emery"
+],
+"weight": 26
+},
+{
+"display": "Julen Lopetegui",
+"aliases": [
+"julen lopetegui",
+"lopetegui"
+],
+"weight": 26
+},
+{
+"display": "Ralf Rangnick",
+"aliases": [
+"ralf rangnick",
+"rangnick"
+],
+"weight": 25
+},
+{
+"display": "Julian Nagelsmann",
+"aliases": [
+"julian nagelsmann",
+"nagelsmann"
+],
+"weight": 24
+},
+{
+"display": "Vladimir Petković",
+"aliases": [
+"vladimir petkovic",
+"petkovic"
+],
+"weight": 24
+},
+{
+"display": "Branko Ivanković",
+"aliases": [
+"branko ivankovic",
+"ivankovic"
+],
+"weight": 23
+},
+{
+"display": "Otto Barić",
+"aliases": [
+"otto baric",
+"baric"
+],
+"weight": 23
+},
+{
+"display": "Tomislav Ivić",
+"aliases": [
+"tomislav ivic",
+"ivic"
+],
+"weight": 22
+},
+{
+"display": "Ante Miše",
+"aliases": [
+"ante mise",
+"mise"
+],
+"weight": 22
+},
+{
+"display": "Igor Štimac",
+"aliases": [
+"igor stimac",
+"stimac"
+],
+"weight": 21
+},
+{
+"display": "Zoran Mamić",
+"aliases": [
+"zoran mamic",
+"mamic"
+],
+"weight": 21
+},
+{
+"display": "Nenad Bjelica",
+"aliases": [
+"nenad bjelica",
+"bjelica"
+],
+"weight": 20
+},
+{
+"display": "Sergej Jakirović",
+"aliases": [
+"sergej jakirovic",
+"jakirovic"
+],
+"weight": 20
+},
+{
+"display": "Mario Cvitanović",
+"aliases": [
+"mario cvitanovic",
+"cvitanovic"
+],
+"weight": 20
+},
+{
+"display": "Kasper Hjulmand",
+"aliases": [
+"kasper hjulmand",
+"hjulmand"
+],
+"weight": 19
+},
+{
+"display": "Gareth Southgate",
+"aliases": [
+"gareth southgate",
+"southgate"
+],
+"weight": 19
+},
+{
+"display": "Didier Deschamps",
+"aliases": [
+"didier deschamps",
+"deschamps"
+],
+"weight": 19
+},
+{
+"display": "Roy Hodgson",
+"aliases": [
+"roy hodgson",
+"hodgson"
+],
+"weight": 18
+},
+{
+"display": "Harry Redknapp",
+"aliases": [
+"harry redknapp",
+"redknapp"
+],
+"weight": 18
+},
+{
+"display": "Sven-Göran Eriksson",
+"aliases": [
+"sven goran eriksson",
+"eriksson"
+],
+"weight": 18
+},
+{
+"display": "Walter Mazzarri",
+"aliases": [
+"walter mazzarri",
+"mazzarri"
+],
+"weight": 17
+},
+{
+"display": "Leonardo Jardim",
+"aliases": [
+"leonardo jardim",
+"jardim"
+],
+"weight": 17
+},
+{
+"display": "Marcelo Bielsa",
+"aliases": [
+"marcelo bielsa",
+"bielsa"
+],
+"weight": 17
+},
+{
+"display": "Manuel Pellegrini",
+"aliases": [
+"manuel pellegrini",
+"pellegrini"
+],
+"weight": 16
+},
+{
+"display": "Mircea Lucescu",
+"aliases": [
+"mircea lucescu",
+"lucescu"
+],
+"weight": 16
+},
+{
+"display": "Valeri Lobanovski",
+"aliases": [
+"valeri lobanovski",
+"lobanovski"
+],
+"weight": 16
+},
+{
+"display": "Johan Cruyff",
+"aliases": [
+"johan cruyff",
+"cruyff"
+],
+"weight": 16
+},
+{
+"display": "Rinus Michels",
+"aliases": [
+"rinus michels",
+"michels"
+],
+"weight": 15
+},
+{
+"display": "Brian Clough",
+"aliases": [
+"brian clough",
+"clough"
+],
+"weight": 15
+},
+{
+"display": "Bob Paisley",
+"aliases": [
+"bob paisley",
+"paisley"
+],
+"weight": 15
+},
+{
+"display": "Bill Shankly",
+"aliases": [
+"bill shankly",
+"shankly"
+],
+"weight": 15
+},
+{
+"display": "Matt Busby",
+"aliases": [
+"matt busby",
+"busby"
+],
+"weight": 14
+}
+]
+},
+{
+"slug": "nogometni-stadion",
+"name": "Nogometni stadion",
+"answers": [
+{
+"display": "Maksimir",
+"aliases": [
+"maksimir",
+"stadion maksimir"
+],
+"weight": 1000
+},
+{
+"display": "Camp Nou",
+"aliases": [
+"camp nou",
+"nou camp",
+"spotify camp nou"
+],
+"weight": 500
+},
+{
+"display": "Santiago Bernabéu",
+"aliases": [
+"santiago bernabeu",
+"bernabeu"
+],
+"weight": 333
+},
+{
+"display": "Old Trafford",
+"aliases": [
+"old trafford"
+],
+"weight": 250
+},
+{
+"display": "Anfield",
+"aliases": [
+"anfield"
+],
+"weight": 200
+},
+{
+"display": "Wembley",
+"aliases": [
+"wembley"
+],
+"weight": 167
+},
+{
+"display": "San Siro",
+"aliases": [
+"san siro",
+"giuseppe meazza",
+"meazza"
+],
+"weight": 143
+},
+{
+"display": "Allianz Arena",
+"aliases": [
+"allianz arena"
+],
+"weight": 125
+},
+{
+"display": "Poljud",
+"aliases": [
+"poljud",
+"stadion poljud"
+],
+"weight": 111
+},
+{
+"display": "Stamford Bridge",
+"aliases": [
+"stamford bridge"
+],
+"weight": 100
+},
+{
+"display": "Emirates",
+"aliases": [
+"emirates",
+"emirates stadium"
+],
+"weight": 91
+},
+{
+"display": "Etihad",
+"aliases": [
+"etihad",
+"etihad stadium"
+],
+"weight": 83
+},
+{
+"display": "Signal Iduna Park",
+"aliases": [
+"signal iduna park",
+"westfalenstadion"
+],
+"weight": 77
+},
+{
+"display": "Maracanã",
+"aliases": [
+"maracana"
+],
+"weight": 71
+},
+{
+"display": "Olimpico",
+"aliases": [
+"olimpico",
+"stadio olimpico"
+],
+"weight": 67
+},
+{
+"display": "Stade de France",
+"aliases": [
+"stade de france"
+],
+"weight": 62
+},
+{
+"display": "Kantrida",
+"aliases": [
+"kantrida",
+"stadion kantrida"
+],
+"weight": 59
+},
+{
+"display": "Opus Arena",
+"aliases": [
+"opus arena",
+"gradski stadion osijek"
+],
+"weight": 56
+},
+{
+"display": "Gradski vrt",
+"aliases": [
+"gradski vrt",
+"stadion gradski vrt"
+],
+"weight": 53
+},
+{
+"display": "Rujevica",
+"aliases": [
+"rujevica",
+"stadion rujevica"
+],
+"weight": 50
+},
+{
+"display": "La Bombonera",
+"aliases": [
+"la bombonera",
+"bombonera"
+],
+"weight": 48
+},
+{
+"display": "Estadio Azteca",
+"aliases": [
+"estadio azteca",
+"azteca"
+],
+"weight": 45
+},
+{
+"display": "Lužniki",
+"aliases": [
+"luzniki",
+"luzhniki"
+],
+"weight": 43
+},
+{
+"display": "Parc des Princes",
+"aliases": [
+"parc des princes"
+],
+"weight": 42
+},
+{
+"display": "Mestalla",
+"aliases": [
+"mestalla"
+],
+"weight": 40
+},
+{
+"display": "Johan Cruyff Arena",
+"aliases": [
+"johan cruyff arena",
+"amsterdam arena"
+],
+"weight": 38
+},
+{
+"display": "Hampden Park",
+"aliases": [
+"hampden park",
+"hampden"
+],
+"weight": 37
+},
+{
+"display": "Wanda Metropolitano",
+"aliases": [
+"wanda metropolitano",
+"metropolitano"
+],
+"weight": 36
+},
+{
+"display": "Allianz Stadium",
+"aliases": [
+"allianz stadium",
+"juventus stadium"
+],
+"weight": 34
+},
+{
+"display": "Estádio da Luz",
+"aliases": [
+"estadio da luz",
+"da luz"
+],
+"weight": 33
+},
+{
+"display": "Estádio do Dragão",
+"aliases": [
+"estadio do dragao",
+"dragao"
+],
+"weight": 32
+},
+{
+"display": "Celtic Park",
+"aliases": [
+"celtic park"
+],
+"weight": 31
+},
+{
+"display": "Ibrox",
+"aliases": [
+"ibrox"
+],
+"weight": 30
+},
+{
+"display": "Tottenham Hotspur Stadium",
+"aliases": [
+"tottenham hotspur stadium",
+"white hart lane"
+],
+"weight": 29
+},
+{
+"display": "Goodison Park",
+"aliases": [
+"goodison park"
+],
+"weight": 29
+},
+{
+"display": "St James' Park",
+"aliases": [
+"st james park"
+],
+"weight": 28
+},
+{
+"display": "Villa Park",
+"aliases": [
+"villa park"
+],
+"weight": 27
+},
+{
+"display": "Elland Road",
+"aliases": [
+"elland road"
+],
+"weight": 26
+},
+{
+"display": "Bramall Lane",
+"aliases": [
+"bramall lane"
+],
+"weight": 26
+},
+{
+"display": "Craven Cottage",
+"aliases": [
+"craven cottage"
+],
+"weight": 25
+},
+{
+"display": "Selhurst Park",
+"aliases": [
+"selhurst park"
+],
+"weight": 24
+},
+{
+"display": "Turf Moor",
+"aliases": [
+"turf moor"
+],
+"weight": 24
+},
+{
+"display": "Stadio Diego Armando Maradona",
+"aliases": [
+"stadio diego armando maradona",
+"san paolo"
+],
+"weight": 23
+},
+{
+"display": "Stadio Artemio Franchi",
+"aliases": [
+"stadio artemio franchi",
+"franchi"
+],
+"weight": 23
+},
+{
+"display": "Stadio Marassi",
+"aliases": [
+"stadio marassi",
+"luigi ferraris",
+"ferraris"
+],
+"weight": 22
+},
+{
+"display": "Mercedes-Benz Arena",
+"aliases": [
+"mercedes benz arena",
+"neckarstadion"
+],
+"weight": 22
+},
+{
+"display": "Volksparkstadion",
+"aliases": [
+"volksparkstadion",
+"volkspark"
+],
+"weight": 21
+},
+{
+"display": "Weserstadion",
+"aliases": [
+"weserstadion"
+],
+"weight": 21
+},
+{
+"display": "Veltins-Arena",
+"aliases": [
+"veltins arena",
+"schalke arena"
+],
+"weight": 20
+},
+{
+"display": "BayArena",
+"aliases": [
+"bayarena"
+],
+"weight": 20
+},
+{
+"display": "Olympiastadion Berlin",
+"aliases": [
+"olympiastadion berlin",
+"olympiastadion"
+],
+"weight": 20
+},
+{
+"display": "Ernst-Happel-Stadion",
+"aliases": [
+"ernst happel stadion",
+"happel"
+],
+"weight": 19
+},
+{
+"display": "San Mamés",
+"aliases": [
+"san mames"
+],
+"weight": 19
+},
+{
+"display": "Benito Villamarín",
+"aliases": [
+"benito villamarin",
+"villamarin"
+],
+"weight": 19
+},
+{
+"display": "Ramón Sánchez-Pizjuán",
+"aliases": [
+"ramon sanchez pizjuan",
+"pizjuan"
+],
+"weight": 18
+},
+{
+"display": "Estadio Monumental",
+"aliases": [
+"estadio monumental",
+"monumental"
+],
+"weight": 18
+},
+{
+"display": "Estadio Centenario",
+"aliases": [
+"estadio centenario",
+"centenario"
+],
+"weight": 18
+},
+{
+"display": "Soccer City",
+"aliases": [
+"soccer city",
+"fnb stadion"
+],
+"weight": 17
+},
+{
+"display": "Stadion Šubićevac",
+"aliases": [
+"stadion subicevac",
+"subicevac"
+],
+"weight": 17
+},
+{
+"display": "Stadion Aldo Drosina",
+"aliases": [
+"stadion aldo drosina",
+"drosina"
+],
+"weight": 17
+},
+{
+"display": "Stadion Koševo",
+"aliases": [
+"stadion kosevo",
+"kosevo"
+],
+"weight": 16
+},
+{
+"display": "Stadion Grbavica",
+"aliases": [
+"stadion grbavica",
+"grbavica"
+],
+"weight": 16
+},
+{
+"display": "Stadion Pod Bijelim Brijegom",
+"aliases": [
+"stadion pod bijelim brijegom",
+"bijeli brijeg"
+],
+"weight": 16
+}
+]
+},
+{
+"slug": "nogometna-reprezentacija",
+"name": "Nogometna reprezentacija",
+"answers": [
+{
+"display": "Brazil",
+"aliases": [
+"brazil"
+],
+"weight": 1000
+},
+{
+"display": "Njemačka",
+"aliases": [
+"njemacka",
+"germany"
+],
+"weight": 500
+},
+{
+"display": "Argentina",
+"aliases": [
+"argentina"
+],
+"weight": 333
+},
+{
+"display": "Francuska",
+"aliases": [
+"francuska",
+"france"
+],
+"weight": 250
+},
+{
+"display": "Italija",
+"aliases": [
+"italija",
+"italy"
+],
+"weight": 200
+},
+{
+"display": "Španjolska",
+"aliases": [
+"spanjolska",
+"spain"
+],
+"weight": 167
+},
+{
+"display": "Engleska",
+"aliases": [
+"engleska",
+"england"
+],
+"weight": 143
+},
+{
+"display": "Hrvatska",
+"aliases": [
+"hrvatska",
+"croatia"
+],
+"weight": 125
+},
+{
+"display": "Nizozemska",
+"aliases": [
+"nizozemska",
+"holland",
+"netherlands"
+],
+"weight": 111
+},
+{
+"display": "Portugal",
+"aliases": [
+"portugal"
+],
+"weight": 100
+},
+{
+"display": "Urugvaj",
+"aliases": [
+"urugvaj",
+"uruguay"
+],
+"weight": 91
+},
+{
+"display": "Belgija",
+"aliases": [
+"belgija",
+"belgium"
+],
+"weight": 83
+},
+{
+"display": "Maroko",
+"aliases": [
+"maroko",
+"morocco"
+],
+"weight": 77
+},
+{
+"display": "Japan",
+"aliases": [
+"japan"
+],
+"weight": 71
+},
+{
+"display": "Južna Koreja",
+"aliases": [
+"juzna koreja",
+"koreja"
+],
+"weight": 67
+},
+{
+"display": "Danska",
+"aliases": [
+"danska",
+"denmark"
+],
+"weight": 62
+},
+{
+"display": "Nigerija",
+"aliases": [
+"nigerija"
+],
+"weight": 59
+},
+{
+"display": "Kamerun",
+"aliases": [
+"kamerun"
+],
+"weight": 56
+},
+{
+"display": "Gana",
+"aliases": [
+"gana"
+],
+"weight": 53
+},
+{
+"display": "Meksiko",
+"aliases": [
+"meksiko",
+"mexico"
+],
+"weight": 50
+},
+{
+"display": "Kolumbija",
+"aliases": [
+"kolumbija"
+],
+"weight": 48
+},
+{
+"display": "Čile",
+"aliases": [
+"cile",
+"chile"
+],
+"weight": 45
+},
+{
+"display": "Turska",
+"aliases": [
+"turska"
+],
+"weight": 43
+},
+{
+"display": "Švedska",
+"aliases": [
+"svedska"
+],
+"weight": 42
+},
+{
+"display": "Srbija",
+"aliases": [
+"srbija"
+],
+"weight": 40
+},
+{
+"display": "Poljska",
+"aliases": [
+"poljska"
+],
+"weight": 38
+},
+{
+"display": "Švicarska",
+"aliases": [
+"svicarska"
+],
+"weight": 37
+},
+{
+"display": "Senegal",
+"aliases": [
+"senegal"
+],
+"weight": 36
+},
+{
+"display": "Australija",
+"aliases": [
+"australija"
+],
+"weight": 34
+},
+{
+"display": "Island",
+"aliases": [
+"island"
+],
+"weight": 33
+},
+{
+"display": "Wales",
+"aliases": [
+"wales",
+"vels"
+],
+"weight": 32
+},
+{
+"display": "Slovenija",
+"aliases": [
+"slovenija"
+],
+"weight": 31
+},
+{
+"display": "Bosna i Hercegovina",
+"aliases": [
+"bosna i hercegovina",
+"bih"
+],
+"weight": 30
+},
+{
+"display": "SAD",
+"aliases": [
+"sad",
+"amerika",
+"usa",
+"sjedinjene drzave"
+],
+"weight": 29
+},
+{
+"display": "Škotska",
+"aliases": [
+"skotska"
+],
+"weight": 29
+},
+{
+"display": "Austrija",
+"aliases": [
+"austrija"
+],
+"weight": 28
+},
+{
+"display": "Češka",
+"aliases": [
+"ceska"
+],
+"weight": 27
+},
+{
+"display": "Mađarska",
+"aliases": [
+"madarska"
+],
+"weight": 26
+},
+{
+"display": "Rusija",
+"aliases": [
+"rusija"
+],
+"weight": 26
+},
+{
+"display": "Ukrajina",
+"aliases": [
+"ukrajina"
+],
+"weight": 25
+},
+{
+"display": "Grčka",
+"aliases": [
+"grcka"
+],
+"weight": 24
+},
+{
+"display": "Norveška",
+"aliases": [
+"norveska"
+],
+"weight": 24
+},
+{
+"display": "Irska",
+"aliases": [
+"irska"
+],
+"weight": 23
+},
+{
+"display": "Sjeverna Irska",
+"aliases": [
+"sjeverna irska"
+],
+"weight": 23
+},
+{
+"display": "Slovačka",
+"aliases": [
+"slovacka"
+],
+"weight": 22
+},
+{
+"display": "Rumunjska",
+"aliases": [
+"rumunjska"
+],
+"weight": 22
+},
+{
+"display": "Bugarska",
+"aliases": [
+"bugarska"
+],
+"weight": 21
+},
+{
+"display": "Crna Gora",
+"aliases": [
+"crna gora"
+],
+"weight": 21
+},
+{
+"display": "Albanija",
+"aliases": [
+"albanija"
+],
+"weight": 20
+},
+{
+"display": "Sjeverna Makedonija",
+"aliases": [
+"sjeverna makedonija",
+"makedonija"
+],
+"weight": 20
+},
+{
+"display": "Kosovo",
+"aliases": [
+"kosovo"
+],
+"weight": 20
+},
+{
+"display": "Finska",
+"aliases": [
+"finska"
+],
+"weight": 19
+},
+{
+"display": "Egipat",
+"aliases": [
+"egipat"
+],
+"weight": 19
+},
+{
+"display": "Alžir",
+"aliases": [
+"alzir"
+],
+"weight": 19
+},
+{
+"display": "Tunis",
+"aliases": [
+"tunis"
+],
+"weight": 18
+},
+{
+"display": "Obala Bjelokosti",
+"aliases": [
+"obala bjelokosti",
+"obala slonovace"
+],
+"weight": 18
+},
+{
+"display": "Iran",
+"aliases": [
+"iran"
+],
+"weight": 18
+},
+{
+"display": "Saudijska Arabija",
+"aliases": [
+"saudijska arabija"
+],
+"weight": 17
+},
+{
+"display": "Katar",
+"aliases": [
+"katar"
+],
+"weight": 17
+},
+{
+"display": "Kanada",
+"aliases": [
+"kanada"
+],
+"weight": 17
+},
+{
+"display": "Kostarika",
+"aliases": [
+"kostarika"
+],
+"weight": 16
+},
+{
+"display": "Peru",
+"aliases": [
+"peru"
+],
+"weight": 16
+},
+{
+"display": "Ekvador",
+"aliases": [
+"ekvador"
+],
+"weight": 16
+},
+{
+"display": "Paragvaj",
+"aliases": [
+"paragvaj"
+],
+"weight": 16
+},
+{
+"display": "Venezuela",
+"aliases": [
+"venezuela"
+],
+"weight": 15
+},
+{
+"display": "Bolivija",
+"aliases": [
+"bolivija"
+],
+"weight": 15
+},
+{
+"display": "Panama",
+"aliases": [
+"panama"
+],
+"weight": 15
+},
+{
+"display": "Jamajka",
+"aliases": [
+"jamajka"
+],
+"weight": 15
+},
+{
+"display": "Novi Zeland",
+"aliases": [
+"novi zeland"
+],
+"weight": 14
+},
+{
+"display": "Južnoafrička Republika",
+"aliases": [
+"juznoafricka republika",
+"juzna afrika"
+],
+"weight": 14
+}
+]
+},
+{
+"slug": "nogometni-pojam",
+"name": "Nogometni pojam",
+"answers": [
+{
+"display": "Gol",
+"aliases": [
+"gol",
+"zgoditak",
+"pogodak"
+],
+"weight": 1000
+},
+{
+"display": "Jedanaesterac",
+"aliases": [
+"jedanaesterac",
+"penal",
+"penali",
+"penalti"
+],
+"weight": 500
+},
+{
+"display": "Kutni udarac",
+"aliases": [
+"kutni udarac",
+"korner",
+"korneri"
+],
+"weight": 333
+},
+{
+"display": "Zaleđe",
+"aliases": [
+"zalede",
+"ofsajd",
+"offside"
+],
+"weight": 250
+},
+{
+"display": "Faul",
+"aliases": [
+"faul",
+"prekrsaj"
+],
+"weight": 200
+},
+{
+"display": "Žuti karton",
+"aliases": [
+"zuti karton",
+"zuti"
+],
+"weight": 167
+},
+{
+"display": "Crveni karton",
+"aliases": [
+"crveni karton",
+"crveni",
+"iskljucenje"
+],
+"weight": 143
+},
+{
+"display": "Sudac",
+"aliases": [
+"sudac",
+"arbitar"
+],
+"weight": 125
+},
+{
+"display": "Vratar",
+"aliases": [
+"vratar",
+"golman"
+],
+"weight": 111
+},
+{
+"display": "Napadač",
+"aliases": [
+"napadac",
+"spica"
+],
+"weight": 100
+},
+{
+"display": "Branič",
+"aliases": [
+"branic",
+"obrambeni igrac",
+"obrana"
+],
+"weight": 91
+},
+{
+"display": "Vezni",
+"aliases": [
+"vezni",
+"vezni igrac",
+"vezni red"
+],
+"weight": 83
+},
+{
+"display": "Aut",
+"aliases": [
+"aut",
+"out"
+],
+"weight": 77
+},
+{
+"display": "Slobodni udarac",
+"aliases": [
+"slobodni udarac",
+"slobodnjak",
+"free kick"
+],
+"weight": 71
+},
+{
+"display": "VAR",
+"aliases": [
+"var"
+],
+"weight": 67
+},
+{
+"display": "Asistencija",
+"aliases": [
+"asistencija",
+"asist",
+"asistent"
+],
+"weight": 62
+},
+{
+"display": "Izmjena",
+"aliases": [
+"izmjena",
+"zamjena"
+],
+"weight": 59
+},
+{
+"display": "Produžeci",
+"aliases": [
+"produzeci",
+"produzetak"
+],
+"weight": 56
+},
+{
+"display": "Dribling",
+"aliases": [
+"dribling",
+"driblanje"
+],
+"weight": 53
+},
+{
+"display": "Skok",
+"aliases": [
+"skok",
+"glava",
+"udarac glavom"
+],
+"weight": 50
+},
+{
+"display": "Nadoknada",
+"aliases": [
+"nadoknada",
+"sudacka nadoknada",
+"nadoknada vremena"
+],
+"weight": 48
+},
+{
+"display": "Derbi",
+"aliases": [
+"derbi",
+"derby",
+"veciti derbi"
+],
+"weight": 45
+},
+{
+"display": "Hat trick",
+"aliases": [
+"hat trick",
+"het trik",
+"hattrick"
+],
+"weight": 43
+},
+{
+"display": "Tiki taka",
+"aliases": [
+"tiki taka",
+"tikitaka"
+],
+"weight": 42
+},
+{
+"display": "Šut",
+"aliases": [
+"sut",
+"udarac",
+"udarac na gol"
+],
+"weight": 40
+},
+{
+"display": "Pas",
+"aliases": [
+"pas",
+"dodavanje"
+],
+"weight": 38
+},
+{
+"display": "Poluvrijeme",
+"aliases": [
+"poluvrijeme",
+"prvo poluvrijeme",
+"drugo poluvrijeme"
+],
+"weight": 37
+},
+{
+"display": "Kontra",
+"aliases": [
+"kontra",
+"kontranapad",
+"protunapad"
+],
+"weight": 36
+},
+{
+"display": "Pressing",
+"aliases": [
+"pressing",
+"presing"
+],
+"weight": 34
+},
+{
+"display": "Ljestvica",
+"aliases": [
+"ljestvica",
+"tablica"
+],
+"weight": 33
+},
+{
+"display": "Prijelazni rok",
+"aliases": [
+"prijelazni rok",
+"transfer",
+"transferi"
+],
+"weight": 32
+},
+{
+"display": "Sezona",
+"aliases": [
+"sezona"
+],
+"weight": 31
+},
+{
+"display": "Kup",
+"aliases": [
+"kup",
+"nogometni kup"
+],
+"weight": 30
+},
+{
+"display": "Liga",
+"aliases": [
+"liga",
+"prvenstvo"
+],
+"weight": 29
+},
+{
+"display": "Utakmica",
+"aliases": [
+"utakmica",
+"susret"
+],
+"weight": 29
+},
+{
+"display": "Trener",
+"aliases": [
+"trener",
+"izbornik"
+],
+"weight": 28
+},
+{
+"display": "Kapetan",
+"aliases": [
+"kapetan",
+"kapetanska vrpca"
+],
+"weight": 27
+},
+{
+"display": "Dres",
+"aliases": [
+"dres",
+"majica"
+],
+"weight": 26
+},
+{
+"display": "Kopačke",
+"aliases": [
+"kopacke"
+],
+"weight": 26
+},
+{
+"display": "Lopta",
+"aliases": [
+"lopta"
+],
+"weight": 25
+},
+{
+"display": "Remi",
+"aliases": [
+"remi",
+"nerijeseno"
+],
+"weight": 24
+},
+{
+"display": "Ispadanje",
+"aliases": [
+"ispadanje",
+"ispao",
+"degradacija"
+],
+"weight": 24
+},
+{
+"display": "Prvi sastav",
+"aliases": [
+"prvi sastav",
+"pocetna postava",
+"postava"
+],
+"weight": 23
+},
+{
+"display": "Klupa",
+"aliases": [
+"klupa",
+"rezerve",
+"klupa za rezerve"
+],
+"weight": 23
+}
+]
+},
+{
+"slug": "proizvodac-nogometne-opreme",
+"name": "Proizvođač nogometne opreme",
+"answers": [
+{
+"display": "Nike",
+"aliases": [
+"nike"
+],
+"weight": 1000
+},
+{
+"display": "Adidas",
+"aliases": [
+"adidas"
+],
+"weight": 500
+},
+{
+"display": "Puma",
+"aliases": [
+"puma"
+],
+"weight": 333
+},
+{
+"display": "Umbro",
+"aliases": [
+"umbro"
+],
+"weight": 250
+},
+{
+"display": "Kappa",
+"aliases": [
+"kappa"
+],
+"weight": 200
+},
+{
+"display": "Joma",
+"aliases": [
+"joma"
+],
+"weight": 167
+},
+{
+"display": "Macron",
+"aliases": [
+"macron"
+],
+"weight": 143
+},
+{
+"display": "New Balance",
+"aliases": [
+"new balance"
+],
+"weight": 125
+},
+{
+"display": "Under Armour",
+"aliases": [
+"under armour"
+],
+"weight": 111
+},
+{
+"display": "Hummel",
+"aliases": [
+"hummel"
+],
+"weight": 100
+},
+{
+"display": "Lotto",
+"aliases": [
+"lotto"
+],
+"weight": 91
+},
+{
+"display": "Diadora",
+"aliases": [
+"diadora"
+],
+"weight": 83
+},
+{
+"display": "Errea",
+"aliases": [
+"errea"
+],
+"weight": 77
+},
+{
+"display": "Kelme",
+"aliases": [
+"kelme"
+],
+"weight": 71
+},
+{
+"display": "Jako",
+"aliases": [
+"jako"
+],
+"weight": 67
+},
+{
+"display": "Uhlsport",
+"aliases": [
+"uhlsport"
+],
+"weight": 62
+},
+{
+"display": "Mizuno",
+"aliases": [
+"mizuno"
+],
+"weight": 59
+},
+{
+"display": "Select",
+"aliases": [
+"select"
+],
+"weight": 56
+},
+{
+"display": "Mitre",
+"aliases": [
+"mitre"
+],
+"weight": 53
+},
+{
+"display": "Reebok",
+"aliases": [
+"reebok"
+],
+"weight": 50
+},
+{
+"display": "Admiral",
+"aliases": [
+"admiral"
+],
+"weight": 48
+},
+{
+"display": "Castore",
+"aliases": [
+"castore"
+],
+"weight": 45
+},
+{
+"display": "Le Coq Sportif",
+"aliases": [
+"le coq sportif",
+"le coq"
+],
+"weight": 43
+},
+{
+"display": "Asics",
+"aliases": [
+"asics"
+],
+"weight": 42
+},
+{
+"display": "Fila",
+"aliases": [
+"fila"
+],
+"weight": 40
+},
+{
+"display": "Patrick",
+"aliases": [
+"patrick"
+],
+"weight": 38
+},
+{
+"display": "Legea",
+"aliases": [
+"legea"
+],
+"weight": 37
+},
+{
+"display": "Warrior",
+"aliases": [
+"warrior"
+],
+"weight": 36
+},
+{
+"display": "Givova",
+"aliases": [
+"givova"
+],
+"weight": 34
+},
+{
+"display": "Capelli Sport",
+"aliases": [
+"capelli sport",
+"capelli"
+],
+"weight": 33
+},
+{
+"display": "Penalty",
+"aliases": [
+"penalty"
+],
+"weight": 32
+},
+{
+"display": "Erima",
+"aliases": [
+"erima"
+],
+"weight": 31
+},
+{
+"display": "Saller",
+"aliases": [
+"saller"
+],
+"weight": 30
+},
+{
+"display": "Stanno",
+"aliases": [
+"stanno"
+],
+"weight": 29
+},
+{
+"display": "Masita",
+"aliases": [
+"masita"
+],
+"weight": 29
+},
+{
+"display": "Pony",
+"aliases": [
+"pony"
+],
+"weight": 28
+},
+{
+"display": "Ellesse",
+"aliases": [
+"ellesse"
+],
+"weight": 27
+},
+{
+"display": "Champion",
+"aliases": [
+"champion"
+],
+"weight": 26
+},
+{
+"display": "Kipsta",
+"aliases": [
+"kipsta",
+"decathlon"
+],
+"weight": 26
+},
+{
+"display": "Wilson",
+"aliases": [
+"wilson"
+],
+"weight": 25
+},
+{
+"display": "Molten",
+"aliases": [
+"molten"
+],
+"weight": 24
+},
+{
+"display": "Derbystar",
+"aliases": [
+"derbystar"
+],
+"weight": 24
+}
+]
+},
+{
+"slug": "svjetski-nogometas-sadasnji-ili-bivsi",
+"name": "Svjetski nogometaš (sadašnji ili bivši)",
+"answers": [
+{
+"display": "Lionel Messi",
+"aliases": [
+"lionel messi",
+"messi"
+],
+"weight": 1000
+},
+{
+"display": "Cristiano Ronaldo",
+"aliases": [
+"cristiano ronaldo",
+"cr7",
+"cristiano",
+"ronaldo"
+],
+"weight": 500
+},
+{
+"display": "Diego Maradona",
+"aliases": [
+"diego maradona",
+"maradona"
+],
+"weight": 333
+},
+{
+"display": "Pelé",
+"aliases": [
+"pele"
+],
+"weight": 250
+},
+{
+"display": "Ronaldinho",
+"aliases": [
+"ronaldinho"
+],
+"weight": 200
+},
+{
+"display": "Neymar",
+"aliases": [
+"neymar"
+],
+"weight": 167
+},
+{
+"display": "Kylian Mbappé",
+"aliases": [
+"kylian mbappe",
+"mbappe"
+],
+"weight": 143
+},
+{
+"display": "Zlatan Ibrahimović",
+"aliases": [
+"zlatan ibrahimovic",
+"ibrahimovic",
+"ibra"
+],
+"weight": 125
+},
+{
+"display": "Zinedine Zidane",
+"aliases": [
+"zinedine zidane",
+"zidane"
+],
+"weight": 111
+},
+{
+"display": "Ronaldo Nazário",
+"aliases": [
+"ronaldo nazario",
+"ronaldo fenomen",
+"r9",
+"ronaldo luis nazario",
+"nazario"
+],
+"weight": 100
+},
+{
+"display": "Thierry Henry",
+"aliases": [
+"thierry henry",
+"henry"
+],
+"weight": 91
+},
+{
+"display": "Karim Benzema",
+"aliases": [
+"karim benzema",
+"benzema"
+],
+"weight": 83
+},
+{
+"display": "Erling Haaland",
+"aliases": [
+"erling haaland",
+"haaland"
+],
+"weight": 77
+},
+{
+"display": "Robert Lewandowski",
+"aliases": [
+"robert lewandowski",
+"lewandowski"
+],
+"weight": 71
+},
+{
+"display": "Kevin De Bruyne",
+"aliases": [
+"kevin de bruyne",
+"de bruyne",
+"bruyne"
+],
+"weight": 67
+},
+{
+"display": "Mohamed Salah",
+"aliases": [
+"mohamed salah",
+"salah"
+],
+"weight": 62
+},
+{
+"display": "Harry Kane",
+"aliases": [
+"harry kane",
+"kane"
+],
+"weight": 59
+},
+{
+"display": "Andrés Iniesta",
+"aliases": [
+"andres iniesta",
+"iniesta"
+],
+"weight": 56
+},
+{
+"display": "Xavi Hernández",
+"aliases": [
+"xavi hernandez",
+"xavi"
+],
+"weight": 53
+},
+{
+"display": "Sergio Ramos",
+"aliases": [
+"sergio ramos",
+"ramos"
+],
+"weight": 50
+},
+{
+"display": "Gianluigi Buffon",
+"aliases": [
+"gianluigi buffon",
+"buffon"
+],
+"weight": 48
+},
+{
+"display": "Paolo Maldini",
+"aliases": [
+"paolo maldini",
+"maldini"
+],
+"weight": 45
+},
+{
+"display": "Franz Beckenbauer",
+"aliases": [
+"franz beckenbauer",
+"beckenbauer"
+],
+"weight": 43
+},
+{
+"display": "Johan Cruyff",
+"aliases": [
+"johan cruyff",
+"cruyff"
+],
+"weight": 42
+},
+{
+"display": "Michel Platini",
+"aliases": [
+"michel platini",
+"platini"
+],
+"weight": 40
+},
+{
+"display": "Marco van Basten",
+"aliases": [
+"marco van basten",
+"van basten",
+"basten"
+],
+"weight": 38
+},
+{
+"display": "David Beckham",
+"aliases": [
+"david beckham",
+"beckham"
+],
+"weight": 37
+},
+{
+"display": "Wayne Rooney",
+"aliases": [
+"wayne rooney",
+"rooney"
+],
+"weight": 36
+},
+{
+"display": "Steven Gerrard",
+"aliases": [
+"steven gerrard",
+"gerrard"
+],
+"weight": 34
+},
+{
+"display": "Frank Lampard",
+"aliases": [
+"frank lampard",
+"lampard"
+],
+"weight": 33
+},
+{
+"display": "Didier Drogba",
+"aliases": [
+"didier drogba",
+"drogba"
+],
+"weight": 32
+},
+{
+"display": "Samuel Eto'o",
+"aliases": [
+"samuel eto o",
+"etoo",
+"eto o"
+],
+"weight": 31
+},
+{
+"display": "Luis Suárez",
+"aliases": [
+"luis suarez",
+"suarez"
+],
+"weight": 30
+},
+{
+"display": "Sergio Agüero",
+"aliases": [
+"sergio aguero",
+"aguero"
+],
+"weight": 29
+},
+{
+"display": "Andrea Pirlo",
+"aliases": [
+"andrea pirlo",
+"pirlo"
+],
+"weight": 29
+},
+{
+"display": "Francesco Totti",
+"aliases": [
+"francesco totti",
+"totti"
+],
+"weight": 28
+},
+{
+"display": "Alessandro Del Piero",
+"aliases": [
+"alessandro del piero",
+"del piero",
+"piero"
+],
+"weight": 27
+},
+{
+"display": "Roberto Baggio",
+"aliases": [
+"roberto baggio",
+"baggio"
+],
+"weight": 26
+},
+{
+"display": "Raúl",
+"aliases": [
+"raul",
+"raul gonzalez"
+],
+"weight": 26
+},
+{
+"display": "Fernando Torres",
+"aliases": [
+"fernando torres",
+"torres"
+],
+"weight": 25
+},
+{
+"display": "David Villa",
+"aliases": [
+"david villa",
+"villa"
+],
+"weight": 24
+},
+{
+"display": "Iker Casillas",
+"aliases": [
+"iker casillas",
+"casillas"
+],
+"weight": 24
+},
+{
+"display": "Gerard Piqué",
+"aliases": [
+"gerard pique",
+"pique"
+],
+"weight": 23
+},
+{
+"display": "Carles Puyol",
+"aliases": [
+"carles puyol",
+"puyol"
+],
+"weight": 23
+},
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 22
+},
+{
+"display": "Toni Kroos",
+"aliases": [
+"toni kroos",
+"kroos"
+],
+"weight": 22
+},
+{
+"display": "Thomas Müller",
+"aliases": [
+"thomas muller",
+"muller"
+],
+"weight": 21
+},
+{
+"display": "Manuel Neuer",
+"aliases": [
+"manuel neuer",
+"neuer"
+],
+"weight": 21
+},
+{
+"display": "Miroslav Klose",
+"aliases": [
+"miroslav klose",
+"klose"
+],
+"weight": 20
+},
+{
+"display": "Philipp Lahm",
+"aliases": [
+"philipp lahm",
+"lahm"
+],
+"weight": 20
+},
+{
+"display": "Bastian Schweinsteiger",
+"aliases": [
+"bastian schweinsteiger",
+"schweinsteiger"
+],
+"weight": 20
+},
+{
+"display": "Antoine Griezmann",
+"aliases": [
+"antoine griezmann",
+"griezmann"
+],
+"weight": 19
+},
+{
+"display": "Paul Pogba",
+"aliases": [
+"paul pogba",
+"pogba"
+],
+"weight": 19
+},
+{
+"display": "N'Golo Kanté",
+"aliases": [
+"n golo kante",
+"kante"
+],
+"weight": 19
+},
+{
+"display": "Vinícius Júnior",
+"aliases": [
+"vinicius junior",
+"vinicius",
+"vini jr",
+"junior"
+],
+"weight": 18
+},
+{
+"display": "Jude Bellingham",
+"aliases": [
+"jude bellingham",
+"bellingham"
+],
+"weight": 18
+},
+{
+"display": "Lamine Yamal",
+"aliases": [
+"lamine yamal",
+"yamal"
+],
+"weight": 18
+},
+{
+"display": "Phil Foden",
+"aliases": [
+"phil foden",
+"foden"
+],
+"weight": 17
+},
+{
+"display": "Bukayo Saka",
+"aliases": [
+"bukayo saka",
+"saka"
+],
+"weight": 17
+},
+{
+"display": "Virgil van Dijk",
+"aliases": [
+"virgil van dijk",
+"van dijk",
+"dijk"
+],
+"weight": 17
+},
+{
+"display": "Sadio Mané",
+"aliases": [
+"sadio mane",
+"mane"
+],
+"weight": 16
+},
+{
+"display": "Son Heung-min",
+"aliases": [
+"son heung min",
+"son",
+"heung min"
+],
+"weight": 16
+},
+{
+"display": "Eden Hazard",
+"aliases": [
+"eden hazard",
+"hazard"
+],
+"weight": 16
+},
+{
+"display": "Romelu Lukaku",
+"aliases": [
+"romelu lukaku",
+"lukaku"
+],
+"weight": 16
+},
+{
+"display": "Gareth Bale",
+"aliases": [
+"gareth bale",
+"bale"
+],
+"weight": 15
+},
+{
+"display": "Ryan Giggs",
+"aliases": [
+"ryan giggs",
+"giggs"
+],
+"weight": 15
+},
+{
+"display": "Paul Scholes",
+"aliases": [
+"paul scholes",
+"scholes"
+],
+"weight": 15
+},
+{
+"display": "Eric Cantona",
+"aliases": [
+"eric cantona",
+"cantona"
+],
+"weight": 15
+},
+{
+"display": "Dennis Bergkamp",
+"aliases": [
+"dennis bergkamp",
+"bergkamp"
+],
+"weight": 14
+},
+{
+"display": "Ruud van Nistelrooy",
+"aliases": [
+"ruud van nistelrooy",
+"van nistelrooy",
+"nistelrooy"
+],
+"weight": 14
+},
+{
+"display": "Arjen Robben",
+"aliases": [
+"arjen robben",
+"robben"
+],
+"weight": 14
+},
+{
+"display": "Robin van Persie",
+"aliases": [
+"robin van persie",
+"van persie",
+"persie"
+],
+"weight": 14
+},
+{
+"display": "Wesley Sneijder",
+"aliases": [
+"wesley sneijder",
+"sneijder"
+],
+"weight": 14
+},
+{
+"display": "George Best",
+"aliases": [
+"george best",
+"best"
+],
+"weight": 14
+},
+{
+"display": "Bobby Charlton",
+"aliases": [
+"bobby charlton",
+"charlton"
+],
+"weight": 13
+},
+{
+"display": "Gary Lineker",
+"aliases": [
+"gary lineker",
+"lineker"
+],
+"weight": 13
+},
+{
+"display": "Alan Shearer",
+"aliases": [
+"alan shearer",
+"shearer"
+],
+"weight": 13
+},
+{
+"display": "Roy Keane",
+"aliases": [
+"roy keane",
+"keane"
+],
+"weight": 13
+},
+{
+"display": "Michael Owen",
+"aliases": [
+"michael owen",
+"owen"
+],
+"weight": 13
+},
+{
+"display": "Andriy Shevchenko",
+"aliases": [
+"andriy shevchenko",
+"sevcenko",
+"sheva",
+"shevchenko"
+],
+"weight": 12
+},
+{
+"display": "Hristo Stoichkov",
+"aliases": [
+"hristo stoichkov",
+"stoichkov",
+"stoickov"
+],
+"weight": 12
+},
+{
+"display": "Gheorghe Hagi",
+"aliases": [
+"gheorghe hagi",
+"hagi"
+],
+"weight": 12
+},
+{
+"display": "Roberto Carlos",
+"aliases": [
+"roberto carlos",
+"carlos"
+],
+"weight": 12
+},
+{
+"display": "Cafu",
+"aliases": [
+"cafu"
+],
+"weight": 12
+},
+{
+"display": "Kaká",
+"aliases": [
+"kaka"
+],
+"weight": 12
+},
+{
+"display": "Rivaldo",
+"aliases": [
+"rivaldo"
+],
+"weight": 12
+},
+{
+"display": "Romário",
+"aliases": [
+"romario"
+],
+"weight": 11
+},
+{
+"display": "Eusébio",
+"aliases": [
+"eusebio"
+],
+"weight": 11
+},
+{
+"display": "Lothar Matthäus",
+"aliases": [
+"lothar matthaus",
+"matthaus"
+],
+"weight": 11
+},
+{
+"display": "Jürgen Klinsmann",
+"aliases": [
+"jurgen klinsmann",
+"klinsmann"
+],
+"weight": 11
+},
+{
+"display": "Gabriel Batistuta",
+"aliases": [
+"gabriel batistuta",
+"batistuta"
+],
+"weight": 11
+},
+{
+"display": "Juan Román Riquelme",
+"aliases": [
+"juan roman riquelme",
+"riquelme"
+],
+"weight": 11
+},
+{
+"display": "Carlos Tévez",
+"aliases": [
+"carlos tevez",
+"tevez"
+],
+"weight": 11
+},
+{
+"display": "Ángel Di María",
+"aliases": [
+"angel di maria",
+"di maria",
+"maria"
+],
+"weight": 11
+},
+{
+"display": "Paulo Dybala",
+"aliases": [
+"paulo dybala",
+"dybala"
+],
+"weight": 11
+},
+{
+"display": "Lautaro Martínez",
+"aliases": [
+"lautaro martinez",
+"lautaro"
+],
+"weight": 10
+},
+{
+"display": "Julián Álvarez",
+"aliases": [
+"julian alvarez",
+"alvarez"
+],
+"weight": 10
+},
+{
+"display": "Emiliano Martínez",
+"aliases": [
+"emiliano martinez",
+"emi martinez",
+"martinez"
+],
+"weight": 10
+},
+{
+"display": "Mesut Özil",
+"aliases": [
+"mesut ozil",
+"ozil"
+],
+"weight": 10
+},
+{
+"display": "Marco Reus",
+"aliases": [
+"marco reus",
+"reus"
+],
+"weight": 10
+},
+{
+"display": "Arturo Vidal",
+"aliases": [
+"arturo vidal",
+"vidal"
+],
+"weight": 10
+},
+{
+"display": "Alexis Sánchez",
+"aliases": [
+"alexis sanchez",
+"sanchez"
+],
+"weight": 10
+},
+{
+"display": "Edinson Cavani",
+"aliases": [
+"edinson cavani",
+"cavani"
+],
+"weight": 10
+},
+{
+"display": "Thibaut Courtois",
+"aliases": [
+"thibaut courtois",
+"courtois"
+],
+"weight": 10
+},
+{
+"display": "Joshua Kimmich",
+"aliases": [
+"joshua kimmich",
+"kimmich"
+],
+"weight": 10
+},
+{
+"display": "Jamal Musiala",
+"aliases": [
+"jamal musiala",
+"musiala"
+],
+"weight": 9
+},
+{
+"display": "Rodri",
+"aliases": [
+"rodri"
+],
+"weight": 9
+},
+{
+"display": "Bernardo Silva",
+"aliases": [
+"bernardo silva",
+"silva"
+],
+"weight": 9
+},
+{
+"display": "Bruno Fernandes",
+"aliases": [
+"bruno fernandes"
+],
+"weight": 9
+},
+{
+"display": "Cole Palmer",
+"aliases": [
+"cole palmer",
+"palmer"
+],
+"weight": 9
+},
+{
+"display": "Declan Rice",
+"aliases": [
+"declan rice",
+"rice"
+],
+"weight": 9
+},
+{
+"display": "Trent Alexander-Arnold",
+"aliases": [
+"trent alexander arnold",
+"alexander arnold",
+"trent"
+],
+"weight": 9
+},
+{
+"display": "Pedri",
+"aliases": [
+"pedri"
+],
+"weight": 9
+},
+{
+"display": "Gavi",
+"aliases": [
+"gavi"
+],
+"weight": 9
+},
+{
+"display": "Eduardo Camavinga",
+"aliases": [
+"eduardo camavinga",
+"camavinga"
+],
+"weight": 9
+},
+{
+"display": "Aurélien Tchouaméni",
+"aliases": [
+"aurelien tchouameni",
+"tchouameni"
+],
+"weight": 9
+},
+{
+"display": "Antonio Rüdiger",
+"aliases": [
+"antonio rudiger",
+"rudiger"
+],
+"weight": 9
+},
+{
+"display": "Marcus Rashford",
+"aliases": [
+"marcus rashford",
+"rashford"
+],
+"weight": 8
+},
+{
+"display": "Raheem Sterling",
+"aliases": [
+"raheem sterling",
+"sterling"
+],
+"weight": 8
+},
+{
+"display": "Jack Grealish",
+"aliases": [
+"jack grealish",
+"grealish"
+],
+"weight": 8
+},
+{
+"display": "Mason Mount",
+"aliases": [
+"mason mount",
+"mount"
+],
+"weight": 8
+},
+{
+"display": "Jadon Sancho",
+"aliases": [
+"jadon sancho",
+"sancho"
+],
+"weight": 8
+},
+{
+"display": "Dušan Tadić",
+"aliases": [
+"dusan tadic",
+"tadic"
+],
+"weight": 8
+},
+{
+"display": "Aleksandar Mitrović",
+"aliases": [
+"aleksandar mitrovic",
+"mitrovic"
+],
+"weight": 8
+},
+{
+"display": "Nemanja Vidić",
+"aliases": [
+"nemanja vidic",
+"vidic"
+],
+"weight": 8
+},
+{
+"display": "Dejan Stanković",
+"aliases": [
+"dejan stankovic",
+"stankovic"
+],
+"weight": 8
+},
+{
+"display": "Dragan Stojković",
+"aliases": [
+"dragan stojkovic",
+"piksi",
+"stojkovic"
+],
+"weight": 8
+},
+{
+"display": "Predrag Mijatović",
+"aliases": [
+"predrag mijatovic",
+"mijatovic"
+],
+"weight": 8
+},
+{
+"display": "Siniša Mihajlović",
+"aliases": [
+"sinisa mihajlovic",
+"mihajlovic"
+],
+"weight": 8
+},
+{
+"display": "Edin Džeko",
+"aliases": [
+"edin dzeko",
+"dzeko"
+],
+"weight": 8
+},
+{
+"display": "Miralem Pjanić",
+"aliases": [
+"miralem pjanic",
+"pjanic"
+],
+"weight": 8
+},
+{
+"display": "Zlatko Zahovič",
+"aliases": [
+"zlatko zahovic",
+"zahovic"
+],
+"weight": 8
+},
+{
+"display": "Samir Handanović",
+"aliases": [
+"samir handanovic",
+"handanovic"
+],
+"weight": 8
+},
+{
+"display": "Jan Oblak",
+"aliases": [
+"jan oblak",
+"oblak"
+],
+"weight": 7
+},
+{
+"display": "Peter Schmeichel",
+"aliases": [
+"peter schmeichel",
+"schmeichel"
+],
+"weight": 7
+},
+{
+"display": "Petr Čech",
+"aliases": [
+"petr cech",
+"cech"
+],
+"weight": 7
+},
+{
+"display": "Pavel Nedvěd",
+"aliases": [
+"pavel nedved",
+"nedved"
+],
+"weight": 7
+},
+{
+"display": "Oliver Kahn",
+"aliases": [
+"oliver kahn",
+"kahn"
+],
+"weight": 7
+},
+{
+"display": "Lev Jašin",
+"aliases": [
+"lev jasin",
+"jasin",
+"yashin"
+],
+"weight": 7
+}
+]
+},
+{
+"slug": "vezni-igrac",
+"name": "Vezni igrač",
+"answers": [
+{
+"display": "Luka Modrić",
+"aliases": [
+"luka modric",
+"modric"
+],
+"weight": 1000
+},
+{
+"display": "Toni Kroos",
+"aliases": [
+"toni kroos",
+"kroos"
+],
+"weight": 500
+},
+{
+"display": "Andrés Iniesta",
+"aliases": [
+"andres iniesta",
+"iniesta"
+],
+"weight": 333
+},
+{
+"display": "Xavi Hernández",
+"aliases": [
+"xavi hernandez",
+"xavi"
+],
+"weight": 250
+},
+{
+"display": "Andrea Pirlo",
+"aliases": [
+"andrea pirlo",
+"pirlo"
+],
+"weight": 200
+},
+{
+"display": "Steven Gerrard",
+"aliases": [
+"steven gerrard",
+"gerrard"
+],
+"weight": 167
+},
+{
+"display": "Frank Lampard",
+"aliases": [
+"frank lampard",
+"lampard"
+],
+"weight": 143
+},
+{
+"display": "Zinedine Zidane",
+"aliases": [
+"zinedine zidane",
+"zidane"
+],
+"weight": 125
+},
+{
+"display": "Paul Scholes",
+"aliases": [
+"paul scholes",
+"scholes"
+],
+"weight": 111
+},
+{
+"display": "Kevin De Bruyne",
+"aliases": [
+"kevin de bruyne",
+"de bruyne",
+"bruyne"
+],
+"weight": 100
+},
+{
+"display": "Casemiro",
+"aliases": [
+"casemiro"
+],
+"weight": 91
+},
+{
+"display": "Sergio Busquets",
+"aliases": [
+"sergio busquets",
+"busquets"
+],
+"weight": 83
+},
+{
+"display": "Marcelo Brozović",
+"aliases": [
+"marcelo brozovic",
+"brozovic"
+],
+"weight": 77
+},
+{
+"display": "Mateo Kovačić",
+"aliases": [
+"mateo kovacic",
+"kovacic"
+],
+"weight": 71
+},
+{
+"display": "Ivan Rakitić",
+"aliases": [
+"ivan rakitic",
+"rakitic"
+],
+"weight": 67
+},
+{
+"display": "Zvonimir Boban",
+"aliases": [
+"zvonimir boban",
+"boban"
+],
+"weight": 62
+},
+{
+"display": "Robert Prosinečki",
+"aliases": [
+"robert prosinecki",
+"prosinecki"
+],
+"weight": 59
+},
+{
+"display": "Aljoša Asanović",
+"aliases": [
+"aljosa asanovic",
+"asanovic"
+],
+"weight": 56
+},
+{
+"display": "Niko Kranjčar",
+"aliases": [
+"niko kranjcar"
+],
+"weight": 53
+},
+{
+"display": "Paul Pogba",
+"aliases": [
+"paul pogba",
+"pogba"
+],
+"weight": 50
+},
+{
+"display": "N'Golo Kanté",
+"aliases": [
+"n golo kante",
+"kante"
+],
+"weight": 48
+},
+{
+"display": "Rodri",
+"aliases": [
+"rodri"
+],
+"weight": 45
+},
+{
+"display": "Declan Rice",
+"aliases": [
+"declan rice",
+"rice"
+],
+"weight": 43
+},
+{
+"display": "Jude Bellingham",
+"aliases": [
+"jude bellingham",
+"bellingham"
+],
+"weight": 42
+},
+{
+"display": "Bruno Fernandes",
+"aliases": [
+"bruno fernandes"
+],
+"weight": 40
+},
+{
+"display": "Federico Valverde",
+"aliases": [
+"federico valverde",
+"valverde"
+],
+"weight": 38
+},
+{
+"display": "Eduardo Camavinga",
+"aliases": [
+"eduardo camavinga",
+"camavinga"
+],
+"weight": 37
+},
+{
+"display": "Aurélien Tchouaméni",
+"aliases": [
+"aurelien tchouameni",
+"tchouameni"
+],
+"weight": 36
+},
+{
+"display": "Pedri",
+"aliases": [
+"pedri"
+],
+"weight": 34
+},
+{
+"display": "Gavi",
+"aliases": [
+"gavi"
+],
+"weight": 33
+},
+{
+"display": "Joshua Kimmich",
+"aliases": [
+"joshua kimmich",
+"kimmich"
+],
+"weight": 32
+},
+{
+"display": "İlkay Gündoğan",
+"aliases": [
+"ilkay gundogan",
+"gundogan"
+],
+"weight": 31
+},
+{
+"display": "Bastian Schweinsteiger",
+"aliases": [
+"bastian schweinsteiger",
+"schweinsteiger"
+],
+"weight": 30
+},
+{
+"display": "Michael Ballack",
+"aliases": [
+"michael ballack",
+"ballack"
+],
+"weight": 29
+},
+{
+"display": "Lothar Matthäus",
+"aliases": [
+"lothar matthaus",
+"matthaus"
+],
+"weight": 29
+},
+{
+"display": "Roy Keane",
+"aliases": [
+"roy keane",
+"keane"
+],
+"weight": 28
+},
+{
+"display": "Patrick Vieira",
+"aliases": [
+"patrick vieira",
+"vieira"
+],
+"weight": 27
+},
+{
+"display": "Claude Makélélé",
+"aliases": [
+"claude makelele",
+"makelele"
+],
+"weight": 26
+},
+{
+"display": "Xabi Alonso",
+"aliases": [
+"xabi alonso",
+"alonso"
+],
+"weight": 26
+},
+{
+"display": "Clarence Seedorf",
+"aliases": [
+"clarence seedorf",
+"seedorf"
+],
+"weight": 25
+},
+{
+"display": "Edgar Davids",
+"aliases": [
+"edgar davids",
+"davids"
+],
+"weight": 24
+},
+{
+"display": "Gennaro Gattuso",
+"aliases": [
+"gennaro gattuso",
+"gattuso"
+],
+"weight": 24
+},
+{
+"display": "Daniele De Rossi",
+"aliases": [
+"daniele de rossi",
+"de rossi",
+"rossi"
+],
+"weight": 23
+},
+{
+"display": "Marco Verratti",
+"aliases": [
+"marco verratti",
+"verratti"
+],
+"weight": 23
+},
+{
+"display": "Nicolò Barella",
+"aliases": [
+"nicolo barella",
+"barella"
+],
+"weight": 22
+},
+{
+"display": "Sandro Tonali",
+"aliases": [
+"sandro tonali",
+"tonali"
+],
+"weight": 22
+},
+{
+"display": "Thiago Alcântara",
+"aliases": [
+"thiago alcantara",
+"thiago",
+"alcantara"
+],
+"weight": 21
+},
+{
+"display": "Cesc Fàbregas",
+"aliases": [
+"cesc fabregas",
+"fabregas"
+],
+"weight": 21
+},
+{
+"display": "David Silva",
+"aliases": [
+"david silva",
+"silva"
+],
+"weight": 20
+},
+{
+"display": "Juan Mata",
+"aliases": [
+"juan mata",
+"mata"
+],
+"weight": 20
+},
+{
+"display": "Arturo Vidal",
+"aliases": [
+"arturo vidal",
+"vidal"
+],
+"weight": 20
+},
+{
+"display": "Javier Mascherano",
+"aliases": [
+"javier mascherano",
+"mascherano"
+],
+"weight": 19
+},
+{
+"display": "Fernandinho",
+"aliases": [
+"fernandinho"
+],
+"weight": 19
+},
+{
+"display": "Thiago Motta",
+"aliases": [
+"thiago motta",
+"motta"
+],
+"weight": 19
+},
+{
+"display": "Wesley Sneijder",
+"aliases": [
+"wesley sneijder",
+"sneijder"
+],
+"weight": 18
+},
+{
+"display": "Ruud Gullit",
+"aliases": [
+"ruud gullit",
+"gullit"
+],
+"weight": 18
+},
+{
+"display": "Frank Rijkaard",
+"aliases": [
+"frank rijkaard",
+"rijkaard"
+],
+"weight": 18
+},
+{
+"display": "Michel Platini",
+"aliases": [
+"michel platini",
+"platini"
+],
+"weight": 17
+},
+{
+"display": "Roberto Donadoni",
+"aliases": [
+"roberto donadoni",
+"donadoni"
+],
+"weight": 17
+},
+{
+"display": "Dejan Stanković",
+"aliases": [
+"dejan stankovic",
+"stankovic"
+],
+"weight": 17
+},
+{
+"display": "Pavel Nedvěd",
+"aliases": [
+"pavel nedved",
+"nedved"
+],
+"weight": 16
+},
+{
+"display": "Kaká",
+"aliases": [
+"kaka"
+],
+"weight": 16
+},
+{
+"display": "Ronaldinho",
+"aliases": [
+"ronaldinho"
+],
+"weight": 16
+},
+{
+"display": "Mesut Özil",
+"aliases": [
+"mesut ozil",
+"ozil"
+],
+"weight": 16
+},
+{
+"display": "James Rodríguez",
+"aliases": [
+"james rodriguez",
+"james",
+"rodriguez"
+],
+"weight": 15
+},
+{
+"display": "Philippe Coutinho",
+"aliases": [
+"philippe coutinho",
+"coutinho"
+],
+"weight": 15
+},
+{
+"display": "Thomas Partey",
+"aliases": [
+"thomas partey",
+"partey"
+],
+"weight": 15
+},
+{
+"display": "Granit Xhaka",
+"aliases": [
+"granit xhaka",
+"xhaka"
+],
+"weight": 15
+},
+{
+"display": "Martin Ødegaard",
+"aliases": [
+"martin odegaard",
+"odegaard"
+],
+"weight": 14
+},
+{
+"display": "Phil Foden",
+"aliases": [
+"phil foden",
+"foden"
+],
+"weight": 14
+},
+{
+"display": "Florian Wirtz",
+"aliases": [
+"florian wirtz",
+"wirtz"
+],
+"weight": 14
+},
+{
+"display": "Jamal Musiala",
+"aliases": [
+"jamal musiala",
+"musiala"
+],
+"weight": 14
+},
+{
+"display": "Alexis Mac Allister",
+"aliases": [
+"alexis mac allister",
+"mac allister",
+"allister"
+],
+"weight": 14
+},
+{
+"display": "Enzo Fernández",
+"aliases": [
+"enzo fernandez",
+"enzo"
+],
+"weight": 14
+},
+{
+"display": "Moisés Caicedo",
+"aliases": [
+"moises caicedo",
+"caicedo"
+],
+"weight": 13
+},
+{
+"display": "Joao Neves",
+"aliases": [
+"joao neves",
+"neves"
+],
+"weight": 13
+},
+{
+"display": "Vitinha",
+"aliases": [
+"vitinha"
+],
+"weight": 13
+},
+{
+"display": "Fabián Ruiz",
+"aliases": [
+"fabian ruiz",
+"ruiz"
+],
+"weight": 13
+},
+{
+"display": "Mikel Merino",
+"aliases": [
+"mikel merino",
+"merino"
+],
+"weight": 13
+},
+{
+"display": "Dani Olmo",
+"aliases": [
+"dani olmo",
+"olmo"
+],
+"weight": 12
+}
+]
+},
+{
+"slug": "branic",
+"name": "Branič (obrambeni igrač)",
+"answers": [
+{
+"display": "Virgil van Dijk",
+"aliases": [
+"virgil van dijk",
+"van dijk",
+"dijk"
+],
+"weight": 1000
+},
+{
+"display": "Sergio Ramos",
+"aliases": [
+"sergio ramos",
+"ramos"
+],
+"weight": 500
+},
+{
+"display": "Gerard Piqué",
+"aliases": [
+"gerard pique",
+"pique"
+],
+"weight": 333
+},
+{
+"display": "Carles Puyol",
+"aliases": [
+"carles puyol",
+"puyol"
+],
+"weight": 250
+},
+{
+"display": "Paolo Maldini",
+"aliases": [
+"paolo maldini",
+"maldini"
+],
+"weight": 200
+},
+{
+"display": "Franco Baresi",
+"aliases": [
+"franco baresi",
+"baresi"
+],
+"weight": 167
+},
+{
+"display": "Fabio Cannavaro",
+"aliases": [
+"fabio cannavaro",
+"cannavaro"
+],
+"weight": 143
+},
+{
+"display": "Alessandro Nesta",
+"aliases": [
+"alessandro nesta",
+"nesta"
+],
+"weight": 125
+},
+{
+"display": "Giorgio Chiellini",
+"aliases": [
+"giorgio chiellini",
+"chiellini"
+],
+"weight": 111
+},
+{
+"display": "Leonardo Bonucci",
+"aliases": [
+"leonardo bonucci",
+"bonucci"
+],
+"weight": 100
+},
+{
+"display": "Franz Beckenbauer",
+"aliases": [
+"franz beckenbauer",
+"beckenbauer"
+],
+"weight": 91
+},
+{
+"display": "Rio Ferdinand",
+"aliases": [
+"rio ferdinand",
+"ferdinand"
+],
+"weight": 83
+},
+{
+"display": "John Terry",
+"aliases": [
+"john terry",
+"terry"
+],
+"weight": 77
+},
+{
+"display": "Nemanja Vidić",
+"aliases": [
+"nemanja vidic",
+"vidic"
+],
+"weight": 71
+},
+{
+"display": "Jaap Stam",
+"aliases": [
+"jaap stam",
+"stam"
+],
+"weight": 67
+},
+{
+"display": "Thiago Silva",
+"aliases": [
+"thiago silva",
+"silva"
+],
+"weight": 62
+},
+{
+"display": "Marquinhos",
+"aliases": [
+"marquinhos"
+],
+"weight": 59
+},
+{
+"display": "Raphaël Varane",
+"aliases": [
+"raphael varane",
+"varane"
+],
+"weight": 56
+},
+{
+"display": "Joško Gvardiol",
+"aliases": [
+"josko gvardiol",
+"gvardiol"
+],
+"weight": 53
+},
+{
+"display": "Dejan Lovren",
+"aliases": [
+"dejan lovren",
+"lovren"
+],
+"weight": 50
+},
+{
+"display": "Domagoj Vida",
+"aliases": [
+"domagoj vida",
+"vida"
+],
+"weight": 48
+},
+{
+"display": "Vedran Ćorluka",
+"aliases": [
+"vedran corluka",
+"corluka"
+],
+"weight": 45
+},
+{
+"display": "Josip Šimunić",
+"aliases": [
+"josip simunic",
+"simunic"
+],
+"weight": 43
+},
+{
+"display": "Robert Kovač",
+"aliases": [
+"robert kovac",
+"kovac"
+],
+"weight": 42
+},
+{
+"display": "Igor Štimac",
+"aliases": [
+"igor stimac",
+"stimac"
+],
+"weight": 40
+},
+{
+"display": "Slaven Bilić",
+"aliases": [
+"slaven bilic",
+"bilic"
+],
+"weight": 38
+},
+{
+"display": "Darijo Srna",
+"aliases": [
+"darijo srna",
+"srna"
+],
+"weight": 37
+},
+{
+"display": "Šime Vrsaljko",
+"aliases": [
+"sime vrsaljko",
+"vrsaljko"
+],
+"weight": 36
+},
+{
+"display": "Ivan Strinić",
+"aliases": [
+"ivan strinic",
+"strinic"
+],
+"weight": 34
+},
+{
+"display": "Josip Juranović",
+"aliases": [
+"josip juranovic",
+"juranovic"
+],
+"weight": 33
+},
+{
+"display": "Borna Sosa",
+"aliases": [
+"borna sosa",
+"sosa"
+],
+"weight": 32
+},
+{
+"display": "Josip Stanišić",
+"aliases": [
+"josip stanisic",
+"stanisic"
+],
+"weight": 31
+},
+{
+"display": "Josip Šutalo",
+"aliases": [
+"josip sutalo",
+"sutalo"
+],
+"weight": 30
+},
+{
+"display": "Duje Ćaleta-Car",
+"aliases": [
+"duje caleta car",
+"caleta car"
+],
+"weight": 29
+},
+{
+"display": "Marcelo",
+"aliases": [
+"marcelo"
+],
+"weight": 29
+},
+{
+"display": "Roberto Carlos",
+"aliases": [
+"roberto carlos",
+"carlos"
+],
+"weight": 28
+},
+{
+"display": "Cafu",
+"aliases": [
+"cafu"
+],
+"weight": 27
+},
+{
+"display": "Dani Alves",
+"aliases": [
+"dani alves",
+"alves"
+],
+"weight": 26
+},
+{
+"display": "Philipp Lahm",
+"aliases": [
+"philipp lahm",
+"lahm"
+],
+"weight": 26
+},
+{
+"display": "Lilian Thuram",
+"aliases": [
+"lilian thuram",
+"thuram"
+],
+"weight": 25
+},
+{
+"display": "Maicon",
+"aliases": [
+"maicon"
+],
+"weight": 24
+},
+{
+"display": "Javier Zanetti",
+"aliases": [
+"javier zanetti",
+"zanetti"
+],
+"weight": 24
+},
+{
+"display": "Trent Alexander-Arnold",
+"aliases": [
+"trent alexander arnold",
+"alexander arnold",
+"trent"
+],
+"weight": 23
+},
+{
+"display": "Kyle Walker",
+"aliases": [
+"kyle walker",
+"walker"
+],
+"weight": 23
+},
+{
+"display": "Andrew Robertson",
+"aliases": [
+"andrew robertson",
+"robertson"
+],
+"weight": 22
+},
+{
+"display": "Achraf Hakimi",
+"aliases": [
+"achraf hakimi",
+"hakimi"
+],
+"weight": 22
+},
+{
+"display": "Theo Hernández",
+"aliases": [
+"theo hernandez"
+],
+"weight": 21
+},
+{
+"display": "Alphonso Davies",
+"aliases": [
+"alphonso davies",
+"davies"
+],
+"weight": 21
+},
+{
+"display": "Jordi Alba",
+"aliases": [
+"jordi alba",
+"alba"
+],
+"weight": 20
+},
+{
+"display": "Ashley Cole",
+"aliases": [
+"ashley cole",
+"cole"
+],
+"weight": 20
+},
+{
+"display": "Patrice Evra",
+"aliases": [
+"patrice evra",
+"evra"
+],
+"weight": 20
+},
+{
+"display": "Gary Neville",
+"aliases": [
+"gary neville",
+"neville"
+],
+"weight": 19
+},
+{
+"display": "Antonio Rüdiger",
+"aliases": [
+"antonio rudiger",
+"rudiger"
+],
+"weight": 19
+},
+{
+"display": "Matthijs de Ligt",
+"aliases": [
+"matthijs de ligt",
+"de ligt",
+"ligt"
+],
+"weight": 19
+},
+{
+"display": "Rúben Dias",
+"aliases": [
+"ruben dias",
+"dias"
+],
+"weight": 18
+},
+{
+"display": "John Stones",
+"aliases": [
+"john stones",
+"stones"
+],
+"weight": 18
+},
+{
+"display": "Harry Maguire",
+"aliases": [
+"harry maguire",
+"maguire"
+],
+"weight": 18
+},
+{
+"display": "Kalidou Koulibaly",
+"aliases": [
+"kalidou koulibaly",
+"koulibaly"
+],
+"weight": 17
+},
+{
+"display": "Éder Militão",
+"aliases": [
+"eder militao",
+"militao"
+],
+"weight": 17
+},
+{
+"display": "David Alaba",
+"aliases": [
+"david alaba",
+"alaba"
+],
+"weight": 17
+},
+{
+"display": "Jérôme Boateng",
+"aliases": [
+"jerome boateng",
+"boateng"
+],
+"weight": 16
+},
+{
+"display": "Mats Hummels",
+"aliases": [
+"mats hummels",
+"hummels"
+],
+"weight": 16
+},
+{
+"display": "Pepe",
+"aliases": [
+"pepe"
+],
+"weight": 16
+},
+{
+"display": "Iván Helguera",
+"aliases": [
+"ivan helguera",
+"helguera"
+],
+"weight": 16
+},
+{
+"display": "Fernando Hierro",
+"aliases": [
+"fernando hierro",
+"hierro"
+],
+"weight": 15
+},
+{
+"display": "Laurent Blanc",
+"aliases": [
+"laurent blanc",
+"blanc"
+],
+"weight": 15
+},
+{
+"display": "Marcel Desailly",
+"aliases": [
+"marcel desailly",
+"desailly"
+],
+"weight": 15
+},
+{
+"display": "Bobby Moore",
+"aliases": [
+"bobby moore",
+"moore"
+],
+"weight": 15
+},
+{
+"display": "Daniel Passarella",
+"aliases": [
+"daniel passarella",
+"passarella"
+],
+"weight": 14
+},
+{
+"display": "Ronald Koeman",
+"aliases": [
+"ronald koeman",
+"koeman"
+],
+"weight": 14
+},
+{
+"display": "Matthias Sammer",
+"aliases": [
+"matthias sammer",
+"sammer"
+],
+"weight": 14
+},
+{
+"display": "Aleksandar Kolarov",
+"aliases": [
+"aleksandar kolarov",
+"kolarov"
+],
+"weight": 14
+},
+{
+"display": "Branislav Ivanović",
+"aliases": [
+"branislav ivanovic",
+"ivanovic"
+],
+"weight": 14
+}
+]
+},
+{
+"slug": "vratar",
+"name": "Vratar",
+"answers": [
+{
+"display": "Gianluigi Buffon",
+"aliases": [
+"gianluigi buffon",
+"buffon"
+],
+"weight": 1000
+},
+{
+"display": "Manuel Neuer",
+"aliases": [
+"manuel neuer",
+"neuer"
+],
+"weight": 500
+},
+{
+"display": "Iker Casillas",
+"aliases": [
+"iker casillas",
+"casillas"
+],
+"weight": 333
+},
+{
+"display": "Oliver Kahn",
+"aliases": [
+"oliver kahn",
+"kahn"
+],
+"weight": 250
+},
+{
+"display": "Peter Schmeichel",
+"aliases": [
+"peter schmeichel",
+"schmeichel"
+],
+"weight": 200
+},
+{
+"display": "Lev Jašin",
+"aliases": [
+"lev jasin",
+"jasin",
+"yashin"
+],
+"weight": 167
+},
+{
+"display": "Thibaut Courtois",
+"aliases": [
+"thibaut courtois",
+"courtois"
+],
+"weight": 143
+},
+{
+"display": "Alisson Becker",
+"aliases": [
+"alisson becker",
+"alisson",
+"becker"
+],
+"weight": 125
+},
+{
+"display": "Ederson",
+"aliases": [
+"ederson"
+],
+"weight": 111
+},
+{
+"display": "Jan Oblak",
+"aliases": [
+"jan oblak",
+"oblak"
+],
+"weight": 100
+},
+{
+"display": "Marc-André ter Stegen",
+"aliases": [
+"marc andre ter stegen",
+"ter stegen",
+"stegen"
+],
+"weight": 91
+},
+{
+"display": "Petr Čech",
+"aliases": [
+"petr cech",
+"cech"
+],
+"weight": 83
+},
+{
+"display": "Edwin van der Sar",
+"aliases": [
+"edwin van der sar",
+"van der sar",
+"sar"
+],
+"weight": 77
+},
+{
+"display": "David de Gea",
+"aliases": [
+"david de gea",
+"de gea",
+"gea"
+],
+"weight": 71
+},
+{
+"display": "Hugo Lloris",
+"aliases": [
+"hugo lloris",
+"lloris"
+],
+"weight": 67
+},
+{
+"display": "Dino Zoff",
+"aliases": [
+"dino zoff",
+"zoff"
+],
+"weight": 62
+},
+{
+"display": "Gordon Banks",
+"aliases": [
+"gordon banks",
+"banks"
+],
+"weight": 59
+},
+{
+"display": "Peter Shilton",
+"aliases": [
+"peter shilton",
+"shilton"
+],
+"weight": 56
+},
+{
+"display": "Pepe Reina",
+"aliases": [
+"pepe reina",
+"reina"
+],
+"weight": 53
+},
+{
+"display": "Víctor Valdés",
+"aliases": [
+"victor valdes",
+"valdes"
+],
+"weight": 50
+},
+{
+"display": "Samir Handanović",
+"aliases": [
+"samir handanovic",
+"handanovic"
+],
+"weight": 48
+},
+{
+"display": "Gianluigi Donnarumma",
+"aliases": [
+"gianluigi donnarumma",
+"donnarumma"
+],
+"weight": 45
+},
+{
+"display": "Emiliano Martínez",
+"aliases": [
+"emiliano martinez",
+"emi martinez",
+"martinez"
+],
+"weight": 43
+},
+{
+"display": "Keylor Navas",
+"aliases": [
+"keylor navas",
+"navas"
+],
+"weight": 42
+},
+{
+"display": "Jordan Pickford",
+"aliases": [
+"jordan pickford",
+"pickford"
+],
+"weight": 40
+},
+{
+"display": "Aaron Ramsdale",
+"aliases": [
+"aaron ramsdale",
+"ramsdale"
+],
+"weight": 38
+},
+{
+"display": "Mike Maignan",
+"aliases": [
+"mike maignan",
+"maignan"
+],
+"weight": 37
+},
+{
+"display": "Yann Sommer",
+"aliases": [
+"yann sommer",
+"sommer"
+],
+"weight": 36
+},
+{
+"display": "Tim Howard",
+"aliases": [
+"tim howard",
+"howard"
+],
+"weight": 34
+},
+{
+"display": "Jerzy Dudek",
+"aliases": [
+"jerzy dudek",
+"dudek"
+],
+"weight": 33
+},
+{
+"display": "Rüştü Reçber",
+"aliases": [
+"rustu recber",
+"rustu",
+"recber"
+],
+"weight": 32
+},
+{
+"display": "Fabien Barthez",
+"aliases": [
+"fabien barthez",
+"barthez"
+],
+"weight": 31
+},
+{
+"display": "Angelo Peruzzi",
+"aliases": [
+"angelo peruzzi",
+"peruzzi"
+],
+"weight": 30
+},
+{
+"display": "Francesco Toldo",
+"aliases": [
+"francesco toldo",
+"toldo"
+],
+"weight": 29
+},
+{
+"display": "Dominik Livaković",
+"aliases": [
+"dominik livakovic",
+"livakovic"
+],
+"weight": 29
+},
+{
+"display": "Danijel Subašić",
+"aliases": [
+"danijel subasic",
+"subasic"
+],
+"weight": 28
+},
+{
+"display": "Stipe Pletikosa",
+"aliases": [
+"stipe pletikosa",
+"pletikosa"
+],
+"weight": 27
+},
+{
+"display": "Ivica Kralj",
+"aliases": [
+"ivica kralj",
+"kralj"
+],
+"weight": 26
+},
+{
+"display": "Tomislav Butina",
+"aliases": [
+"tomislav butina",
+"butina"
+],
+"weight": 26
+},
+{
+"display": "Vedran Runje",
+"aliases": [
+"vedran runje",
+"runje"
+],
+"weight": 25
+},
+{
+"display": "Dražen Ladić",
+"aliases": [
+"drazen ladic",
+"ladic"
+],
+"weight": 24
+},
+{
+"display": "Ivan Vargić",
+"aliases": [
+"ivan vargic",
+"vargic"
+],
+"weight": 24
+},
+{
+"display": "Josip Posavec",
+"aliases": [
+"josip posavec",
+"posavec"
+],
+"weight": 23
+},
+{
+"display": "Ivica Ivušić",
+"aliases": [
+"ivica ivusic",
+"ivusic"
+],
+"weight": 23
+},
+{
+"display": "Nediljko Labrović",
+"aliases": [
+"nediljko labrovic",
+"labrovic"
+],
+"weight": 22
+},
+{
+"display": "Ivor Pandur",
+"aliases": [
+"ivor pandur",
+"pandur"
+],
+"weight": 22
+},
+{
+"display": "Bernd Leno",
+"aliases": [
+"bernd leno",
+"leno"
+],
+"weight": 21
+},
+{
+"display": "Kevin Trapp",
+"aliases": [
+"kevin trapp",
+"trapp"
+],
+"weight": 21
+},
+{
+"display": "Robert Enke",
+"aliases": [
+"robert enke",
+"enke"
+],
+"weight": 20
+},
+{
+"display": "Jens Lehmann",
+"aliases": [
+"jens lehmann",
+"lehmann"
+],
+"weight": 20
+},
+{
+"display": "Andreas Köpke",
+"aliases": [
+"andreas kopke",
+"kopke"
+],
+"weight": 20
+},
+{
+"display": "Sepp Maier",
+"aliases": [
+"sepp maier",
+"maier"
+],
+"weight": 19
+},
+{
+"display": "Toni Schumacher",
+"aliases": [
+"toni schumacher",
+"schumacher"
+],
+"weight": 19
+},
+{
+"display": "Claudio Bravo",
+"aliases": [
+"claudio bravo",
+"bravo"
+],
+"weight": 19
+},
+{
+"display": "Sergio Romero",
+"aliases": [
+"sergio romero",
+"romero"
+],
+"weight": 18
+},
+{
+"display": "Wojciech Szczęsny",
+"aliases": [
+"wojciech szczesny",
+"szczesny"
+],
+"weight": 18
+},
+{
+"display": "Łukasz Fabiański",
+"aliases": [
+"lukasz fabianski",
+"fabianski"
+],
+"weight": 18
+},
+{
+"display": "Artur Boruc",
+"aliases": [
+"artur boruc",
+"boruc"
+],
+"weight": 17
+},
+{
+"display": "Rui Patrício",
+"aliases": [
+"rui patricio",
+"patricio"
+],
+"weight": 17
+},
+{
+"display": "Diogo Costa",
+"aliases": [
+"diogo costa",
+"costa"
+],
+"weight": 17
+},
+{
+"display": "Mile Svilar",
+"aliases": [
+"mile svilar",
+"svilar"
+],
+"weight": 16
+},
+{
+"display": "Gianluca Pagliuca",
+"aliases": [
+"gianluca pagliuca",
+"pagliuca"
+],
+"weight": 16
+}
+]
+},
+{
+"slug": "brazilski-nogometas",
+"name": "Brazilski nogometaš",
+"answers": [
+{
+"display": "Pelé",
+"aliases": [
+"pele"
+],
+"weight": 1000
+},
+{
+"display": "Ronaldo Nazário",
+"aliases": [
+"ronaldo nazario",
+"ronaldo",
+"ronaldo fenomen",
+"r9",
+"nazario"
+],
+"weight": 500
+},
+{
+"display": "Ronaldinho",
+"aliases": [
+"ronaldinho"
+],
+"weight": 333
+},
+{
+"display": "Neymar",
+"aliases": [
+"neymar"
+],
+"weight": 250
+},
+{
+"display": "Romário",
+"aliases": [
+"romario"
+],
+"weight": 200
+},
+{
+"display": "Rivaldo",
+"aliases": [
+"rivaldo"
+],
+"weight": 167
+},
+{
+"display": "Kaká",
+"aliases": [
+"kaka"
+],
+"weight": 143
+},
+{
+"display": "Zico",
+"aliases": [
+"zico"
+],
+"weight": 125
+},
+{
+"display": "Garrincha",
+"aliases": [
+"garrincha"
+],
+"weight": 111
+},
+{
+"display": "Sócrates",
+"aliases": [
+"socrates"
+],
+"weight": 100
+},
+{
+"display": "Jairzinho",
+"aliases": [
+"jairzinho"
+],
+"weight": 91
+},
+{
+"display": "Rivelino",
+"aliases": [
+"rivelino"
+],
+"weight": 83
+},
+{
+"display": "Tostão",
+"aliases": [
+"tostao"
+],
+"weight": 77
+},
+{
+"display": "Carlos Alberto",
+"aliases": [
+"carlos alberto",
+"alberto"
+],
+"weight": 71
+},
+{
+"display": "Cafu",
+"aliases": [
+"cafu"
+],
+"weight": 67
+},
+{
+"display": "Roberto Carlos",
+"aliases": [
+"roberto carlos",
+"carlos"
+],
+"weight": 62
+},
+{
+"display": "Dani Alves",
+"aliases": [
+"dani alves",
+"alves"
+],
+"weight": 59
+},
+{
+"display": "Marcelo",
+"aliases": [
+"marcelo"
+],
+"weight": 56
+},
+{
+"display": "Thiago Silva",
+"aliases": [
+"thiago silva",
+"silva"
+],
+"weight": 53
+},
+{
+"display": "Marquinhos",
+"aliases": [
+"marquinhos"
+],
+"weight": 50
+},
+{
+"display": "Casemiro",
+"aliases": [
+"casemiro"
+],
+"weight": 48
+},
+{
+"display": "Fernandinho",
+"aliases": [
+"fernandinho"
+],
+"weight": 45
+},
+{
+"display": "Philippe Coutinho",
+"aliases": [
+"philippe coutinho",
+"coutinho"
+],
+"weight": 43
+},
+{
+"display": "Vinícius Júnior",
+"aliases": [
+"vinicius junior",
+"vinicius",
+"vini jr",
+"junior"
+],
+"weight": 42
+},
+{
+"display": "Rodrygo",
+"aliases": [
+"rodrygo"
+],
+"weight": 40
+},
+{
+"display": "Raphinha",
+"aliases": [
+"raphinha"
+],
+"weight": 38
+},
+{
+"display": "Richarlison",
+"aliases": [
+"richarlison"
+],
+"weight": 37
+},
+{
+"display": "Gabriel Jesus",
+"aliases": [
+"gabriel jesus",
+"jesus"
+],
+"weight": 36
+},
+{
+"display": "Roberto Firmino",
+"aliases": [
+"roberto firmino",
+"firmino"
+],
+"weight": 34
+},
+{
+"display": "Alisson Becker",
+"aliases": [
+"alisson becker",
+"alisson",
+"becker"
+],
+"weight": 33
+},
+{
+"display": "Ederson",
+"aliases": [
+"ederson"
+],
+"weight": 32
+},
+{
+"display": "Lucas Paquetá",
+"aliases": [
+"lucas paqueta",
+"paqueta"
+],
+"weight": 31
+},
+{
+"display": "Bruno Guimarães",
+"aliases": [
+"bruno guimaraes",
+"guimaraes"
+],
+"weight": 30
+},
+{
+"display": "Éder Militão",
+"aliases": [
+"eder militao",
+"militao"
+],
+"weight": 29
+},
+{
+"display": "Gabriel Magalhães",
+"aliases": [
+"gabriel magalhaes",
+"magalhaes"
+],
+"weight": 29
+},
+{
+"display": "Fred",
+"aliases": [
+"fred"
+],
+"weight": 28
+},
+{
+"display": "Hulk",
+"aliases": [
+"hulk"
+],
+"weight": 27
+},
+{
+"display": "Willian",
+"aliases": [
+"willian"
+],
+"weight": 26
+},
+{
+"display": "Oscar",
+"aliases": [
+"oscar"
+],
+"weight": 26
+},
+{
+"display": "Ramires",
+"aliases": [
+"ramires"
+],
+"weight": 25
+},
+{
+"display": "Lucas Moura",
+"aliases": [
+"lucas moura",
+"moura"
+],
+"weight": 24
+},
+{
+"display": "David Luiz",
+"aliases": [
+"david luiz",
+"luiz"
+],
+"weight": 24
+},
+{
+"display": "Diego Costa",
+"aliases": [
+"diego costa",
+"costa"
+],
+"weight": 23
+},
+{
+"display": "Adriano",
+"aliases": [
+"adriano"
+],
+"weight": 23
+},
+{
+"display": "Robinho",
+"aliases": [
+"robinho"
+],
+"weight": 22
+},
+{
+"display": "Denílson",
+"aliases": [
+"denilson"
+],
+"weight": 22
+},
+{
+"display": "Juninho Pernambucano",
+"aliases": [
+"juninho pernambucano",
+"juninho",
+"pernambucano"
+],
+"weight": 21
+},
+{
+"display": "Edmundo",
+"aliases": [
+"edmundo"
+],
+"weight": 21
+},
+{
+"display": "Bebeto",
+"aliases": [
+"bebeto"
+],
+"weight": 20
+},
+{
+"display": "Dunga",
+"aliases": [
+"dunga"
+],
+"weight": 20
+},
+{
+"display": "Taffarel",
+"aliases": [
+"taffarel"
+],
+"weight": 20
+},
+{
+"display": "Júlio César",
+"aliases": [
+"julio cesar",
+"cesar"
+],
+"weight": 19
+},
+{
+"display": "Lúcio",
+"aliases": [
+"lucio"
+],
+"weight": 19
+},
+{
+"display": "Juan",
+"aliases": [
+"juan"
+],
+"weight": 19
+},
+{
+"display": "Maicon",
+"aliases": [
+"maicon"
+],
+"weight": 18
+},
+{
+"display": "Gilberto Silva",
+"aliases": [
+"gilberto silva",
+"gilberto"
+],
+"weight": 18
+},
+{
+"display": "Emerson",
+"aliases": [
+"emerson"
+],
+"weight": 18
+},
+{
+"display": "Elano",
+"aliases": [
+"elano"
+],
+"weight": 17
+},
+{
+"display": "Eduardo da Silva",
+"aliases": [
+"eduardo da silva",
+"eduardo"
+],
+"weight": 17
+},
+{
+"display": "Anderson",
+"aliases": [
+"anderson"
+],
+"weight": 17
+},
+{
+"display": "Cássio",
+"aliases": [
+"cassio"
+],
+"weight": 16
+},
+{
+"display": "Gabigol",
+"aliases": [
+"gabigol",
+"gabriel barbosa"
+],
+"weight": 16
+},
+{
+"display": "Endrick",
+"aliases": [
+"endrick"
+],
+"weight": 16
+},
+{
+"display": "Savinho",
+"aliases": [
+"savinho"
+],
+"weight": 16
+},
+{
+"display": "Antony",
+"aliases": [
+"antony"
+],
+"weight": 15
+},
+{
+"display": "Gerson",
+"aliases": [
+"gerson"
+],
+"weight": 15
+},
+{
+"display": "Malcom",
+"aliases": [
+"malcom"
+],
+"weight": 15
+}
+]
+},
+{
+"slug": "engleski-klub",
+"name": "Engleski nogometni klub",
+"answers": [
+{
+"display": "Manchester United",
+"aliases": [
+"manchester united",
+"man united",
+"manchester utd",
+"united"
+],
+"weight": 1000
+},
+{
+"display": "Liverpool",
+"aliases": [
+"liverpool"
+],
+"weight": 500
+},
+{
+"display": "Chelsea",
+"aliases": [
+"chelsea"
+],
+"weight": 333
+},
+{
+"display": "Arsenal",
+"aliases": [
+"arsenal"
+],
+"weight": 250
+},
+{
+"display": "Manchester City",
+"aliases": [
+"manchester city",
+"man city",
+"city"
+],
+"weight": 200
+},
+{
+"display": "Tottenham",
+"aliases": [
+"tottenham",
+"spurs",
+"tottenham hotspur"
+],
+"weight": 167
+},
+{
+"display": "Everton",
+"aliases": [
+"everton"
+],
+"weight": 143
+},
+{
+"display": "Newcastle",
+"aliases": [
+"newcastle",
+"newcastle united"
+],
+"weight": 125
+},
+{
+"display": "West Ham",
+"aliases": [
+"west ham",
+"west ham united"
+],
+"weight": 111
+},
+{
+"display": "Aston Villa",
+"aliases": [
+"aston villa"
+],
+"weight": 100
+},
+{
+"display": "Leeds",
+"aliases": [
+"leeds",
+"leeds united"
+],
+"weight": 91
+},
+{
+"display": "Leicester",
+"aliases": [
+"leicester",
+"leicester city"
+],
+"weight": 83
+},
+{
+"display": "Southampton",
+"aliases": [
+"southampton"
+],
+"weight": 77
+},
+{
+"display": "Brighton",
+"aliases": [
+"brighton",
+"brighton hove albion"
+],
+"weight": 71
+},
+{
+"display": "Crystal Palace",
+"aliases": [
+"crystal palace"
+],
+"weight": 67
+},
+{
+"display": "Wolverhampton",
+"aliases": [
+"wolverhampton",
+"wolves",
+"wolverhampton wanderers"
+],
+"weight": 62
+},
+{
+"display": "Fulham",
+"aliases": [
+"fulham"
+],
+"weight": 59
+},
+{
+"display": "Brentford",
+"aliases": [
+"brentford"
+],
+"weight": 56
+},
+{
+"display": "Nottingham Forest",
+"aliases": [
+"nottingham forest",
+"forest"
+],
+"weight": 53
+},
+{
+"display": "Bournemouth",
+"aliases": [
+"bournemouth"
+],
+"weight": 50
+},
+{
+"display": "Burnley",
+"aliases": [
+"burnley"
+],
+"weight": 48
+},
+{
+"display": "Sheffield United",
+"aliases": [
+"sheffield united"
+],
+"weight": 45
+},
+{
+"display": "Sheffield Wednesday",
+"aliases": [
+"sheffield wednesday"
+],
+"weight": 43
+},
+{
+"display": "Norwich",
+"aliases": [
+"norwich",
+"norwich city"
+],
+"weight": 42
+},
+{
+"display": "Watford",
+"aliases": [
+"watford"
+],
+"weight": 40
+},
+{
+"display": "Stoke",
+"aliases": [
+"stoke",
+"stoke city"
+],
+"weight": 38
+},
+{
+"display": "Sunderland",
+"aliases": [
+"sunderland"
+],
+"weight": 37
+},
+{
+"display": "Middlesbrough",
+"aliases": [
+"middlesbrough"
+],
+"weight": 36
+},
+{
+"display": "West Bromwich",
+"aliases": [
+"west bromwich",
+"west brom",
+"west bromwich albion"
+],
+"weight": 34
+},
+{
+"display": "Blackburn",
+"aliases": [
+"blackburn",
+"blackburn rovers"
+],
+"weight": 33
+},
+{
+"display": "Bolton",
+"aliases": [
+"bolton",
+"bolton wanderers"
+],
+"weight": 32
+},
+{
+"display": "Derby",
+"aliases": [
+"derby",
+"derby county"
+],
+"weight": 31
+},
+{
+"display": "Ipswich",
+"aliases": [
+"ipswich",
+"ipswich town"
+],
+"weight": 30
+},
+{
+"display": "Coventry",
+"aliases": [
+"coventry",
+"coventry city"
+],
+"weight": 29
+},
+{
+"display": "Queens Park Rangers",
+"aliases": [
+"queens park rangers",
+"qpr"
+],
+"weight": 29
+},
+{
+"display": "Swansea",
+"aliases": [
+"swansea",
+"swansea city"
+],
+"weight": 28
+},
+{
+"display": "Cardiff",
+"aliases": [
+"cardiff",
+"cardiff city"
+],
+"weight": 27
+},
+{
+"display": "Wigan",
+"aliases": [
+"wigan",
+"wigan athletic"
+],
+"weight": 26
+},
+{
+"display": "Portsmouth",
+"aliases": [
+"portsmouth"
+],
+"weight": 26
+},
+{
+"display": "Birmingham",
+"aliases": [
+"birmingham",
+"birmingham city"
+],
+"weight": 25
+},
+{
+"display": "Charlton",
+"aliases": [
+"charlton",
+"charlton athletic"
+],
+"weight": 24
+},
+{
+"display": "Reading",
+"aliases": [
+"reading"
+],
+"weight": 24
+},
+{
+"display": "Luton",
+"aliases": [
+"luton",
+"luton town"
+],
+"weight": 23
+},
+{
+"display": "Huddersfield",
+"aliases": [
+"huddersfield",
+"huddersfield town"
+],
+"weight": 23
+},
+{
+"display": "Hull",
+"aliases": [
+"hull",
+"hull city"
+],
+"weight": 22
+},
+{
+"display": "Blackpool",
+"aliases": [
+"blackpool"
+],
+"weight": 22
+},
+{
+"display": "Oldham",
+"aliases": [
+"oldham"
+],
+"weight": 21
+},
+{
+"display": "Wrexham",
+"aliases": [
+"wrexham"
+],
+"weight": 21
+},
+{
+"display": "Millwall",
+"aliases": [
+"millwall"
+],
+"weight": 20
+},
+{
+"display": "Bristol City",
+"aliases": [
+"bristol city"
+],
+"weight": 20
+},
+{
+"display": "Preston",
+"aliases": [
+"preston",
+"preston north end"
+],
+"weight": 20
+},
+{
+"display": "Leyton Orient",
+"aliases": [
+"leyton orient"
+],
+"weight": 19
+},
+{
+"display": "Plymouth",
+"aliases": [
+"plymouth",
+"plymouth argyle"
+],
+"weight": 19
+},
+{
+"display": "Barnsley",
+"aliases": [
+"barnsley"
+],
+"weight": 19
+},
+{
+"display": "Rotherham",
+"aliases": [
+"rotherham"
+],
+"weight": 18
+},
+{
+"display": "Cambridge",
+"aliases": [
+"cambridge"
+],
+"weight": 18
+}
+]
+},
+{
+"slug": "spanjolski-klub",
+"name": "Španjolski nogometni klub",
+"answers": [
+{
+"display": "Real Madrid",
+"aliases": [
+"real madrid",
+"real"
+],
+"weight": 1000
+},
+{
+"display": "Barcelona",
+"aliases": [
+"barcelona",
+"barca",
+"fc barcelona"
+],
+"weight": 500
+},
+{
+"display": "Atlético Madrid",
+"aliases": [
+"atletico madrid",
+"atletico"
+],
+"weight": 333
+},
+{
+"display": "Sevilla",
+"aliases": [
+"sevilla"
+],
+"weight": 250
+},
+{
+"display": "Valencia",
+"aliases": [
+"valencia"
+],
+"weight": 200
+},
+{
+"display": "Villarreal",
+"aliases": [
+"villarreal"
+],
+"weight": 167
+},
+{
+"display": "Real Sociedad",
+"aliases": [
+"real sociedad"
+],
+"weight": 143
+},
+{
+"display": "Athletic Bilbao",
+"aliases": [
+"athletic bilbao",
+"athletic club",
+"athletic"
+],
+"weight": 125
+},
+{
+"display": "Real Betis",
+"aliases": [
+"real betis",
+"betis"
+],
+"weight": 111
+},
+{
+"display": "Espanyol",
+"aliases": [
+"espanyol"
+],
+"weight": 100
+},
+{
+"display": "Celta Vigo",
+"aliases": [
+"celta vigo",
+"celta"
+],
+"weight": 91
+},
+{
+"display": "Deportivo La Coruña",
+"aliases": [
+"deportivo la coruna",
+"deportivo",
+"depor"
+],
+"weight": 83
+},
+{
+"display": "Málaga",
+"aliases": [
+"malaga"
+],
+"weight": 77
+},
+{
+"display": "Getafe",
+"aliases": [
+"getafe"
+],
+"weight": 71
+},
+{
+"display": "Rayo Vallecano",
+"aliases": [
+"rayo vallecano",
+"rayo"
+],
+"weight": 67
+},
+{
+"display": "Osasuna",
+"aliases": [
+"osasuna"
+],
+"weight": 62
+},
+{
+"display": "Mallorca",
+"aliases": [
+"mallorca"
+],
+"weight": 59
+},
+{
+"display": "Alavés",
+"aliases": [
+"alaves"
+],
+"weight": 56
+},
+{
+"display": "Levante",
+"aliases": [
+"levante"
+],
+"weight": 53
+},
+{
+"display": "Granada",
+"aliases": [
+"granada"
+],
+"weight": 50
+},
+{
+"display": "Girona",
+"aliases": [
+"girona"
+],
+"weight": 48
+},
+{
+"display": "Las Palmas",
+"aliases": [
+"las palmas"
+],
+"weight": 45
+},
+{
+"display": "Cádiz",
+"aliases": [
+"cadiz"
+],
+"weight": 43
+},
+{
+"display": "Almería",
+"aliases": [
+"almeria"
+],
+"weight": 42
+},
+{
+"display": "Real Valladolid",
+"aliases": [
+"real valladolid",
+"valladolid"
+],
+"weight": 40
+},
+{
+"display": "Real Zaragoza",
+"aliases": [
+"real zaragoza",
+"zaragoza"
+],
+"weight": 38
+},
+{
+"display": "Sporting Gijón",
+"aliases": [
+"sporting gijon",
+"gijon",
+"sporting de gijon"
+],
+"weight": 37
+},
+{
+"display": "Racing Santander",
+"aliases": [
+"racing santander",
+"racing"
+],
+"weight": 36
+},
+{
+"display": "Tenerife",
+"aliases": [
+"tenerife"
+],
+"weight": 34
+},
+{
+"display": "Elche",
+"aliases": [
+"elche"
+],
+"weight": 33
+},
+{
+"display": "Eibar",
+"aliases": [
+"eibar"
+],
+"weight": 32
+},
+{
+"display": "Huesca",
+"aliases": [
+"huesca"
+],
+"weight": 31
+},
+{
+"display": "Leganés",
+"aliases": [
+"leganes"
+],
+"weight": 30
+},
+{
+"display": "Albacete",
+"aliases": [
+"albacete"
+],
+"weight": 29
+},
+{
+"display": "Murcia",
+"aliases": [
+"murcia"
+],
+"weight": 29
+},
+{
+"display": "Numancia",
+"aliases": [
+"numancia"
+],
+"weight": 28
+},
+{
+"display": "Recreativo Huelva",
+"aliases": [
+"recreativo huelva",
+"recreativo"
+],
+"weight": 27
+},
+{
+"display": "Real Oviedo",
+"aliases": [
+"real oviedo",
+"oviedo"
+],
+"weight": 26
+},
+{
+"display": "Real Mallorca",
+"aliases": [
+"real mallorca"
+],
+"weight": 26
+},
+{
+"display": "Córdoba",
+"aliases": [
+"cordoba"
+],
+"weight": 25
+},
+{
+"display": "Xerez",
+"aliases": [
+"xerez"
+],
+"weight": 24
+},
+{
+"display": "Hércules",
+"aliases": [
+"hercules"
+],
+"weight": 24
+}
+]
+},
+{
+"slug": "talijanski-klub",
+"name": "Talijanski nogometni klub",
+"answers": [
+{
+"display": "Juventus",
+"aliases": [
+"juventus",
+"juve"
+],
+"weight": 1000
+},
+{
+"display": "AC Milan",
+"aliases": [
+"ac milan",
+"milan"
+],
+"weight": 500
+},
+{
+"display": "Inter",
+"aliases": [
+"inter",
+"inter milan",
+"internazionale"
+],
+"weight": 333
+},
+{
+"display": "Napoli",
+"aliases": [
+"napoli"
+],
+"weight": 250
+},
+{
+"display": "Roma",
+"aliases": [
+"roma",
+"as roma"
+],
+"weight": 200
+},
+{
+"display": "Lazio",
+"aliases": [
+"lazio"
+],
+"weight": 167
+},
+{
+"display": "Fiorentina",
+"aliases": [
+"fiorentina"
+],
+"weight": 143
+},
+{
+"display": "Atalanta",
+"aliases": [
+"atalanta"
+],
+"weight": 125
+},
+{
+"display": "Torino",
+"aliases": [
+"torino"
+],
+"weight": 111
+},
+{
+"display": "Sampdoria",
+"aliases": [
+"sampdoria"
+],
+"weight": 100
+},
+{
+"display": "Genoa",
+"aliases": [
+"genoa"
+],
+"weight": 91
+},
+{
+"display": "Bologna",
+"aliases": [
+"bologna"
+],
+"weight": 83
+},
+{
+"display": "Udinese",
+"aliases": [
+"udinese"
+],
+"weight": 77
+},
+{
+"display": "Parma",
+"aliases": [
+"parma"
+],
+"weight": 71
+},
+{
+"display": "Verona",
+"aliases": [
+"verona",
+"hellas verona"
+],
+"weight": 67
+},
+{
+"display": "Cagliari",
+"aliases": [
+"cagliari"
+],
+"weight": 62
+},
+{
+"display": "Sassuolo",
+"aliases": [
+"sassuolo"
+],
+"weight": 59
+},
+{
+"display": "Empoli",
+"aliases": [
+"empoli"
+],
+"weight": 56
+},
+{
+"display": "Lecce",
+"aliases": [
+"lecce"
+],
+"weight": 53
+},
+{
+"display": "Palermo",
+"aliases": [
+"palermo"
+],
+"weight": 50
+},
+{
+"display": "Chievo",
+"aliases": [
+"chievo",
+"chievo verona"
+],
+"weight": 48
+},
+{
+"display": "Brescia",
+"aliases": [
+"brescia"
+],
+"weight": 45
+},
+{
+"display": "Perugia",
+"aliases": [
+"perugia"
+],
+"weight": 43
+},
+{
+"display": "Bari",
+"aliases": [
+"bari"
+],
+"weight": 42
+},
+{
+"display": "Livorno",
+"aliases": [
+"livorno"
+],
+"weight": 40
+},
+{
+"display": "Catania",
+"aliases": [
+"catania"
+],
+"weight": 38
+},
+{
+"display": "Siena",
+"aliases": [
+"siena"
+],
+"weight": 37
+},
+{
+"display": "Reggina",
+"aliases": [
+"reggina"
+],
+"weight": 36
+},
+{
+"display": "Salernitana",
+"aliases": [
+"salernitana"
+],
+"weight": 34
+},
+{
+"display": "Spezia",
+"aliases": [
+"spezia"
+],
+"weight": 33
+},
+{
+"display": "Cremonese",
+"aliases": [
+"cremonese"
+],
+"weight": 32
+},
+{
+"display": "Monza",
+"aliases": [
+"monza"
+],
+"weight": 31
+},
+{
+"display": "Venezia",
+"aliases": [
+"venezia"
+],
+"weight": 30
+},
+{
+"display": "Como",
+"aliases": [
+"como"
+],
+"weight": 29
+},
+{
+"display": "Frosinone",
+"aliases": [
+"frosinone"
+],
+"weight": 29
+},
+{
+"display": "Benevento",
+"aliases": [
+"benevento"
+],
+"weight": 28
+},
+{
+"display": "Crotone",
+"aliases": [
+"crotone"
+],
+"weight": 27
+},
+{
+"display": "Pescara",
+"aliases": [
+"pescara"
+],
+"weight": 26
+},
+{
+"display": "Vicenza",
+"aliases": [
+"vicenza"
+],
+"weight": 26
+},
+{
+"display": "Ascoli",
+"aliases": [
+"ascoli"
+],
+"weight": 25
+},
+{
+"display": "Cesena",
+"aliases": [
+"cesena"
+],
+"weight": 24
+},
+{
+"display": "Modena",
+"aliases": [
+"modena"
+],
+"weight": 24
+},
+{
+"display": "Piacenza",
+"aliases": [
+"piacenza"
+],
+"weight": 23
+},
+{
+"display": "Ancona",
+"aliases": [
+"ancona"
+],
+"weight": 23
+},
+{
+"display": "Messina",
+"aliases": [
+"messina"
+],
+"weight": 22
+},
+{
+"display": "Treviso",
+"aliases": [
+"treviso"
+],
+"weight": 22
+},
+{
+"display": "Pisa",
+"aliases": [
+"pisa"
+],
+"weight": 21
+},
+{
+"display": "Cosenza",
+"aliases": [
+"cosenza"
+],
+"weight": 21
+}
+]
+},
+{
+"slug": "njemacki-klub",
+"name": "Njemački nogometni klub",
+"answers": [
+{
+"display": "Bayern München",
+"aliases": [
+"bayern munchen",
+"bayern",
+"bayern munich"
+],
+"weight": 1000
+},
+{
+"display": "Borussia Dortmund",
+"aliases": [
+"borussia dortmund",
+"dortmund",
+"bvb"
+],
+"weight": 500
+},
+{
+"display": "Bayer Leverkusen",
+"aliases": [
+"bayer leverkusen",
+"leverkusen"
+],
+"weight": 333
+},
+{
+"display": "Schalke",
+"aliases": [
+"schalke",
+"schalke 04"
+],
+"weight": 250
+},
+{
+"display": "Werder Bremen",
+"aliases": [
+"werder bremen",
+"werder"
+],
+"weight": 200
+},
+{
+"display": "Hamburg",
+"aliases": [
+"hamburg",
+"hamburger sv",
+"hsv"
+],
+"weight": 167
+},
+{
+"display": "RB Leipzig",
+"aliases": [
+"rb leipzig",
+"leipzig"
+],
+"weight": 143
+},
+{
+"display": "Eintracht Frankfurt",
+"aliases": [
+"eintracht frankfurt",
+"frankfurt"
+],
+"weight": 125
+},
+{
+"display": "Wolfsburg",
+"aliases": [
+"wolfsburg"
+],
+"weight": 111
+},
+{
+"display": "Borussia Mönchengladbach",
+"aliases": [
+"borussia monchengladbach",
+"gladbach",
+"monchengladbach"
+],
+"weight": 100
+},
+{
+"display": "Stuttgart",
+"aliases": [
+"stuttgart",
+"vfb stuttgart"
+],
+"weight": 91
+},
+{
+"display": "Hertha Berlin",
+"aliases": [
+"hertha berlin",
+"hertha"
+],
+"weight": 83
+},
+{
+"display": "Köln",
+"aliases": [
+"koln",
+"1 fc koln"
+],
+"weight": 77
+},
+{
+"display": "Hoffenheim",
+"aliases": [
+"hoffenheim"
+],
+"weight": 71
+},
+{
+"display": "Mainz",
+"aliases": [
+"mainz"
+],
+"weight": 67
+},
+{
+"display": "Freiburg",
+"aliases": [
+"freiburg",
+"sc freiburg"
+],
+"weight": 62
+},
+{
+"display": "Augsburg",
+"aliases": [
+"augsburg"
+],
+"weight": 59
+},
+{
+"display": "Union Berlin",
+"aliases": [
+"union berlin"
+],
+"weight": 56
+},
+{
+"display": "Hannover",
+"aliases": [
+"hannover",
+"hannover 96"
+],
+"weight": 53
+},
+{
+"display": "Nürnberg",
+"aliases": [
+"nurnberg"
+],
+"weight": 50
+},
+{
+"display": "Kaiserslautern",
+"aliases": [
+"kaiserslautern"
+],
+"weight": 48
+},
+{
+"display": "Fortuna Düsseldorf",
+"aliases": [
+"fortuna dusseldorf",
+"dusseldorf"
+],
+"weight": 45
+},
+{
+"display": "Bochum",
+"aliases": [
+"bochum",
+"vfl bochum"
+],
+"weight": 43
+},
+{
+"display": "Darmstadt",
+"aliases": [
+"darmstadt"
+],
+"weight": 42
+},
+{
+"display": "Paderborn",
+"aliases": [
+"paderborn"
+],
+"weight": 40
+},
+{
+"display": "Heidenheim",
+"aliases": [
+"heidenheim"
+],
+"weight": 38
+},
+{
+"display": "Bielefeld",
+"aliases": [
+"bielefeld",
+"arminia bielefeld"
+],
+"weight": 37
+},
+{
+"display": "St. Pauli",
+"aliases": [
+"st pauli",
+"sankt pauli"
+],
+"weight": 36
+},
+{
+"display": "Karlsruhe",
+"aliases": [
+"karlsruhe"
+],
+"weight": 34
+},
+{
+"display": "Hansa Rostock",
+"aliases": [
+"hansa rostock",
+"hansa"
+],
+"weight": 33
+},
+{
+"display": "Dynamo Dresden",
+"aliases": [
+"dynamo dresden"
+],
+"weight": 32
+},
+{
+"display": "Greuther Fürth",
+"aliases": [
+"greuther furth",
+"furth"
+],
+"weight": 31
+},
+{
+"display": "Holstein Kiel",
+"aliases": [
+"holstein kiel",
+"kiel"
+],
+"weight": 30
+},
+{
+"display": "1860 München",
+"aliases": [
+"1860 munchen",
+"munchen 1860"
+],
+"weight": 29
+},
+{
+"display": "Eintracht Braunschweig",
+"aliases": [
+"eintracht braunschweig",
+"braunschweig"
+],
+"weight": 29
+},
+{
+"display": "MSV Duisburg",
+"aliases": [
+"msv duisburg",
+"duisburg"
+],
+"weight": 28
+},
+{
+"display": "Energie Cottbus",
+"aliases": [
+"energie cottbus",
+"cottbus"
+],
+"weight": 27
+},
+{
+"display": "Bayer Uerdingen",
+"aliases": [
+"bayer uerdingen",
+"uerdingen"
+],
+"weight": 26
+}
+]
+},
+{
+"slug": "nogometno-natjecanje",
+"name": "Nogometno natjecanje ili liga",
+"answers": [
+{
+"display": "Liga prvaka",
+"aliases": [
+"liga prvaka",
+"champions league",
+"uefa liga prvaka"
+],
+"weight": 1000
+},
+{
+"display": "Svjetsko prvenstvo",
+"aliases": [
+"svjetsko prvenstvo",
+"sp",
+"world cup"
+],
+"weight": 500
+},
+{
+"display": "Europsko prvenstvo",
+"aliases": [
+"europsko prvenstvo",
+"ep",
+"euro"
+],
+"weight": 333
+},
+{
+"display": "Premier liga",
+"aliases": [
+"premier liga",
+"premier league",
+"engleska liga"
+],
+"weight": 250
+},
+{
+"display": "La Liga",
+"aliases": [
+"la liga",
+"primera",
+"spanjolska liga"
+],
+"weight": 200
+},
+{
+"display": "Serie A",
+"aliases": [
+"serie a",
+"talijanska liga"
+],
+"weight": 167
+},
+{
+"display": "Bundesliga",
+"aliases": [
+"bundesliga",
+"njemacka liga"
+],
+"weight": 143
+},
+{
+"display": "Ligue 1",
+"aliases": [
+"ligue 1",
+"francuska liga"
+],
+"weight": 125
+},
+{
+"display": "Europska liga",
+"aliases": [
+"europska liga",
+"europa league",
+"uefa kup"
+],
+"weight": 111
+},
+{
+"display": "Liga konferencije",
+"aliases": [
+"liga konferencije",
+"conference league"
+],
+"weight": 100
+},
+{
+"display": "Copa América",
+"aliases": [
+"copa america"
+],
+"weight": 91
+},
+{
+"display": "Kup afričkih nacija",
+"aliases": [
+"kup africkih nacija",
+"africki kup",
+"afcon"
+],
+"weight": 83
+},
+{
+"display": "HNL",
+"aliases": [
+"hnl",
+"prva hnl",
+"hrvatska liga",
+"supersport hnl"
+],
+"weight": 77
+},
+{
+"display": "Hrvatski nogometni kup",
+"aliases": [
+"hrvatski nogometni kup",
+"hrvatski kup",
+"kup hrvatske"
+],
+"weight": 71
+},
+{
+"display": "Liga nacija",
+"aliases": [
+"liga nacija",
+"uefa liga nacija",
+"nations league"
+],
+"weight": 67
+},
+{
+"display": "FA kup",
+"aliases": [
+"fa kup",
+"fa cup"
+],
+"weight": 62
+},
+{
+"display": "Liga kup",
+"aliases": [
+"liga kup",
+"carabao kup",
+"carabao cup",
+"efl cup"
+],
+"weight": 59
+},
+{
+"display": "Copa del Rey",
+"aliases": [
+"copa del rey",
+"kup kralja"
+],
+"weight": 56
+},
+{
+"display": "Coppa Italia",
+"aliases": [
+"coppa italia",
+"talijanski kup"
+],
+"weight": 53
+},
+{
+"display": "DFB-Pokal",
+"aliases": [
+"dfb pokal",
+"njemacki kup"
+],
+"weight": 50
+},
+{
+"display": "Superkup",
+"aliases": [
+"superkup",
+"uefa superkup"
+],
+"weight": 48
+},
+{
+"display": "Club World Cup",
+"aliases": [
+"club world cup",
+"svjetsko klupsko prvenstvo"
+],
+"weight": 45
+},
+{
+"display": "Interkontinentalni kup",
+"aliases": [
+"interkontinentalni kup",
+"intercontinental cup"
+],
+"weight": 43
+},
+{
+"display": "Kup pobjednika kupova",
+"aliases": [
+"kup pobjednika kupova"
+],
+"weight": 42
+},
+{
+"display": "Kup UEFA",
+"aliases": [
+"kup uefa",
+"uefa cup"
+],
+"weight": 40
+},
+{
+"display": "Olimpijske igre",
+"aliases": [
+"olimpijske igre",
+"olimpijski turnir",
+"olimpijada"
+],
+"weight": 38
+},
+{
+"display": "Copa Libertadores",
+"aliases": [
+"copa libertadores",
+"libertadores"
+],
+"weight": 37
+},
+{
+"display": "Eredivisie",
+"aliases": [
+"eredivisie",
+"nizozemska liga"
+],
+"weight": 36
+},
+{
+"display": "Primeira Liga",
+"aliases": [
+"primeira liga",
+"portugalska liga"
+],
+"weight": 34
+},
+{
+"display": "Škotska Premiership",
+"aliases": [
+"skotska premiership",
+"skotska liga"
+],
+"weight": 33
+},
+{
+"display": "Mundial",
+"aliases": [
+"mundial"
+],
+"weight": 32
+},
+{
+"display": "Zlatni kup",
+"aliases": [
+"zlatni kup",
+"gold cup",
+"concacaf zlatni kup"
+],
+"weight": 31
+},
+{
+"display": "Azijski kup",
+"aliases": [
+"azijski kup",
+"asian cup"
+],
+"weight": 30
+},
+{
+"display": "Community Shield",
+"aliases": [
+"community shield",
+"fa community shield"
+],
+"weight": 29
+},
+{
+"display": "Championship",
+"aliases": [
+"championship",
+"druga engleska liga"
+],
+"weight": 29
+},
+{
+"display": "Kup prvaka",
+"aliases": [
+"kup prvaka",
+"kup europskih prvaka"
+],
+"weight": 28
+},
+{
+"display": "Intertoto",
+"aliases": [
+"intertoto",
+"intertoto kup"
+],
+"weight": 27
+},
+{
+"display": "Süper Lig",
+"aliases": [
+"super lig",
+"turska liga"
+],
+"weight": 26
+},
+{
+"display": "Superliga",
+"aliases": [
+"superliga",
+"europska superliga",
+"super liga"
+],
+"weight": 26
+},
+{
+"display": "Jupiler liga",
+"aliases": [
+"jupiler liga",
+"belgijska liga"
+],
+"weight": 25
+},
+{
+"display": "Ruska Premijer liga",
+"aliases": [
+"ruska premijer liga",
+"ruska liga"
+],
+"weight": 24
+},
+{
+"display": "Prva liga Srbije",
+"aliases": [
+"prva liga srbije",
+"superliga srbije"
+],
+"weight": 24
+},
+{
+"display": "MLS",
+"aliases": [
+"mls",
+"americka liga"
+],
+"weight": 23
+},
+{
+"display": "J-liga",
+"aliases": [
+"j liga",
+"j league"
+],
+"weight": 23
+},
+{
+"display": "Saudijska Pro liga",
+"aliases": [
+"saudijska pro liga",
+"saudijska liga"
+],
+"weight": 22
+}
+]
+}
+]
+}

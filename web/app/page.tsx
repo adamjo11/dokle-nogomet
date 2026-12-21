@@ -8,6 +8,8 @@ type State = {
 };
 type Result = { status: string; km: number; answer: string | null; transport: string; totalKm: number };
 type Board = { top: { place: number; name: string; km: number; me: boolean }[]; players: number; mine: { place: number; total_km: number } | null };
+type PointsRow = { id: string; display: string; km: number; percent: number; hits: number; mine: boolean };
+type PointsCat = { category: string; mine: { input: string | null; status: string; km: number } | null; top: PointsRow[]; total: number };
 type League = { code: string; name: string; members: number; today: { place: number; name: string; km: number }[] };
 
 const STATIONS = ["Amateri", "Županijska", "2. liga", "1. liga", "Liga prvaka"];
@@ -209,6 +211,8 @@ function End({ state, name, setName }: { state: State; name: string; setName: (n
         <p className="mut" style={{ marginTop: 12 }}>Nova pitanja izlaze u ponoć (po hrvatskom vremenu).</p>
       </div>
 
+      <Points />
+
       <div className="card">
         <h2>Današnja ljestvica {board ? `(${board.players} igrača)` : ""}</h2>
         <ul className="list">
@@ -222,6 +226,43 @@ function End({ state, name, setName }: { state: State; name: string; setName: (n
         {msg && <p className="mut">{msg}</p>}
       </div>
     </>
+  );
+}
+
+function Points() {
+  const [cats, setCats] = useState<PointsCat[] | null>(null);
+  const [open, setOpen] = useState<number | null>(null);
+  const [more, setMore] = useState<Record<number, boolean>>({});
+  useEffect(() => { api<{ categories: PointsCat[] }>("/api/play/answers").then((r) => r.ok && setCats(r.data.categories)); }, []);
+  if (!cats) return null;
+  return (
+    <div className="card">
+      <h2>Odgovori i bodovi</h2>
+      <p className="mut" style={{ marginTop: 0 }}>Koliko koraka nosi koji odgovor. Što je odgovor rjeđi među igračima, to je veći skok.</p>
+      {cats.map((c, i) => (
+        <div key={c.category} className="pts">
+          <button className="linklike pts-head" onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i}>
+            <span>{open === i ? "▾" : "▸"} {c.category}</span>
+            <b>{c.mine && c.mine.status !== "empty" && c.mine.status !== "late" ? `${c.mine.input}: +${c.mine.km}` : "bez odgovora"}</b>
+          </button>
+          {open === i && (
+            <>
+              <ul className="list">
+                {c.top.slice(0, more[i] ? 25 : 10).map((r, k) => (
+                  <li key={r.id} className={r.mine ? "me" : ""}>
+                    <span>{k + 1}. {r.display}{r.mine ? " ← ti" : ""}</span>
+                    <span className="mut">{r.percent}%</span>
+                    <b>+{r.km}</b>
+                  </li>
+                ))}
+              </ul>
+              {!more[i] && c.top.length > 10 && <button className="small alt" onClick={() => setMore({ ...more, [i]: true })}>Prikaži još</button>}
+              <p className="mut" style={{ marginBottom: 0 }}>Ukupno {c.total} poznatih odgovora; novi odgovori igrača dodaju se nakon provjere.</p>
+            </>
+          )}
+        </div>
+      ))}
+    </div>
   );
 }
 

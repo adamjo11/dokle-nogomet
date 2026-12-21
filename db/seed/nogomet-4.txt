@@ -1,0 +1,239 @@
+
+@engleski-klub | Engleski nogometni klub
+Manchester United | man united, manchester utd, united
+Liverpool
+Chelsea
+Arsenal
+Manchester City | man city, city
+Tottenham | spurs, tottenham hotspur
+Everton
+Newcastle | newcastle united
+West Ham | west ham united
+Aston Villa
+Leeds | leeds united
+Leicester | leicester city
+Southampton
+Brighton | brighton & hove albion
+Crystal Palace
+Wolverhampton | wolves, wolverhampton wanderers
+Fulham
+Brentford
+Nottingham Forest | forest
+Bournemouth
+Burnley
+Sheffield United
+Sheffield Wednesday
+Norwich | norwich city
+Watford
+Stoke | stoke city
+Sunderland
+Middlesbrough
+West Bromwich | west brom, west bromwich albion
+Blackburn | blackburn rovers
+Bolton | bolton wanderers
+Derby | derby county
+Ipswich | ipswich town
+Coventry | coventry city
+Queens Park Rangers | qpr
+Swansea | swansea city
+Cardiff | cardiff city
+Wigan | wigan athletic
+Portsmouth
+Birmingham | birmingham city
+Charlton | charlton athletic
+Reading
+Luton | luton town
+Huddersfield | huddersfield town
+Hull | hull city
+Blackpool
+Oldham
+Wrexham
+Millwall
+Bristol City
+Preston | preston north end
+Leyton Orient
+Plymouth | plymouth argyle
+Barnsley
+Rotherham
+Cambridge
+
+@spanjolski-klub | Španjolski nogometni klub
+Real Madrid | real
+Barcelona | barca, fc barcelona
+Atlético Madrid | atletico, atletico madrid
+Sevilla
+Valencia
+Villarreal
+Real Sociedad
+Athletic Bilbao | athletic club, athletic
+Real Betis | betis
+Espanyol
+Celta Vigo | celta
+Deportivo La Coruña | deportivo, depor
+Málaga | malaga
+Getafe
+Rayo Vallecano | rayo
+Osasuna
+Mallorca
+Alavés | alaves
+Levante
+Granada
+Girona
+Las Palmas
+Cádiz | cadiz
+Almería | almeria
+Real Valladolid | valladolid
+Real Zaragoza | zaragoza
+Sporting Gijón | gijon, sporting de gijon
+Racing Santander | racing
+Tenerife
+Elche
+Eibar
+Huesca
+Leganés | leganes
+Albacete
+Murcia
+Numancia
+Recreativo Huelva | recreativo
+Real Oviedo | oviedo
+Real Mallorca
+Córdoba | cordoba
+Xerez
+Hércules | hercules
+
+@talijanski-klub | Talijanski nogometni klub
+Juventus | juve
+AC Milan | milan
+Inter | inter milan, internazionale
+Napoli
+Roma | as roma
+Lazio
+Fiorentina
+Atalanta
+Torino
+Sampdoria
+Genoa
+Bologna
+Udinese
+Parma
+Verona | hellas verona
+Cagliari
+Sassuolo
+Empoli
+Lecce
+Palermo
+Chievo | chievo verona
+Brescia
+Perugia
+Bari
+Livorno
+Catania
+Siena
+Reggina
+Salernitana
+Spezia
+Cremonese
+Monza
+Venezia
+Como
+Frosinone
+Benevento
+Crotone
+Pescara
+Vicenza
+Ascoli
+Cesena
+Modena
+Piacenza
+Ancona
+Messina
+Treviso
+Pisa
+Cosenza
+
+@njemacki-klub | Njemački nogometni klub
+Bayern München | bayern, bayern munchen, bayern munich
+Borussia Dortmund | dortmund, bvb
+Bayer Leverkusen | leverkusen
+Schalke | schalke 04
+Werder Bremen | werder
+Hamburg | hamburger sv, hsv
+RB Leipzig | leipzig
+Eintracht Frankfurt | frankfurt
+Wolfsburg
+Borussia Mönchengladbach | gladbach, monchengladbach
+Stuttgart | vfb stuttgart
+Hertha Berlin | hertha
+Köln | koln, 1. fc koln
+Hoffenheim
+Mainz
+Freiburg | sc freiburg
+Augsburg
+Union Berlin
+Hannover | hannover 96
+Nürnberg | nurnberg
+Kaiserslautern
+Fortuna Düsseldorf | fortuna dusseldorf, dusseldorf
+Bochum | vfl bochum
+Darmstadt
+Paderborn
+Heidenheim
+Bielefeld | arminia bielefeld
+St. Pauli | sankt pauli, st pauli
+Karlsruhe
+Hansa Rostock | hansa
+Dynamo Dresden | dynamo dresden
+Greuther Fürth | furth
+Holstein Kiel | kiel
+1860 München | 1860 munchen, munchen 1860
+Eintracht Braunschweig | braunschweig
+MSV Duisburg | duisburg
+Energie Cottbus | cottbus
+Bayer Uerdingen | uerdingen
+
+@nogometno-natjecanje | Nogometno natjecanje ili liga
+Liga prvaka | champions league, uefa liga prvaka
+Svjetsko prvenstvo | sp, world cup
+Europsko prvenstvo | ep, euro
+Premier liga | premier league, engleska liga
+La Liga | primera, španjolska liga
+Serie A | talijanska liga
+Bundesliga | njemačka liga
+Ligue 1 | francuska liga
+Europska liga | europa league, uefa kup
+Liga konferencije | conference league
+Copa América | copa america
+Kup afričkih nacija | afrički kup, afcon
+HNL | prva hnl, hrvatska liga, supersport hnl
+Hrvatski nogometni kup | hrvatski kup, kup hrvatske
+Liga nacija | uefa liga nacija, nations league
+FA kup | fa cup
+Liga kup | carabao kup, carabao cup, efl cup
+Copa del Rey | kup kralja
+Coppa Italia | talijanski kup
+DFB-Pokal | njemački kup, dfb pokal
+Superkup | uefa superkup
+Club World Cup | svjetsko klupsko prvenstvo
+Interkontinentalni kup | intercontinental cup
+Kup pobjednika kupova | kup pobjednika kupova
+Kup UEFA | uefa cup
+Olimpijske igre | olimpijski turnir, olimpijada
+Copa Libertadores | libertadores
+Eredivisie | nizozemska liga
+Primeira Liga | portugalska liga
+Škotska Premiership | škotska liga
+Mundial
+Zlatni kup | gold cup, concacaf zlatni kup
+Azijski kup | asian cup
+Community Shield | fa community shield
+Championship | druga engleska liga
+Kup prvaka | kup europskih prvaka
+Intertoto | intertoto kup
+Süper Lig | turska liga
+Superliga | europska superliga, super liga
+Jupiler liga | belgijska liga
+Ruska Premijer liga | ruska liga
+Prva liga Srbije | superliga srbije
+MLS | američka liga
+J-liga | j league
+Saudijska Pro liga | saudijska liga

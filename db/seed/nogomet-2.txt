@@ -1,0 +1,227 @@
+
+@nogometni-stadion | Nogometni stadion
+Maksimir | stadion maksimir
+Camp Nou | nou camp, spotify camp nou
+Santiago Bernabéu | bernabeu
+Old Trafford
+Anfield
+Wembley
+San Siro | giuseppe meazza, meazza
+Allianz Arena
+Poljud | stadion poljud
+Stamford Bridge
+Emirates | emirates stadium
+Etihad | etihad stadium
+Signal Iduna Park | westfalenstadion
+Maracanã | maracana
+Olimpico | stadio olimpico
+Stade de France
+Kantrida | stadion kantrida
+Opus Arena | gradski stadion osijek
+Gradski vrt | stadion gradski vrt
+Rujevica | stadion rujevica
+La Bombonera | bombonera
+Estadio Azteca | azteca
+Lužniki | luzhniki
+Parc des Princes
+Mestalla
+Johan Cruyff Arena | amsterdam arena
+Hampden Park | hampden
+Wanda Metropolitano | metropolitano
+Allianz Stadium | juventus stadium
+Estádio da Luz | da luz
+Estádio do Dragão | dragao
+Celtic Park
+Ibrox
+Tottenham Hotspur Stadium | white hart lane
+Goodison Park
+St James' Park | st james park
+Villa Park
+Elland Road
+Bramall Lane
+Craven Cottage
+Selhurst Park
+Turf Moor
+Stadio Diego Armando Maradona | san paolo
+Stadio Artemio Franchi | franchi
+Stadio Marassi | luigi ferraris, ferraris
+Mercedes-Benz Arena | neckarstadion
+Volksparkstadion | volkspark
+Weserstadion
+Veltins-Arena | schalke arena
+BayArena
+Olympiastadion Berlin | olympiastadion
+Ernst-Happel-Stadion | happel
+San Mamés | san mames
+Benito Villamarín | villamarin
+Ramón Sánchez-Pizjuán | pizjuan
+Estadio Monumental | monumental
+Estadio Centenario | centenario
+Soccer City | fnb stadion
+Stadion Šubićevac | subicevac
+Stadion Aldo Drosina | drosina
+Stadion Koševo | kosevo
+Stadion Grbavica | grbavica
+Stadion Pod Bijelim Brijegom | bijeli brijeg
+
+@nogometna-reprezentacija | Nogometna reprezentacija
+Brazil
+Njemačka | germany
+Argentina
+Francuska | france
+Italija | italy
+Španjolska | spain
+Engleska | england
+Hrvatska | croatia
+Nizozemska | holland, nizozemska, netherlands
+Portugal
+Urugvaj | uruguay
+Belgija | belgium
+Maroko | morocco
+Japan
+Južna Koreja | koreja
+Danska | denmark
+Nigerija
+Kamerun
+Gana
+Meksiko | mexico
+Kolumbija
+Čile | chile
+Turska
+Švedska
+Srbija
+Poljska
+Švicarska
+Senegal
+Australija
+Island
+Wales | velš
+Slovenija
+Bosna i Hercegovina | bih
+SAD | amerika, usa, sjedinjene drzave
+Škotska
+Austrija
+Češka
+Mađarska
+Rusija
+Ukrajina
+Grčka
+Norveška
+Irska
+Sjeverna Irska
+Slovačka
+Rumunjska
+Bugarska
+Crna Gora
+Albanija
+Sjeverna Makedonija | makedonija
+Kosovo
+Finska
+Egipat
+Alžir
+Tunis
+Obala Bjelokosti | obala slonovace
+Iran
+Saudijska Arabija
+Katar
+Kanada
+Kostarika
+Peru
+Ekvador
+Paragvaj
+Venezuela
+Bolivija
+Panama
+Jamajka
+Novi Zeland
+Južnoafrička Republika | juzna afrika
+
+@nogometni-pojam | Nogometni pojam
+Gol | zgoditak, pogodak
+Jedanaesterac | penal, penali, penalti
+Kutni udarac | korner, korneri
+Zaleđe | ofsajd, offside
+Faul | prekršaj
+Žuti karton | zuti
+Crveni karton | crveni, isključenje
+Sudac | arbitar
+Vratar | golman
+Napadač | špica, špica
+Branič | obrambeni igrač, obrana
+Vezni | vezni igrač, vezni red
+Aut | out
+Slobodni udarac | slobodnjak, free kick
+VAR
+Asistencija | asist, asistent
+Izmjena | zamjena
+Produžeci | produžetak
+Dribling | driblanje
+Skok | glava, udarac glavom
+Nadoknada | sudačka nadoknada, nadoknada vremena
+Derbi | derby, večiti derbi
+Hat trick | het trik, hattrick
+Tiki taka | tikitaka
+Šut | udarac, udarac na gol
+Pas | dodavanje
+Poluvrijeme | prvo poluvrijeme, drugo poluvrijeme
+Kontra | kontranapad, protunapad
+Pressing | presing
+Ljestvica | tablica
+Prijelazni rok | transfer, transferi
+Sezona
+Kup | nogometni kup
+Liga | prvenstvo
+Utakmica | susret
+Trener | izbornik
+Kapetan | kapetanska vrpca
+Dres | majica
+Kopačke | kopacke
+Lopta
+Remi | neriješeno
+Ispadanje | ispao, degradacija
+Prvi sastav | početna postava, postava
+Klupa | rezerve, klupa za rezerve
+
+@proizvodac-nogometne-opreme | Proizvođač nogometne opreme
+Nike
+Adidas
+Puma
+Umbro
+Kappa
+Joma
+Macron
+New Balance
+Under Armour
+Hummel
+Lotto
+Diadora
+Errea | erreà
+Kelme
+Jako
+Uhlsport
+Mizuno
+Select
+Mitre
+Reebok
+Admiral
+Castore
+Le Coq Sportif | le coq
+Asics
+Fila
+Patrick
+Legea
+Warrior
+Givova
+Capelli Sport | capelli
+Penalty
+Erima
+Saller
+Stanno
+Masita
+Pony
+Ellesse
+Champion
+Kipsta | decathlon
+Wilson
+Molten
+Derbystar
