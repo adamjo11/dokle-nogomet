@@ -6,6 +6,7 @@ Dnevna nogometna kviz igra na hrvatskom: 8 kategorija, 25 sekundi, jedan odgovor
 ## Struktura
 - `db/` – PostgreSQL shema, funkcije igre, početni podaci i test (vidi `db/README.md`)
 - `web/` – Next.js aplikacija (API + sučelje), vidi `web/README.md`
+- `DEPLOY.md` – postavljanje na Neon + Vercel
 - `prototype/` – jednostavni prototip igre u jednoj HTML datoteci (bez baze)
 
 ## Brzi početak
