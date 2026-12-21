@@ -10,7 +10,8 @@ Radi i na Supabaseu/Neonu: u SQL editoru izvrši 001, 002 i 003 redom.
 - `001_schema.sql` – tablice (edicije, kategorije, odgovori, aliasi, korisnici, partije, lige)
 - `002_functions.sql` – igra: `start_play`, `current_question`, `submit_answer`, moderacija, ljestvice, streak
 - `003_seed.sql` – edicije `nogomet` i `geometrija` s početnim odgovorima
-- `004_smoke_test.sql` – automatski test cijelog toka igre
+- `005_submit_guard.sql`, `006_pending_km.sql` – zaštita od dvostrukog slanja i bodovi za nepoznate odgovore
+- `004_smoke_test.sql` – automatski test cijelog toka igre (pokreni nakon 001–006)
 
 ## Kako backend koristi bazu
     select * from start_play('<user_uuid>', 'nogomet');   -- počni/nastavi današnju partiju
@@ -27,7 +28,7 @@ određuje korake (`km_for_share`): ≥20 % → 25, ≥10 % → 45, ≥5 % → 70
 Što više igrača igra, to su podaci točniji, a početni prior sve manje znači.
 
 ## Nepoznati odgovori
-Odgovor koji nije na popisu dobiva status `pending` i privremenih 120 koraka. Pregled:
+Odgovor koji nije na popisu dobiva status `pending` i privremenih 25 koraka (da se ne isplati upisivati nasumično). Odobravanjem se retroaktivno preračuna prava rijetkost. Pregled:
     select a.id, a.display, c.name, a.hits from answers a join categories c on c.id=a.category_id
      where a.status='pending' order by a.hits desc;
     select approve_answer(ID);                -- odobri kao novi odgovor

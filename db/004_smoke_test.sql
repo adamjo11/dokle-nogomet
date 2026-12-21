@@ -22,7 +22,7 @@ begin
     end if;
     select * into r from submit_answer(pl.id, ans);
     raise notice 'pitanje % [%] "%" -> % +% km (ukupno %)', i, q.category, ans, r.o_status, r.o_km, r.o_total_km;
-    if i = 3 then assert r.o_status = 'pending' and r.o_km = 120, 'nepoznat odgovor => pending'; end if;
+    if i = 3 then assert r.o_status = 'pending' and r.o_km = 25, 'nepoznat odgovor => pending'; end if;
     if i = 4 then assert r.o_status = 'empty' and r.o_km = 0; end if;
   end loop;
   assert i = 8, 'treba biti 8 pitanja';

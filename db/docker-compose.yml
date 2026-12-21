@@ -13,5 +13,7 @@ services:
       - ./001_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
       - ./002_functions.sql:/docker-entrypoint-initdb.d/002_functions.sql:ro
       - ./003_seed.sql:/docker-entrypoint-initdb.d/003_seed.sql:ro
+      - ./005_submit_guard.sql:/docker-entrypoint-initdb.d/005_submit_guard.sql:ro
+      - ./006_pending_km.sql:/docker-entrypoint-initdb.d/006_pending_km.sql:ro
 volumes:
   dbdata:

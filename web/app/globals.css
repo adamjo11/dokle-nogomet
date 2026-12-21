@@ -1,0 +1,30 @@
+:root{--bg:#f4f6f1;--fg:#16231c;--mut:#667467;--card:#fff;--line:#d8dfd3;--a:#e4572e;--b:#1f8a4c;--c:#f2a900}
+@media (prefers-color-scheme:dark){:root{--bg:#111a15;--fg:#ecf2ec;--mut:#98a89b;--card:#1a261f;--line:#2c3c32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:520px;margin:0 auto;padding:20px 16px 48px}
+h1{margin:0;font-size:28px;letter-spacing:-.5px}h1 span{color:var(--b)}
+h2{font-size:17px;margin:0 0 10px}
+.sub{color:var(--mut);margin:4px 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cat{font-size:22px;font-weight:700;margin:8px 0 12px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--b)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--b)}
+input{width:100%;font-size:18px;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--fg);outline:none}
+input:focus{border-color:var(--b)}
+button{font-size:16px;font-weight:700;padding:12px 18px;border:0;border-radius:12px;background:var(--a);color:#fff;cursor:pointer;margin-top:12px;width:100%}
+button:disabled{opacity:.6;cursor:default}
+button.alt{background:var(--line);color:var(--fg)}
+button.small{width:auto;padding:8px 12px;font-size:14px;margin:0}
+.last{margin-bottom:12px;padding:10px 12px;border-radius:12px;background:var(--bg);font-size:15px}
+.last b{color:var(--b)}
+.big{font-size:44px;font-weight:800;color:var(--b);margin:0}
+.list{list-style:none;margin:0;padding:0;font-size:14px}
+.list li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border:0}.list li.me{font-weight:700;color:var(--b)}
+.mut{color:var(--mut);font-size:13px}
+.err{color:var(--a);font-size:14px;margin-top:8px}
+.stations{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:2px}
+.inline{display:flex;gap:8px;margin-top:8px}.inline input{font-size:15px;padding:8px 10px}

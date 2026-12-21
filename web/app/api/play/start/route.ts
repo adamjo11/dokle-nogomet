@@ -1,0 +1,15 @@
+import { NextResponse } from "next/server";
+import { getUser } from "@/lib/session";
+import { startOrGet, editionExists, DEFAULT_EDITION } from "@/lib/game";
+import { limited } from "@/lib/ratelimit";
+
+export async function POST(req: Request) {
+  const me = await getUser();
+  if (!me) return NextResponse.json({ error: "nema korisnika" }, { status: 401 });
+  if (limited("start:" + me.id, 30, 60_000)) return NextResponse.json({ error: "previše zahtjeva" }, { status: 429 });
+  const body = await req.json().catch(() => ({}));
+  const edition = typeof body.edition === "string" ? body.edition : DEFAULT_EDITION;
+  if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
+  const state = await startOrGet(me.id, edition);
+  return NextResponse.json({ me, edition, state });
+}

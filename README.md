@@ -5,10 +5,11 @@ Dnevna nogometna kviz igra na hrvatskom: 8 kategorija, 25 sekundi, jedan odgovor
 
 ## Struktura
 - `db/` – PostgreSQL shema, funkcije igre, početni podaci i test (vidi `db/README.md`)
+- `web/` – Next.js aplikacija (API + sučelje), vidi `web/README.md`
 - `prototype/` – jednostavni prototip igre u jednoj HTML datoteci (bez baze)
 
 ## Brzi početak
     cd db && docker compose up -d
-    psql postgres://dokle:dokle@localhost:5432/dokle -f 004_smoke_test.sql   # očekuje "SVE OK"
+    cd ../web && npm install && cp .env.example .env.local && npm run dev   # http://localhost:3000
 
-Novi koraci (backend, frontend) dolaze u zasebne mape pokraj `db/`.
+Test baze: `psql postgres://dokle:dokle@localhost:5432/dokle -f db/004_smoke_test.sql` (očekuje "SVE OK").
