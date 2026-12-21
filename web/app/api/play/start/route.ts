@@ -4,6 +4,15 @@ import { startOrGet, editionExists, DEFAULT_EDITION } from "@/lib/game";
 import { limited } from "@/lib/ratelimit";
 
 export async function POST(req: Request) {
+  try {
+    return await handle(req);
+  } catch (e) {
+    console.error("play/start:", e instanceof Error ? e.message : e);
+    return NextResponse.json({ error: "baza nije dostupna" }, { status: 500 });
+  }
+}
+
+async function handle(req: Request) {
   const me = await getUser();
   if (!me) return NextResponse.json({ error: "nema korisnika" }, { status: 401 });
   if (limited("start:" + me.id, 30, 60_000)) return NextResponse.json({ error: "previše zahtjeva" }, { status: 429 });
