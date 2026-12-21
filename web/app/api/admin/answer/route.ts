@@ -1,0 +1,32 @@
+import { NextResponse } from "next/server";
+import { isAdmin } from "@/lib/admin";
+import { q } from "@/lib/db";
+
+export async function POST(req: Request) {
+  if (!(await isAdmin())) return NextResponse.json({ error: "nije dopušteno" }, { status: 401 });
+  const body = await req.json().catch(() => ({}));
+  const id = Number(body.id);
+  const action = body.action;
+  if (!Number.isInteger(id) || id <= 0) return NextResponse.json({ error: "neispravan id" }, { status: 400 });
+
+  const [cur] = await q<{ category_id: number; status: string }>("select category_id, status from answers where id = $1", [id]);
+  if (!cur) return NextResponse.json({ error: "odgovor ne postoji" }, { status: 404 });
+  if (cur.status !== "pending") return NextResponse.json({ error: "odgovor više nije na čekanju" }, { status: 409 });
+
+  if (action === "approve") {
+    await q("select approve_answer($1)", [id]);
+  } else if (action === "reject") {
+    await q("select reject_answer($1)", [id]);
+  } else if (action === "merge") {
+    const into = Number(body.into);
+    if (!Number.isInteger(into) || into <= 0 || into === id) return NextResponse.json({ error: "neispravan cilj spajanja" }, { status: 400 });
+    // spajati se smije samo u odobreni odgovor iz iste kategorije
+    const [t] = await q<{ category_id: number; status: string }>("select category_id, status from answers where id = $1", [into]);
+    if (!t || t.category_id !== cur.category_id || t.status !== "approved")
+      return NextResponse.json({ error: "cilj mora biti odobren odgovor iz iste kategorije" }, { status: 400 });
+    await q("select approve_answer($1, $2)", [id, into]);
+  } else {
+    return NextResponse.json({ error: "nepoznata radnja" }, { status: 400 });
+  }
+  return NextResponse.json({ ok: true });
+}

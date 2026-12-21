@@ -28,7 +28,7 @@ Težina odgovora = `prior_weight` (početna procjena) + `hits` (stvarni igrači)
 određuje korake (`km_for_share`): ≥20 % → 25, ≥10 % → 45, ≥5 % → 70, ≥2,5 % → 100, ≥1 % → 140, rjeđe → 180.
 Što više igrača igra, to su podaci točniji, a početni prior sve manje znači.
 
-## Nepoznati odgovori
+## Nepoznati odgovori (SQL; za svakodnevni rad koristi /admin u web aplikaciji)
 Odgovor koji nije na popisu dobiva status `pending` i privremenih 25 koraka (da se ne isplati upisivati nasumično). Odobravanjem se retroaktivno preračuna prava rijetkost. Pregled:
     select a.id, a.display, c.name, a.hits from answers a join categories c on c.id=a.category_id
      where a.status='pending' order by a.hits desc;
