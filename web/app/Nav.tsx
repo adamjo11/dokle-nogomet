@@ -3,9 +3,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const GAMES = [
-  { href: "/", label: "Do finala", ic: "🏆" },
-  { href: "/karijera", label: "Pogodi karijeru", ic: "🧭" },
-  { href: "/igrac", label: "Pogodi igrača", ic: "🕵️" },
+  { href: "/", label: "Igre", ic: "🏠" },
+  { href: "/finale", label: "Do finala", ic: "🏆" },
+  { href: "/karijera", label: "Karijera", ic: "🧭" },
+  { href: "/igrac", label: "Igrač", ic: "🕵️" },
   { href: "/bingo", label: "Bingo", ic: "🎯" },
 ];
 

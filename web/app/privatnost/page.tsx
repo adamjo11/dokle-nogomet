@@ -45,7 +45,7 @@ export default function Privatnost() {
         <p className="mut">Ako smatraš da su ti prava povrijeđena, možeš se obratiti nadzornom tijelu (u Hrvatskoj: AZOP, azop.hr).</p>
       </div>
 
-      <p className="mut"><a href="/">← Natrag na igru</a></p>
+      <p className="mut"><a href="/">← Natrag na igre</a></p>
     </main>
   );
 }
