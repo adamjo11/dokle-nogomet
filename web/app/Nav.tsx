@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 const GAMES = [
   { href: "/", label: "Do finala", ic: "🏆" },
   { href: "/karijera", label: "Pogodi karijeru", ic: "🧭" },
+  { href: "/igrac", label: "Pogodi igrača", ic: "🕵️" },
+  { href: "/bingo", label: "Bingo", ic: "🎯" },
 ];
 
 export default function Nav() {

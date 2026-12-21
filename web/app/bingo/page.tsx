@@ -1,0 +1,113 @@
+"use client";
+import { useCallback, useEffect, useState } from "react";
+import PlayerPicker, { type Item } from "../PlayerPicker";
+
+type Crit = { kind: "club" | "country"; value: string };
+type State = {
+  date: string; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
+  cells: ({ name: string } | null)[]; filled: number; finished: boolean; reveal: (string | null)[] | null;
+};
+
+async function post<T>(url: string, body?: unknown) {
+  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body ?? {}) });
+  return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
+}
+const label = (c: Crit) => (c.kind === "club" ? "🛡️ " : "🌍 ") + c.value;
+
+export default function Bingo() {
+  const [st, setSt] = useState<State | null>(null);
+  const [sel, setSel] = useState<number | null>(null);
+  const [err, setErr] = useState("");
+  const [note, setNote] = useState<{ ok: boolean; text: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    post<{ state: State }>("/api/bingo").then((r) => (r.ok ? setSt(r.data.state) : setErr("Igra trenutno nije dostupna. Pokušaj ponovno kasnije.")));
+  }, []);
+
+  const pick = useCallback(async (it: Item) => {
+    if (busy || sel === null) return;
+    setBusy(true); setErr(""); setNote(null);
+    const r = await post<{ state?: State; result?: string }>("/api/bingo/guess", { cell: sel, playerId: it.id });
+    setBusy(false);
+    if (r.data.state) setSt(r.data.state);
+    const res = r.data.result;
+    if (res === "ok") { setNote({ ok: true, text: `${it.name} ✓` }); setSel(null); }
+    else if (res === "wrong") setNote({ ok: false, text: `${it.name} ne odgovara ovom polju.` });
+    else if (res === "used") setNote({ ok: false, text: "Tog igrača si već upisao/la." });
+    else if (!r.ok && !r.data.state) setErr(r.status === 429 ? "Previše zahtjeva, pričekaj trenutak." : "Slanje nije uspjelo, pokušaj ponovno.");
+  }, [busy, sel]);
+
+  async function giveUp() {
+    if (!window.confirm("Predati današnji bingo?")) return;
+    const r = await post<{ state: State }>("/api/bingo/giveup");
+    if (r.ok) { setSt(r.data.state); setSel(null); }
+  }
+
+  if (!st) return <main className="narrow"><h1>Nogometni <span>bingo</span></h1><p className="sub">{err || "Učitavam…"}</p></main>;
+
+  const left = st.maxMistakes - st.mistakes;
+  const win = st.filled === 9;
+  const share = `Nogometni bingo 🎯 ${st.filled}/9\n` + [0, 1, 2].map((r) => [0, 1, 2].map((c) => (st.cells[r * 3 + c] ? "🟩" : "⬜")).join("")).join("\n") + `\nGreške: ${st.mistakes}/${st.maxMistakes}`;
+
+  return (
+    <main className="narrow">
+      <h1>Nogometni <span>bingo</span></h1>
+      <p className="sub">U svako polje upiši igrača koji zadovoljava oba uvjeta, redak i stupac. Svaki igrač smije samo jednom. Imaš {st.maxMistakes} grešaka.</p>
+      <div className="pills">
+        <span className="pill">✅ Popunjeno <b>{st.filled}/9</b></span>
+        <span className="pill">❤️ Životi <b>{Math.max(left, 0)}</b></span>
+      </div>
+
+      {st.finished && (
+        <div className={"result " + (win ? "win" : "lose")} role="status">
+          <div className="emo">{win ? "🏆" : st.filled >= 5 ? "👏" : "😅"}</div>
+          <div className="who">{st.filled}/9 polja</div>
+          <div className="mut">{win ? "Bingo! Sva polja su popunjena." : "Kraj igre. Odgovori za prazna polja vidi dolje."}</div>
+          <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>{copied ? "Kopirano ✓" : "Kopiraj rezultat"}</button>
+          <p className="mut" style={{ marginBottom: 0 }}>Nova mreža u ponoć.</p>
+        </div>
+      )}
+
+      <div className="card">
+        <div className="bingo">
+          <div />
+          {st.cols.map((c, i) => <div key={i} className="bh">{label(c)}</div>)}
+          {[0, 1, 2].map((r) => (
+            <div key={r} style={{ display: "contents" }}>
+              <div className="bh side">{label(st.rows[r])}</div>
+              {[0, 1, 2].map((c) => {
+                const i = r * 3 + c;
+                const cell = st.cells[i];
+                const rv = st.reveal?.[i];
+                return (
+                  <button key={c} type="button" className={"bc" + (cell ? " done" : "") + (sel === i ? " sel" : "") + (st.finished && !cell ? " miss" : "")}
+                    disabled={!!cell || st.finished} onClick={() => { setSel(sel === i ? null : i); setNote(null); }} aria-label={`Polje ${st.rows[r].value} i ${st.cols[c].value}`}>
+                    {cell ? cell.name : rv ? <em>{rv}</em> : "+"}
+                  </button>
+                );
+              })}
+            </div>
+          ))}
+        </div>
+
+        {!st.finished && (
+          <div style={{ marginTop: 16 }}>
+            {sel === null ? (
+              <p className="mut" style={{ margin: 0 }}>Odaberi polje u mreži.</p>
+            ) : (
+              <>
+                <p className="mut" style={{ marginTop: 0 }}>Polje: <b style={{ color: "var(--fg)" }}>{st.rows[Math.floor(sel / 3)].value} × {st.cols[sel % 3].value}</b></p>
+                <PlayerPicker key={sel} onPick={pick} busy={busy} label="Upiši" />
+              </>
+            )}
+            {note && <div className={note.ok ? "last" : "err"} style={{ marginTop: 10 }}>{note.text}</div>}
+            {err && <div className="err">{err}</div>}
+            <button className="alt" style={{ marginTop: 14 }} onClick={giveUp}>Predaj</button>
+          </div>
+        )}
+      </div>
+    </main>
+  );
+}

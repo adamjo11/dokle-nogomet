@@ -112,3 +112,99 @@ Ashley Cole | cole | Engleska | Branič | 1980 | Arsenal > Chelsea > Roma > LA G
 Rio Ferdinand | ferdinand | Engleska | Branič | 1978 | West Ham > Leeds United > Manchester United > Queens Park Rangers
 Gary Lineker | lineker | Engleska | Napadač | 1960 | Leicester City > Everton > Barcelona > Tottenham > Nagoya Grampus
 Jude Bellingham | bellingham | Engleska | Vezni | 2003 | Birmingham City > Borussia Dortmund > Real Madrid
+
+Sergio Busquets | busquets | Španjolska | Vezni | 1988 | Barcelona > Inter Miami
+Andrés Iniesta | iniesta | Španjolska | Vezni | 1984 | Barcelona > Vissel Kobe > Emirates
+Xavi Hernández | xavi | Španjolska | Vezni | 1980 | Barcelona > Al Sadd
+Gerard Piqué | pique | Španjolska | Branič | 1987 | Manchester United > Barcelona
+Iker Casillas | casillas | Španjolska | Vratar | 1981 | Real Madrid > Porto
+Fernando Hierro | hierro | Španjolska | Branič | 1968 | Real Valladolid > Real Madrid > Al-Rayyan > Bolton
+Juan Mata | mata | Španjolska | Vezni | 1988 | Valencia > Chelsea > Manchester United > Galatasaray > Vissel Kobe > Western Sydney Wanderers
+David Silva | silva | Španjolska | Vezni | 1986 | Valencia > Manchester City > Real Sociedad
+Santi Cazorla | cazorla | Španjolska | Vezni | 1984 | Villarreal > Málaga > Arsenal > Villarreal > Al-Sadd > Real Oviedo
+Javier Mascherano | mascherano | Argentina | Vezni | 1984 | River Plate > Corinthians > West Ham > Liverpool > Barcelona > Hebei China Fortune > Estudiantes
+Enzo Fernández | enzo fernandez | Argentina | Vezni | 2001 | Defensa y Justicia > River Plate > Benfica > Chelsea
+Julián Álvarez | julian alvarez | Argentina | Napadač | 2000 | River Plate > Manchester City > Atlético Madrid
+Emiliano Martínez | emiliano martinez, dibu | Argentina | Vratar | 1992 | Arsenal > Aston Villa
+Lautaro Martínez | lautaro martinez, lautaro | Argentina | Napadač | 1997 | Racing Club > Inter
+Paulo Dybala | dybala | Argentina | Napadač | 1993 | Instituto > Palermo > Juventus > Roma
+Michael Laudrup | laudrup | Danska | Vezni | 1964 | Brøndby > Lazio > Juventus > Barcelona > Real Madrid > Vissel Kobe > Ajax
+Christian Eriksen | eriksen | Danska | Vezni | 1992 | Ajax > Tottenham > Inter > Brentford > Manchester United > Wolfsburg
+Pierre-Emerick Aubameyang | aubameyang | Gabon | Napadač | 1989 | Saint-Étienne > Borussia Dortmund > Arsenal > Barcelona > Chelsea > Marseille > Al-Qadsiah
+Yaya Touré | yaya toure | Obala Slonovače | Vezni | 1983 | Beveren > Metalurh Donetsk > Olympiacos > Monaco > Barcelona > Manchester City
+George Weah | weah | Liberija | Napadač | 1966 | Tonnerre Yaoundé > Monaco > Paris Saint-Germain > AC Milan > Chelsea > Manchester City > Marseille > Al-Jazira
+Jay-Jay Okocha | okocha | Nigerija | Vezni | 1973 | Borussia Neunkirchen > Eintracht Frankfurt > Fenerbahçe > Paris Saint-Germain > Bolton > Qatar SC > Hull City
+Nwankwo Kanu | kanu | Nigerija | Napadač | 1976 | Ajax > Inter > Arsenal > West Bromwich Albion > Portsmouth
+Michael Essien | essien | Gana | Vezni | 1982 | Bastia > Lyon > Chelsea > Real Madrid > AC Milan > Panathinaikos
+Riyad Mahrez | mahrez | Alžir | Krilo | 1991 | Le Havre > Leicester City > Manchester City > Al-Ahli
+Achraf Hakimi | hakimi | Maroko | Branič | 1998 | Real Madrid > Borussia Dortmund > Inter > Paris Saint-Germain
+Hugo Lloris | lloris | Francuska | Vratar | 1986 | Nice > Lyon > Tottenham > Los Angeles FC
+Raphaël Varane | varane | Francuska | Branič | 1993 | Lens > Real Madrid > Manchester United > Como
+Ousmane Dembélé | dembele | Francuska | Krilo | 1997 | Rennes > Borussia Dortmund > Barcelona > Paris Saint-Germain
+Kingsley Coman | coman | Francuska | Krilo | 1996 | Paris Saint-Germain > Juventus > Bayern München > Al-Nassr
+Christian Pulisic | pulisic | SAD | Krilo | 1998 | Borussia Dortmund > Chelsea > AC Milan
+Trent Alexander-Arnold | alexander-arnold, taa | Engleska | Branič | 1998 | Liverpool > Real Madrid
+Jordan Henderson | henderson | Engleska | Vezni | 1990 | Sunderland > Liverpool > Al-Ettifaq > Ajax > Brentford
+Harry Maguire | maguire | Engleska | Branič | 1993 | Sheffield United > Hull City > Leicester City > Manchester United
+John Terry | terry | Engleska | Branič | 1980 | Chelsea > Aston Villa
+Teddy Sheringham | sheringham | Engleska | Napadač | 1966 | Millwall > Nottingham Forest > Tottenham > Manchester United > Tottenham > Portsmouth > West Ham > Colchester United
+Ian Wright | wright | Engleska | Napadač | 1963 | Crystal Palace > Arsenal > West Ham > Nottingham Forest > Celtic > Burnley
+Dwight Yorke | yorke | Trinidad i Tobago | Napadač | 1971 | Aston Villa > Manchester United > Blackburn Rovers > Birmingham City > Sydney FC > Sunderland
+Ruud Gullit | gullit | Nizozemska | Vezni | 1962 | Haarlem > Feyenoord > PSV > AC Milan > Sampdoria > AC Milan > Sampdoria > Chelsea
+Marco van Basten | van basten | Nizozemska | Napadač | 1964 | Ajax > AC Milan
+Frank Rijkaard | rijkaard | Nizozemska | Vezni | 1962 | Ajax > Real Zaragoza > AC Milan > Ajax
+Edgar Davids | davids | Nizozemska | Vezni | 1973 | Ajax > AC Milan > Juventus > Barcelona > Inter > Tottenham > Ajax
+Clarence Seedorf | seedorf | Nizozemska | Vezni | 1976 | Ajax > Sampdoria > Real Madrid > Inter > AC Milan > Botafogo
+Marc Overmars | overmars | Nizozemska | Krilo | 1973 | Willem II > Ajax > Arsenal > Barcelona
+Jaap Stam | stam | Nizozemska | Branič | 1972 | PEC Zwolle > Cambuur > Willem II > PSV > Manchester United > Lazio > AC Milan > Ajax
+Giorgio Chiellini | chiellini | Italija | Branič | 1984 | Livorno > Juventus > Los Angeles FC
+Daniele De Rossi | de rossi | Italija | Vezni | 1983 | Roma > Boca Juniors
+Gennaro Gattuso | gattuso | Italija | Vezni | 1978 | Perugia > Rangers > Salernitana > AC Milan > Sion
+Fabio Cannavaro | cannavaro | Italija | Branič | 1973 | Napoli > Parma > Inter > Juventus > Real Madrid > Al-Ahli
+Alessandro Nesta | nesta | Italija | Branič | 1976 | Lazio > AC Milan > Montreal Impact > Chennaiyin
+Marco Verratti | verratti | Italija | Vezni | 1992 | Pescara > Paris Saint-Germain > Al-Arabi
+Gianluca Vialli | vialli | Italija | Napadač | 1964 | Cremonese > Sampdoria > Juventus > Chelsea
+Gianfranco Zola | zola | Italija | Napadač | 1966 | Napoli > Parma > Chelsea > Cagliari
+Cafu | cafu | Brazil | Branič | 1970 | São Paulo > Real Zaragoza > Palmeiras > Roma > AC Milan
+Roberto Carlos | roberto carlos | Brazil | Branič | 1973 | União São João > Palmeiras > Inter > Real Madrid > Fenerbahçe > Corinthians > Anzhi Makhachkala
+Philippe Coutinho | coutinho | Brazil | Vezni | 1992 | Vasco da Gama > Inter > Liverpool > Barcelona > Aston Villa > Al-Duhail > Vasco da Gama
+Gabriel Jesus | gabriel jesus | Brazil | Napadač | 1997 | Palmeiras > Manchester City > Arsenal
+Lucas Moura | lucas moura | Brazil | Krilo | 1992 | São Paulo > Paris Saint-Germain > Tottenham > São Paulo
+Pelé | pele | Brazil | Napadač | 1940 | Santos > New York Cosmos
+Luis Díaz | luis diaz | Kolumbija | Krilo | 1997 | Barranquilla > Junior > Porto > Liverpool > Bayern München
+Darwin Núñez | darwin nunez, nunez | Urugvaj | Napadač | 1999 | Peñarol > Almería > Benfica > Liverpool > Al-Hilal
+Hakan Çalhanoğlu | calhanoglu | Turska | Vezni | 1994 | Karlsruher > Hamburg > Bayer Leverkusen > AC Milan > Inter
+Arda Turan | turan | Turska | Krilo | 1987 | Galatasaray > Atlético Madrid > Barcelona > İstanbul Başakşehir > Galatasaray
+Mario Gómez | gomez, mario gomez | Njemačka | Napadač | 1985 | Stuttgart > Bayern München > Fiorentina > Beşiktaş > Wolfsburg > Stuttgart
+Thomas Müller | muller | Njemačka | Napadač | 1989 | Bayern München > Vancouver Whitecaps
+Mario Götze | gotze | Njemačka | Vezni | 1992 | Borussia Dortmund > Bayern München > Borussia Dortmund > PSV > Eintracht Frankfurt
+Leroy Sané | sane | Njemačka | Krilo | 1996 | Schalke 04 > Manchester City > Bayern München > Galatasaray
+Marco Reus | reus | Njemačka | Vezni | 1989 | Rot Weiss Ahlen > Borussia Mönchengladbach > Borussia Dortmund > LA Galaxy
+Lothar Matthäus | matthaus | Njemačka | Vezni | 1961 | Borussia Mönchengladbach > Bayern München > Inter > Bayern München > New York MetroStars
+Jürgen Klinsmann | klinsmann | Njemačka | Napadač | 1964 | Stuttgarter Kickers > Stuttgart > Inter > Monaco > Tottenham > Bayern München > Sampdoria > Tottenham
+Oliver Kahn | kahn | Njemačka | Vratar | 1969 | Karlsruher > Bayern München
+Michael Ballack | ballack | Njemačka | Vezni | 1976 | Chemnitzer > Kaiserslautern > Bayer Leverkusen > Bayern München > Chelsea > Bayer Leverkusen
+Per Mertesacker | mertesacker | Njemačka | Branič | 1984 | Hannover 96 > Werder Bremen > Arsenal
+Lukas Podolski | podolski | Njemačka | Napadač | 1985 | Köln > Bayern München > Köln > Arsenal > Inter > Galatasaray > Vissel Kobe > Górnik Zabrze
+Wojciech Szczęsny | szczesny | Poljska | Vratar | 1990 | Arsenal > Roma > Juventus > Barcelona
+Iván Zamorano | zamorano | Čile | Napadač | 1967 | Cobreloa > St. Gallen > Sevilla > Real Madrid > Inter > América
+Jan Oblak | oblak | Slovenija | Vratar | 1993 | Olimpija Ljubljana > Benfica > Atlético Madrid
+Dušan Vlahović | vlahovic | Srbija | Napadač | 2000 | Partizan > Fiorentina > Juventus
+Sergej Milinković-Savić | milinkovic-savic, sms | Srbija | Vezni | 1995 | Vojvodina > Genk > Lazio > Al-Hilal
+Dominik Szoboszlai | szoboszlai | Mađarska | Vezni | 2000 | Red Bull Salzburg > RB Leipzig > Liverpool
+Marek Hamšík | hamsik | Slovačka | Vezni | 1987 | Slovan Bratislava > Brescia > Napoli > Dalian Yifang > IFK Göteborg > Trabzonspor
+Ole Gunnar Solskjær | solskjaer | Norveška | Napadač | 1973 | Clausenengen > Molde > Manchester United
+Martin Ødegaard | odegaard | Norveška | Vezni | 1998 | Strømsgodset > Real Madrid > Heerenveen > Vitesse > Real Madrid > Real Sociedad > Arsenal
+Granit Xhaka | xhaka | Švicarska | Vezni | 1992 | Basel > Borussia Mönchengladbach > Arsenal > Bayer Leverkusen > Sunderland
+Xherdan Shaqiri | shaqiri | Švicarska | Krilo | 1991 | Basel > Bayern München > Inter > Stoke City > Liverpool > Lyon > Chicago Fire > Basel
+Yann Sommer | sommer | Švicarska | Vratar | 1988 | Basel > Borussia Mönchengladbach > Bayern München > Inter
+Andy Robertson | robertson | Škotska | Branič | 1994 | Queen's Park > Dundee United > Hull City > Liverpool
+Kenny Dalglish | dalglish | Škotska | Napadač | 1951 | Celtic > Liverpool
+Scott McTominay | mctominay | Škotska | Vezni | 1996 | Manchester United > Napoli
+Aaron Ramsey | ramsey | Wales | Vezni | 1990 | Cardiff City > Arsenal > Juventus > Rangers > Nice > Cardiff City
+Hidetoshi Nakata | nakata | Japan | Vezni | 1977 | Bellmare Hiratsuka > Perugia > Roma > Parma > Bologna > Fiorentina > Bolton
+Kaoru Mitoma | mitoma | Japan | Krilo | 1997 | Kawasaki Frontale > Union SG > Brighton
+Park Ji-sung | park ji-sung, park | Južna Koreja | Vezni | 1981 | Kyoto Purple Sanga > PSV > Manchester United > Queens Park Rangers > PSV
+Kim Min-jae | kim min-jae, kim | Južna Koreja | Branič | 1996 | Jeonbuk > Beijing Guoan > Fenerbahçe > Napoli > Bayern München
+Harry Kewell | kewell | Australija | Krilo | 1978 | Leeds United > Liverpool > Galatasaray > Melbourne Victory
+Clint Dempsey | dempsey | SAD | Napadač | 1983 | New England Revolution > Fulham > Tottenham > Seattle Sounders

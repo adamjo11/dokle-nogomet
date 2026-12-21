@@ -1,0 +1,139 @@
+import { q } from "./db";
+
+export const MAX_MISTAKES = 5;
+export type Crit = { kind: "club" | "country"; value: string };
+type P = { id: number; name: string; country: string; clubs: string[] };
+
+const matches = (p: P, c: Crit) => (c.kind === "club" ? p.clubs.includes(c.value) : p.country === c.value);
+
+let cache: { at: number; players: P[] } | null = null;
+async function players(): Promise<P[]> {
+  if (cache && Date.now() - cache.at < 10 * 60_000) return cache.players;
+  const rows = await q<P>("select id, name, country, clubs from players where active order by id");
+  cache = { at: Date.now(), players: rows };
+  return rows;
+}
+
+function rng(seed: string) {
+  let h = 1779033703 ^ seed.length;
+  for (let i = 0; i < seed.length; i++) { h = Math.imul(h ^ seed.charCodeAt(i), 3432918353); h = (h << 13) | (h >>> 19); }
+  let a = h >>> 0;
+  return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+
+// može li se svih 9 polja popuniti međusobno različitim igračima (Kuhnov algoritam)
+function solvable(cands: number[][]): boolean {
+  const owner = new Map<number, number>();
+  const tryCell = (c: number, seen: Set<number>): boolean => {
+    for (const p of cands[c]) {
+      if (seen.has(p)) continue;
+      seen.add(p);
+      const o = owner.get(p);
+      if (o === undefined || tryCell(o, seen)) { owner.set(p, c); return true; }
+    }
+    return false;
+  };
+  for (let c = 0; c < cands.length; c++) if (!tryCell(c, new Set())) return false;
+  return true;
+}
+
+export type Grid = { rows: Crit[]; cols: Crit[] };
+
+export function cellCandidates(all: P[], g: Grid): number[][] {
+  const out: number[][] = [];
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) out.push(all.filter((p) => matches(p, g.rows[r]) && matches(p, g.cols[c])).map((p) => p.id));
+  return out;
+}
+
+const grids = new Map<string, Grid>();
+export async function gridFor(date: string): Promise<Grid> {
+  const hit = grids.get(date);
+  if (hit) return hit;
+  const all = await players();
+  const clubCount = new Map<string, number>(), countryCount = new Map<string, number>();
+  for (const p of all) { for (const c of new Set(p.clubs)) clubCount.set(c, (clubCount.get(c) ?? 0) + 1); countryCount.set(p.country, (countryCount.get(p.country) ?? 0) + 1); }
+  const clubs = [...clubCount].filter(([, n]) => n >= 7).map(([c]) => c).sort();
+  const countries = [...countryCount].filter(([, n]) => n >= 7).map(([c]) => c).sort();
+  const rand = rng("bingo:" + date);
+  const pick = <T,>(a: T[], n: number) => { const b = [...a]; const o: T[] = []; while (o.length < n && b.length) o.push(b.splice(Math.floor(rand() * b.length), 1)[0]); return o; };
+  let best: { g: Grid; score: number } | null = null;
+  for (let i = 0; i < 4000; i++) {
+    const rowClubs = pick(clubs, 3);
+    const nCountryCols = rand() < 0.5 ? 1 : 2;
+    const colCrit: Crit[] = [
+      ...pick(countries, nCountryCols).map((value) => ({ kind: "country" as const, value })),
+      ...pick(clubs.filter((c) => !rowClubs.includes(c)), 3 - nCountryCols).map((value) => ({ kind: "club" as const, value })),
+    ];
+    if (new Set(colCrit.map((c) => c.value)).size < 3) continue;
+    const g: Grid = { rows: rowClubs.map((value) => ({ kind: "club" as const, value })), cols: colCrit };
+    const cands = cellCandidates(all, g);
+    const min = Math.min(...cands.map((c) => c.length));
+    if (min < 1 || !solvable(cands)) continue;
+    const score = Math.min(min, 3) * 100 + cands.reduce((s, c) => s + Math.min(c.length, 4), 0);
+    if (!best || score > best.score) best = { g, score };
+    if (min >= 2 && i > 300) break;
+  }
+  const g = best?.g ?? { rows: clubs.slice(0, 3).map((value) => ({ kind: "club" as const, value })), cols: countries.slice(0, 3).map((value) => ({ kind: "country" as const, value })) };
+  grids.set(date, g);
+  if (grids.size > 5) grids.delete(grids.keys().next().value as string);
+  return g;
+}
+
+export type BingoState = {
+  date: string; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
+  cells: ({ name: string } | null)[]; filled: number; finished: boolean;
+  reveal: (string | null)[] | null; // po jedan primjer za prazna polja nakon kraja
+};
+
+async function ensure(userId: string) {
+  await q("insert into bingo_plays(user_id, play_date) values ($1, today_hr()) on conflict do nothing", [userId]);
+  const [r] = await q<{ cells: number[]; mistakes: number; finished: boolean; date: string }>(
+    "select cells, mistakes, finished, play_date::text as date from bingo_plays where user_id = $1 and play_date = today_hr()", [userId]);
+  return r;
+}
+
+export async function bingoState(userId: string): Promise<BingoState> {
+  const play = await ensure(userId);
+  const g = await gridFor(play.date);
+  const all = await players();
+  const byId = new Map(all.map((p) => [p.id, p]));
+  const cells = play.cells.map((id) => (id ? { name: byId.get(id)?.name ?? "?" } : null));
+  let reveal: (string | null)[] | null = null;
+  if (play.finished) {
+    const cands = cellCandidates(all, g);
+    const used = new Set(play.cells.filter(Boolean));
+    reveal = play.cells.map((id, i) => {
+      if (id) return null;
+      const pick = cands[i].find((p) => !used.has(p)) ?? cands[i][0];
+      used.add(pick);
+      return byId.get(pick)?.name ?? null;
+    });
+  }
+  return { date: play.date, rows: g.rows, cols: g.cols, maxMistakes: MAX_MISTAKES, mistakes: play.mistakes, cells, filled: play.cells.filter(Boolean).length, finished: play.finished, reveal };
+}
+
+export async function bingoGuess(userId: string, cell: number, playerId: number): Promise<"ok" | "wrong" | "used" | "taken" | "finished" | "unknown"> {
+  const play = await ensure(userId);
+  if (play.finished) return "finished";
+  if (!Number.isInteger(cell) || cell < 0 || cell > 8 || play.cells[cell]) return "taken";
+  if (play.cells.includes(playerId)) return "used";
+  const all = await players();
+  const p = all.find((x) => x.id === playerId);
+  if (!p) return "unknown";
+  const g = await gridFor(play.date);
+  const ok = matches(p, g.rows[Math.floor(cell / 3)]) && matches(p, g.cols[cell % 3]);
+  const cells = [...play.cells];
+  if (ok) cells[cell] = playerId;
+  const mistakes = play.mistakes + (ok ? 0 : 1);
+  const finished = mistakes >= MAX_MISTAKES || cells.every(Boolean);
+  await q(
+    "update bingo_plays set cells = $2::int[], mistakes = $3, finished = $4 where user_id = $1 and play_date = today_hr() and not finished and cells = $5::int[]",
+    [userId, cells, mistakes, finished, play.cells],
+  );
+  return ok ? "ok" : "wrong";
+}
+
+export async function bingoGiveUp(userId: string) {
+  await ensure(userId);
+  await q("update bingo_plays set finished = true where user_id = $1 and play_date = today_hr()", [userId]);
+}
