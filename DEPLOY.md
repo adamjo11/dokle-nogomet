@@ -10,7 +10,7 @@ Za novu bazu: zalijepi `db/setup.sql` u Neonov SQL Editor i pokreni.
 2. **Root Directory:** `web`  (Framework: Next.js se prepozna sam).
 3. **Environment Variables:** `DATABASE_URL` = Neonov connection string.
    - Neon Console → projekt `dokle` → **Connect** → uključi **Connection pooling** → kopiraj.
-   - Obriši `&channel_binding=require` s kraja ako postoji; ostaje `...?sslmode=require`.
+   - String možeš zalijepiti onakav kakav jest (`&channel_binding=require` aplikacija sama ignorira).
 4. **Deploy**.
 
 `web/vercel.json` postavlja funkcije u Frankfurt (`fra1`), blizu baze.
