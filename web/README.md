@@ -17,14 +17,17 @@ Provjera: `npm run typecheck` i `npm run build`.
 | `POST /api/play/answer` | `{pos, answer}` – odgovor na trenutno pitanje; `pos` sprječava dvostruko slanje |
 | `GET /api/leaderboard` | današnja ljestvica |
 | `GET/POST /api/leagues`, `POST /api/leagues/join` | lige s prijateljima (kod od 6 znakova) |
-| `POST /api/me` | promjena prikazanog imena |
+| `GET/POST /api/me` | podaci o korisniku / promjena prikazanog imena |
+| `GET /api/auth/google`, `/callback`, `POST /api/auth/logout` | prijava i odjava |
 | `/admin` (+ `/api/admin/*`) | moderacija nepoznatih odgovora; zaštićeno varijablom `ADMIN_TOKEN` |
 
 Klijent nikad ne dobiva popis odgovora ni bodove unaprijed. Vrijeme za pitanje mjeri baza (`question_started_at`), a klijentov tajmer služi samo za prikaz.
 
-## Korisnici
-Za sada su gosti: nasumični UUID u `httpOnly` cookieju, red u tablici `users`. Brisanje cookieja = novi gost.
-Prijava Googlom (Auth.js) zamjenjuje `lib/session.ts` i puni `users.google_sub`/`email`; ostatak ostaje isti.
+## Korisnici i prijava
+- Svatko počinje kao gost ("Gost 1234"): red u `users` i sesija u `sessions`; cookie `sid` nosi nasumični ID sesije (30 dana).
+- Prijava Googlom (`/api/auth/google`, OAuth 2.0 kod-tok s PKCE-om i `state` provjerom; bez dodatnih biblioteka) povezuje gosta s Google računom.
+  Treba `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` i `APP_URL` (vidi `../DEPLOY.md`); bez njih se gumb ne prikazuje.
+- Pri prijavi i odjavi sesija se rotira/briše; potrošeni `oauth` cookie vrijedi jednokratno.
 
 ## Ograničenja i poznate stvari
 - Ograničenje broja zahtjeva je u memoriji (`lib/ratelimit.ts`); za više instanci zamijeniti Redisom.

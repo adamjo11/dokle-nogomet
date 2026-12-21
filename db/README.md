@@ -11,7 +11,8 @@ Radi i na Supabaseu/Neonu: u SQL editoru izvrši 001, 002 i 003 redom.
 - `002_functions.sql` – igra: `start_play`, `current_question`, `submit_answer`, moderacija, ljestvice, streak
 - `003_seed.sql` – edicije `nogomet` i `geometrija` s početnim odgovorima
 - `005_submit_guard.sql`, `006_pending_km.sql` – zaštita od dvostrukog slanja i bodovi za nepoznate odgovore
-- `setup.sql` – sve gore (001–003, 005, 006) u jednoj datoteci za Neon SQL Editor
+- `007_sessions.sql` – sesije (prijava, odjava)
+- `setup.sql` – sve gore (001–003, 005–007) u jednoj datoteci za Neon SQL Editor
 - `004_smoke_test.sql` – automatski test cijelog toka igre (pokreni nakon 001–006)
 
 ## Kako backend koristi bazu

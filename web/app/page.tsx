@@ -39,6 +39,9 @@ async function api<T>(url: string, body?: unknown): Promise<{ ok: boolean; statu
 export default function Home() {
   const [state, setState] = useState<State | null>(null);
   const [name, setName] = useState("");
+  const [signedIn, setSignedIn] = useState(false);
+  const [googleEnabled, setGoogleEnabled] = useState(false);
+  const [notice, setNotice] = useState("");
   const [answer, setAnswer] = useState("");
   const [left, setLeft] = useState(0);
   const [last, setLast] = useState<Result | null>(null);
@@ -57,9 +60,23 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    api<{ me: { display_name: string }; state: State }>("/api/play/start", {}).then((r) => {
+    const a = new URLSearchParams(window.location.search).get("auth");
+    if (a) {
+      const t: Record<string, string> = {
+        ok: "Prijavljen/a si. Tvoj napredak i lige vežu se uz Google račun.",
+        cancelled: "Prijava je otkazana.",
+        unverified: "Google račun nema potvrđenu e-adresu.",
+        unavailable: "Prijava Googlom trenutno nije uključena.",
+        failed: "Prijava nije uspjela. Pokušaj ponovno.",
+      };
+      setNotice(t[a] ?? "");
+      window.history.replaceState(null, "", window.location.pathname);
+    }
+    api<{ me: { display_name: string; signedIn: boolean }; googleEnabled: boolean; state: State }>("/api/play/start", {}).then((r) => {
       if (!r.ok) { setError("Igra trenutno nije dostupna. Pokušaj ponovno kasnije."); return; }
       setName(r.data.me.display_name);
+      setSignedIn(r.data.me.signedIn);
+      setGoogleEnabled(r.data.googleEnabled);
       apply(r.data.state);
     });
   }, [apply]);
@@ -92,6 +109,11 @@ export default function Home() {
 
   if (!state) return <main><h1>Do <span>finala</span> ⚽</h1><p className="sub">{error || "Učitavam…"}</p></main>;
 
+  async function logout() {
+    await api("/api/auth/logout", {});
+    window.location.reload();
+  }
+
   const pct = Math.min(state.totalKm, state.goalKm) / state.goalKm;
   const x = 20 + pct * 360;
 
@@ -99,6 +121,18 @@ export default function Home() {
     <main>
       <h1>Do <span>finala</span> ⚽</h1>
       <p className="sub">Dnevna igra: {state.total} pitanja, po jedan odgovor. Što je odgovor rjeđi, to dalje stižeš.</p>
+
+      {notice && <div className="last" role="status">{notice}</div>}
+      {(signedIn || googleEnabled) && (
+        <div className="row" style={{ marginBottom: 12 }}>
+          <span className="mut">{signedIn ? <>Prijavljen/a kao <b>{name}</b></> : "Igraš kao gost"}</span>
+          {signedIn ? (
+            <button className="small alt" onClick={logout}>Odjava</button>
+          ) : (
+            <a className="linkbtn" href="/api/auth/google">Prijavi se Googlom</a>
+          )}
+        </div>
+      )}
 
       <div className="card">
         <svg viewBox="0 0 400 50" width="100%" role="img" aria-label="Staza napretka">

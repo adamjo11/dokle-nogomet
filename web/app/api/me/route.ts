@@ -2,6 +2,12 @@ import { NextResponse } from "next/server";
 import { getUser } from "@/lib/session";
 import { q } from "@/lib/db";
 import { limited } from "@/lib/ratelimit";
+import { googleConfigured } from "@/lib/google";
+
+export async function GET() {
+  const me = await getUser(false);
+  return NextResponse.json({ name: me?.display_name ?? null, email: me?.email ?? null, signedIn: me?.signedIn ?? false, googleEnabled: googleConfigured() });
+}
 
 export async function POST(req: Request) {
   const me = await getUser();

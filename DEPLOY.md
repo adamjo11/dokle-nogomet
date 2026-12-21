@@ -24,3 +24,29 @@ Za novu bazu: zalijepi `db/setup.sql` u Neonov SQL Editor i pokreni.
 ## Sigurnost
 - `DATABASE_URL` nikad ne ide u repozitorij ni u chat; samo u Vercel Environment Variables.
 - Ako je string igdje procurio: Neon Console → Roles → **Reset password**, pa ažuriraj varijablu u Vercelu i redeploy.
+
+## 4. Prijava Googlom
+Bez ključeva igra radi s gostima, a gumb "Prijavi se Googlom" se ne prikazuje.
+
+**Google Cloud Console (console.cloud.google.com):**
+1. Napravi projekt (npr. `do-finala`).
+2. **APIs & Services → OAuth consent screen** (u novijem sučelju: **Google Auth Platform → Branding/Audience**):
+   naziv aplikacije `Do finala`, e-adresa za podršku, **User type: External**. Opsezi: samo zadani (`openid`, `email`, `profile`).
+   Kad je sve spremno, **Publish app** (stanje "In production"). Za ove opsege nije potrebna Googleova provjera aplikacije;
+   dok je u "Testing", prijaviti se mogu samo ručno dodani testni korisnici.
+3. **Credentials → Create credentials → OAuth client ID → Web application**.
+   **Authorized redirect URIs:** `https://dokle-nogomet.vercel.app/api/auth/google/callback`
+   (za lokalni razvoj dodaj i `http://localhost:3000/api/auth/google/callback`).
+4. Kopiraj **Client ID** i **Client secret**.
+
+**Vercel → Settings → Environment Variables:**
+| Ključ | Vrijednost |
+|---|---|
+| `GOOGLE_CLIENT_ID` | Client ID |
+| `GOOGLE_CLIENT_SECRET` | Client secret |
+| `APP_URL` | `https://dokle-nogomet.vercel.app` (bez kose crte na kraju; kasnije tvoja domena) |
+
+Zatim **Redeploy**. Redirect URI u Googleu mora biti **točno** `APP_URL` + `/api/auth/google/callback`.
+
+Kako radi: gost koji se prijavi zadržava današnju partiju i lige (račun se poveže s Googleom). Ako se prijaviš Googleom koji već ima račun
+(npr. na drugom uređaju), dobivaš taj račun, a partija koju si igrao kao gost ostaje na starom gostu. Javno se prikazuje samo ime, ne prezime.
