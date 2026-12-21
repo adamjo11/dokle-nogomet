@@ -974,3 +974,4 @@ create index if not exists bingo_plays_date_idx on bingo_plays (play_date);
 alter table career_plays add column if not exists finished_at timestamptz;
 alter table clue_plays   add column if not exists finished_at timestamptz;
 alter table bingo_plays  add column if not exists finished_at timestamptz;
+alter table users add column if not exists avatar text;

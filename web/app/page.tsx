@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 type GS = { state: "new" | "playing" | "done"; text: string };
 type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; doneCount: number };
-type Me = { name: string | null; signedIn: boolean; googleEnabled: boolean };
+type Me = { name: string | null; avatar: string | null };
 
 const GAMES: { key: keyof Omit<Hub, "doneCount">; href: string; ic: string; title: string; desc: string; tag: string; hue: string }[] = [
   { key: "finale", href: "/finale", ic: "🏆", title: "Do finala", desc: "8 pitanja u 25 sekundi. Što je odgovor rjeđi, to dalje stižeš do finala Lige prvaka.", tag: "8 pitanja · 3 min", hue: "150" },
@@ -31,8 +31,6 @@ export default function Home() {
   const [me, setMe] = useState<Me | null>(null);
   const [notice, setNotice] = useState("");
   const [clock, setClock] = useState("");
-  const [name, setName] = useState("");
-  const [msg, setMsg] = useState("");
 
   useEffect(() => {
     const a = new URLSearchParams(window.location.search).get("auth");
@@ -48,17 +46,11 @@ export default function Home() {
       window.history.replaceState(null, "", window.location.pathname);
     }
     fetch("/api/hub", { cache: "no-store" }).then((r) => r.json()).then((j) => !j.error && setHub(j)).catch(() => {});
-    fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => { setMe(j); setName(j.name ?? ""); }).catch(() => {});
+    fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => setMe(j)).catch(() => {});
     setClock(untilMidnight());
     const t = setInterval(() => setClock(untilMidnight()), 1000);
     return () => clearInterval(t);
   }, []);
-
-  async function rename() {
-    const r = await fetch("/api/me", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name }) });
-    const j = await r.json().catch(() => ({}));
-    if (r.ok && j.name) { setMe((m) => (m ? { ...m, name: j.name } : m)); setMsg("Ime spremljeno za sve igre."); } else setMsg(j.error ?? "Nije uspjelo.");
-  }
 
   const done = hub?.doneCount ?? 0;
   const R = 26, C = 2 * Math.PI * R;
@@ -110,22 +102,11 @@ export default function Home() {
         ))}
       </div>
 
-      <div className="card" style={{ marginTop: 22 }}>
-        <h2>Tvoj profil</h2>
-        <div className="row" style={{ marginBottom: 10 }}>
-          <span className="mut">{me?.signedIn ? "Prijavljen/a Googlom" : "Igraš kao gost"}</span>
-          {!me?.signedIn && me?.googleEnabled && <a className="linkbtn" href="/api/auth/google">Prijavi se Googlom</a>}
-          {me?.signedIn && <button className="small alt" onClick={async () => { await fetch("/api/auth/logout", { method: "POST" }); window.location.reload(); }}>Odjava</button>}
-        </div>
-        {me?.name !== null && (
-          <div className="inline">
-            <input value={name} onChange={(e) => setName(e.target.value)} aria-label="Tvoje ime na ljestvicama" maxLength={24} />
-            <button className="small alt" onClick={rename}>Promijeni ime</button>
-          </div>
-        )}
-        {msg && <p className="mut">{msg}</p>}
-        <p className="mut" style={{ marginBottom: 0 }}>Ime vrijedi na ljestvicama svih igara.</p>
-      </div>
+      <Link href="/profil" className="card prof-link" style={{ marginTop: 22 }}>
+        <span className="avatar" style={{ width: 52, height: 52, fontSize: 28, borderRadius: 16 }} aria-hidden>{me?.avatar ?? "👤"}</span>
+        <span style={{ flex: 1 }}><b>{me?.name ?? "Tvoj profil"}</b><br /><span className="mut">Promijeni ime i avatar, pogledaj statistiku, prijava i račun</span></span>
+        <span aria-hidden style={{ color: "var(--b)", fontWeight: 800 }}>→</span>
+      </Link>
       <p className="mut fine"><Link href="/privatnost">Pravila privatnosti</Link></p>
     </main>
   );

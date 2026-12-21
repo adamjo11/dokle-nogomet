@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
 const GAMES = [
   { href: "/", label: "Igre", ic: "🏠" },
@@ -12,6 +13,8 @@ const GAMES = [
 
 export default function Nav() {
   const path = usePathname();
+  const [me, setMe] = useState<{ name: string | null; avatar: string | null } | null>(null);
+  useEffect(() => { fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then(setMe).catch(() => {}); }, [path]);
   const on = (h: string) => (h === "/" ? path === "/" : path.startsWith(h));
   return (
     <>
@@ -25,6 +28,7 @@ export default function Nav() {
               </Link>
             ))}
           </nav>
+          <Link href="/profil" className="me-chip" aria-label="Moj profil"><i>{me?.avatar ?? "👤"}</i><span>{me?.name ?? "Profil"}</span></Link>
         </div>
       </header>
       <nav className="bottom" aria-label="Igre">

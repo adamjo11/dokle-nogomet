@@ -16,7 +16,7 @@ export async function board(game: Game, userId: string): Promise<Board> {
   const c = CFG[game];
   const base = `
     with d as (
-      select p.user_id, u.display_name, p.play_date, ${c.pts} as pts, ${c.tie} as tie, coalesce(p.finished_at, p.created_at) as fin
+      select p.user_id, case when u.avatar is null then u.display_name else u.avatar || ' ' || u.display_name end as display_name, p.play_date, ${c.pts} as pts, ${c.tie} as tie, coalesce(p.finished_at, p.created_at) as fin
         from ${c.t} p join users u on u.id = p.user_id
        where p.finished and p.play_date > today_hr() - 7)`;
   const todayRows = await q<{ place: string; user_id: string; display_name: string; pts: number }>(
