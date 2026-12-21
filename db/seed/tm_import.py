@@ -2,6 +2,8 @@
 """Pretvara izvoz podataka s Transfermarkta (tm_players.json) u retke za igraci.txt (stdout)."""
 import json, re, sys, unicodedata
 src, existing = sys.argv[1], "db/seed/igraci.txt"
+YOUNG = {"Ethan Nwaneri","Luka Vušković","Lamine Yamal","Chris Rigg","Andrija Maksimović","Pau Cubarsí","Josh King","Kaye Furo","Adrian Przyborek","Marc Bernal","Kendry Páez","Estêvão","Franco Mastantuono","Francesco Camarda","Charalampos Kostoulas","Lennart Karl","Honest Ahanor","Ayyoub Bouaddi","Prosper Peter","Harrison Armstrong","Rio Ngumoha","Robinio Vaz","Kader Meïté","Ibrahim Mbaye","Khalis Merah","Diego Aguado","Alexander Røssing-Lelesiit","Mateus Mané","Rudy Matondo"}  # rođeni 2007+ s >=50 seniorskih nastupa (TM performance-game)
+FIX = {"Joël Matip": 1991}
 d = json.load(open(src, encoding="utf8"))
 def norm(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s.lower().replace("đ","d")).encode("ascii","ignore").decode())
 CL = {"Man City":"Manchester City","PSG":"Paris Saint-Germain","Man United":"Manchester United","Man Utd":"Manchester United","Atlético":"Atlético Madrid",
@@ -34,6 +36,7 @@ def club(c):
     c=CL.get(c,c)
     return {"VfB Stuttgart":"Stuttgart","VfL Wolfsburg":"Wolfsburg","Hamburger SV":"Hamburg","Wolverhampton Wanderers":"Wolverhampton","AFC Bournemouth":"Bournemouth","Šahtar Donjeck":"Shakhtar Donetsk","Hertha Berlin":"Hertha BSC","Boca":"Boca Juniors"}.get(c,c)
 CO = {"England":"Engleska","Spain":"Španjolska","France":"Francuska","Brazil":"Brazil","Germany":"Njemačka","Italy":"Italija","Netherlands":"Nizozemska","Argentina":"Argentina","Belgium":"Belgija","Portugal":"Portugal","Cote d'Ivoire":"Obala Slonovače","Serbia":"Srbija","Senegal":"Senegal","Morocco":"Maroko","Croatia":"Hrvatska","Sweden":"Švedska","Uruguay":"Urugvaj","Denmark":"Danska","Colombia":"Kolumbija","Austria":"Austrija","Switzerland":"Švicarska","Nigeria":"Nigerija","United States":"SAD","Ukraine":"Ukrajina","Türkiye":"Turska","Poland":"Poljska","Cameroon":"Kamerun","Japan":"Japan","Algeria":"Alžir","Mali":"Mali","Wales":"Wales","Norway":"Norveška","Greece":"Grčka","Scotland":"Škotska","Ghana":"Gana","Czech Republic":"Češka","Ecuador":"Ekvador","Kosovo":"Kosovo","Montenegro":"Crna Gora","Bosnia-Herzegovina":"Bosna i Hercegovina","Slovakia":"Slovačka","Iceland":"Island","Korea, South":"Južna Koreja","Romania":"Rumunjska","Slovenia":"Slovenija","Mexico":"Meksiko","Albania":"Albanija","Paraguay":"Paragvaj","Ireland":"Irska","DR Congo":"DR Kongo","Canada":"Kanada","Georgia":"Gruzija","Northern Ireland":"Sjeverna Irska","Togo":"Togo","Chile":"Čile","Egypt":"Egipat","Russia":"Rusija","Guinea":"Gvineja","Jamaica":"Jamajka","Hungary":"Mađarska","Burkina Faso":"Burkina Faso","Bulgaria":"Bugarska","Armenia":"Armenija","Gabon":"Gabon","Central African Republic":"Srednjoafrička Republika","Venezuela":"Venezuela","North Macedonia":"Sjeverna Makedonija","Guinea-Bissau":"Gvineja Bisau","The Gambia":"Gambija","Uzbekistan":"Uzbekistan","Dominican Republic":"Dominikanska Republika"}
+CO.update({'Tunisia': 'Tunis', 'Peru': 'Peru', 'Martinique': 'Martinik', 'Australia': 'Australija', 'Angola': 'Angola', 'Iran': 'Iran', 'Finland': 'Finska', 'Zimbabwe': 'Zimbabve', 'Guadeloupe': 'Guadeloupe', 'Israel': 'Izrael', 'Indonesia': 'Indonezija', 'South Africa': 'Južnoafrička Republika', 'Congo': 'Kongo', 'Sierra Leone': 'Sijera Leone', 'Burundi': 'Burundi', 'Honduras': 'Honduras', 'Kenya': 'Kenija', 'Costa Rica': 'Kostarika', 'Equatorial Guinea': 'Ekvatorska Gvineja', 'Suriname': 'Surinam', 'Comoros': 'Komori', 'Benin': 'Benin', 'New Zealand': 'Novi Zeland', 'Mozambique': 'Mozambik', 'Curacao': 'Curaçao', 'Cape Verde': 'Zelenortski Otoci', 'Malta': 'Malta', 'Haiti': 'Haiti', 'Belarus': 'Bjelorusija', 'French Guiana': 'Francuska Gvajana', 'Oman': 'Oman', 'Trinidad and Tobago': 'Trinidad i Tobago', 'Kazakhstan': 'Kazahstan', 'Syria': 'Sirija', 'New Caledonia': 'Nova Kaledonija', 'Cyprus': 'Cipar', 'Bangladesh': 'Bangladeš', 'Panama': 'Panama', 'Luxembourg': 'Luksemburg', 'Korea, North': 'Sjeverna Koreja', 'Zambia': 'Zambija', 'Jordan': 'Jordan', 'Latvia': 'Latvija', 'Saudi Arabia': 'Saudijska Arabija', 'Lithuania': 'Litva'})
 PO = {"Goalkeeper":"Vratar","Centre-Back":"Branič","Left-Back":"Branič","Right-Back":"Branič","Central Midfield":"Vezni","Defensive Midfield":"Vezni","Attacking Midfield":"Vezni","Left Midfield":"Vezni","Right Midfield":"Vezni","Left Winger":"Krilo","Right Winger":"Krilo","Centre-Forward":"Napadač","Second Striker":"Napadač"}
 have=set(); surn={}
 for ln in open(existing,encoding="utf8"):
@@ -44,12 +47,15 @@ for ln in open(existing,encoding="utf8"):
 out=[]; used=set(have); skipped=[]
 for p in sorted(d,key=lambda x:-x["mv"]):
     if norm(p["name"]) in have: continue
-    if not (1960<=p["born"]<=2006) or p["ps"] not in PO or p["nat"] not in CO: skipped.append((p["name"],p["born"],p["nat"],p["ps"])); continue
+    p["born"]=FIX.get(p["name"],p["born"]); p["ps"]=p.get("ps") or ""
+    young=p["born"]>=2007
+    if young and p["name"] not in YOUNG: continue
+    if not (1960<=p["born"]<=2010) or p["ps"] not in PO or p["nat"] not in CO: skipped.append((p["name"],p["born"],p["nat"],p["ps"])); continue
     cs=[]
     for c in p["chain"].split(" > "):
         c=club(c)
         if c and (not cs or cs[-1]!=c): cs.append(c)
-    if len(cs)<3: continue
+    if len(cs)<(2 if young else 3): continue
     parts=p["name"].split()
     al=[]
     if len(parts)>1:
