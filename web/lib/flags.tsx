@@ -9,7 +9,7 @@ const CODE: Record<string, keyof typeof F> = {
   "Bosna i Hercegovina": "BA", "Bugarska": "BG", "Rumunjska": "RO", "Gabon": "GA", "Liberija": "LR", "Nigerija": "NG", "Gana": "GH",
   "Alžir": "DZ", "Maroko": "MA", "SAD": "US", "Trinidad i Tobago": "TT", "Turska": "TR", "Slovenija": "SI", "Mađarska": "HU",
   "Slovačka": "SK", "Švicarska": "CH", "Škotska": "GB_SCT", "Japan": "JP", "Australija": "AU", "Kosovo": "XK", "Albanija": "AL",
-  "Sjeverna Irska": "GB_NIR", "Kamerun": "CM", "Meksiko": "MX", "Grčka": "GR", "Austrija": "AT", "Rusija": "RU",
+  "Sjeverna Irska": "GB_NIR", "Kamerun": "CM", "Grčka": "GR", "Austrija": "AT", "Rusija": "RU", "Togo": "TG", "Ekvador": "EC", "Kanada": "CA", "Peru": "PE", "Meksiko": "MX", "Crna Gora": "ME",
 };
 
 // Zastava kao SVG (emoji zastave ne prikazuju se na Windowsima)
