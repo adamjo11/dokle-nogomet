@@ -127,7 +127,7 @@ export default function Home() {
 
   return (
     <main>
-      <h1>Do <span>finala</span> ⚽</h1>
+      <h1>Do <span>finala</span></h1>
       <p className="sub">Dnevna igra: {state.total} pitanja, po jedan odgovor. Što je odgovor rjeđi, to dalje stižeš.</p>
 
       {notice && <div className="last" role="status">{notice}</div>}
@@ -142,6 +142,7 @@ export default function Home() {
         </div>
       )}
 
+      <div className="cols">
       <div className="card">
         <svg viewBox="0 0 400 50" width="100%" role="img" aria-label="Staza napretka">
           <line x1="20" y1="25" x2="380" y2="25" stroke="var(--line)" strokeWidth="4" strokeLinecap="round" />
@@ -172,7 +173,8 @@ export default function Home() {
         <End state={state} name={name} setName={setName} />
       )}
       <Leagues />
-      <p className="mut" style={{ textAlign: "center" }}>
+      </div>
+      <p className="mut fine">
         <a href="/privatnost">Pravila privatnosti</a> · <button className="linklike" onClick={deleteAccount}>Obriši moj račun</button>
       </p>
     </main>

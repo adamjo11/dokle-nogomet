@@ -1,0 +1,114 @@
+# Igrači za igru "Pogodi karijeru". Format:
+# Ime | alias, alias | Država | Pozicija | godina rođenja | Klub 1 > Klub 2 > ...
+# Samo seniorski klubovi po redu (posudbe uglavnom izostavljene). Pozicije: Vratar, Branič, Vezni, Krilo, Napadač.
+
+Luka Modrić | modric | Hrvatska | Vezni | 1985 | Dinamo Zagreb > Tottenham > Real Madrid > AC Milan
+Ivan Rakitić | rakitic | Hrvatska | Vezni | 1988 | Basel > Schalke 04 > Sevilla > Barcelona > Sevilla > Al-Shabab > Hajduk Split
+Mateo Kovačić | kovacic | Hrvatska | Vezni | 1994 | Dinamo Zagreb > Inter > Real Madrid > Chelsea > Manchester City
+Mario Mandžukić | mandzukic | Hrvatska | Napadač | 1986 | Marsonia > NK Zagreb > Dinamo Zagreb > Wolfsburg > Bayern München > Atlético Madrid > Juventus > Al-Duhail > AC Milan
+Davor Šuker | suker | Hrvatska | Napadač | 1968 | Osijek > Dinamo Zagreb > Sevilla > Real Madrid > Arsenal > West Ham > 1860 München
+Andrej Kramarić | kramaric | Hrvatska | Napadač | 1991 | Dinamo Zagreb > Rijeka > Leicester City > Hoffenheim
+Joško Gvardiol | gvardiol | Hrvatska | Branič | 2002 | Dinamo Zagreb > RB Leipzig > Manchester City
+Darijo Srna | srna | Hrvatska | Branič | 1982 | Hajduk Split > Shakhtar Donetsk > Cagliari
+Nikola Vlašić | vlasic | Hrvatska | Vezni | 1997 | Hajduk Split > Everton > CSKA Moskva > West Ham > Torino
+
+Lionel Messi | messi | Argentina | Napadač | 1987 | Barcelona > Paris Saint-Germain > Inter Miami
+Cristiano Ronaldo | ronaldo, cr7 | Portugal | Napadač | 1985 | Sporting > Manchester United > Real Madrid > Juventus > Manchester United > Al-Nassr
+Neymar | neymar jr | Brazil | Napadač | 1992 | Santos > Barcelona > Paris Saint-Germain > Al-Hilal > Santos
+Kylian Mbappé | mbappe | Francuska | Napadač | 1998 | Monaco > Paris Saint-Germain > Real Madrid
+Erling Haaland | haaland | Norveška | Napadač | 2000 | Molde > Red Bull Salzburg > Borussia Dortmund > Manchester City
+Robert Lewandowski | lewandowski | Poljska | Napadač | 1988 | Znicz Pruszków > Lech Poznań > Borussia Dortmund > Bayern München > Barcelona
+Zlatan Ibrahimović | ibrahimovic, zlatan | Švedska | Napadač | 1981 | Malmö > Ajax > Juventus > Inter > Barcelona > AC Milan > Paris Saint-Germain > Manchester United > LA Galaxy > AC Milan
+Thierry Henry | henry | Francuska | Napadač | 1977 | Monaco > Juventus > Arsenal > Barcelona > New York Red Bulls
+David Beckham | beckham | Engleska | Vezni | 1975 | Manchester United > Real Madrid > LA Galaxy > AC Milan > Paris Saint-Germain
+Wayne Rooney | rooney | Engleska | Napadač | 1985 | Everton > Manchester United > Everton > DC United > Derby County
+Steven Gerrard | gerrard | Engleska | Vezni | 1980 | Liverpool > LA Galaxy
+Frank Lampard | lampard | Engleska | Vezni | 1978 | West Ham > Chelsea > Manchester City > New York City
+Harry Kane | kane | Engleska | Napadač | 1993 | Tottenham > Bayern München
+Zinedine Zidane | zidane | Francuska | Vezni | 1972 | Cannes > Bordeaux > Juventus > Real Madrid
+Patrick Vieira | vieira | Francuska | Vezni | 1976 | Cannes > AC Milan > Arsenal > Juventus > Inter > Manchester City
+Didier Drogba | drogba | Obala Slonovače | Napadač | 1978 | Le Mans > Guingamp > Marseille > Chelsea > Shanghai Shenhua > Galatasaray > Chelsea > Montreal Impact > Phoenix Rising
+Andrea Pirlo | pirlo | Italija | Vezni | 1979 | Brescia > Inter > AC Milan > Juventus > New York City
+Gianluigi Buffon | buffon | Italija | Vratar | 1978 | Parma > Juventus > Paris Saint-Germain > Juventus > Parma
+Alessandro Del Piero | del piero | Italija | Napadač | 1974 | Padova > Juventus > Sydney FC > Delhi Dynamos
+Roberto Baggio | baggio | Italija | Napadač | 1967 | Vicenza > Fiorentina > Juventus > AC Milan > Bologna > Inter > Brescia
+Ronaldo Nazário | ronaldo nazario, fenomen, r9 | Brazil | Napadač | 1976 | Cruzeiro > PSV > Barcelona > Inter > Real Madrid > AC Milan > Corinthians
+Ronaldinho | ronaldinho gaucho | Brazil | Vezni | 1980 | Grêmio > Paris Saint-Germain > Barcelona > AC Milan > Flamengo > Atlético Mineiro > Querétaro > Fluminense
+Kaká | kaka | Brazil | Vezni | 1982 | São Paulo > AC Milan > Real Madrid > AC Milan > São Paulo > Orlando City
+Dani Alves | alves, daniel alves | Brazil | Branič | 1983 | Bahia > Sevilla > Barcelona > Juventus > Paris Saint-Germain > São Paulo > Pumas
+Marcelo | marcelo vieira | Brazil | Branič | 1988 | Fluminense > Real Madrid > Olympiacos > Fluminense
+Alisson | alisson becker | Brazil | Vratar | 1992 | Internacional > Roma > Liverpool
+Romário | romario | Brazil | Napadač | 1966 | Vasco da Gama > PSV > Barcelona > Flamengo > Valencia > Vasco da Gama > Fluminense
+Sergio Ramos | ramos | Španjolska | Branič | 1986 | Sevilla > Real Madrid > Paris Saint-Germain > Sevilla > Monterrey
+Fernando Torres | torres, el nino | Španjolska | Napadač | 1984 | Atlético Madrid > Liverpool > Chelsea > AC Milan > Atlético Madrid > Sagan Tosu
+David Villa | villa | Španjolska | Napadač | 1981 | Sporting Gijón > Real Zaragoza > Valencia > Barcelona > Atlético Madrid > New York City > Vissel Kobe
+Cesc Fàbregas | fabregas | Španjolska | Vezni | 1987 | Arsenal > Barcelona > Chelsea > Monaco > Como
+Xabi Alonso | alonso | Španjolska | Vezni | 1981 | Real Sociedad > Liverpool > Real Madrid > Bayern München
+Raúl | raul, raul gonzalez | Španjolska | Napadač | 1977 | Real Madrid > Schalke 04 > Al-Sadd > New York Cosmos
+Rodri | rodrigo hernandez | Španjolska | Vezni | 1996 | Villarreal > Atlético Madrid > Manchester City
+Pep Guardiola | guardiola | Španjolska | Vezni | 1971 | Barcelona > Brescia > Roma > Brescia > Al-Ahli > Dorados
+Luis Suárez | suarez | Urugvaj | Napadač | 1987 | Nacional > Groningen > Ajax > Liverpool > Barcelona > Atlético Madrid > Nacional > Grêmio > Inter Miami
+Edinson Cavani | cavani | Urugvaj | Napadač | 1987 | Danubio > Palermo > Napoli > Paris Saint-Germain > Manchester United > Valencia > Boca Juniors
+Diego Forlán | forlan | Urugvaj | Napadač | 1979 | Independiente > Manchester United > Villarreal > Atlético Madrid > Inter > Internacional > Peñarol
+Carlos Tevez | tevez | Argentina | Napadač | 1984 | Boca Juniors > Corinthians > West Ham > Manchester United > Manchester City > Juventus > Boca Juniors > Shanghai Shenhua > Boca Juniors
+Gabriel Batistuta | batistuta, batigol | Argentina | Napadač | 1969 | Newell's Old Boys > River Plate > Boca Juniors > Fiorentina > Roma > Inter > Al-Arabi
+Diego Maradona | maradona | Argentina | Vezni | 1960 | Argentinos Juniors > Boca Juniors > Barcelona > Napoli > Sevilla > Newell's Old Boys > Boca Juniors
+Ángel Di María | di maria | Argentina | Krilo | 1988 | Rosario Central > Benfica > Real Madrid > Manchester United > Paris Saint-Germain > Juventus > Benfica > Rosario Central
+Sergio Agüero | aguero, kun aguero | Argentina | Napadač | 1988 | Independiente > Atlético Madrid > Manchester City > Barcelona
+Gonzalo Higuaín | higuain | Argentina | Napadač | 1987 | River Plate > Real Madrid > Napoli > Juventus > AC Milan > Chelsea > Juventus > Inter Miami
+Mauro Icardi | icardi | Argentina | Napadač | 1993 | Sampdoria > Inter > Paris Saint-Germain > Galatasaray
+Gareth Bale | bale | Wales | Krilo | 1989 | Southampton > Tottenham > Real Madrid > Tottenham > Real Madrid > Los Angeles FC
+Mesut Özil | ozil | Njemačka | Vezni | 1988 | Schalke 04 > Werder Bremen > Real Madrid > Arsenal > Fenerbahçe > İstanbul Başakşehir
+Toni Kroos | kroos | Njemačka | Vezni | 1990 | Bayern München > Bayer Leverkusen > Bayern München > Real Madrid
+Manuel Neuer | neuer | Njemačka | Vratar | 1986 | Schalke 04 > Bayern München
+Miroslav Klose | klose | Njemačka | Napadač | 1978 | Homburg > Kaiserslautern > Werder Bremen > Bayern München > Lazio
+Bastian Schweinsteiger | schweinsteiger | Njemačka | Vezni | 1984 | Bayern München > Manchester United > Chicago Fire
+Mats Hummels | hummels | Njemačka | Branič | 1988 | Bayern München > Borussia Dortmund > Bayern München > Borussia Dortmund > Roma
+İlkay Gündoğan | gundogan | Njemačka | Vezni | 1990 | Nürnberg > Borussia Dortmund > Manchester City > Barcelona > Manchester City > Galatasaray
+Franck Ribéry | ribery | Francuska | Krilo | 1983 | Brest > Metz > Galatasaray > Marseille > Bayern München > Fiorentina > Salernitana
+Paul Pogba | pogba | Francuska | Vezni | 1993 | Manchester United > Juventus > Manchester United > Juventus > Monaco
+N'Golo Kanté | kante | Francuska | Vezni | 1991 | Boulogne > Caen > Leicester City > Chelsea > Al-Ittihad > Fenerbahçe
+Olivier Giroud | giroud | Francuska | Napadač | 1986 | Tours > Montpellier > Arsenal > Chelsea > AC Milan > Los Angeles FC > Lille
+Eric Cantona | cantona | Francuska | Napadač | 1966 | Auxerre > Marseille > Bordeaux > Montpellier > Nîmes > Leeds United > Manchester United
+Robert Pires | pires | Francuska | Krilo | 1973 | Metz > Marseille > Arsenal > Villarreal > Aston Villa > FC Goa
+Claude Makélélé | makelele | Francuska | Vezni | 1973 | Nantes > Marseille > Celta Vigo > Real Madrid > Chelsea > Paris Saint-Germain
+Lilian Thuram | thuram | Francuska | Branič | 1972 | Monaco > Parma > Juventus > Barcelona
+Michel Platini | platini | Francuska | Vezni | 1955 | Nancy > Saint-Étienne > Juventus
+Eden Hazard | hazard | Belgija | Krilo | 1991 | Lille > Chelsea > Real Madrid
+Kevin De Bruyne | de bruyne, kdb | Belgija | Vezni | 1991 | Genk > Chelsea > Werder Bremen > Wolfsburg > Manchester City > Napoli
+Romelu Lukaku | lukaku | Belgija | Napadač | 1993 | Anderlecht > Chelsea > West Bromwich Albion > Everton > Manchester United > Inter > Chelsea > Inter > Roma > Napoli
+Thibaut Courtois | courtois | Belgija | Vratar | 1992 | Genk > Chelsea > Atlético Madrid > Real Madrid
+Vincent Kompany | kompany | Belgija | Branič | 1986 | Anderlecht > Hamburg > Manchester City > Anderlecht
+Virgil van Dijk | van dijk | Nizozemska | Branič | 1991 | Groningen > Celtic > Southampton > Liverpool
+Arjen Robben | robben | Nizozemska | Krilo | 1984 | Groningen > PSV > Chelsea > Real Madrid > Bayern München > Groningen
+Robin van Persie | van persie | Nizozemska | Napadač | 1983 | Feyenoord > Arsenal > Manchester United > Fenerbahçe > Feyenoord
+Wesley Sneijder | sneijder | Nizozemska | Vezni | 1984 | Ajax > Real Madrid > Inter > Galatasaray > Nice > Al-Gharafa
+Dennis Bergkamp | bergkamp | Nizozemska | Napadač | 1969 | Ajax > Inter > Arsenal
+Ruud van Nistelrooy | van nistelrooy | Nizozemska | Napadač | 1976 | Den Bosch > Heerenveen > PSV > Manchester United > Real Madrid > Hamburg > Málaga
+Patrick Kluivert | kluivert | Nizozemska | Napadač | 1976 | Ajax > AC Milan > Barcelona > Newcastle United > Valencia > PSV > Lille
+Johan Cruyff | cruyff | Nizozemska | Napadač | 1947 | Ajax > Barcelona > Los Angeles Aztecs > Washington Diplomats > Levante > Ajax > Feyenoord
+Mohamed Salah | salah | Egipat | Krilo | 1992 | El Mokawloon > Basel > Chelsea > Fiorentina > Roma > Liverpool
+Sadio Mané | mane | Senegal | Krilo | 1992 | Metz > Red Bull Salzburg > Southampton > Liverpool > Bayern München > Al-Nassr
+Son Heung-min | son | Južna Koreja | Krilo | 1992 | Hamburg > Bayer Leverkusen > Tottenham > Los Angeles FC
+Alexis Sánchez | alexis sanchez | Čile | Napadač | 1988 | Udinese > Barcelona > Arsenal > Manchester United > Inter > Marseille > Inter > Sevilla
+Radamel Falcao | falcao | Kolumbija | Napadač | 1986 | River Plate > Porto > Atlético Madrid > Monaco > Manchester United > Chelsea > Galatasaray > Rayo Vallecano
+Andriy Shevchenko | shevchenko, sevcenko | Ukrajina | Napadač | 1976 | Dynamo Kyiv > AC Milan > Chelsea > AC Milan > Dynamo Kyiv
+Pavel Nedvěd | nedved | Češka | Vezni | 1972 | Dukla Praha > Sparta Praha > Lazio > Juventus
+Petr Čech | cech | Češka | Vratar | 1982 | Sparta Praha > Rennes > Chelsea > Arsenal
+Henrik Larsson | larsson | Švedska | Napadač | 1971 | Helsingborg > Feyenoord > Celtic > Barcelona > Helsingborg
+Roy Keane | keane | Irska | Vezni | 1971 | Cobh Ramblers > Nottingham Forest > Manchester United > Celtic
+Alan Shearer | shearer | Engleska | Napadač | 1970 | Southampton > Blackburn Rovers > Newcastle United
+Michael Owen | owen | Engleska | Napadač | 1979 | Liverpool > Real Madrid > Newcastle United > Manchester United > Stoke City
+Peter Schmeichel | schmeichel | Danska | Vratar | 1963 | Hvidovre > Brøndby > Manchester United > Sporting > Aston Villa > Manchester City
+Luís Figo | figo | Portugal | Krilo | 1972 | Sporting > Barcelona > Real Madrid > Inter
+Bruno Fernandes | bruno fernandes | Portugal | Vezni | 1994 | Novara > Udinese > Sampdoria > Sporting > Manchester United
+Nemanja Vidić | vidic | Srbija | Branič | 1981 | Crvena zvezda > Spartak Moskva > Manchester United > Inter
+Aleksandar Mitrović | mitrovic | Srbija | Napadač | 1994 | Partizan > Anderlecht > Newcastle United > Fulham > Al-Hilal
+Miralem Pjanić | pjanic | Bosna i Hercegovina | Vezni | 1990 | Metz > Lyon > Roma > Juventus > Barcelona > Beşiktaş > Sharjah
+Dimitar Berbatov | berbatov | Bugarska | Napadač | 1981 | CSKA Sofija > Bayer Leverkusen > Tottenham > Manchester United > Fulham > Monaco > PAOK > Kerala Blasters
+Gheorghe Hagi | hagi | Rumunjska | Vezni | 1965 | Steaua București > Real Madrid > Brescia > Barcelona > Galatasaray
+Peter Crouch | crouch | Engleska | Napadač | 1981 | Tottenham > Queens Park Rangers > Portsmouth > Aston Villa > Norwich City > Southampton > Liverpool > Portsmouth > Tottenham > Stoke City > Burnley
+Ashley Cole | cole | Engleska | Branič | 1980 | Arsenal > Chelsea > Roma > LA Galaxy > Derby County
+Rio Ferdinand | ferdinand | Engleska | Branič | 1978 | West Ham > Leeds United > Manchester United > Queens Park Rangers
+Gary Lineker | lineker | Engleska | Napadač | 1960 | Leicester City > Everton > Barcelona > Tottenham > Nagoya Grampus
+Jude Bellingham | bellingham | Engleska | Vezni | 2003 | Birmingham City > Borussia Dortmund > Real Madrid
