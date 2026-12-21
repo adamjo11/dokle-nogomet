@@ -330,3 +330,673 @@ Jonathan David | david, jonathan david | Kanada | Napadač | 2000 | Gent > Lille
 Brahim Díaz | brahim diaz, brahim | Maroko | Vezni | 1999 | Manchester City > Real Madrid > AC Milan > Real Madrid
 André Onana | onana | Kamerun | Vratar | 1996 | Ajax > Inter > Manchester United > Trabzonspor
 Bryan Mbeumo | mbeumo | Kamerun | Krilo | 1999 | Troyes > Brentford > Manchester United
+
+# --- Transfermarkt uvoz (top 5 liga, vrijednost >= 20 M EUR) ---
+Michael Olise | Olise | Francuska | Krilo | 2001 | Reading > Crystal Palace > Bayern München
+Khvicha Kvaratskhelia | Kvaratskhelia | Gruzija | Krilo | 2001 | Dinamo Tbilisi > Rustavi > Rubin Kazan > Dinamo Batumi > Napoli > Paris Saint-Germain
+Raheem Sterling | Sterling | Engleska | Krilo | 1994 | Liverpool > Manchester City > Chelsea > Feyenoord
+Antoine Griezmann | Griezmann | Francuska | Napadač | 1991 | Real Sociedad > Atlético Madrid > Barcelona > Atlético Madrid > Orlando
+Morgan Rogers | Rogers | Engleska | Krilo | 2002 | Middlesbrough > Aston Villa > Chelsea
+Yan Diomande | Diomande | Obala Slonovače | Krilo | 2006 | AFI Sud-Comoé > Yulee Hornets > CD Leganés > RB Leipzig > Real Madrid
+João Félix | Félix | Portugal | Napadač | 1999 | Pestinhas Form. > Dragon Force F. > Benfica > Atlético Madrid > Chelsea > Al-Nassr
+Bernardo Silva |  | Portugal | Vezni | 1994 | Benfica > Monaco > Manchester City > Real Madrid
+Sandro Tonali | Tonali | Italija | Vezni | 2000 | Lombardia uno > Brescia > AC Milan > Newcastle United > Tottenham
+Ryan Gravenberch | Gravenberch | Nizozemska | Vezni | 2002 | Ajax > Bayern München > Liverpool
+Xavi Simons | Simons | Nizozemska | Vezni | 2003 | Paris Saint-Germain > PSV > Paris Saint-Germain > RB Leipzig > Tottenham
+Antoine Semenyo | Semenyo | Gana | Krilo | 2000 | Highworth Town > Bristol City > Bournemouth > Manchester City
+Nuno Mendes | Mendes | Portugal | Branič | 2002 | O Despertar Fo. > Sporting > Paris Saint-Germain
+João Pedro | Pedro | Brazil | Napadač | 2001 | Fluminense > Watford > Brighton > Chelsea
+Willian Pacho | Pacho | Ekvador | Branič | 2001 | Independiente > Royal Antwerp > Eintracht Frankfurt > Paris Saint-Germain
+Hugo Ekitiké | Ekitiké | Francuska | Napadač | 2002 | Reims > Paris Saint-Germain > Eintracht Frankfurt > Liverpool
+Gabriel |  | Brazil | Branič | 1997 | Avaí FC > Lille > Arsenal
+Jérémy Doku | Doku | Belgija | Krilo | 2002 | Anderlecht > Rennes > Manchester City
+Matheus Cunha | Cunha | Brazil | Krilo | 1999 | FC Sion > RB Leipzig > Hertha BSC > Atlético Madrid > Wolverhampton > Manchester United
+Elliot Anderson | Anderson | Engleska | Vezni | 2002 | Newcastle United > Nottingham Forest > Manchester City
+Benjamin Šeško | Šeško | Slovenija | Napadač | 2003 | Red Bull Salzburg > RB Leipzig > Manchester United
+Roberto Firmino | Firmino | Brazil | Vezni | 1991 | Figueirense FC > Tombense > Hoffenheim > Liverpool > Al-Ahli > Al-Sadd
+Serge Gnabry | Gnabry | Njemačka | Napadač | 1995 | Arsenal > Werder Bremen > Bayern München
+James Rodríguez | Rodríguez | Kolumbija | Vezni | 1991 | Acad. Tolimense > Envigado > Banfield > Porto > Monaco > Real Madrid > Everton > Al-Rayyan > Olympiacos > São Paulo > Rayo Vallecano > León > Minnesota
+Dayot Upamecano | Upamecano | Francuska | Branič | 1998 | Red Bull Salzburg > RB Leipzig > Bayern München
+Marc Guéhi | Guéhi | Engleska | Branič | 2000 | Chelsea > Crystal Palace > Manchester City
+Raphinha |  | Brazil | Napadač | 1996 | Vitória Guimarães > Sporting > Rennes > Leeds United > Barcelona
+Douglas Luiz | Luiz | Brazil | Vezni | 1998 | Vasco da Gama > Manchester City > Aston Villa > Juventus
+Ronald Araújo | Araújo | Urugvaj | Branič | 1999 | Rentistas > Boston River > Barcelona
+Gabriel Martinelli | Martinelli | Brazil | Krilo | 2001 | Ituano > Arsenal > Al-Hilal
+Bradley Barcola | Barcola | Francuska | Krilo | 2002 | Lyon > Paris Saint-Germain > Liverpool
+Adam Wharton | Wharton | Engleska | Vezni | 2004 | Blackburn Acad. > Blackburn Rovers > Crystal Palace
+Viktor Gyökeres |  | Švedska | Napadač | 1998 | Brommapojkarna > Brighton > Coventry City > Sporting > Arsenal
+Christopher Nkunku | Nkunku | Francuska | Napadač | 1997 | Paris Saint-Germain > RB Leipzig > Chelsea > AC Milan
+Lucas Paquetá | Paquetá | Brazil | Vezni | 1997 | Flamengo > AC Milan > Lyon > West Ham > Flamengo
+Anthony Gordon | Gordon | Engleska | Krilo | 2001 | Everton > Newcastle United > Barcelona
+Rasmus Højlund | Højlund | Danska | Napadač | 2003 | Copenhagen > Sturm Graz > Atalanta > Manchester United > Napoli
+Igor Thiago | Thiago | Brazil | Napadač | 2001 | Vere FC > Cruzeiro > Ludogorets > Club Brugge > Brentford
+Casemiro |  | Brazil | Vezni | 1992 | São Paulo > Real Madrid > Porto > Real Madrid > Manchester United > Inter Miami
+Heung-min Son |  | Južna Koreja | Krilo | 1992 | C. Buan ES > Hupyeong MS > Yukminkwan MS > Dongbuk MS > Hamburg > Bayer Leverkusen > Tottenham > Los Angeles FC
+Dele Alli | Alli | Engleska | Vezni | 1996 | MK Dons > Tottenham > Everton > Como
+Andrew Robertson |  | Škotska | Branič | 1994 | Queen's Park > Dundee United > Hull City > Liverpool > Tottenham
+Karim Benzema | Benzema | Francuska | Napadač | 1987 | Lyon > Real Madrid > Al-Ittihad > Al-Hilal > SPL
+Aymeric Laporte | Laporte | Španjolska | Branič | 1994 | Athletic Bilbao > Manchester City > Al-Nassr > Athletic Bilbao
+Loïs Openda | Openda | Belgija | Napadač | 2000 | Club Brugge > Lens > RB Leipzig > Juventus
+Éder Militão | Militão | Brazil | Branič | 1998 | São Paulo > Porto > Real Madrid
+Pedro Neto | Neto | Portugal | Krilo | 2000 | PEJ - AD > Braga > Lazio > Wolverhampton > Chelsea
+Bremer |  | Brazil | Branič | 1997 | Atlético Mineiro > Torino > Juventus
+Dean Huijsen | Huijsen | Španjolska | Branič | 2005 | Juventus > Bournemouth > Real Madrid
+Fabinho |  | Brazil | Vezni | 1993 | Paulínia-SP > Rio Ave > Monaco > Liverpool > Al-Ittihad > Trabzonspor
+Lucas Hernández | Hernández | Francuska | Branič | 1996 | Atlético Madrid > Bayern München > Paris Saint-Germain
+Arthur Melo | Melo | Brazil | Vezni | 1996 | Grêmio > Barcelona > Juventus > Santos
+João Palhinha | Palhinha | Portugal | Vezni | 1995 | Alta Lisboa S15 > Sacavenense S15 > Sacavenense S17 > Sporting > Fulham > Bayern München > Benfica
+Moussa Diaby | Diaby | Francuska | Krilo | 1999 | Paris Saint-Germain > Bayer Leverkusen > Aston Villa > Al-Ittihad > Bayer Leverkusen
+Dejan Kulusevski | Kulusevski | Švedska | Vezni | 2000 | Atalanta > Juventus > Tottenham
+Nick Woltemade | Woltemade | Njemačka | Napadač | 2002 | Werder Bremen > Stuttgart > Newcastle United
+Riccardo Calafiori | Calafiori | Italija | Branič | 2002 | Roma > Basel > Bologna > Arsenal
+Mason Greenwood | Greenwood | Engleska | Krilo | 2001 | Manchester United > Marseille > Fenerbahçe
+Micky van de Ven |  | Nizozemska | Branič | 2001 | FC Volendam > Wolfsburg > Tottenham
+Iliman Ndiaye | Ndiaye | Senegal | Krilo | 2000 | Sacré Cœur > Sheffield United > Marseille > Everton > Manchester City
+Carlos Baleba | Baleba | Kamerun | Vezni | 2004 | Brasseries > Lille > Brighton > Manchester United
+David Alaba | Alaba | Austrija | Branič | 1992 | Bayern München > Real Madrid > Udinese
+Jorginho |  | Italija | Vezni | 1991 | Hellas Verona > Napoli > Chelsea > Arsenal > Flamengo
+Marquinhos |  | Brazil | Branič | 1994 | Corinthians > Roma > Paris Saint-Germain
+Nicolas Pépé |  | Obala Slonovače | Krilo | 1995 | Stade Poitevin > Angers SCO > Lille > Arsenal > Trabzonspor > Villarreal
+Tanguy Ndombélé | Ndombélé | Francuska | Vezni | 1996 | Amiens SC > Lyon > Tottenham > Nice
+Federico Dimarco | Dimarco | Italija | Branič | 1997 | Inter > FC Sion > Inter
+Marc Cucurella | Cucurella | Španjolska | Branič | 1998 | Barcelona > Eibar > Barcelona > Getafe > Brighton > Chelsea > Real Madrid
+Diogo Jota | Jota | Portugal | Krilo | 1996 | Paços Ferreira > Atlético Madrid > Wolverhampton > Liverpool
+Benjamin Pavard | Pavard | Francuska | Branič | 1996 | Lille > Stuttgart > Bayern München > Inter
+Teun Koopmeiners | Koopmeiners | Nizozemska | Vezni | 1998 | AZ Alkmaar > Atalanta > Juventus
+Ferran Torres |  | Španjolska | Napadač | 2000 | Valencia > Manchester City > Barcelona > Paris Saint-Germain
+Takefusa Kubo | Kubo | Japan | Krilo | 2001 | FC Tokyo > Real Madrid > Real Sociedad
+Alphonso Davies | Davies | Kanada | Branič | 2000 | Whitecaps Res > Whitecaps FC 2 > Vancouver > Bayern München
+Maxence Lacroix | Lacroix | Francuska | Branič | 2000 | Sochaux > Wolfsburg > Crystal Palace > Chelsea
+Joshua Zirkzee | Zirkzee | Nizozemska | Napadač | 2001 | Bayern München > Bologna > Manchester United
+Yann Bisseck | Bisseck | Njemačka | Branič | 2000 | Köln > Aarhus > Inter
+Omar Marmoush | Marmoush | Egipat | Napadač | 1999 | Wadi Degla > Wolfsburg > Eintracht Frankfurt > Manchester City
+Tijjani Reijnders | Reijnders | Nizozemska | Vezni | 1998 | CSV '28 > PEC Zwolle > AZ Alkmaar > AC Milan > Manchester City > Al-Qadsiah
+Jeremie Frimpong | Frimpong | Nizozemska | Branič | 2000 | Celtic > Bayer Leverkusen > Liverpool
+Amadou Onana |  | Belgija | Vezni | 2001 | Hamburg > Lille > Everton > Aston Villa
+Conor Gallagher | Gallagher | Engleska | Vezni | 2000 | Chelsea > Atlético Madrid > Tottenham
+Noni Madueke | Madueke | Engleska | Krilo | 2002 | PSV > Chelsea > Arsenal
+Gonçalo Ramos |  | Portugal | Napadač | 2001 | Olhanense CJ > Loulé > Benfica > Paris Saint-Germain > AC Milan
+Matheus Nunes | Nunes | Portugal | Branič | 1998 | Ericeirense S15 > Ericeirense S17 > Ericeirense S19 > Ericeirense > Estoril > Sporting > Wolverhampton > Manchester City
+Manu Koné | Koné | Francuska | Vezni | 2001 | Toulouse > Borussia Mönchengladbach > Roma
+Evan Ferguson | Ferguson | Irska | Napadač | 2004 | St. Kevins Boys > Bohemians > Brighton
+Piero Hincapié | Hincapié | Ekvador | Branič | 2002 | Independiente > CA Talleres > Bayer Leverkusen > Arsenal
+Sávio |  | Brazil | Krilo | 2004 | Atlético Mineiro > Troyes > Manchester City > Tottenham
+Abdukodir Khusanov | Khusanov | Uzbekistan | Branič | 2004 | Energetik-BGU > Lens > Manchester City
+Álvaro Carreras | Carreras | Španjolska | Branič | 2003 | Manchester United > Benfica > Real Madrid
+Alex Scott | Scott | Engleska | Vezni | 2003 | FC Guernsey > Bristol City > Bournemouth
+Mateus Fernandes | Fernandes | Portugal | Vezni | 2004 | Olhanense CJ > Sporting > Southampton > West Ham > Tottenham
+Johan Manzambi | Manzambi | Švicarska | Vezni | 2005 | Servette M-17 > SC Freiburg > Aston Villa
+Houssem Aouar | Aouar | Alžir | Vezni | 1998 | Lyon > Roma > Al-Ittihad
+Thiago Alcántara | Alcántara | Španjolska | Vezni | 1991 | Barcelona > Bayern München > Liverpool
+Alexandre Lacazette | Lacazette | Francuska | Napadač | 1991 | Lyon > Arsenal > Lyon > NEOM SC
+Stefan de Vrij | Vrij | Nizozemska | Branič | 1992 | Feyenoord > Lazio > Inter > Panathinaikos
+Lorenzo Insigne | Insigne | Italija | Krilo | 1991 | Napoli > Toronto > Pescara > Sampdoria
+Niklas Süle | Süle | Njemačka | Branič | 1995 | Hoffenheim > Bayern München > Borussia Dortmund > SV Tiefenbach
+Anthony Martial | Martial | Francuska | Napadač | 1995 | Monaco > Manchester United > AEK Atena > Monterrey
+Clément Lenglet | Lenglet | Francuska | Branič | 1995 | AS Nancy > Sevilla > Barcelona > Atlético Madrid
+Milan Škriniar | Škriniar | Slovačka | Branič | 1995 | Zilina > Sampdoria > Inter > Paris Saint-Germain > Fenerbahçe
+Davinson Sánchez | Sánchez | Kolumbija | Branič | 1996 | Ajax > Tottenham > Galatasaray
+Fabián Ruiz | Ruiz | Španjolska | Vezni | 1996 | Real Betis > Napoli > Paris Saint-Germain
+Brennan Johnson | Johnson | Wales | Krilo | 2001 | Nottingham Forest > Tottenham > Crystal Palace > Everton
+Diego Costa | Costa | Španjolska | Napadač | 1988 | Barcelona EC > Braga > Atlético Madrid > Real Valladolid > Atlético Madrid > Chelsea > Atlético Madrid > Atlético Mineiro > Wolverhampton > Botafogo > Grêmio
+Alejandro Grimaldo | Grimaldo | Španjolska | Branič | 1995 | Benfica > Bayer Leverkusen > Atlético Madrid
+Manuel Akanji | Akanji | Švicarska | Branič | 1995 | FC Winterthur > Basel > Borussia Dortmund > Manchester City > Inter
+Donyell Malen | Malen | Nizozemska | Napadač | 1999 | PSV > Borussia Dortmund > Aston Villa > Roma
+Ibrahima Konaté | Konaté | Francuska | Branič | 1999 | Sochaux > RB Leipzig > Liverpool > Real Madrid
+Nicolò Zaniolo | Zaniolo | Italija | Napadač | 1999 | Canaletto > Inter > Roma > Galatasaray > Udinese
+Exequiel Palacios | Palacios | Argentina | Vezni | 1998 | River Plate > Bayer Leverkusen > Ipswich Town
+Manuel Ugarte | Ugarte | Urugvaj | Vezni | 2001 | CA Fénix > Famalicão > Sporting > Paris Saint-Germain > Manchester United
+Lisandro Martínez | Martínez | Argentina | Branič | 1998 | Defensa > Ajax > Manchester United
+Randal Kolo Muani | Muani | Francuska | Napadač | 1998 | Nantes > Eintracht Frankfurt > Paris Saint-Germain > Juventus
+Min-jae Kim |  | Južna Koreja | Branič | 1996 | Dooryong ES > Gimhae Gaya ES > Nam. Haesung MS > Yeoncho MS > Suwon THS > Yonsei Univ. > Gyeongju KHNP > Jeonbuk Hyundai > BJ Guoan > Fenerbahçe > Napoli > Bayern München
+Malick Thiaw | Thiaw | Njemačka | Branič | 2001 | Schalke 04 > AC Milan > Newcastle United
+Amad Diallo | Diallo | Obala Slonovače | Krilo | 2002 | Boca Barco > Atalanta > Manchester United
+Pedro Porro | Porro | Španjolska | Branič | 1999 | CF Peralada > Girona > Manchester City > Sporting > Tottenham
+Destiny Udogie | Udogie | Italija | Branič | 2002 | Hellas Verona > Udinese > Tottenham
+Edmond Tapsoba | Tapsoba | Burkina Faso | Branič | 1999 | Salitas > Vitória Guimarães > Bayer Leverkusen
+Jan Paul van Hecke | Hecke | Nizozemska | Branič | 2000 | GOES > NAC Breda > Brighton > Tottenham
+Yankuba Minteh | Minteh | Gambija | Krilo | 2004 | Steve Biko FC > Odense BK > Newcastle United > Brighton
+Luis Alberto | Alberto | Španjolska | Vezni | 1992 | Sevilla > Liverpool > Lazio > Al-Duhail SC > Al-Wakrah SC
+Wilfried Zaha | Zaha | Obala Slonovače | Krilo | 1992 | Crystal Palace > Manchester United > Crystal Palace > Galatasaray
+Youri Tielemans | Tielemans | Belgija | Vezni | 1997 | Anderlecht > Monaco > Leicester City > Aston Villa > Manchester United
+Leon Bailey | Bailey | Jamajka | Krilo | 1997 | Phoenix Acad. > Genk > Bayer Leverkusen > Aston Villa > Olympiacos
+Mattéo Guendouzi | Guendouzi | Francuska | Vezni | 1999 | Lorient > Arsenal > Marseille > Lazio > Fenerbahçe
+Samuel Eto'o | Eto'o | Kamerun | Napadač | 1981 | Kadji SA > Real Madrid > Mallorca > Barcelona > Inter > Anzhi > Chelsea > Everton > Sampdoria > Antalyaspor > Konyaspor > Qatar SC
+Jérôme Boateng | Boateng | Njemačka | Branič | 1988 | Hertha BSC > Hamburg > Manchester City > Bayern München > Lyon > Salernitana > LASK
+Georginio Wijnaldum | Wijnaldum | Nizozemska | Vezni | 1990 | Feyenoord > PSV > Newcastle United > Liverpool > Paris Saint-Germain > Al-Ettifaq > Al-Ittihad
+Jordi Alba | Alba | Španjolska | Branič | 1989 | Valencia > Barcelona > Inter Miami
+Alex Sandro | Sandro | Brazil | Branič | 1991 | Athletico Paranaense > CD Maldonado > Porto > Juventus > Flamengo
+Sergi Roberto | Roberto | Španjolska | Vezni | 1992 | Gimnàstic de Ta > Barcelona > Como > LA Galaxy
+Kyle Walker | Walker | Engleska | Branič | 1990 | Sheffield United > Tottenham > Manchester City > Burnley
+Ciro Immobile | Immobile | Italija | Napadač | 1990 | Genoa > Juventus > Torino > Borussia Dortmund > Sevilla > Lazio > Beşiktaş > Bologna > Paris FC
+Rodrigo |  | Španjolska | Napadač | 1991 | Benfica > Valencia > Leeds United > Al-Rayyan > Lusail SC
+Daniel Carvajal | Carvajal | Španjolska | Branič | 1992 | Bayer Leverkusen > Real Madrid > Getafe
+Wissam Ben Yedder | Yedder | Francuska | Napadač | 1990 | Saint-Denis > Alfortville > Toulouse > Sevilla > Monaco > Sepahan > Sakaryaspor > Wydad AC
+Leon Goretzka | Goretzka | Njemačka | Vezni | 1995 | VfL Bochum > Schalke 04 > Bayern München > Aston Villa
+Nathan Aké |  | Nizozemska | Branič | 1995 | Wilhelmus V. J. > Chelsea > Bournemouth > Manchester City > Fenerbahçe
+Julian Brandt | Brandt | Njemačka | Vezni | 1996 | Bayer Leverkusen > Borussia Dortmund > Ajax
+Raúl Jiménez | Jiménez | Meksiko | Napadač | 1991 | América Coapa > América > Atlético Madrid > Benfica > Wolverhampton > Fulham > Wolverhampton
+Rúben Neves | Neves | Portugal | Vezni | 1997 | Porto > Wolverhampton > Al-Hilal
+Moussa Dembélé |  | Francuska | Napadač | 1996 | Fulham > Celtic > Lyon > Al-Ettifaq
+Gregor Kobel | Kobel | Švicarska | Vratar | 1997 | Hoffenheim > Stuttgart > Borussia Dortmund
+Dominic Solanke | Solanke | Engleska | Napadač | 1997 | Liverpool > Bournemouth > Tottenham
+Serhou Guirassy | Guirassy | Gvineja | Napadač | 1996 | Stade Lavallois > Lille > Köln > Amiens SC > Rennes > Stuttgart > Borussia Dortmund
+Brais Méndez | Méndez | Španjolska | Vezni | 1997 | Celta Vigo > Real Sociedad > Columbus
+Ben Chilwell | Chilwell | Engleska | Branič | 1996 | Leicester City > Chelsea > Strasbourg > Crystal Palace
+Tammy Abraham | Abraham | Engleska | Napadač | 1997 | Chelsea > Roma > Beşiktaş > Aston Villa
+Joelinton |  | Brazil | Vezni | 1996 | Sport Recife > Hoffenheim > Newcastle United
+Giovani Lo Celso | Celso | Argentina | Vezni | 1996 | Rosario Central > Paris Saint-Germain > Real Betis > Tottenham > Real Betis
+Carlos Soler | Soler | Španjolska | Vezni | 1997 | Valencia > Paris Saint-Germain > Real Sociedad
+Axel Disasi | Disasi | Francuska | Branič | 1998 | Reims > Monaco > Chelsea
+Ademola Lookman | Lookman | Nigerija | Krilo | 1997 | Charlton > Everton > RB Leipzig > Atalanta > Atlético Madrid
+Ismaïla Sarr | Sarr | Senegal | Krilo | 1998 | Metz > Rennes > Watford > Marseille > Crystal Palace
+Ezri Konsa | Konsa | Engleska | Branič | 1997 | Charlton > Brentford > Aston Villa > Arsenal
+Jørgen Strand Larsen | Larsen | Norveška | Napadač | 2000 | Sarpsborg 08 > Groningen > Celta Vigo > Wolverhampton > Crystal Palace
+Nico González | González | Španjolska | Vezni | 2002 | Barcelona > Porto > Manchester City > Newcastle United
+Pape Gueye | Gueye | Senegal | Vezni | 1999 | Le Havre AC > Marseille > Villarreal
+Karim Adeyemi | Adeyemi | Njemačka | Krilo | 2002 | Red Bull Salzburg > Borussia Dortmund > Barcelona
+Jamie Leweling | Leweling | Njemačka | Krilo | 2001 | Greuther Fürth > Union Berlin > Stuttgart
+Strahinja Pavlović | Pavlović | Srbija | Branič | 2001 | Partizan > Monaco > Red Bull Salzburg > AC Milan
+Rayan Aït-Nouri | Aït-Nouri | Alžir | Branič | 2001 | Angers SCO > Wolverhampton > Manchester City
+Antony |  | Brazil | Krilo | 2000 | São Paulo > Ajax > Manchester United > Real Betis
+Kaishu Sano | Sano | Japan | Vezni | 2000 | Yonago Kita HS > Machida Zelvia > Kashima Antlers > Mainz 05
+Cristhian Mosquera | Mosquera | Španjolska | Branič | 2004 | Hércules Alican > Valencia > Arsenal
+Victor Boniface | Boniface | Nigerija | Napadač | 2000 | Real Sapphire > Bodø/Glimt > Union SG > Bayer Leverkusen
+Ilya Zabarnyi | Zabarnyi | Ukrajina | Branič | 2002 | Dynamo Kyiv > Bournemouth > Paris Saint-Germain
+Nathaniel Brown | Brown | Njemačka | Branič | 2003 | Nürnberg > Eintracht Frankfurt > Bayern München
+Abde Ezzalzouli | Ezzalzouli | Maroko | Krilo | 2001 | Hércules Alican > Hércules CF > Barcelona > Real Betis
+João Gomes | Gomes | Brazil | Vezni | 2001 | Flamengo > Wolverhampton > Aston Villa
+Andrey Santos | Santos | Brazil | Vezni | 2004 | Vasco da Gama > Chelsea > Manchester United
+Nicolas Jackson | Jackson | Senegal | Napadač | 2001 | Villarreal > Chelsea > Aston Villa
+Mathys Tel |  | Francuska | Krilo | 2005 | Rennes > Bayern München > Tottenham
+Mamadou Sangaré | Sangaré | Mali | Vezni | 2002 | Yeelen > Red Bull Salzburg > Rapid Vienna > Lens > Brentford
+Michael Kayode | Kayode | Italija | Branič | 2004 | Gozzano > Fiorentina > Brentford
+Valentín Barco | Barco | Argentina | Vezni | 2004 | Brighton > Strasbourg > Chelsea
+Lamine Camara | Camara | Senegal | Vezni | 2004 | Casa Sports > Metz > Monaco
+Bazoumana Touré | Touré | Obala Slonovače | Krilo | 2006 | ASEC Mimosas > Hammarby > Hoffenheim > Newcastle United
+Christian Kofane | Kofane | Kamerun | Napadač | 2006 | AS Nylon > Albacete > Bayer Leverkusen
+Thiago Silva |  | Brazil | Branič | 1984 | RS Futebol > Juventude > Porto > Dinamo Moscow > Fluminense > AC Milan > Paris Saint-Germain > Chelsea > Fluminense > Porto > Fluminense
+Nemanja Matić | Matić | Srbija | Vezni | 1988 | Kolubara > MFK Kosice > Chelsea > Benfica > Chelsea > Manchester United > Roma > Rennes > Lyon > Sassuolo
+Mike Maignan | Maignan | Francuska | Vratar | 1995 | Paris Saint-Germain > Lille > AC Milan
+John Stones | Stones | Engleska | Branič | 1994 | Barnsley > Everton > Manchester City > Inter
+Oleksandr Zinchenko | Zinchenko | Ukrajina | Branič | 1996 | Monolit > Ufa > Manchester City > Arsenal > Ajax
+Khéphren Thuram |  | Francuska | Vezni | 2001 | Monaco > Nice > Juventus
+Arturo Vidal | Vidal | Čile | Vezni | 1987 | Colo-Colo > Bayer Leverkusen > Juventus > Bayern München > Barcelona > Inter > Flamengo > Athletico Paranaense > Colo-Colo
+Duván Zapata | Zapata | Kolumbija | Napadač | 1991 | CD América > Estudiantes LP > Napoli > Sampdoria > Atalanta > Torino
+Álvaro Morata | Morata | Španjolska | Napadač | 1992 | Real Madrid > Juventus > Real Madrid > Chelsea > Atlético Madrid > AC Milan > Como
+Sébastien Haller | Haller | Obala Slonovače | Napadač | 1994 | Auxerre > Utrecht > Eintracht Frankfurt > West Ham > Ajax > Borussia Dortmund > Utrecht > Sanf. Hiroshima
+João Cancelo | Cancelo | Portugal | Branič | 1994 | Benfica > Valencia > Juventus > Manchester City > Al-Hilal > Barcelona
+Alessio Romagnoli | Romagnoli | Italija | Branič | 1995 | Roma > AC Milan > Lazio > Al-Sadd
+Wilfred Ndidi | Ndidi | Nigerija | Vezni | 1996 | Nath Boys > Genk > Leicester City > Beşiktaş
+Lucas Torreira | Torreira | Urugvaj | Vezni | 1996 | Pescara > Sampdoria > Arsenal > Galatasaray
+Jonathan Ikoné | Ikoné | Francuska | Krilo | 1998 | Paris Saint-Germain > Lille > Fiorentina > Paris FC
+Denis Zakaria | Zakaria | Švicarska | Vezni | 1996 | Servette FC > Young Boys > Borussia Mönchengladbach > Juventus > Monaco
+Robinho |  | Brazil | Krilo | 1984 | Santos > Real Madrid > Manchester City > AC Milan > GZ Evergrande > Atlético Mineiro > Sivasspor > İstanbul Başakşehir > Santos
+Douglas Costa |  | Brazil | Krilo | 1990 | Grêmio > Shakhtar Donetsk > Bayern München > Juventus > LA Galaxy > Fluminense > Sydney FC > Chievo Verona > Al-Ittifaq
+Oscar |  | Brazil | Vezni | 1991 | São Paulo > Internacional > Chelsea > SH SIPG > São Paulo
+Leandro Trossard | Trossard | Belgija | Krilo | 1994 | Genk > Brighton > Arsenal > Beşiktaş
+Adrien Rabiot | Rabiot | Francuska | Vezni | 1995 | Paris Saint-Germain > Juventus > Marseille > AC Milan
+Joachim Andersen | Andersen | Danska | Branič | 1996 | Twente > Sampdoria > Lyon > Crystal Palace > Fulham
+David Raya | Raya | Španjolska | Vratar | 1995 | Blackburn Rovers > Brentford > Arsenal
+Guglielmo Vicario | Vicario | Italija | Vratar | 1996 | Venezia > Cagliari > Empoli > Tottenham
+Gianluca Scamacca | Scamacca | Italija | Napadač | 1999 | Monter. Jun. > Sassuolo > West Ham > Atalanta
+Takehiro Tomiyasu | Tomiyasu | Japan | Branič | 1998 | Avispa Fukuoka > Sint-Truidense > Bologna > Arsenal > Ajax > Crystal Palace
+Mile Svilar | Svilar | Srbija | Vratar | 1999 | Anderlecht > Benfica > Roma
+Artem Dovbyk | Dovbyk | Ukrajina | Napadač | 1997 | SShOR Cherkasy > Cherk. Dnipro > Dnipro > Midtjylland > SC Dnipro-1 > Girona > Roma
+Nayef Aguerd | Aguerd | Maroko | Branič | 1996 | AM Football > FUS Rabat > Dijon > Rennes > West Ham > Marseille
+Ferdi Kadıoğlu | Kadıoğlu | Turska | Branič | 1999 | N.E.C. > Fenerbahçe > Brighton
+Evan Ndicka | Ndicka | Obala Slonovače | Branič | 1999 | Auxerre > Eintracht Frankfurt > Roma
+Edson Álvarez | Álvarez | Meksiko | Vezni | 1997 | América Coapa > América > Ajax > West Ham
+Dávid Hancko | Hancko | Slovačka | Branič | 1997 | Zilina > Fiorentina > Sparta Praha > Feyenoord > Atlético Madrid
+Yves Bissouma | Bissouma | Mali | Vezni | 1996 | Real Bamako > Lille > Brighton > Tottenham > Ajax
+Jakub Kiwior | Kiwior | Poljska | Branič | 2000 | GKS Tychy > Podbrezova > Zilina > Spezia Calcio > Arsenal > Porto
+Estéban Lepaul | Lepaul | Francuska | Napadač | 2000 | SAS Épinal > US Orléans > SAS Épinal > Angers SCO > Rennes
+Crysencio Summerville | Summerville | Nizozemska | Krilo | 2001 | Leeds United > West Ham > Al-Hilal
+Kiernan Dewsbury-Hall | Dewsbury-Hall | Engleska | Vezni | 1998 | Leicester City > Chelsea > Everton
+Giorgi Mamardashvili | Mamardashvili | Gruzija | Vratar | 2000 | Gagra Acad. > Dinamo Tbilisi > Valencia > Liverpool
+Senne Lammens | Lammens | Belgija | Vratar | 2002 | Club Brugge > Royal Antwerp > Manchester United
+Cheick Doucouré | Doucouré | Mali | Vezni | 2000 | Real Bamako > Lens > Crystal Palace
+Jean-Clair Todibo | Todibo | Francuska | Branič | 1999 | Toulouse > Barcelona > Nice > West Ham
+Odilon Kossounou | Kossounou | Obala Slonovače | Branič | 2001 | ASEC Mimosas > Hammarby > Club Brugge > Bayer Leverkusen > Atalanta
+Igor Paixão | Paixão | Brazil | Krilo | 2000 | Coritiba FC > Feyenoord > Marseille
+Bilal El Khannouss | Khannouss | Maroko | Vezni | 2004 | Genk > Leicester City > Stuttgart
+Elye Wahi | Wahi | Obala Slonovače | Napadač | 2003 | Montpellier > Lens > Marseille > Eintracht Frankfurt
+Mohamed Simakan | Simakan | Francuska | Branič | 2000 | Strasbourg > RB Leipzig > Al-Nassr
+Máximo Perrone | Perrone | Argentina | Vezni | 2003 | Vélez Sarsfield > Manchester City > Como
+Evanilson |  | Brazil | Napadač | 1999 | Fluminense > Tombense > Porto > Bournemouth
+Matias Fernandez-Pardo | Fernandez-Pardo | Belgija | Napadač | 2005 | Gent > Lille > Newcastle United
+Noah Sadiki | Sadiki | DR Kongo | Vezni | 2004 | Anderlecht > Union SG > Sunderland
+Milos Kerkez | Kerkez | Mađarska | Branič | 2003 | ETO FC > AZ Alkmaar > Bournemouth > Liverpool
+Dango Ouattara | Ouattara | Burkina Faso | Krilo | 2002 | SC Majestic > Lorient > Bournemouth > Brentford
+Marc Pubill | Pubill | Španjolska | Branič | 2003 | Y.Manresa Y. > Levante > Almería > Atlético Madrid
+Lucas Bergvall | Bergvall | Švedska | Vezni | 2006 | Brommapojkarna > Djurgården > Tottenham
+Marco Palestra | Palestra | Italija | Branič | 2005 | Assago > Acc. Inter > Atalanta > Chelsea
+Patrick Dorgu | Dorgu | Danska | Krilo | 2004 | Husum BK > Lecce > Manchester United
+Samu Aghehowa | Aghehowa | Španjolska | Napadač | 2004 | Recre Granada > Granada > Atlético Madrid > Porto
+Joaquín Panichelli | Panichelli | Argentina | Napadač | 2002 | CA Atalaya > Alavés > Strasbourg
+Charles De Ketelaere | Ketelaere | Belgija | Vezni | 2001 | Club Brugge > AC Milan > Atalanta
+Naby Keïta | Keïta | Gvineja | Vezni | 1995 | Horoya AC > FC Istres > Red Bull Salzburg > RB Leipzig > Liverpool > Werder Bremen > Ferencváros
+Mario Balotelli | Balotelli | Italija | Napadač | 1990 | Lumezzane > Inter > Manchester City > AC Milan > Liverpool > Nice > Marseille > Brescia > Monza > Adana Demirspor > FC Sion > Adana Demirspor > Genoa > Al-Ittifaq
+Willian |  | Brazil | Krilo | 1988 | Corinthians > Shakhtar Donetsk > Anzhi > Chelsea > Arsenal > Corinthians > Fulham > Olympiacos > Fulham > Grêmio
+Thorgan Hazard |  | Belgija | Vezni | 1993 | Lens > Chelsea > Borussia Mönchengladbach > Borussia Dortmund > Anderlecht > Lens
+Konstantinos Manolas | Manolas | Grčka | Branič | 1991 | Pannaxiakos > Thrasyvoulos > AEK Atena > Olympiacos > Roma > Napoli > Olympiacos > Sharjah FC > Salernitana > Pannaxiakos
+Marcel Sabitzer | Sabitzer | Austrija | Vezni | 1994 | Admira Wacker > Rapid Vienna > RB Leipzig > Bayern München > Borussia Dortmund
+Allan |  | Brazil | Vezni | 1991 | Madureira > CD Maldonado > Granada > Udinese > Napoli > Everton > Al-Wahda > Botafogo
+Samuel Umtiti | Umtiti | Francuska | Branič | 1993 | Lyon > Barcelona > Lille
+Felipe Anderson |  | Brazil | Krilo | 1993 | Santos > Lazio > West Ham > Lazio > Palmeiras
+Filip Kostic | Kostic | Srbija | Branič | 1992 | Radnicki 1923 > Groningen > Stuttgart > Hamburg > Eintracht Frankfurt > Juventus > PSV
+Andrea Belotti | Belotti | Italija | Napadač | 1993 | AlbinoLeffe Y. > UC AlbinoLeffe > US Palermo > Torino > Roma > Como > Cagliari > Modena
+Florian Thauvin | Thauvin | Francuska | Krilo | 1993 | Bastia > Lille > Marseille > Newcastle United > Marseille > Tigres UANL > Udinese > Lens
+Lucas Ocampos | Ocampos | Argentina | Krilo | 1994 | River Plate > Monaco > Marseille > Sevilla > Monterrey
+Héctor Bellerín | Bellerín | Španjolska | Branič | 1995 | Arsenal > Barcelona > Sporting > Real Betis
+Arkadiusz Milik | Milik | Poljska | Napadač | 1994 | Rozwój Katowice > Górnik Zabrze > Bayer Leverkusen > Ajax > Napoli > Marseille > Juventus
+Kepa Arrizabalaga | Arrizabalaga | Španjolska | Vratar | 1994 | Athletic Bilbao > Chelsea > Arsenal
+Nabil Fekir | Fekir | Francuska | Vezni | 1993 | Villeurbanne EL > Lyon > Real Betis > Al-Jazira > Abha
+Ricardo Pereira | Pereira | Portugal | Branič | 1993 | CF Benfica Fo. > Vitória Guimarães > Porto > Leicester City
+Konrad Laimer | Laimer | Austrija | Branič | 1997 | Red Bull Salzburg > RB Leipzig > Bayern München
+Nélson Semedo | Semedo | Portugal | Branič | 1993 | Sintrense Y17 > Sintrense Y19 > Sintrense > Benfica > Barcelona > Wolverhampton > Fenerbahçe
+Harry Winks | Winks | Engleska | Vezni | 1996 | Tottenham > Leicester City > Cagliari
+Luka Jović | Jović | Srbija | Napadač | 1997 | Crvena zvezda > Apol. Limassol > Benfica > Eintracht Frankfurt > Real Madrid > Fiorentina > AC Milan > AEK Atena
+Ángel Correa | Correa | Argentina | Napadač | 1995 | San Lorenzo > Atlético Madrid > Tigres UANL > River Plate
+Ferland Mendy |  | Francuska | Branič | 1995 | Le Havre AC > Lyon > Real Madrid
+Marco Asensio | Asensio | Španjolska | Vezni | 1996 | RCD Mallorca Yo > Mallorca > Real Madrid > Paris Saint-Germain > Fenerbahçe
+Dani Ceballos | Ceballos | Španjolska | Vezni | 1996 | Real Betis > Real Madrid > Real Betis
+Caglar Söyüncü | Söyüncü | Turska | Branič | 1996 | B. Yesiltepe > Altinordu > SC Freiburg > Leicester City > Atlético Madrid > Fenerbahçe > Corum FK
+Diego Carlos | Carlos | Brazil | Branič | 1993 | Paulista-SP > Madureira > Estoril > Nantes > Sevilla > Aston Villa > Fenerbahçe
+Moise Kean | Kean | Italija | Napadač | 2000 | Don Bosco Asti > Juventus > Everton > Juventus > Fiorentina
+Dan Ndoye | Ndoye | Švicarska | Krilo | 2000 | FC Stade Nyonnai > Lausanne-Sport > Nice > Basel > Bologna > Nottingham Forest
+Maxi Gómez |  | Urugvaj | Napadač | 1996 | Defensor SC > Celta Vigo > Valencia > Trabzonspor > Defensor SC > Nacional
+Aaron Wan-Bissaka | Wan-Bissaka | DR Kongo | Branič | 1997 | Crystal Palace > Manchester United > West Ham
+Maximilian Kilman | Kilman | Engleska | Branič | 1997 | Welling Utd. > Maidenhead Utd. > Wolverhampton > West Ham
+Sepp van den Berg | Berg | Nizozemska | Branič | 2001 | PEC Zwolle > Liverpool > Brentford
+Anthony Elanga | Elanga | Švedska | Krilo | 2002 | Manchester United > Nottingham Forest > Newcastle United
+Santiago Castro | Castro | Argentina | Napadač | 2004 | Vélez Sarsfield > Bologna > Roma
+Antonio Nusa | Nusa | Norveška | Krilo | 2005 | Stabæk > Club Brugge > RB Leipzig
+Ryan Sessegnon | Sessegnon | Engleska | Branič | 2000 | Fulham > Tottenham > Fulham
+Renan Lodi | Lodi | Brazil | Branič | 1998 | Athletico Paranaense > Atlético Madrid > Marseille > Al-Hilal > Atlético Mineiro
+Joaquín Correa |  | Argentina | Napadač | 1994 | Estudiantes LP > Sampdoria > Sevilla > Lazio > Inter > Botafogo > Estudiantes LP
+Blaise Matuidi | Matuidi | Francuska | Vezni | 1987 | Troyes > Saint-Étienne > Paris Saint-Germain > Juventus > Inter Miami
+Leonardo Bonucci | Bonucci | Italija | Branič | 1987 | Inter > Genoa > Bari > Juventus > AC Milan > Juventus > Union Berlin > Fenerbahçe
+Radja Nainggolan | Nainggolan | Belgija | Vezni | 1988 | Piacenza > Cagliari > Roma > Inter > Royal Antwerp > SPAL > Bhayangkara FC > Lokeren-Temse > Patro Eisden
+Grzegorz Krychowiak | Krychowiak | Poljska | Vezni | 1990 | Bordeaux > Reims > Sevilla > Paris Saint-Germain > Loko Moscow > Krasnodar > Abha > Anorthosis > Mazur Radzymin
+David Luiz |  | Brazil | Branič | 1987 | EC Vitória > Benfica > Chelsea > Paris Saint-Germain > Chelsea > Arsenal > Flamengo > Fortaleza > Pafos
+Ezequiel Lavezzi | Lavezzi | Argentina | Napadač | 1985 | Estudiantes > Genoa > San Lorenzo > Napoli > Paris Saint-Germain > HB CFFC
+Ramires |  | Brazil | Vezni | 1987 | Joinville-SC > Cruzeiro > Benfica > Chelsea > JS Suning > Palmeiras
+Henrikh Mkhitaryan | Mkhitaryan | Armenija | Vezni | 1989 | Pyunik Yerevan > Metalurg D. > Shakhtar Donetsk > Borussia Dortmund > Manchester United > Arsenal > Roma > Inter
+Morgan Schneiderlin | Schneiderlin | Francuska | Vezni | 1989 | Strasbourg > Southampton > Manchester United > Everton > Nice > Konyaspor > Kifisia
+James Ward-Prowse | Ward-Prowse | Engleska | Vezni | 1994 | Southampton > West Ham > Southampton
+John McGinn | McGinn | Škotska | Vezni | 1994 | St. Mirren > Hibernian FC > Aston Villa
+Jonathan Tah |  | Njemačka | Branič | 1996 | Hamburg > Bayer Leverkusen > Bayern München
+Viktor Tsygankov | Tsygankov | Ukrajina | Krilo | 1997 | Dynamo Kyiv > Girona > Ajax
+Albert Gudmundsson | Gudmundsson | Island | Napadač | 1997 | PSV > AZ Alkmaar > Genoa > Fiorentina
+Matvey Safonov | Safonov | Rusija | Vratar | 1999 | Krasnodar 2 > Krasnodar > Paris Saint-Germain
+Noussair Mazraoui | Mazraoui | Maroko | Branič | 1997 | Ajax > Bayern München > Manchester United
+Pervis Estupiñán | Estupiñán | Ekvador | Branič | 1998 | LDU Quito > Udinese > Watford > Villarreal > Brighton > AC Milan
+Ismaël Bennacer | Bennacer | Alžir | Vezni | 1997 | AC Arles-Avignon > Empoli > AC Milan > Al-Gharafa
+Hiroki Ito |  | Japan | Branič | 1999 | Júbilo Iwata > Stuttgart > Bayern München
+Ibrahim Sangaré |  | Obala Slonovače | Vezni | 1997 | AS Denguélé > Toulouse > PSV > Nottingham Forest
+Ethan Ampadu | Ampadu | Wales | Vezni | 2000 | Exeter City > Chelsea > Leeds United
+Jean-Philippe Mateta | Mateta | Francuska | Napadač | 1997 | Lyon > Mainz 05 > Crystal Palace
+Nikola Krstović | Krstović | Crna Gora | Napadač | 2000 | Zeta Golubovci > Crvena zvezda > Dunajska Streda > Lecce > Atalanta
+Malik Tillman | Tillman | SAD | Vezni | 2002 | Bayern München > PSV > Bayer Leverkusen
+Nathan Collins | Collins | Irska | Branič | 2001 | Cherry Orchard FC > Stoke City > Burnley > Wolverhampton > Brentford
+Brian Brobbey | Brobbey | Nizozemska | Napadač | 2002 | RB Leipzig > Ajax > Sunderland
+Djed Spence | Spence | Engleska | Branič | 2000 | Middlesbrough > Tottenham > Inter
+Francisco Conceição | Conceição | Portugal | Krilo | 2002 | Porto > Ajax > Porto > Juventus
+Amine Adli | Adli | Maroko | Krilo | 2000 | Toulouse > Bayer Leverkusen > Bournemouth
+Georginio Rutter | Rutter | Francuska | Napadač | 2002 | Rennes > Hoffenheim > Leeds United > Brighton
+Mikkel Damsgaard | Damsgaard | Danska | Vezni | 2000 | Nordsjælland > Sampdoria > Brentford
+Enzo Millot | Millot | Francuska | Vezni | 2002 | Monaco > Stuttgart > Al-Ahli
+Youssouf Fofana | Fofana | Francuska | Vezni | 1999 | Strasbourg > Monaco > AC Milan
+Simon Adingra | Adingra | Obala Slonovače | Krilo | 2002 | Right to Dream > Nordsjælland > Brighton > Sunderland
+Samuel Lino | Lino | Brazil | Krilo | 1999 | São Bernardo > Gil Vicente > Atlético Madrid > Flamengo
+Georges Mikautadze | Mikautadze | Gruzija | Napadač | 2000 | Metz > Ajax > Metz > Lyon > Villarreal
+Omari Hutchinson | Hutchinson | Engleska | Krilo | 2003 | Chelsea > Ipswich Town > Nottingham Forest
+Malick Fofana |  | Belgija | Krilo | 2005 | Gent > Lyon > Sunderland
+Víctor Muñoz | Muñoz | Španjolska | Krilo | 2003 | RSC Inter FC > Real Madrid > Osasuna > Liverpool
+Thierno Barry |  | Francuska | Napadač | 2002 | Beveren > Basel > Villarreal > Everton
+Vitor Roque | Roque | Brazil | Napadač | 2005 | Cruzeiro > Athletico Paranaense > Barcelona > Palmeiras
+Rômulo |  | Brazil | Napadač | 2002 | Athletico Paranaense > Göztepe > RB Leipzig
+Assane Diao | Diao | Senegal | Krilo | 2005 | Fl. Negra S19 > Balón de Cádiz > Betis Deportivo > Real Betis > Como
+Jesús Rodríguez |  | Španjolska | Krilo | 2005 | Betis Deportivo > Real Betis > Como
+Edin Džeko | Džeko | Bosna i Hercegovina | Napadač | 1986 | Zeljeznicar > Teplice > Wolfsburg > Manchester City > Roma > Inter > Fenerbahçe > Fiorentina > Schalke 04
+Javier Pastore | Pastore | Argentina | Vezni | 1989 | CA Talleres > Huracán > US Palermo > Paris Saint-Germain > Roma > Elche > Qatar SC
+Ozan Kabak | Kabak | Turska | Branič | 2000 | Galatasaray > Stuttgart > Schalke 04 > Hoffenheim
+Luca Toni | Toni | Italija | Napadač | 1977 | Modena > Empoli > Fiorenzuola > AS Lodigiani > Treviso > Vicenza > Brescia > US Palermo > Fiorentina > Bayern München > Genoa > Juventus > Al-Nasr > Fiorentina > Hellas Verona
+Alex Song | Song | Kamerun | Vezni | 1987 | Bastia > Arsenal > Barcelona > Rubin Kazan > FC Sion > AS Arta/Solar7
+Alexandre Pato | Pato | Brazil | Napadač | 1989 | Internacional > AC Milan > Corinthians > Villarreal > TJ Quanjian > São Paulo > Orlando > São Paulo
+Dani Parejo | Parejo | Španjolska | Vezni | 1989 | Real Madrid > Getafe > Valencia > Villarreal
+Pedro |  | Španjolska | Krilo | 1987 | Barcelona > Chelsea > Roma > Lazio
+Bernd Leno | Leno | Njemačka | Vratar | 1992 | Stuttgart > Bayer Leverkusen > Arsenal > Fulham
+Pablo Sarabia | Sarabia | Španjolska | Vezni | 1992 | Getafe > Sevilla > Paris Saint-Germain > Wolverhampton > Al-Arabi SC
+Kevin Volland | Volland | Njemačka | Vezni | 1992 | 1860 München > Hoffenheim > Bayer Leverkusen > Monaco > Union Berlin > 1860 München > Thalhofen
+Ander Herrera | Herrera | Španjolska | Vezni | 1989 | Real Zaragoza > Athletic Bilbao > Manchester United > Paris Saint-Germain > Athletic Bilbao > Real Zaragoza
+Matthias Ginter | Ginter | Njemačka | Branič | 1994 | SC Freiburg > Borussia Dortmund > Borussia Mönchengladbach > SC Freiburg
+Lucas Digne | Digne | Francuska | Branič | 1993 | Crépy-en-Valois > Lille > Paris Saint-Germain > Barcelona > Everton > Aston Villa > Paris Saint-Germain
+Paco Alcácer | Alcácer | Španjolska | Napadač | 1993 | Torrent > Valencia > Barcelona > Borussia Dortmund > Villarreal > Sharjah FC
+Alex Oxlade-Chamberlain | Oxlade-Chamberlain | Engleska | Vezni | 1993 | Southampton > Arsenal > Liverpool > Beşiktaş > Celtic
+Benjamin Mendy |  | Francuska | Branič | 1994 | Le Havre AC > Marseille > Monaco > Manchester City > Lorient > FC Zürich > Pogon Szczecin
+Kurt Zouma | Zouma | Francuska | Branič | 1994 | Saint-Étienne > Chelsea > West Ham > CFR Cluj > Al-Wasl > Palm City
+Raphaël Guerreiro | Guerreiro | Portugal | Branič | 1993 | Caen > Lorient > Borussia Dortmund > Bayern München
+Victor Lindelöf | Lindelöf | Švedska | Branič | 1994 | Västerås SK > Benfica > Manchester United > Aston Villa
+Nico Elvedi | Elvedi | Švicarska | Branič | 1996 | FC Zürich > Borussia Mönchengladbach > Leeds United
+Stanislav Lobotka | Lobotka | Slovačka | Vezni | 1994 | AS Trencin > Nordsjælland > Celta Vigo > Napoli
+Federico Bernardeschi | Bernardeschi | Italija | Krilo | 1994 | Fiorentina > Juventus > Toronto > Bologna
+Xaver Schlager | Schlager | Austrija | Vezni | 1997 | St. Valentin J. > Red Bull Salzburg > Wolfsburg > RB Leipzig > Nottingham Forest
+Thilo Kehrer | Kehrer | Njemačka | Branič | 1996 | Schalke 04 > Paris Saint-Germain > West Ham > Monaco
+Abdou Diallo |  | Senegal | Branič | 1996 | Monaco > Mainz 05 > Borussia Dortmund > Paris Saint-Germain > Al-Arabi SC > Abha
+Manuel Locatelli | Locatelli | Italija | Vezni | 1998 | AC Milan > Sassuolo > Juventus
+Chris Führich | Führich | Njemačka | Krilo | 1998 | Köln > SC Paderborn > Stuttgart
+Issa Diop | Diop | Maroko | Branič | 1997 | Toulouse > West Ham > Fulham > Ipswich Town
+Presnel Kimpembe | Kimpembe | Francuska | Branič | 1995 | Paris Saint-Germain > Qatar SC > Al-Kharaitiyat
+Steven Bergwijn | Bergwijn | Nizozemska | Krilo | 1997 | PSV > Tottenham > Ajax > Al-Ittihad
+Milot Rashica | Rashica | Kosovo | Krilo | 1996 | KF Kurda > FC Vushtrria > Vitesse > Werder Bremen > Norwich City > Beşiktaş
+Taiwo Awoniyi | Awoniyi | Nigerija | Napadač | 1997 | Imperial Acad. > Liverpool > Union Berlin > Nottingham Forest > Coventry City
+Hirving Lozano | Lozano | Meksiko | Krilo | 1995 | Pachuca > PSV > Napoli > PSV > San Diego
+Mathias Jensen | Jensen | Danska | Vezni | 1996 | Nordsjælland > Celta Vigo > Brentford
+Ermedin Demirović | Demirović | Bosna i Hercegovina | Napadač | 1998 | Alavés > SC Freiburg > Augsburg > Stuttgart
+Caoimhín Kelleher | Kelleher | Irska | Vratar | 1998 | Ringmahon > Liverpool > Brentford
+Anton Stach | Stach | Njemačka | Vezni | 1998 | Greuther Fürth > Mainz 05 > Hoffenheim > Leeds United
+Jerdy Schouten | Schouten | Nizozemska | Vezni | 1997 | ADO Den Haag > Telstar > Excelsior > Bologna > PSV
+Yoane Wissa | Wissa | DR Kongo | Napadač | 1996 | LB Châteauroux > Angers SCO > Lorient > Brentford > Newcastle United
+Nikola Milenković | Milenković | Srbija | Branič | 1997 | Partizan > Fiorentina > Nottingham Forest
+Amine Gouiri | Gouiri | Alžir | Napadač | 2000 | Lyon > Nice > Rennes > Marseille
+Nahuel Molina | Molina | Argentina | Branič | 1998 | Udinese > Atlético Madrid > Roma
+Calvin Bassey | Bassey | Nigerija | Branič | 1999 | Rangers > Ajax > Fulham
+Đorđe Petrović | Petrović | Srbija | Vratar | 1999 | Cukaricki > New England > Chelsea > Bournemouth
+Wesley Fofana |  | Francuska | Branič | 2000 | Saint-Étienne > Leicester City > Chelsea
+Taty Castellanos | Castellanos | Argentina | Napadač | 1998 | U. de Chile > CA Torque > New York City > Lazio > West Ham
+Dilane Bakwa | Bakwa | Francuska | Krilo | 2002 | Bordeaux > Strasbourg > Nottingham Forest
+Kang-in Lee |  | Južna Koreja | Vezni | 2001 | Little Flyings > Valencia > Mallorca > Paris Saint-Germain > Atlético Madrid
+Chris Richards | Richards | SAD | Branič | 2000 | Alabama FC > Texans SC > Dallas > Bayern München > Crystal Palace
+Aaron Hickey | Hickey | Škotska | Branič | 2002 | Hearts > Bologna > Brentford
+Liam Delap | Delap | Engleska | Napadač | 2003 | Ipswich Town > Chelsea > Nottingham Forest
+Matteo Ruggeri | Ruggeri | Italija | Branič | 2002 | Atalanta > Atlético Madrid > Aston Villa
+Enzo Le Fée |  | Francuska | Vezni | 2000 | Lorient > Rennes > Roma > Sunderland
+Jonathan Rowe | Rowe | Engleska | Krilo | 2003 | Norwich City > Marseille > Bologna
+Danilo |  | Brazil | Vezni | 2001 | PFC Cajazeiras > Palmeiras > Nottingham Forest > Botafogo
+Alisson Santos |  | Brazil | Krilo | 2002 | EC Vitória > Sporting > Napoli
+Maxime Estève | Estève | Francuska | Branič | 2002 | Montpellier > Burnley > RB Leipzig
+El Hadji Malick Diouf | Diouf | Senegal | Branič | 2004 | Tromsø IL > Slavia Prague > West Ham > Brentford
+Antonio Valencia | Valencia | Ekvador | Branič | 1985 | CD El Nacional > Villarreal > Wigan > Manchester United > LDU Quito > Querétaro FC
+David Trezeguet | Trezeguet | Francuska | Napadač | 1977 | Platense > Monaco > Juventus > Hércules CF > FC Baniyas > River Plate > Newell's > Pune City
+Ashley Young | Young | Engleska | Branič | 1985 | Watford > Aston Villa > Manchester United > Inter > Aston Villa > Everton > Ipswich Town
+Toby Alderweireld | Alderweireld | Belgija | Branič | 1989 | Ajax > Atlético Madrid > Tottenham > Al-Duhail SC > Royal Antwerp
+Christian Benteke | Benteke | Belgija | Napadač | 1990 | Genk > Standard Liège > Genk > Aston Villa > Liverpool > Crystal Palace > D.C. United > Al-Wahda
+Merih Demiral | Demiral | Turska | Branič | 1998 | Alcanenense > Sporting > Alanyaspor > Sassuolo > Juventus > Atalanta > Al-Ahli
+Frank Anguissa | Anguissa | Kamerun | Vezni | 1995 | Coton Sport FC > Marseille > Fulham > Napoli
+Esteban Cambiasso | Cambiasso | Argentina | Vezni | 1980 | Real Madrid > Inter > Leicester City > Olympiacos
+Stefan Savić | Savić | Crna Gora | Branič | 1991 | BSK Borca > Partizan > Manchester City > Fiorentina > Atlético Madrid > Trabzonspor
+Felipe |  | Brazil | Branič | 1989 | União Mogi-SP > Bragantino > Coimbra > Corinthians > Porto > Atlético Madrid > Nottingham Forest
+Iñigo Martínez |  | Španjolska | Branič | 1991 | Real Sociedad > Athletic Bilbao > Barcelona > Al-Nassr
+Tiemoué Bakayoko | Bakayoko | Francuska | Vezni | 1994 | Rennes > Monaco > Chelsea > Lorient > PAOK
+Corentin Tolisso | Tolisso | Francuska | Vezni | 1994 | Lyon > Bayern München > Lyon
+Adama Traoré | Traoré | Španjolska | Krilo | 1996 | Aston Villa > Middlesbrough > Wolverhampton > Fulham > West Ham > Deportivo La Coruña
+Alex Iwobi | Iwobi | Nigerija | Vezni | 1996 | Arsenal > Everton > Fulham
+Adrian Mutu | Mutu | Rumunjska | Krilo | 1979 | Arges Dacia Pit. > Dinamo Bukurešt > Inter > Hellas Verona > Parma > Chelsea > AS Livorno > Juventus > Fiorentina > Cesena > AC Ajaccio > Petrolul > Pune City > ASA Tg. Mures
+Samir Nasri | Nasri | Francuska | Vezni | 1987 | Marseille > Arsenal > Manchester City > Antalyaspor > West Ham > Anderlecht
+Theo Walcott | Walcott | Engleska | Krilo | 1989 | Southampton > Arsenal > Everton > Southampton
+Javi Martínez |  | Španjolska | Branič | 1988 | Athletic Bilbao > Bayern München > Qatar SC > Al-Bidda SC
+Stevan Jovetić | Jovetić | Crna Gora | Napadač | 1989 | Partizan > Fiorentina > Manchester City > Inter > Monaco > Hertha BSC > Olympiacos > Omonia > AEL Limassol
+Daniel Sturridge | Sturridge | Engleska | Napadač | 1989 | Manchester City > Chelsea > Liverpool > Trabzonspor > Perth Glory
+Yevgen Konoplyanka | Konoplyanka | Ukrajina | Krilo | 1989 | Dnipro > Sevilla > Schalke 04 > Shakhtar Donetsk > Cracovia > CFR Cluj
+Ricardo Rodríguez |  | Švicarska | Branič | 1992 | FC Zürich > Wolfsburg > AC Milan > Torino > Real Betis > Torino
+Juan Guillermo Cuadrado | Cuadrado | Kolumbija | Vezni | 1988 | Indep. Medellín > Udinese > Fiorentina > Chelsea > Juventus > Inter > Atalanta > Pisa > Millonarios
+Carlos Bacca | Bacca | Kolumbija | Napadač | 1986 | Club Brugge > Sevilla > AC Milan > Villarreal > Granada > Deportivo Cali
+Yannick Carrasco | Carrasco | Belgija | Krilo | 1993 | Monaco > Atlético Madrid > DL Yifang > Atlético Madrid > Al-Shabab
+Alexander Sørloth | Sørloth | Norveška | Napadač | 1995 | Rosenborg BK > Groningen > Midtjylland > Crystal Palace > RB Leipzig > Villarreal > Atlético Madrid
+Gianluca Mancini |  | Italija | Branič | 1996 | Perugia > Atalanta > Roma
+Aleix García | García | Španjolska | Vezni | 1997 | Manchester City > Dinamo Bukurešt > Eibar > Girona > Bayer Leverkusen
+Kevin Danso | Danso | Austrija | Branič | 1998 | Augsburg > Lens > Tottenham
+Harry Wilson | Wilson | Wales | Krilo | 1997 | Liverpool > Fulham > Leeds United
+Mario Hermoso | Hermoso | Španjolska | Branič | 1995 | Espanyol > Atlético Madrid > Roma
+Hee-chan Hwang | Hwang | Južna Koreja | Napadač | 1996 | Kachiwool ES > Puin ES > U. Singok ES > Red Bull Salzburg > RB Leipzig > Wolverhampton
+David Raum | Raum | Njemačka | Branič | 1998 | Greuther Fürth > Hoffenheim > RB Leipzig
+Denzel Dumfries | Dumfries | Nizozemska | Branič | 1996 | Sparta R. > Heerenveen > PSV > Inter > Real Madrid
+Justin Kluivert |  | Nizozemska | Vezni | 1999 | Ajax > Roma > Bournemouth
+Tyler Adams | Adams | SAD | Vezni | 1999 | New York > RB Leipzig > Leeds United > Bournemouth
+Sander Berge | Berge | Norveška | Vezni | 1998 | Asker > Vålerenga > Genk > Sheffield United > Burnley > Fulham
+Deniz Undav | Undav | Njemačka | Napadač | 1996 | TSV Havelse > SV Meppen > Union SG > Brighton > Stuttgart
+Noah Okafor | Okafor | Švicarska | Krilo | 2000 | Basel > Red Bull Salzburg > AC Milan > Leeds United
+Julian Ryerson | Ryerson | Norveška | Branič | 1997 | Viking FK > Union Berlin > Borussia Dortmund
+Yangel Herrera |  | Venezuela | Vezni | 1998 | Manchester City > Girona > Real Sociedad
+Angel Gomes |  | Engleska | Vezni | 2000 | Manchester United > Lille > Marseille
+Andriy Lunin | Lunin | Ukrajina | Vratar | 1999 | Dnipro > Zorya Lugansk > Real Madrid
+Giacomo Raspadori | Raspadori | Italija | Napadač | 2000 | Sassuolo > Napoli > Atlético Madrid > Atalanta
+Mats Wieffer | Wieffer | Nizozemska | Branič | 1999 | Excelsior > Feyenoord > Brighton
+Perr Schuurs | Schuurs | Nizozemska | Branič | 1999 | Fortuna Sittard > Ajax > Torino > N.E.C.
+Quinten Timber | Timber | Nizozemska | Vezni | 2001 | Utrecht > Feyenoord > Marseille > Crystal Palace
+Aaron Ramsdale | Ramsdale | Engleska | Vratar | 1998 | Sheffield United > Bournemouth > Sheffield United > Arsenal > Southampton
+Igor Jesus | Jesus | Brazil | Napadač | 2001 | Coritiba FC > Shabab Al-Ahli > Botafogo > Nottingham Forest
+Bafodé Diakité | Diakité | Francuska | Branič | 2001 | Toulouse > Lille > Bournemouth
+Marcos Senesi | Senesi | Argentina | Branič | 1997 | San Lorenzo > Feyenoord > Bournemouth > Tottenham
+Facundo Medina | Medina | Argentina | Branič | 1999 | CA Talleres > Lens > Marseille > Bayer Leverkusen
+Edon Zhegrova | Zhegrova | Kosovo | Krilo | 1999 | Genk > Basel > Lille > Juventus
+Anastasios Douvikas | Douvikas | Grčka | Napadač | 1999 | Asteras Tripoli > Volos NFC > Utrecht > Celta Vigo > Como
+Miguel Gutiérrez | Gutiérrez | Španjolska | Branič | 2001 | Real Madrid > Girona > Napoli > Bayer Leverkusen
+Terem Moffi | Moffi | Nigerija | Napadač | 1999 | Buckswood FA > Kauno Žalgiris > Riteriai > Kortrijk > Lorient > Nice > Hamburg
+Emmanuel Emegha | Emegha | Nizozemska | Napadač | 2003 | Sparta R. > Royal Antwerp > Sturm Graz > Strasbourg > Chelsea
+James Trafford | Trafford | Engleska | Vratar | 2002 | Manchester City > Burnley > Manchester City > Leeds United
+Radu Drăgușin | Drăgușin | Rumunjska | Branič | 2002 | Regal Sport > Juventus > Genoa > Tottenham
+Arnaud Kalimuendo | Kalimuendo | Francuska | Napadač | 2002 | Paris Saint-Germain > Rennes > Nottingham Forest
+Ardon Jashari | Jashari | Švicarska | Vezni | 2002 | FC Luzern > Club Brugge > AC Milan
+Yan Couto | Couto | Brazil | Branič | 2002 | Coritiba FC > Manchester City > Borussia Dortmund
+Wilfried Singo | Singo | Obala Slonovače | Branič | 2000 | AS Denguélé > Torino > Monaco > Galatasaray
+Hákon Arnar Haraldsson | Haraldsson | Island | Vezni | 2003 | ÍA Akranes > Copenhagen > Lille
+Diego Moreira | Moreira | Belgija | Vezni | 2004 | Chelsea > Strasbourg > AC Milan
+Julio Enciso | Enciso | Paragvaj | Vezni | 2004 | Libertad > Brighton > Strasbourg > Ipswich Town
+Konstantinos Koulierakis | Koulierakis | Grčka | Branič | 2003 | PAOK > Wolfsburg > Roma
+Tarik Muharemović | Muharemović | Bosna i Hercegovina | Branič | 2003 | A. Klagenfurt J > Wolfsberger AC > Sassuolo > Leeds United
+Johnny Cardoso | Cardoso | SAD | Vezni | 2001 | Internacional > Real Betis > Atlético Madrid
+Gabri Veiga | Veiga | Španjolska | Vezni | 2002 | Celta Vigo > Al-Ahli > Porto
+Lesley Ugochukwu | Ugochukwu | Francuska | Vezni | 2004 | Rennes > Chelsea > Burnley
+Natan |  | Brazil | Branič | 2001 | Flamengo > RB Bragantino > Napoli > Real Betis
+Chemsdine Talbi | Talbi | Maroko | Krilo | 2005 | Club NXT > Club Brugge > Sunderland
+Renato Veiga |  | Portugal | Branič | 2003 | Lakhlej Foot > Basel > Chelsea > Villarreal
+Mike Penders | Penders | Belgija | Vratar | 2005 | Jong Genk > Genk > Chelsea
+Arthur Atta | Atta | Francuska | Vezni | 2003 | Metz > Udinese > Fiorentina
+Kevin |  | Brazil | Krilo | 2003 | Palmeiras > Shakhtar Donetsk > Fulham
+Ismaël Koné |  | Kanada | Vezni | 2002 | Saint-Laurent > Montréal > Watford > Marseille > Sassuolo
+Arthur Vermeeren | Vermeeren | Belgija | Vezni | 2005 | Royal Antwerp > Atlético Madrid > RB Leipzig
+Diego Gómez |  | Paragvaj | Vezni | 2003 | Libertad > Inter Miami > Brighton
+Giovanni Leoni | Leoni | Italija | Branič | 2006 | Padova > Sampdoria > Parma > Liverpool
+Boubakary Soumaré | Soumaré | Francuska | Vezni | 1999 | Lille > Leicester City > Al-Duhail SC
+Fábio Coentrão | Coentrão | Portugal | Branič | 1988 | Rio Ave > Benfica > Real Madrid > Rio Ave
+César Azpilicueta | Azpilicueta | Španjolska | Branič | 1989 | Osasuna > Marseille > Chelsea > Atlético Madrid > Sevilla
+Julian Draxler | Draxler | Njemačka | Krilo | 1993 | Schalke 04 > Wolfsburg > Paris Saint-Germain > Al-Ahli SC
+Thomas Meunier | Meunier | Belgija | Branič | 1991 | Excel. Virton > Club Brugge > Paris Saint-Germain > Borussia Dortmund > Trabzonspor > Lille > Sunderland
+Erik Lamela | Lamela | Argentina | Krilo | 1992 | River Plate > Roma > Tottenham > Sevilla > AEK Atena
+Emre Can |  | Njemačka | Branič | 1994 | Bayern München > Bayer Leverkusen > Liverpool > Juventus > Borussia Dortmund
+Willian José | José | Brazil | Napadač | 1991 | Barueri > CD Maldonado > Real Sociedad > Real Betis > Spartak Moskva > EC Bahia
+Callum Wilson |  | Engleska | Napadač | 1992 | Coventry City > Bournemouth > Newcastle United > West Ham > Brentford
+Kerem Demirbay | Demirbay | Njemačka | Vezni | 1993 | Hamburg > Hoffenheim > Bayer Leverkusen > Galatasaray > Eyüpspor > Kasimpasa
+Idrissa Gueye |  | Senegal | Vezni | 1989 | Diambars FC > Lille > Aston Villa > Everton > Paris Saint-Germain > Everton > Al-Diriyah
+Geoffrey Kondogbia | Kondogbia | Srednjoafrička Republika | Vezni | 1993 | Lens > Sevilla > Monaco > Inter > Valencia > Atlético Madrid > Marseille
+Yussuf Poulsen | Poulsen | Danska | Napadač | 1994 | Lyngby BK > RB Leipzig > Hamburg
+Alassane Pléa | Pléa | Francuska | Napadač | 1993 | Lyon > Nice > Borussia Mönchengladbach > PSV
+Emerson |  | Italija | Branič | 1994 | Santos > Roma > Chelsea > West Ham > Marseille
+Ante Rebić | Rebić | Hrvatska | Krilo | 1993 | NK Vinjani > RNK Split > Fiorentina > Eintracht Frankfurt > AC Milan > Beşiktaş > Lecce > Hajduk Split
+Thomas Lemar | Lemar | Francuska | Vezni | 1995 | Solidarité > Caen > Monaco > Atlético Madrid
+Stefano Sensi | Sensi | Italija | Vezni | 1995 | Sassuolo > Inter > Monza > Anorthosis > CSKA Sofia
+Dakonam Djené | Djené | Togo | Branič | 1991 | Etoile Filante > Tonnerre > Coton Sport FC > AD Alcorcón > Sint-Truidense > Getafe
+Ayoze Pérez | Pérez | Španjolska | Napadač | 1993 | CD Tenerife > Newcastle United > Leicester City > Real Betis > Villarreal
+Dominic Calvert-Lewin | Calvert-Lewin | Engleska | Napadač | 1997 | Sheffield United > Everton > Leeds United
+Cengiz Ünder | Ünder | Turska | Krilo | 1997 | Altinordu > İstanbul Başakşehir > Roma > Marseille > Fenerbahçe > Corum FK
+Amine Harit | Harit | Maroko | Krilo | 1997 | Nantes > Schalke 04 > Marseille
+Wesley Moraes | Moraes | Brazil | Napadač | 1996 | Itabuna > AS Trencin > Club Brugge > Aston Villa > Stoke City > Karagümrük > SZ Peng City
+Lewis Ferguson |  | Škotska | Vezni | 1999 | Hamilton Acad. > Aberdeen FC > Bologna
+Yuito Suzuki | Suzuki | Japan | Napadač | 2001 | Ichifuna HS > Shimizu S-Pulse > Bröndby IF > SC Freiburg
+Joe Hart | Hart | Engleska | Vratar | 1987 | Shrewsbury > Manchester City > Burnley > Tottenham > Celtic
+Diego |  | Brazil | Vezni | 1985 | Santos > Porto > Werder Bremen > Juventus > Wolfsburg > Atlético Madrid > Fenerbahçe > Flamengo
+Kevin-Prince Boateng |  | Gana | Vezni | 1987 | Hertha BSC > Tottenham > Portsmouth > Genoa > AC Milan > Schalke 04 > AC Milan > Las Palmas > Eintracht Frankfurt > Sassuolo > Fiorentina > Monza > Hertha BSC
+Antonio Candreva | Candreva | Italija | Krilo | 1987 | Ternana > Udinese > Lazio > Inter > Sampdoria > Salernitana
+Dimitri Payet | Payet | Francuska | Vezni | 1987 | Saint-Pierroise > AS Excelsior > Nantes > Saint-Étienne > Lille > Marseille > West Ham > Marseille > Vasco da Gama
+Jan Vertonghen | Vertonghen | Belgija | Branič | 1987 | Ajax > Tottenham > Benfica > Anderlecht
+Jack Wilshere | Wilshere | Engleska | Vezni | 1992 | Arsenal > West Ham > Bournemouth > Aarhus
+Wilfried Bony | Bony | Obala Slonovače | Napadač | 1988 | Issia Wazy FC > Sparta Praha > Vitesse > Swansea City > Manchester City > Swansea City > Al-Ittihad > N.E.C. > Always Ready
+Eliaquim Mangala | Mangala | Francuska | Branič | 1991 | Standard Liège > Porto > Manchester City > Valencia > Saint-Étienne > Estoril > Oriente P.
+Oumar Solet | Solet | Obala Slonovače | Branič | 2000 | Stade Lavallois > Lyon > Red Bull Salzburg > Udinese
+David Neres | Neres | Brazil | Krilo | 1997 | São Paulo > Ajax > Shakhtar Donetsk > Benfica > Napoli
+Lloyd Kelly | Kelly | Engleska | Branič | 1998 | Bristol City > Bournemouth > Newcastle United > Juventus
+Nicolò Rovella | Rovella | Italija | Vezni | 2001 | Acc. Inter > Genoa > Juventus > Lazio
+Carlos Augusto | Augusto | Brazil | Branič | 1999 | Corinthians > Monza > Inter
+Neil El Aynaoui | Aynaoui | Maroko | Vezni | 2001 | AS Nancy > Lens > Roma
+Gylfi Sigurdsson | Sigurdsson | Island | Vezni | 1989 | Reading > Hoffenheim > Tottenham > Swansea City > Everton > Lyngby BK > Valur > Víkingur
+Emil Forsberg | Forsberg | Švedska | Krilo | 1991 | GIF Sundsvall > Malmö > RB Leipzig > New York
+Matteo Politano | Politano | Italija | Krilo | 1993 | Pescara > Roma > Sassuolo > Inter > Napoli
+Leander Dendoncker | Dendoncker | Belgija | Vezni | 1995 | Anderlecht > Wolverhampton > Aston Villa > Real Oviedo > Hajduk Split
+Morgan Sanson | Sanson | Francuska | Vezni | 1994 | Le Mans FC > Montpellier > Marseille > Aston Villa > Nice
+Jean-Philippe Gbamin | Gbamin | Obala Slonovače | Branič | 1995 | Lens > Mainz 05 > Everton > USL Dunkerque > Nantes > FC Zürich > Metz > CSKA Sofia
+André Gomes |  | Portugal | Vezni | 1993 | Pasteleira S17 > Boavista Y19 > Benfica > Valencia > Barcelona > Everton > Lille > Columbus
+Gonçalo Guedes | Guedes | Portugal | Krilo | 1996 | Benfica > Paris Saint-Germain > Valencia > Wolverhampton > Real Sociedad
+Tyrone Mings | Mings | Engleska | Branič | 1993 | Yate Town > Chippenham > Ipswich Town > Bournemouth > Aston Villa
+Daniel James | James | Wales | Krilo | 1997 | Swansea City > Manchester United > Leeds United
+Jeff Reine-Adélaïde | Reine-Adélaïde | Francuska | Vezni | 1998 | Angers SCO > Lyon > RWDM > Salernitana > Heracles Almelo
+Reinier |  | Brazil | Vezni | 2002 | Flamengo > Real Madrid > Atlético Mineiro
+Frédéric Kanouté | Kanouté | Mali | Napadač | 1977 | Lyon > West Ham > Tottenham > Sevilla > BJ Guoan
+Anderson |  | Brazil | Vezni | 1988 | Grêmio > Porto > Manchester United > Internacional > Adana Demirspor
+Sokratis Papastathopoulos | Papastathopoulos | Grčka | Branič | 1988 | Ap. Petalidiou > AEK Atena > Genoa > AC Milan > Genoa > Werder Bremen > Borussia Dortmund > Arsenal > Olympiacos > Real Betis
+Holger Badstuber | Badstuber | Njemačka | Branič | 1989 | Bayern München > Stuttgart > FC Luzern
+Laurent Koscielny | Koscielny | Francuska | Branič | 1985 | Guingamp > Tours FC > Lorient > Arsenal > Bordeaux
+Shinji Kagawa | Kagawa | Japan | Vezni | 1989 | Cerezo Osaka > Borussia Dortmund > Manchester United > Borussia Dortmund > Real Zaragoza > PAOK > Sint-Truidense > Cerezo Osaka
+Ross Barkley | Barkley | Engleska | Vezni | 1993 | Everton > Chelsea > Nice > Luton > Aston Villa
+Patrik Schick | Schick | Češka | Napadač | 1996 | Optimum Sport > Sparta Praha > Sampdoria > Roma > Bayer Leverkusen
+Vitaly Janelt | Janelt | Njemačka | Vezni | 1998 | RB Leipzig > VfL Bochum > Brentford
+Sofyan Amrabat | Amrabat | Maroko | Vezni | 1996 | Utrecht > Feyenoord > Club Brugge > Hellas Verona > Fiorentina > Fenerbahçe > Ajax
+Philip Billing | Billing | Danska | Vezni | 1996 | Huddersfield > Bournemouth > Midtjylland
+Emiliano Buendía | Buendía | Argentina | Vezni | 1996 | Cadetes > Getafe > Norwich City > Aston Villa
+Noa Lang | Lang | Nizozemska | Krilo | 1999 | HION > Ajax > Club Brugge > PSV > Napoli
+Ladislav Krejci | Krejci | Češka | Branič | 1999 | Zbrojovka Brno > Sparta Praha > Girona > Wolverhampton
+Brenden Aaronson | Aaronson | SAD | Vezni | 2000 | Ph. Union Acad. > Philadelphia > Red Bull Salzburg > Leeds United
+Robert Sánchez |  | Španjolska | Vratar | 1997 | Cartagena FC > Brighton > Chelsea
+Jhon Lucumí | Lucumí | Kolumbija | Branič | 1998 | Deportivo Cali > Genk > Bologna > Juventus
+Sam Beukema | Beukema | Nizozemska | Branič | 1998 | Go Ahead Eagles > AZ Alkmaar > Bologna > Napoli
+Samuele Ricci | Ricci | Italija | Vezni | 2001 | Empoli > Torino > AC Milan
+Daniel Muñoz |  | Kolumbija | Branič | 1996 | Rionegro Águila > Genk > Crystal Palace > Nottingham Forest
+Isak Hien | Hien | Švedska | Branič | 1999 | Vasalunds IF > Djurgården > Hellas Verona > Atalanta
+Taylor Harwood-Bellis | Harwood-Bellis | Engleska | Branič | 2002 | Manchester City > Southampton > Aston Villa
+Yunus Musah | Musah | SAD | Vezni | 2002 | Giorgione Jun. > Valencia > AC Milan
+Fábio Silva |  | Portugal | Napadač | 2002 | Porto > Wolverhampton > Borussia Dortmund
+Jesper Lindstrøm | Lindstrøm | Danska | Krilo | 2000 | Taastrup B70 > Bröndby S. IK > Vallensbaek > Bröndby IF > Eintracht Frankfurt > Napoli
+Trai Hume | Hume | Sjeverna Irska | Branič | 2002 | Linfield Reser. > Linfield > Sunderland
+Fábio Vieira |  | Portugal | Vezni | 2000 | Porto > Arsenal > Hamburg
+Daniel Svensson | Svensson | Švedska | Branič | 2002 | Brommapojkarna > Nordsjælland > Borussia Dortmund
+Dwight McNeil | McNeil | Engleska | Krilo | 1999 | Burnley > Everton > Crystal Palace
+Igor Matanović | Matanović | Hrvatska | Napadač | 2003 | St. Pauli > Eintracht Frankfurt > SC Freiburg
+Luis Henrique | Henrique | Brazil | Vezni | 2001 | Três Passos > Marseille > Inter
+Mamadou Sarr |  | Senegal | Branič | 2005 | Lyon > Strasbourg > Chelsea
+Martial Godo | Godo | Obala Slonovače | Krilo | 2003 | Margate > Fulham > Strasbourg
+Axel Witsel | Witsel | Belgija | Vezni | 1989 | Standard Liège > Benfica > Zenit > TJ Quanjian > Borussia Dortmund > Atlético Madrid > Girona > Nice
+Wout Weghorst | Weghorst | Nizozemska | Napadač | 1992 | NEO > DETO > FC Emmen > Heracles Almelo > AZ Alkmaar > Wolfsburg > Burnley > Ajax > Twente
+Krzysztof Piatek | Piatek | Poljska | Napadač | 1995 | L. Dzierzoniow > Zaglebie Lubin > Cracovia > Genoa > AC Milan > Hertha BSC > İstanbul Başakşehir > Al-Duhail SC
+James Milner | Milner | Engleska | Vezni | 1986 | Leeds United > Newcastle United > Aston Villa > Manchester City > Liverpool > Brighton
+Cristian Chivu | Chivu | Rumunjska | Branič | 1980 | AFCM Resita 2012 > U. Craiova > Ajax > Roma > Inter
+Branislav Ivanovic | Ivanovic | Srbija | Branič | 1984 | Remont Cacak > FK Srem > OFK Beograd > Loko Moskau > Chelsea > Zenit > West Bromwich Albion
+Giacomo Bonaventura | Bonaventura | Italija | Vezni | 1989 | Atalanta > AC Milan > Fiorentina > Al-Shabab
+Yann M'Vila | M'Vila | Francuska | Vezni | 1990 | Rennes > Rubin Kazan > Saint-Étienne > Olympiacos > West Bromwich Albion > Caen > Sanremese
+Nathaniel Clyne | Clyne | Engleska | Branič | 1991 | Crystal Palace > Southampton > Liverpool > Crystal Palace
+Nahitan Nández | Nández | Urugvaj | Vezni | 1995 | CA Ituzaingó > Peñarol > Cagliari > Al-Qadsiah
+Nicolas Anelka | Anelka | Francuska | Napadač | 1979 | Paris Saint-Germain > Arsenal > Real Madrid > Paris Saint-Germain > Manchester City > Fenerbahçe > Bolton > Chelsea > SH Shenhua > Juventus > West Bromwich Albion > Mumbai City
+Klaas-Jan Huntelaar | Huntelaar | Nizozemska | Napadač | 1983 | PSV > Heerenveen > Ajax > Real Madrid > AC Milan > Schalke 04 > Ajax > Schalke 04
+Jérémy Toulalan | Toulalan | Francuska | Vezni | 1983 | Nantes > Lyon > Málaga > Monaco > Bordeaux
+Sébastien Frey | Frey | Francuska | Vratar | 1980 | Cannes > Inter > Parma > Fiorentina > Genoa > Bursaspor
+Mirko Vučinić | Vučinić | Crna Gora | Napadač | 1983 | Sutjeska Niksic > Lecce > Roma > Juventus > Al-Jazira
+Ricardo Carvalho | Carvalho | Portugal | Branič | 1978 | Amarante Forma. > Porto > Chelsea > Real Madrid > Monaco > SH SIPG
+Luiz Gustavo | Gustavo | Brazil | Vezni | 1987 | Miguelense FC > Corinthians-AL > Hoffenheim > Bayern München > Wolfsburg > Marseille > Fenerbahçe > Al-Nassr > São Paulo > Athletico Paranaense
+Darren Bent | Bent | Engleska | Napadač | 1984 | Ipswich Town > Charlton > Tottenham > Sunderland > Aston Villa > Derby County
+Maicon |  | Brazil | Branič | 1981 | Cruzeiro > Monaco > Inter > Manchester City > Roma > Avaí FC > Criciúma > Villa Nova > Sona > Tre Penne
+Giuseppe Rossi | Rossi | Italija | Napadač | 1987 | Manchester United > Villarreal > Fiorentina > Genoa > Salt Lake > SPAL
+Lars Bender | Bender | Njemačka | Vezni | 1989 | 1860 München > Bayer Leverkusen > TSV Brannenburg
+Marouane Fellaini | Fellaini | Belgija | Vezni | 1987 | Standard Liège > Everton > Manchester United > SD Luneng
+Moussa Sissoko | Sissoko | Francuska | Vezni | 1989 | Toulouse > Newcastle United > Tottenham > Watford > Nantes > Watford > Panathinaikos
+Dries Mertens | Mertens | Belgija | Napadač | 1987 | AGOVV > Utrecht > PSV > Napoli > Galatasaray
+José Callejón | Callejón | Španjolska | Krilo | 1987 | Espanyol > Real Madrid > Napoli > Fiorentina > Granada > Marbella > Puerto Motril
+Sergio Canales | Canales | Španjolska | Vezni | 1991 | Racing > Real Madrid > Valencia > Real Sociedad > Real Betis > Monterrey > Racing
+Luka Milivojevic | Milivojevic | Srbija | Vezni | 1991 | Radnicki 1923 > Rad > Crvena zvezda > Anderlecht > Olympiacos > Crystal Palace > Shabab Al-Ahli > Al-Nasr
+Shkodran Mustafi | Mustafi | Njemačka | Branič | 1992 | Sampdoria > Valencia > Arsenal > Schalke 04 > Levante
+Chris Smalling | Smalling | Engleska | Branič | 1989 | Maidstone > Fulham > Manchester United > Roma > Al-Fayha > Porto
+Marcos Alonso |  | Španjolska | Branič | 1990 | Bolton > Fiorentina > Chelsea > Barcelona > Celta Vigo
+Layvin Kurzawa | Kurzawa | Francuska | Branič | 1992 | Monaco > Paris Saint-Germain > Boavista > PERSIB
+Abdoulaye Doucouré |  | Mali | Vezni | 1993 | Rennes > Watford > Everton > NEOM SC > Charlotte
+Gerard Deulofeu | Deulofeu | Španjolska | Napadač | 1994 | Barcelona > Everton > Barcelona > Watford > Udinese
+Alessandro Florenzi | Florenzi | Italija | Branič | 1991 | Crotone > Roma > AC Milan
+Remo Freuler | Freuler | Švicarska | Vezni | 1992 | Grasshoppers > FC Winterthur > FC Luzern > Atalanta > Nottingham Forest > Bologna > Olympiacos
+Jordan Veretout | Veretout | Francuska | Vezni | 1993 | Nantes > Aston Villa > Fiorentina > Roma > Marseille > Lyon > Al-Arabi SC
+Leandro Paredes | Paredes | Argentina | Vezni | 1994 | Roma > Zenit > Paris Saint-Germain > Roma
+James Tarkowski | Tarkowski | Engleska | Branič | 1992 | Maine Road > Brentford > Burnley > Everton
+Eric Dier | Dier | Engleska | Branič | 1994 | Sporting > Tottenham > Bayern München > Monaco
+Domenico Berardi | Berardi | Italija | Krilo | 1994 | Sassuolo > Juventus > Sassuolo
+Waldemar Anton | Anton | Njemačka | Branič | 1996 | Hannover 96 > Stuttgart > Borussia Dortmund
+Florian Grillitsch | Grillitsch | Austrija | Vezni | 1995 | Werder Bremen > Hoffenheim > Ajax > Hoffenheim > Braga > Frosinone
+Bryan Cristante | Cristante | Italija | Vezni | 1995 | AC Milan > Benfica > Atalanta > Roma
+Benjamin Henrichs | Henrichs | Njemačka | Branič | 1997 | Bayer Leverkusen > Monaco > RB Leipzig
+Andreas Pereira |  | Brazil | Vezni | 1996 | Manchester United > Fulham > Palmeiras
+Adam Webster | Webster | Engleska | Branič | 1995 | Portsmouth > Ipswich Town > Bristol City > Brighton
+Thomas Strakosha | Strakosha | Albanija | Vratar | 1995 | Lazio > Brentford > AEK Atena
+Duje Ćaleta-Car | Ćaleta-Car | Hrvatska | Branič | 1996 | HNK Sibenik > Red Bull Salzburg > Marseille > Southampton > Lyon > Sassuolo
+Diego Llorente |  | Španjolska | Branič | 1993 | Real Madrid > Real Sociedad > Leeds United > Real Betis
+Gelson Martins | Martins | Portugal | Krilo | 1995 | CF Benfica S15 > Sporting > Atlético Madrid > Monaco > Olympiacos
+Vanja Milinković-Savić |  | Srbija | Vratar | 1997 | Vojvodina > Manchester United > Lechia Gdansk > Torino > Napoli
+Tosin Adarabioyo | Adarabioyo | Engleska | Branič | 1997 | Fulham > Chelsea > Tottenham
+Suat Serdar | Serdar | Njemačka | Vezni | 1997 | Mainz 05 > Schalke 04 > Hertha BSC > Hellas Verona
+Jefferson Lerma | Lerma | Kolumbija | Vezni | 1994 | Atlético Huila > Levante > Bournemouth > Crystal Palace
+Allan Saint-Maximin | Saint-Maximin | Francuska | Krilo | 1997 | Saint-Étienne > Monaco > Nice > Newcastle United > Al-Ahli > América > Lens > Charlotte
+Miguel Almirón | Almirón | Paragvaj | Krilo | 1994 | Cerro Porteño > Lanús > Atlanta > Newcastle United > Atlanta
+Robin Gosens | Gosens | Njemačka | Branič | 1994 | Heracles Almelo > Atalanta > Inter > Union Berlin > Fiorentina
+Nemanja Maksimovic | Maksimovic | Srbija | Vezni | 1995 | NK Domzale > FC Astana > Valencia > Getafe > Panathinaikos > Shabab Al-Ahli
+Sergio Reguilón | Reguilón | Španjolska | Branič | 1996 | Real Madrid > Tottenham > Inter Miami
+Mattia Zaccagni | Zaccagni | Italija | Krilo | 1995 | BellariaBerretti > Bellaria IM > Hellas Verona > Lazio
+Yerry Mina | Mina | Kolumbija | Branič | 1994 | Deportivo Pasto > Indep. Santa Fe > Palmeiras > Barcelona > Everton > Fiorentina > Cagliari
+Orel Mangala |  | Belgija | Vezni | 1998 | Stuttgart > Nottingham Forest > Lyon
+Mauro Arambarri | Arambarri | Urugvaj | Vezni | 1995 | Defensor SC > Bordeaux > Boston River > Getafe > River Plate
+Saïd Benrahma | Benrahma | Alžir | Krilo | 1995 | US Colomiers > Nice > Brentford > West Ham > Lyon > NEOM SC
+Franck Kessié | Kessié | Obala Slonovače | Vezni | 1996 | Stella Club > Atalanta > AC Milan > Barcelona > Al-Ahli > Atalanta
+Kieran Tierney | Tierney | Škotska | Branič | 1997 | Celtic > Arsenal > Celtic
+Gaetano Castrovilli | Castrovilli | Italija | Vezni | 1997 | Bari > Fiorentina > Lazio > Bari > Cesena
+Todd Cantwell | Cantwell | Engleska | Vezni | 1998 | Norwich City > Rangers > Blackburn Rovers
+Guido Rodríguez |  | Argentina | Vezni | 1994 | River Plate > Club Tijuana > América > Real Betis > West Ham > Valencia
+Malang Sarr |  | Senegal | Branič | 1999 | Nice > Chelsea > Lens > NEOM SC
+Nordi Mukiele | Mukiele | Francuska | Branič | 1997 | Stade Lavallois > Montpellier > RB Leipzig > Paris Saint-Germain > Sunderland
+Gabriel Gudmundsson |  | Švedska | Branič | 1999 | Halmstads BK > Groningen > Lille > Leeds United
+Riccardo Orsolini | Orsolini | Italija | Krilo | 1997 | Ascoli > Juventus > Bologna
+Arthur Theate | Theate | Belgija | Branič | 2000 | KV Oostende > Bologna > Rennes > Eintracht Frankfurt
+Timothy Weah |  | SAD | Branič | 2000 | BW Gottschee > Paris Saint-Germain > Lille > Juventus > Marseille
+Jaka Bijol | Bijol | Slovenija | Branič | 1999 | Rudar Velenje > CSKA Moskva > Udinese > Leeds United
+Junior Firpo | Firpo | Dominikanska Republika | Branič | 1996 | Real Betis > Barcelona > Leeds United > Real Betis
+Lovro Majer | Majer | Hrvatska | Vezni | 1998 | NK Trnje Zagreb > NK Lokomotiva > Dinamo Zagreb > Rennes > Wolfsburg > AEK Atena
+Jonas Wind | Wind | Danska | Napadač | 1999 | Avedöre IF > Rosenhöj BK > Copenhagen > Wolfsburg > Braga
+Eljif Elmas | Elmas | Sjeverna Makedonija | Vezni | 1999 | Rabotnicki > Fenerbahçe > Napoli > RB Leipzig
+Amadou Haidara | Haidara | Mali | Vezni | 1998 | Red Bull Salzburg > RB Leipzig > Lens
+Wouter Burger | Burger | Nizozemska | Vezni | 2001 | Feyenoord > Basel > Stoke City > Hoffenheim
+Konstantinos Mavropanos | Mavropanos | Grčka | Branič | 1997 | PAS Giannina > Arsenal > Stuttgart > West Ham
+Youcef Atal | Atal | Alžir | Branič | 1996 | Paradou AC > Kortrijk > Nice > Adana Demirspor > Al-Sadd
+Caio Henrique |  | Brazil | Branič | 1997 | Atlético Madrid > Monaco > Ajax
+Billy Gilmour | Gilmour | Škotska | Vezni | 2001 | Chelsea > Brighton > Napoli
+Zion Suzuki |  | Japan | Vratar | 2002 | Urawa Reds > Sint-Truidense > Parma > Aston Villa
+Youssef En-Nesyri | En-Nesyri | Maroko | Napadač | 1997 | AM Football > Málaga > CD Leganés > Sevilla > Fenerbahçe > Al-Ittihad
+Martin Terrier | Terrier | Francuska | Krilo | 1997 | Lille > Lyon > Rennes > Bayer Leverkusen
+David Affengruber | Affengruber | Austrija | Branič | 2001 | Red Bull Salzburg > Sturm Graz > Elche > Fulham
+Marcin Bulka | Bulka | Poljska | Vratar | 1999 | Paris Saint-Germain > Nice > NEOM SC
+Sergi Altimira | Altimira | Španjolska | Vezni | 2001 | CE Sabadell > Getafe > Real Betis > Sporting
+Lucas Da Cunha |  | Francuska | Vezni | 2001 | Rennes > Nice > Como
+Lazar Samardžić | Samardžić | Srbija | Vezni | 2002 | RB Leipzig > Udinese > Atalanta
+Mohamed Camara |  | Mali | Vezni | 2000 | Real Bamako > Red Bull Salzburg > Monaco > Al-Sadd
+Nicola Zalewski | Zalewski | Poljska | Vezni | 2002 | Roma > Inter > Atalanta
+Lorenzo Lucca | Lucca | Italija | Napadač | 2000 | CBS > Palermo > Pisa > Udinese > Napoli
+Filip Jørgensen | Jørgensen | Danska | Vratar | 2002 | RCD Mallorca Yo > Villarreal > Chelsea
+Beto |  | Gvineja Bisau | Napadač | 1998 | Tires Fo. > Tires S15 > Oeiras S17 > Tires S17 > URD Tires > CO Montijo > Portimonense 23 > Portimonense > Udinese > Everton > Fiorentina
+El Bilal Touré |  | Mali | Napadač | 2001 | Ivoire Academie > AFE > Reims > Almería > Atalanta
+Jhon Durán | Durán | Kolumbija | Napadač | 2003 | Envigado > Chicago > Aston Villa > Al-Nassr
+Carney Chukwuemeka | Chukwuemeka | Austrija | Vezni | 2003 | Aston Villa > Chelsea > Borussia Dortmund
+Matthis Abline | Abline | Francuska | Napadač | 2003 | Rennes > Nantes > Monaco
+Orri Óskarsson | Óskarsson | Island | Napadač | 2004 | Grótta > Copenhagen > Real Sociedad
+Tolu Arokodare | Arokodare | Nigerija | Napadač | 2000 | Box2Box FC > Valmiera > Amiens SC > Genk > Wolverhampton
+Jaidon Anthony | Anthony | Engleska | Krilo | 1999 | Bournemouth > Burnley > Brentford
+Mandela Keita |  | Belgija | Vezni | 2002 | OH Leuven > Royal Antwerp > Parma
+Andy Diouf |  | Francuska | Vezni | 2003 | Rennes > Basel > Lens > Inter
+Guéla Doué | Doué | Obala Slonovače | Branič | 2002 | Rennes > Strasbourg > Bayer Leverkusen
+Loïc Badé | Badé | Francuska | Branič | 2000 | Le Havre AC > Lens > Rennes > Sevilla > Bayer Leverkusen
+Mohamed Amoura | Amoura | Alžir | Krilo | 2000 | ES Sétif > Lugano > Union SG > Wolfsburg
+Jayden Addai | Addai | Nizozemska | Krilo | 2005 | Purmersteijn Y. > AZ Alkmaar > Como
+Santiago Mouriño | Mouriño | Urugvaj | Branič | 2002 | Racing Club > Atlético Madrid > Alavés > Atlético Madrid > Villarreal
+Ismaëlo Ganiou | Ganiou | Francuska | Branič | 2005 | Lens > Padova > Lens
