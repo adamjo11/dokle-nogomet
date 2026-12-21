@@ -50,3 +50,9 @@ Zatim **Redeploy**. Redirect URI u Googleu mora biti **točno** `APP_URL` + `/ap
 
 Kako radi: gost koji se prijavi zadržava današnju partiju i lige (račun se poveže s Googleom). Ako se prijaviš Googleom koji već ima račun
 (npr. na drugom uređaju), dobivaš taj račun, a partija koju si igrao kao gost ostaje na starom gostu. Javno se prikazuje samo ime, ne prezime.
+
+## 5. Pravila privatnosti i brisanje računa
+- Stranica `/privatnost` je gotova. Postavi varijablu **`CONTACT_EMAIL`** (e-adresa za pitanja i zahtjeve igrača) u Vercelu; bez nje se kontakt ne prikazuje.
+- Igrači sami brišu račun gumbom "Obriši moj račun" (`POST /api/me/delete`); briše profil, sesije, partije, odgovore i članstva.
+  Liga koju je osnovao igrač ostaje ako ima drugih članova (vlasništvo prelazi na najstarijeg člana), inače se briše.
+- Tekst pravila je predložak, nije pravni savjet: pročitaj ga i prilagodi (npr. dodaj ime operatera) prije šire objave.

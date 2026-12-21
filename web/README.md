@@ -17,6 +17,8 @@ Provjera: `npm run typecheck` i `npm run build`.
 | `POST /api/play/answer` | `{pos, answer}` – odgovor na trenutno pitanje; `pos` sprječava dvostruko slanje |
 | `GET /api/leaderboard` | današnja ljestvica |
 | `GET/POST /api/leagues`, `POST /api/leagues/join` | lige s prijateljima (kod od 6 znakova) |
+| `POST /api/me/delete` | trajno brisanje vlastitog računa (`{"confirm":true}`) |
+| `/privatnost` | pravila privatnosti (kontakt iz `CONTACT_EMAIL`) |
 | `GET/POST /api/me` | podaci o korisniku / promjena prikazanog imena |
 | `GET /api/auth/google`, `/callback`, `POST /api/auth/logout` | prijava i odjava |
 | `/admin` (+ `/api/admin/*`) | moderacija nepoznatih odgovora; zaštićeno varijablom `ADMIN_TOKEN` |

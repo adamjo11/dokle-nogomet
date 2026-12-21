@@ -109,6 +109,12 @@ export default function Home() {
 
   if (!state) return <main><h1>Do <span>finala</span> ⚽</h1><p className="sub">{error || "Učitavam…"}</p></main>;
 
+  async function deleteAccount() {
+    if (!window.confirm("Trajno obrisati račun i sve tvoje podatke (partije, odgovore, lige)? Ovo se ne može poništiti.")) return;
+    const r = await api("/api/me/delete", { confirm: true });
+    if (r.ok) window.location.reload(); else setError("Brisanje nije uspjelo. Pokušaj ponovno.");
+  }
+
   async function logout() {
     await api("/api/auth/logout", {});
     window.location.reload();
@@ -164,6 +170,9 @@ export default function Home() {
         <End state={state} name={name} setName={setName} />
       )}
       <Leagues />
+      <p className="mut" style={{ textAlign: "center" }}>
+        <a href="/privatnost">Pravila privatnosti</a> · <button className="linklike" onClick={deleteAccount}>Obriši moj račun</button>
+      </p>
     </main>
   );
 }
