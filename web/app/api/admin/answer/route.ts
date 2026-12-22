@@ -19,8 +19,11 @@ export async function POST(req: Request) {
       if (![20, 40, 80, 120, 160, 200, 300].includes(km)) return NextResponse.json({ error: "neispravna razina bodova" }, { status: 400 });
       await q("select set_answer_tier($1, $2)", [id, km]);
     }
+    await q("select decide_reports($1, 'approved', null, null)", [id]);
     await q("select approve_answer($1)", [id]);
   } else if (action === "reject") {
+    const reason = typeof body.reason === "string" ? body.reason.replace(/[<>]/g, "").trim().slice(0, 300) : "";
+    await q("select decide_reports($1, 'rejected', $2, null)", [id, reason || "Odgovor nije prihvaćen jer nije točan za ovu kategoriju."]);
     await q("select reject_answer($1)", [id]);
   } else if (action === "merge") {
     const into = Number(body.into);
@@ -29,6 +32,8 @@ export async function POST(req: Request) {
     const [t] = await q<{ category_id: number; status: string }>("select category_id, status from answers where id = $1", [into]);
     if (!t || t.category_id !== cur.category_id || t.status !== "approved")
       return NextResponse.json({ error: "cilj mora biti odobren odgovor iz iste kategorije" }, { status: 400 });
+    const [tg] = await q<{ display: string }>("select display from answers where id = $1", [into]);
+    await q("select decide_reports($1, 'approved', null, $2)", [id, tg?.display ?? null]);
     await q("select approve_answer($1, $2)", [id, into]);
   } else {
     return NextResponse.json({ error: "nepoznata radnja" }, { status: 400 });

@@ -284,9 +284,10 @@ export default function Admin() {
   }
 
   const [pick, setPick] = useState<Record<string, number>>({});
-  async function act(id: string, action: "approve" | "reject" | "merge", into?: string, km?: number) {
+  const [why, setWhy] = useState<Record<string, string>>({});
+  async function act(id: string, action: "approve" | "reject" | "merge", into?: string, km?: number, reason?: string) {
     setBusy(true); setMsg("");
-    const r = await fetch("/api/admin/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(id), action, into: into ? Number(into) : undefined, km }) });
+    const r = await fetch("/api/admin/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(id), action, into: into ? Number(into) : undefined, km, reason }) });
     const d = await r.json().catch(() => ({}));
     setBusy(false);
     if (!r.ok) setMsg(d.error ?? "Nije uspjelo.");
@@ -328,6 +329,12 @@ export default function Admin() {
       {tab === "odgovori" && (
         <>
           <p className="mut">Odgovori koje su igrači prijavili na provjeru (0 bodova dok ih ne odobriš).</p>
+      <datalist id="razlozi">
+        <option value="Odgovor nije točan za ovu kategoriju." />
+        <option value="Igrač nije igrao u traženoj sezoni ili ligi." />
+        <option value="Odgovor je nejasan ili krivo napisan, pokušaj ga upisati točnije." />
+        <option value="Odgovor ne postoji ili ga nismo uspjeli potvrditi." />
+      </datalist>
       {items.length === 0 && <div className="card">Nema odgovora na čekanju. 🎉</div>}
       {items.map((it) => (
         <div className="card" key={it.id}>
@@ -340,8 +347,9 @@ export default function Admin() {
               {[20, 40, 80, 120, 160, 200, 300].map((k) => <option key={k} value={k}>{k} bodova</option>)}
             </select>
             <button className="small" disabled={busy} onClick={() => act(it.id, "approve", undefined, pick[it.id] ?? it.suggested ?? 300)}>Odobri s {pick[it.id] ?? it.suggested ?? 300} bodova</button>
-            <button className="small alt" disabled={busy} onClick={() => act(it.id, "reject")}>Odbij</button>
+            <button className="small alt" disabled={busy} onClick={() => act(it.id, "reject", undefined, undefined, why[it.id] ?? (it.suggested ? "" : it.note ?? ""))}>Odbij</button>
           </div>
+          <input value={why[it.id] ?? (it.suggested ? "" : it.note ?? "")} onChange={(e) => setWhy({ ...why, [it.id]: e.target.value })} maxLength={300} aria-label="Objašnjenje za igrača" list="razlozi" placeholder="Objašnjenje koje vidi igrač ako odbiješ (neobavezno)" style={{ marginTop: 8 }} />
           {it.similar.length > 0 && (
             <>
               <p className="mut" style={{ margin: "10px 0 4px" }}>Isto kao postojeći odgovor? Spoji kao varijantu:</p>

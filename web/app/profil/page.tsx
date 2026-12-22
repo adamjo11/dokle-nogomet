@@ -25,9 +25,11 @@ export default function Profil() {
   const [name, setName] = useState("");
   const [msg, setMsg] = useState<{ ok: boolean; t: string } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [reps, setReps] = useState<{ id: string; text: string; category: string; status: "pending" | "approved" | "rejected"; reason: string | null; merged_to: string | null; date: string }[]>([]);
 
   useEffect(() => {
     fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => { setMe(j); setName(j.name ?? ""); }).catch(() => {});
+    fetch("/api/reports", { cache: "no-store" }).then((r) => r.json()).then((j) => setReps(j.items ?? [])).catch(() => {});
     fetch("/api/me/stats", { cache: "no-store" }).then((r) => r.json()).then((j) => !j.error && setSt(j)).catch(() => {});
   }, []);
 
@@ -94,6 +96,22 @@ export default function Profil() {
             <div><span className="mut">🕵️ {t("player.share")}</span><b>{winRate(st.igrac)}</b><small>{t("prof.solved", { a: st.igrac.wins, b: st.igrac.played })}{st.igrac.avg ? ` · ${t("prof.avg", { n: st.igrac.avg })}` : ""}</small></div>
             <div><span className="mut">🎯 {t("nav.bingo")}</span><b>{st.bingo.played}</b><small>{t("prof.games")}{st.bingo.best !== null && st.bingo.played > 0 ? ` · ${t("prof.bestBingo", { n: st.bingo.best })}` : ""}</small></div>
           </div>
+        )}
+      </div>
+
+      <div className="card">
+        <h2>{t("rep.title")}</h2>
+        {reps.length === 0 ? <p className="mut" style={{ marginBottom: 0 }}>{t("rep.none")}</p> : (
+          <ul className="list">
+            {reps.map((r) => (
+              <li key={r.id} style={{ display: "block" }}>
+                <div className="row"><b>{r.text}</b><span>{r.status === "approved" ? `✅ ${t("rep.approved")}` : r.status === "rejected" ? `❌ ${t("rep.rejected")}` : `⏳ ${t("rep.pending")}`}</span></div>
+                <div className="mut">{r.category} · {r.date}</div>
+                {r.status === "approved" && r.merged_to && <div className="mut">{t("rep.mergedTo", { a: r.merged_to })}</div>}
+                {r.status === "rejected" && r.reason && <div className="mut">{t("rep.reason")}: {r.reason}</div>}
+              </li>
+            ))}
+          </ul>
         )}
       </div>
 
