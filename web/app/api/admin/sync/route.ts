@@ -24,7 +24,10 @@ export async function POST() {
       console.error("admin/sync players:", e instanceof Error ? e.message : e);
       pl = { error: "igrači nisu učitani (migracija 009?)" };
     }
-    return NextResponse.json({ ok: true, result: r.r, players: pl });
+    const custom = new Set((await q<{ slug: string }>("select slug from categories where custom")).map((x) => x.slug));
+    const res = r.r as { notOnList?: { category: string }[] };
+    if (Array.isArray(res.notOnList)) res.notOnList = res.notOnList.filter((n) => !custom.has(n.category));
+    return NextResponse.json({ ok: true, result: res, players: pl });
   } catch (e) {
     console.error("admin/sync:", e instanceof Error ? e.message : e);
     return NextResponse.json({ error: "sinkronizacija nije uspjela (je li pokrenuta migracija 008?)" }, { status: 500 });
