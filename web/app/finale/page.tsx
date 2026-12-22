@@ -6,13 +6,13 @@ import { stepSound, levelSound, soundOn, setSound } from "@/lib/sound";
 import Pyramid, { levelOf } from "./Pyramid";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-type LogItem = { category: string; input: string | null; status: string; km: number; answer: string | null };
+type LogItem = { pos: number; category: string; input: string | null; status: string; km: number; answer: string | null };
 type State = {
   pos: number; total: number; category: string | null; secondsLeft: number; finished: boolean;
   totalKm: number; goalKm: number; secondsPerQ: number; streak: number; log: LogItem[];
 };
 const TIER_PTS: [number, string][] = [[20, "centrsut"], [40, "pas"], [80, "progresivan"], [120, "sansa"], [160, "asistencija"], [200, "gol"], [300, "hattrick"]];
-type Result = { status: string; km: number; answer: string | null; transport: string; totalKm: number; mult?: number };
+type Result = { pos?: number; status: string; km: number; answer: string | null; transport: string; totalKm: number; mult?: number };
 type Board = { top: { place: number; name: string; km: number; me: boolean }[]; players: number; mine: { place: number; total_km: number } | null };
 type PointsRow = { id: string; display: string; km: number; percent: number; hits: number; mine: boolean };
 type PointsCat = { category: string; mine: { input: string | null; status: string; km: number } | null; top: PointsRow[]; total: number };
@@ -28,7 +28,8 @@ function tier(km: number, goal: number): Key {
 function describe(r: Result, t: (k: Key, v?: Record<string, string | number>) => string) {
   switch (r.status) {
     case "matched": return `${ICON[r.transport] ?? ""} ${t(`fin.t.${r.transport}` as Key)} · ${t("fin.matched", { answer: r.answer ?? "", km: r.km })}${r.mult && r.mult > 1 ? ` · ⚡ ${t("fin.fast")}` : r.mult && r.mult < 1 ? ` · 🐢 ${t("fin.slow")}` : ""}`;
-    case "pending": return `${ICON[r.transport] ?? ""} ${t("fin.pending", { km: r.km })}`;
+    case "unlisted": return t("fin.unlisted");
+    case "pending": return t("fin.pending");
     case "late": return t("fin.late");
     case "empty": return t("fin.empty");
     default: return t("fin.rejected");
@@ -83,6 +84,15 @@ export default function Home() {
       apply(r.data.state);
     });
   }, [apply]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const report = useCallback(async (pos: number) => {
+    const r = await api<{ result?: string; state?: State }>("/api/play/report", { pos });
+    if (r.ok && r.data.state) {
+      const st = r.data.state;
+      setState((prev) => (prev ? { ...prev, log: st.log, totalKm: st.totalKm } : prev));
+      setLast((l) => (l && l.pos === pos ? { ...l, status: r.data.result === "approved" ? "matched" : r.data.result === "rejected" ? "rejected" : "pending" } : l));
+    } else setError(t("c.sendFail"));
+  }, [t]);
 
   const newRound = useCallback(async () => {
     const r = await api<{ state: State }>("/api/play/start", { fresh: true });
@@ -179,7 +189,13 @@ export default function Home() {
           <div className="row"><span className="mut">{t("fin.question", { a: state.pos, b: state.total })}</span><span className="timer" aria-live="off">{left}</span></div>
           <div className="cat">{state.category}</div>
           <div className="bar"><i style={{ width: `${(left / state.secondsPerQ) * 100}%` }} /></div>
-          {last && <div className="last">{t("fin.previous")} <b>{describe(last, t)}</b></div>}
+          {last && (
+            <div className="last">{t("fin.previous")} <b>{describe(last, t)}</b>
+              {last.status === "unlisted" && last.pos !== undefined && (
+                <div><button type="button" className="small alt" onClick={() => void report(last.pos as number)}>{t("fin.report")}</button></div>
+              )}
+            </div>
+          )}
           <form onSubmit={(e) => { e.preventDefault(); void submit(answer); }}>
             <input ref={inputRef} value={answer} onChange={(e) => { setAnswer(e.target.value); setSuggest(null); }} placeholder={t("fin.answerPh")} aria-label={t("fin.answerAria")} autoComplete="off" autoCapitalize="none" maxLength={80} autoFocus />
             {suggest ? (
@@ -198,7 +214,7 @@ export default function Home() {
           {error && <div className="err">{error}</div>}
         </div>
       ) : (
-        <End state={state} name={name} setName={setName} />
+        <End state={state} name={name} setName={setName} report={report} />
       )}
       <Leagues />
       </div>
@@ -209,7 +225,7 @@ export default function Home() {
   );
 }
 
-function End({ state, name, setName }: { state: State; name: string; setName: (n: string) => void }) {
+function End({ state, name, setName, report }: { state: State; name: string; setName: (n: string) => void; report: (pos: number) => Promise<void> }) {
   const t = useT();
   const [board, setBoard] = useState<Board | null>(null);
   const [copied, setCopied] = useState(false);
@@ -236,7 +252,13 @@ function End({ state, name, setName }: { state: State; name: string; setName: (n
         <p>{reached ? t("fin.reached") : t("fin.remaining", { n: state.goalKm - state.totalKm, tier: t(tier(state.totalKm, state.goalKm)) })}</p>
         <ul className="list">
           {state.log.map((l, i) => (
-            <li key={i}><span>{l.category}: {l.input || "—"}</span><b>+{l.km}</b></li>
+            <li key={i} style={{ flexWrap: "wrap" }}>
+              <span>{l.category}: {l.input || "—"}</span><b>+{l.km}</b>
+              {l.status === "unlisted" && (
+                <span style={{ flexBasis: "100%" }}><span className="mut">{t("fin.unlisted")}</span> <button type="button" className="small alt" onClick={() => void report(l.pos)}>{t("fin.report")}</button></span>
+              )}
+              {l.status === "pending" && <span className="mut" style={{ flexBasis: "100%" }}>{t("fin.pending")}</span>}
+            </li>
           ))}
         </ul>
         <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => setCopied(true)); }}>{copied ? t("c.copied") : t("c.copy")}</button>

@@ -45,7 +45,7 @@ export const it: Dict = {
   "fin.answerPh": "Scrivi la risposta…", "fin.answerAria": "Risposta", "fin.confirm": "Conferma", "fin.finish": "Termina", "fin.previous": "Precedente:",
   "fin.steps": "{a} / {b} punti", "fin.s1": "Dilettanti", "fin.s2": "Promozione", "fin.s3": "Serie B", "fin.s4": "Serie A", "fin.s5": "Champions League",
   "fin.fast": "veloce ×1,1", "fin.slow": "lento ×0,9", "fin.speed": "Risposta nei primi 7 s: punti ×1,1. Negli ultimi 7 s: punti ×0,9.",
-  "fin.matched": "{answer}: +{km}", "fin.pending": "Risposta nuova, provvisoriamente +{km} (la verificheremo)", "fin.late": "Troppo tardi, 0 punti", "fin.empty": "Nessuna risposta, 0 punti", "fin.rejected": "Risposta non accettata, 0 punti",
+  "fin.matched": "{answer}: +{km}", "fin.pending": "Risposta in verifica, 0 punti finché non è approvata", "fin.unlisted": "Risposta non valida (non è nell'elenco), 0 punti. Puoi chiederne la verifica.", "fin.report": "Richiedi verifica", "fin.late": "Troppo tardi, 0 punti", "fin.empty": "Nessuna risposta, 0 punti", "fin.rejected": "Risposta non accettata, 0 punti",
   "fin.resultToday": "Il tuo risultato di oggi", "fin.resultKm": "{n} punti", "fin.reached": "Giochi la finale di Champions! 🏆", "fin.remaining": "Ti mancano {n} punti alla finale. Sei arrivato/a a: {tier}.",
   "fin.newQ": "Le nuove domande escono a mezzanotte (ora croata).", "fin.todayBoard": "Classifica di oggi", "fin.players": "{n} giocatori", "fin.myPlace": "Il tuo posto: {n}.",
   "fin.rename": "Cambia nome", "fin.yourName": "Il tuo nome", "fin.nameSaved": "Nome salvato.", "fin.share": "Verso la finale",

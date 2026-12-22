@@ -45,7 +45,7 @@ export const es: Dict = {
   "fin.answerPh": "Escribe tu respuesta…", "fin.answerAria": "Respuesta", "fin.confirm": "Confirmar", "fin.finish": "Terminar", "fin.previous": "Anterior:",
   "fin.steps": "{a} / {b} puntos", "fin.s1": "Aficionados", "fin.s2": "Liga regional", "fin.s3": "Segunda división", "fin.s4": "Primera división", "fin.s5": "Champions League",
   "fin.fast": "rápido ×1,1", "fin.slow": "lento ×0,9", "fin.speed": "Respuesta en los primeros 7 s: puntos ×1,1. En los últimos 7 s: puntos ×0,9.",
-  "fin.matched": "{answer}: +{km}", "fin.pending": "Respuesta nueva, provisionalmente +{km} (la revisaremos)", "fin.late": "Demasiado tarde, 0 puntos", "fin.empty": "Sin respuesta, 0 puntos", "fin.rejected": "Respuesta no aceptada, 0 puntos",
+  "fin.matched": "{answer}: +{km}", "fin.pending": "Respuesta en revisión, 0 puntos hasta que se apruebe", "fin.unlisted": "Respuesta no válida (no está en la lista), 0 puntos. Puedes pedir que la revisemos.", "fin.report": "Pedir revisión", "fin.late": "Demasiado tarde, 0 puntos", "fin.empty": "Sin respuesta, 0 puntos", "fin.rejected": "Respuesta no aceptada, 0 puntos",
   "fin.resultToday": "Tu resultado de hoy", "fin.resultKm": "{n} puntos", "fin.reached": "¡Juegas la final de la Champions! 🏆", "fin.remaining": "Te faltan {n} puntos para la final. Has llegado a: {tier}.",
   "fin.newQ": "Las preguntas nuevas salen a medianoche (hora croata).", "fin.todayBoard": "Clasificación de hoy", "fin.players": "{n} jugadores", "fin.myPlace": "Tu puesto: {n}.",
   "fin.rename": "Cambiar nombre", "fin.yourName": "Tu nombre", "fin.nameSaved": "Nombre guardado.", "fin.share": "A la final",

@@ -17,7 +17,7 @@ export type State = {
   goalKm: number;
   secondsPerQ: number;
   streak: number;
-  log: { category: string; input: string | null; status: string; km: number; answer: string | null }[];
+  log: { pos: number; category: string; input: string | null; status: string; km: number; answer: string | null }[];
 };
 
 export async function startOrGet(userId: string, edition: string, fresh = false): Promise<State> {
@@ -35,8 +35,8 @@ export async function stateFor(playId: string, userId: string, edition: string):
     [edition],
   );
   const [st] = await q<{ s: number }>("select user_streak($1, $2) as s", [userId, edition]);
-  const log = await q<{ category: string; input: string | null; status: string; km: number; answer: string | null }>(
-    `select c.name as category, pa.raw_input as input, pa.status, pa.km, a.display as answer
+  const log = await q<{ pos: number; category: string; input: string | null; status: string; km: number; answer: string | null }>(
+    `select pa.pos, c.name as category, pa.raw_input as input, pa.status, pa.km, a.display as answer
        from play_answers pa
        join categories c on c.id = pa.category_id
        left join answers a on a.id = pa.answer_id

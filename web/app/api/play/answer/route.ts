@@ -37,7 +37,7 @@ export async function POST(req: Request) {
     const [r] = await q<Res>("select * from submit_answer_at($1, $2, $3)", [pl.id, text, pos]);
     const state = await stateFor(pl.id, me.id, edition);
     return NextResponse.json({
-      result: { status: r.o_status, km: r.o_km, answer: r.o_answer, transport: r.o_transport, mult: Number(r.o_mult), totalKm: r.o_total_km },
+      result: { pos, status: r.o_status, km: r.o_km, answer: r.o_answer, transport: r.o_transport, mult: Number(r.o_mult), totalKm: r.o_total_km },
       state,
     });
   } catch (e) {

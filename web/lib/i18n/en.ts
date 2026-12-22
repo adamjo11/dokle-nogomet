@@ -45,7 +45,7 @@ export const en: Dict = {
   "fin.answerPh": "Type your answer…", "fin.answerAria": "Answer", "fin.confirm": "Confirm", "fin.finish": "Finish", "fin.previous": "Previous:",
   "fin.steps": "{a} / {b} points", "fin.s1": "Amateurs", "fin.s2": "County league", "fin.s3": "Second division", "fin.s4": "First division", "fin.s5": "Champions League",
   "fin.fast": "fast ×1.1", "fin.slow": "slow ×0.9", "fin.speed": "Answer in the first 7 s: points ×1.1. Answer in the last 7 s: points ×0.9.",
-  "fin.matched": "{answer}: +{km}", "fin.pending": "New answer, provisionally +{km} (we will review it)", "fin.late": "Too late, 0 points", "fin.empty": "No answer, 0 points", "fin.rejected": "Answer not accepted, 0 points",
+  "fin.matched": "{answer}: +{km}", "fin.pending": "Answer is awaiting review, 0 points until approved", "fin.unlisted": "Not a valid answer (not on the list), 0 points. You can ask us to check it.", "fin.report": "Request review", "fin.late": "Too late, 0 points", "fin.empty": "No answer, 0 points", "fin.rejected": "Answer not accepted, 0 points",
   "fin.resultToday": "Your result today", "fin.resultKm": "{n} points", "fin.reached": "You are playing the Champions League final! 🏆", "fin.remaining": "You are {n} points short of the final. You reached: {tier}.",
   "fin.newQ": "New questions appear at midnight (Croatian time).", "fin.todayBoard": "Today's leaderboard", "fin.players": "{n} players", "fin.myPlace": "Your place: {n}.",
   "fin.rename": "Change name", "fin.yourName": "Your name", "fin.nameSaved": "Name saved.", "fin.share": "To the Final",
