@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import Board from "../Board";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
+import { readCache, writeCache } from "@/lib/clientCache";
 import NewRound from "../NewRound";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
@@ -31,7 +32,11 @@ export default function Igrac() {
   const [copied, setCopied] = useState(false);
   const [clock, setClock] = useState("");
 
+  useEffect(() => { if (st) writeCache("igrac", st); }, [st]);
+
   useEffect(() => {
+    const c = readCache<State>("igrac");
+    if (c) setSt(c);
     post<{ state: State }>("/api/igrac").then((r) => (r.ok ? setSt(r.data.state) : setErr("Igra trenutno nije dostupna. Pokušaj ponovno kasnije.")));
   }, []);
   useEffect(() => {

@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Board from "../Board";
 import { Flag } from "@/lib/flags";
+import { readCache, writeCache } from "@/lib/clientCache";
 import NewRound from "../NewRound";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
@@ -25,7 +26,11 @@ export default function Bingo() {
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
 
+  useEffect(() => { if (st) writeCache("bingo", st); }, [st]);
+
   useEffect(() => {
+    const c = readCache<State>("bingo");
+    if (c) setSt(c);
     post<{ state: State }>("/api/bingo").then((r) => (r.ok ? setSt(r.data.state) : setErr("Igra trenutno nije dostupna. Pokušaj ponovno kasnije.")));
   }, []);
 

@@ -1041,3 +1041,9 @@ language sql stable as $$
        runs as (select count(*)::int n, max(game_date) last_day from g group by grp)
   select coalesce((select n from runs where last_day >= today_hr() - 1 order by last_day desc limit 1), 0)
 $$;
+-- Spremljene bingo mreže (po seedu: datum ili slucajna oznaka probne runde) - brzi start bez ucitavanja svih igraca.
+create table if not exists bingo_grids (
+  seed text primary key,
+  grid jsonb not null,
+  created_at timestamptz not null default now()
+);

@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { readCache, writeCache } from "@/lib/clientCache";
 
 const GAMES = [
   { href: "/", label: "Igre", ic: "🏠" },
@@ -14,7 +15,16 @@ const GAMES = [
 export default function Nav() {
   const path = usePathname();
   const [me, setMe] = useState<{ name: string | null; avatar: string | null } | null>(null);
-  useEffect(() => { fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then(setMe).catch(() => {}); }, [path]);
+  const prev = useRef<string | null>(null);
+  useEffect(() => {
+    // profil se mijenja samo na /profil: ostale prijelaze ne opterećujemo dodatnim upitom
+    const c = readCache<typeof me>("me");
+    if (c && !me) setMe(c);
+    if (!me || prev.current === "/profil" || path === "/profil") {
+      fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((m) => { setMe(m); writeCache("me", m); }).catch(() => {});
+    }
+    prev.current = path;
+  }, [path]); // eslint-disable-line react-hooks/exhaustive-deps
   const on = (h: string) => (h === "/" ? path === "/" : path.startsWith(h));
   return (
     <>

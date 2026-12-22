@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { readCache, writeCache } from "@/lib/clientCache";
 
 type GS = { state: "new" | "playing" | "done"; text: string };
 type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; doneCount: number };
@@ -45,8 +46,11 @@ export default function Home() {
       setNotice(t[a] ?? "");
       window.history.replaceState(null, "", window.location.pathname);
     }
-    fetch("/api/hub", { cache: "no-store" }).then((r) => r.json()).then((j) => !j.error && setHub(j)).catch(() => {});
-    fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => setMe(j)).catch(() => {});
+    const ch = readCache<Hub>("hub"), cm = readCache<Me>("me");
+    if (ch) setHub(ch);
+    if (cm) setMe(cm);
+    fetch("/api/hub", { cache: "no-store" }).then((r) => r.json()).then((j) => { if (!j.error) { setHub(j); writeCache("hub", j); } }).catch(() => {});
+    fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => { setMe(j); writeCache("me", j); }).catch(() => {});
     setClock(untilMidnight());
     const t = setInterval(() => setClock(untilMidnight()), 1000);
     return () => clearInterval(t);

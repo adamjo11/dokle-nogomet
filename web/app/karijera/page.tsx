@@ -1,5 +1,6 @@
 "use client";
 import Board from "../Board";
+import { readCache, writeCache } from "@/lib/clientCache";
 import NewRound from "../NewRound";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
@@ -41,7 +42,11 @@ export default function Karijera() {
   const seq = useRef(0);
   const input = useRef<HTMLInputElement>(null);
 
+  useEffect(() => { if (st) writeCache("karijera", st); }, [st]);
+
   useEffect(() => {
+    const c = readCache<State>("karijera");
+    if (c) setSt(c);
     post<{ state: State }>("/api/karijera").then((r) => (r.ok ? setSt(r.data.state) : setErr("Igra trenutno nije dostupna. Pokušaj ponovno kasnije.")));
   }, []);
 
