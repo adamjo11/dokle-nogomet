@@ -4,7 +4,7 @@ import { q } from "@/lib/db";
 import { stateFor, editionExists, DEFAULT_EDITION } from "@/lib/game";
 import { limited } from "@/lib/ratelimit";
 
-type Res = { o_pos: number; o_status: string; o_km: number; o_answer: string | null; o_total_km: number; o_finished: boolean; o_transport: string };
+type Res = { o_pos: number; o_status: string; o_km: number; o_answer: string | null; o_total_km: number; o_finished: boolean; o_transport: string; o_mult: string };
 
 export async function POST(req: Request) {
   const me = await getUser(false);
@@ -37,7 +37,7 @@ export async function POST(req: Request) {
     const [r] = await q<Res>("select * from submit_answer_at($1, $2, $3)", [pl.id, text, pos]);
     const state = await stateFor(pl.id, me.id, edition);
     return NextResponse.json({
-      result: { status: r.o_status, km: r.o_km, answer: r.o_answer, transport: r.o_transport, totalKm: r.o_total_km },
+      result: { status: r.o_status, km: r.o_km, answer: r.o_answer, transport: r.o_transport, mult: Number(r.o_mult), totalKm: r.o_total_km },
       state,
     });
   } catch (e) {

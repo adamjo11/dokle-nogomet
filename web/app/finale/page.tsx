@@ -12,7 +12,7 @@ type State = {
   totalKm: number; goalKm: number; secondsPerQ: number; streak: number; log: LogItem[];
 };
 const TIER_PTS: [number, string][] = [[20, "centrsut"], [40, "pas"], [80, "progresivan"], [120, "sansa"], [160, "asistencija"], [200, "gol"], [300, "hattrick"]];
-type Result = { status: string; km: number; answer: string | null; transport: string; totalKm: number };
+type Result = { status: string; km: number; answer: string | null; transport: string; totalKm: number; mult?: number };
 type Board = { top: { place: number; name: string; km: number; me: boolean }[]; players: number; mine: { place: number; total_km: number } | null };
 type PointsRow = { id: string; display: string; km: number; percent: number; hits: number; mine: boolean };
 type PointsCat = { category: string; mine: { input: string | null; status: string; km: number } | null; top: PointsRow[]; total: number };
@@ -27,7 +27,7 @@ function tier(km: number, goal: number): Key {
 
 function describe(r: Result, t: (k: Key, v?: Record<string, string | number>) => string) {
   switch (r.status) {
-    case "matched": return `${ICON[r.transport] ?? ""} ${t(`fin.t.${r.transport}` as Key)} · ${t("fin.matched", { answer: r.answer ?? "", km: r.km })}`;
+    case "matched": return `${ICON[r.transport] ?? ""} ${t(`fin.t.${r.transport}` as Key)} · ${t("fin.matched", { answer: r.answer ?? "", km: r.km })}${r.mult && r.mult > 1 ? ` · ⚡ ${t("fin.fast")}` : r.mult && r.mult < 1 ? ` · 🐢 ${t("fin.slow")}` : ""}`;
     case "pending": return `${ICON[r.transport] ?? ""} ${t("fin.pending", { km: r.km })}`;
     case "late": return t("fin.late");
     case "empty": return t("fin.empty");
@@ -169,6 +169,7 @@ export default function Home() {
           <ul className="list">
             {TIER_PTS.map(([km, k]) => <li key={k}><span>{ICON[k]} {t(`fin.t.${k}` as Key)}</span><b>{km}</b></li>)}
           </ul>
+          <p className="mut">⚡ {t("fin.speed")}</p>
           <p className="mut" style={{ marginBottom: 0 }}>{t("fin.goal", { n: state.goalKm })}</p>
         </details>
       </div>

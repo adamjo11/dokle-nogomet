@@ -44,6 +44,7 @@ export const hr = {
   "fin.h1a": "Do", "fin.h1b": "finala", "fin.sub": "Dnevna igra: {n} pitanja, po jedan odgovor. Što je odgovor rjeđi, to dalje stižeš.", "fin.loggedAs": "Prijavljen/a kao", "fin.question": "Pitanje {a} / {b}",
   "fin.answerPh": "Upiši odgovor…", "fin.answerAria": "Odgovor", "fin.confirm": "Potvrdi", "fin.finish": "Završi", "fin.previous": "Prethodno:",
   "fin.steps": "{a} / {b} bodova", "fin.s1": "Amateri", "fin.s2": "Županijska", "fin.s3": "2. liga", "fin.s4": "1. liga", "fin.s5": "Liga prvaka",
+  "fin.fast": "brzo ×1,1", "fin.slow": "sporo ×0,9", "fin.speed": "Odgovor u prvih 7 s: bodovi ×1,1. Odgovor u zadnjih 7 s: bodovi ×0,9.",
   "fin.matched": "{answer}: +{km}", "fin.pending": "Novi odgovor, privremeno +{km} (provjerit ćemo ga)", "fin.late": "Prekasno, 0 bodova", "fin.empty": "Bez odgovora, 0 bodova", "fin.rejected": "Odgovor nije prihvaćen, 0 bodova",
   "fin.resultToday": "Tvoj rezultat danas", "fin.resultKm": "{n} bodova", "fin.reached": "Igraš finale Lige prvaka! 🏆", "fin.remaining": "Do finala ti je ostalo {n} bodova. Stigao/la si do: {tier}.",
   "fin.newQ": "Nova pitanja izlaze u ponoć (po hrvatskom vremenu).", "fin.todayBoard": "Današnja ljestvica", "fin.players": "{n} igrača", "fin.myPlace": "Tvoje mjesto: {n}.",

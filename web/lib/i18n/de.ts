@@ -44,6 +44,7 @@ export const de: Dict = {
   "fin.h1a": "Zum", "fin.h1b": "Finale", "fin.sub": "Tagesspiel: {n} Fragen, je eine Antwort. Je seltener die Antwort, desto weiter kommst du.", "fin.loggedAs": "Angemeldet als", "fin.question": "Frage {a} / {b}",
   "fin.answerPh": "Antwort eintippen…", "fin.answerAria": "Antwort", "fin.confirm": "Bestätigen", "fin.finish": "Beenden", "fin.previous": "Zuvor:",
   "fin.steps": "{a} / {b} Punkte", "fin.s1": "Amateure", "fin.s2": "Kreisliga", "fin.s3": "2. Liga", "fin.s4": "1. Liga", "fin.s5": "Champions League",
+  "fin.fast": "schnell ×1,1", "fin.slow": "langsam ×0,9", "fin.speed": "Antwort in den ersten 7 s: Punkte ×1,1. Antwort in den letzten 7 s: Punkte ×0,9.",
   "fin.matched": "{answer}: +{km}", "fin.pending": "Neue Antwort, vorläufig +{km} (wir prüfen sie)", "fin.late": "Zu spät, 0 Punkte", "fin.empty": "Keine Antwort, 0 Punkte", "fin.rejected": "Antwort nicht akzeptiert, 0 Punkte",
   "fin.resultToday": "Dein Ergebnis heute", "fin.resultKm": "{n} Punkte", "fin.reached": "Du spielst das Champions-League-Finale! 🏆", "fin.remaining": "Bis zum Finale fehlen dir {n} Punkte. Du hast erreicht: {tier}.",
   "fin.newQ": "Neue Fragen erscheinen um Mitternacht (kroatische Zeit).", "fin.todayBoard": "Heutige Rangliste", "fin.players": "{n} Spieler", "fin.myPlace": "Dein Platz: {n}.",
