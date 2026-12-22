@@ -1,7 +1,6 @@
 "use client";
 import Board from "../Board";
 import { readCache, writeCache } from "@/lib/clientCache";
-import NewRound from "../NewRound";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
 import { useI18n } from "@/lib/i18n";
@@ -107,7 +106,6 @@ export default function Karijera() {
         <span className="pill">🎯 {t("c.attempt")} <b>{Math.min(used + (st.finished ? 0 : 1), st.maxGuesses)}/{st.maxGuesses}</b></span>
         {st.stats.players > 0 && <span className="pill">👥 {t("c.solvedToday")} <b>{st.stats.solved}/{st.stats.players}</b></span>}
       </div>
-      <NewRound round={st.round} onNew={async () => { const r = await post<{ state: State }>("/api/karijera", { fresh: true }); if (r.ok) setSt(r.data.state); }} />
 
       {st.finished && (
         <div className={"result " + (st.won ? "win" : "lose")} role="status">

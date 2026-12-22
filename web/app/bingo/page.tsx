@@ -3,7 +3,6 @@ import { useCallback, useEffect, useState } from "react";
 import Board from "../Board";
 import { Flag } from "@/lib/flags";
 import { readCache, writeCache } from "@/lib/clientCache";
-import NewRound from "../NewRound";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 import { useI18n } from "@/lib/i18n";
 
@@ -72,7 +71,6 @@ export default function Bingo() {
         <span className="pill">⚽ {t("bingo.filled")} <b>{st.filled}/9</b></span>
         <span className="pill">🟨 {t("bingo.lives")} <b>{Math.max(left, 0)}</b></span>
       </div>
-      <NewRound round={st.round} onNew={async () => { const r = await post<{ state: State }>("/api/bingo", { fresh: true }); if (r.ok) setSt(r.data.state); }} />
 
       {st.finished && (
         <div className={"result " + (win ? "win" : "lose")} role="status">

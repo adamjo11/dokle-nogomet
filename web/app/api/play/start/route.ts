@@ -20,6 +20,6 @@ async function handle(req: Request) {
   const body = await req.json().catch(() => ({}));
   const edition = typeof body.edition === "string" ? body.edition : DEFAULT_EDITION;
   if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
-  const state = await startOrGet(me.id, edition, body.fresh === true);
+  const state = await startOrGet(me.id, edition);
   return NextResponse.json({ me: { display_name: me.display_name, signedIn: me.signedIn }, googleEnabled: googleConfigured(), edition, state });
 }

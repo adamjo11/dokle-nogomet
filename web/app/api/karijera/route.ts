@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { getUser } from "@/lib/session";
 import { limited } from "@/lib/ratelimit";
-import { buildState, newCareerRound } from "@/lib/career";
+import { buildState } from "@/lib/career";
 
 export const dynamic = "force-dynamic";
 
@@ -11,7 +11,6 @@ export async function POST(req: Request) {
     if (!me) return NextResponse.json({ error: "nema korisnika" }, { status: 401 });
     if (limited("career:" + me.id, 60, 60_000)) return NextResponse.json({ error: "previše zahtjeva" }, { status: 429 });
     const body = await req.json().catch(() => ({}));
-    if (body.fresh === true) await newCareerRound(me.id);
     return NextResponse.json({ me: { display_name: me.display_name, signedIn: me.signedIn }, state: await buildState(me.id) });
   } catch (e) {
     console.error("karijera:", e instanceof Error ? e.message : e);

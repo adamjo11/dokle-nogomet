@@ -109,24 +109,13 @@ export type BingoState = {
   reveal: (string | null)[] | null; // po jedan primjer za prazna polja nakon kraja
 };
 
-const SEL = "select cells, mistakes, finished, round, seed, play_date::text as date from bingo_plays where user_id = $1 and play_date = today_hr() order by round desc limit 1";
+const SEL = "select cells, mistakes, finished, round, seed, play_date::text as date from bingo_plays where user_id = $1 and play_date = today_hr() and round = 0 limit 1";
 type Play = { cells: number[]; mistakes: number; finished: boolean; round: number; seed: string | null; date: string };
 async function ensure(userId: string): Promise<Play> {
   const [hit] = await q<Play>(SEL, [userId]);
   if (hit) return hit;
   await q("insert into bingo_plays(user_id, play_date) values ($1, today_hr()) on conflict do nothing", [userId]);
   return (await q<Play>(SEL, [userId]))[0];
-}
-
-// Dodatna (probna) runda s novom slucajnom mrezom; ne ulazi u ljestvice.
-export async function newBingoRound(userId: string) {
-  await ensure(userId);
-  const seed = Math.random().toString(36).slice(2, 10);
-  await q(
-    `insert into bingo_plays(user_id, play_date, round, seed)
-     select $1, today_hr(), coalesce(max(round), 0) + 1, $2 from bingo_plays where user_id = $1 and play_date = today_hr()`,
-    [userId, seed],
-  );
 }
 
 export async function bingoState(userId: string): Promise<BingoState> {

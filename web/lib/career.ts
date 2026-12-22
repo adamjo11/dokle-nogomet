@@ -23,7 +23,7 @@ export type CareerState = {
 };
 
 async function ensurePlay(userId: string): Promise<PlayRow & { date: string }> {
-  const sel = "select player_id, guesses, finished, won, round, play_date::text as date from career_plays where user_id = $1 and play_date = today_hr() order by round desc limit 1";
+  const sel = "select player_id, guesses, finished, won, round, play_date::text as date from career_plays where user_id = $1 and play_date = today_hr() and round = 0 limit 1";
   const [hit] = await q<PlayRow & { date: string }>(sel, [userId]);
   if (hit) return hit;
   await q(`insert into career_plays(user_id, play_date, player_id) values ($1, today_hr(), career_player_of(today_hr())) on conflict do nothing`, [userId]);
@@ -111,13 +111,3 @@ export async function searchPlayers(term: string): Promise<{ id: number; name: s
   );
 }
 
-// Dodatna (probna) runda sa slucajnim igracem; ne ulazi u ljestvice ni serije.
-export async function newCareerRound(userId: string): Promise<void> {
-  await ensurePlay(userId);
-  await q(
-    `insert into career_plays(user_id, play_date, round, player_id)
-     select $1, today_hr(), coalesce(max(round), 0) + 1, (select id from players where active order by random() limit 1)
-       from career_plays where user_id = $1 and play_date = today_hr()`,
-    [userId],
-  );
-}

@@ -1,5 +1,4 @@
 "use client";
-import NewRound from "../NewRound";
 import { useT } from "@/lib/i18n";
 import type { Key } from "@/lib/i18n/hr";
 import { stepSound, levelSound, soundOn, setSound } from "@/lib/sound";
@@ -94,11 +93,6 @@ export default function Home() {
     } else setError(t("c.sendFail"));
   }, [t]);
 
-  const newRound = useCallback(async () => {
-    const r = await api<{ state: State }>("/api/play/start", { fresh: true });
-    if (r.ok) { setLast(null); setError(""); apply(r.data.state); }
-  }, [apply]);
-
   const submit = useCallback(async (text: string, opt?: { force?: boolean; answerId?: string }) => {
     if (busy || !state || state.finished) return;
     setBusy(true); setError("");
@@ -147,7 +141,6 @@ export default function Home() {
   return (
     <main>
       <h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span></h1>
-      <NewRound onNew={newRound} />
       <p className="sub">{t("fin.sub", { n: state.total })}</p>
 
       {notice && <div className="last" role="status">{notice}</div>}
