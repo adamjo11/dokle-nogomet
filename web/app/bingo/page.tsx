@@ -5,8 +5,9 @@ import { Flag } from "@/lib/flags";
 import { readCache, writeCache } from "@/lib/clientCache";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 import { useI18n } from "@/lib/i18n";
+import { tagDef, tagLabel } from "@/lib/tags";
 
-type Crit = { kind: "club" | "country"; value: string };
+type Crit = { kind: "club" | "country" | "tag"; value: string };
 type State = {
   round?: number; date: string; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
   cells: ({ name: string } | null)[]; filled: number; finished: boolean; reveal: (string | null)[] | null;
@@ -17,12 +18,14 @@ async function post<T>(url: string, body?: unknown) {
   return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
 }
 function Label({ c }: { c: Crit }) {
-  const { country } = useI18n();
+  const { country, lang } = useI18n();
+  if (c.kind === "tag") return <>{tagDef(c.value)?.icon ?? "🏅"} {tagLabel(c.value, lang)}</>;
   return c.kind === "club" ? <>🛡️ {c.value}</> : <><Flag country={c.value} /> {country(c.value)}</>;
 }
 
 export default function Bingo() {
-  const { t, country: cn } = useI18n();
+  const { t, country: cn0, lang } = useI18n();
+  const cn = (v: string) => tagDef(v) ? tagLabel(v, lang) : cn0(v);
   const [st, setSt] = useState<State | null>(null);
   const [sel, setSel] = useState<number | null>(null);
   const [err, setErr] = useState("");
@@ -96,7 +99,7 @@ export default function Bingo() {
                 const rv = st.reveal?.[i];
                 return (
                   <button key={c} type="button" className={"bc" + (cell ? " done" : "") + (sel === i ? " sel" : "") + (st.finished && !cell ? " miss" : "")}
-                    disabled={!!cell || st.finished} onClick={() => { setSel(sel === i ? null : i); setNote(null); }} aria-label={t("bingo.cellAria", { a: st.rows[r].kind === "country" ? cn(st.rows[r].value) : st.rows[r].value, b: st.cols[c].kind === "country" ? cn(st.cols[c].value) : st.cols[c].value })}>
+                    disabled={!!cell || st.finished} onClick={() => { setSel(sel === i ? null : i); setNote(null); }} aria-label={t("bingo.cellAria", { a: cn(st.rows[r].value), b: cn(st.cols[c].value) })}>
                     {cell ? cell.name : rv ? <em>{rv}</em> : "+"}
                   </button>
                 );
@@ -111,7 +114,7 @@ export default function Bingo() {
               <p className="mut" style={{ margin: 0 }}>{t("bingo.pickCell")}</p>
             ) : (
               <>
-                <p className="mut" style={{ marginTop: 0 }}>{t("bingo.cell")} <b style={{ color: "var(--fg)" }}>{st.rows[Math.floor(sel / 3)].kind === "country" ? cn(st.rows[Math.floor(sel / 3)].value) : st.rows[Math.floor(sel / 3)].value} × {st.cols[sel % 3].kind === "country" ? cn(st.cols[sel % 3].value) : st.cols[sel % 3].value}</b></p>
+                <p className="mut" style={{ marginTop: 0 }}>{t("bingo.cell")} <b style={{ color: "var(--fg)" }}>{cn(st.rows[Math.floor(sel / 3)].value)} × {cn(st.cols[sel % 3].value)}</b></p>
                 <PlayerPicker key={sel} onPick={pick} busy={busy} label={t("bingo.enter")} />
               </>
             )}

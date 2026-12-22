@@ -1,25 +1,25 @@
 import { q } from "./db";
 
 export const MAX_MISTAKES = 5;
-export type Crit = { kind: "club" | "country"; value: string };
-type P = { id: number; name: string; country: string; clubs: string[] };
+export type Crit = { kind: "club" | "country" | "tag"; value: string };
+type P = { id: number; name: string; country: string; clubs: string[]; tags: string[] };
 
-const matches = (p: P, c: Crit) => (c.kind === "club" ? p.clubs.includes(c.value) : p.country === c.value);
+const matches = (p: P, c: Crit) => (c.kind === "club" ? p.clubs.includes(c.value) : c.kind === "tag" ? p.tags.includes(c.value) : p.country === c.value);
 
 // Indeks klub/država -> skup id-eva igrača (pretraga kandidata bez prolaska kroz sve igrače)
-type Idx = { club: Map<string, Set<number>>; country: Map<string, Set<number>> };
+type Idx = { club: Map<string, Set<number>>; country: Map<string, Set<number>>; tag: Map<string, Set<number>> };
 let cache: { at: number; players: P[]; idx: Idx } | null = null;
 async function load() {
   if (cache && Date.now() - cache.at < 10 * 60_000) return cache;
-  const rows = await q<P>("select id, name, country, clubs from players where active order by id");
-  const idx: Idx = { club: new Map(), country: new Map() };
+  const rows = await q<P>("select id, name, country, clubs, tags from players where active order by id");
+  const idx: Idx = { club: new Map(), country: new Map(), tag: new Map() };
   const add = (m: Map<string, Set<number>>, k: string, id: number) => { let s = m.get(k); if (!s) m.set(k, (s = new Set())); s.add(id); };
-  for (const p of rows) { for (const c of p.clubs) add(idx.club, c, p.id); add(idx.country, p.country, p.id); }
+  for (const p of rows) { for (const c of p.clubs) add(idx.club, c, p.id); add(idx.country, p.country, p.id); for (const t of p.tags) add(idx.tag, t, p.id); }
   cache = { at: Date.now(), players: rows, idx };
   return cache;
 }
 async function players(): Promise<P[]> { return (await load()).players; }
-const setOf = (idx: Idx, c: Crit) => (c.kind === "club" ? idx.club : idx.country).get(c.value) ?? new Set<number>();
+const setOf = (idx: Idx, c: Crit) => (c.kind === "club" ? idx.club : c.kind === "tag" ? idx.tag : idx.country).get(c.value) ?? new Set<number>();
 
 function rng(seed: string) {
   let h = 1779033703 ^ seed.length;
@@ -78,6 +78,7 @@ async function generateGrid(date: string): Promise<Grid> {
   for (const p of all) { for (const c of new Set(p.clubs)) clubCount.set(c, (clubCount.get(c) ?? 0) + 1); countryCount.set(p.country, (countryCount.get(p.country) ?? 0) + 1); }
   const clubs = [...clubCount].filter(([, n]) => n >= 7).map(([c]) => c).sort();
   const countries = [...countryCount].filter(([, n]) => n >= 7).map(([c]) => c).sort();
+  const tagKeys = [...idx.tag].filter(([, set]) => set.size >= 12).map(([k]) => k).sort();
   const rand = rng("bingo:" + date);
   const pick = <T,>(a: T[], n: number) => { const b = [...a]; const o: T[] = []; while (o.length < n && b.length) o.push(b.splice(Math.floor(rand() * b.length), 1)[0]); return o; };
   let best: { g: Grid; score: number } | null = null;
@@ -88,6 +89,8 @@ async function generateGrid(date: string): Promise<Grid> {
       ...pick(countries, nCountryCols).map((value) => ({ kind: "country" as const, value })),
       ...pick(clubs.filter((c) => !rowClubs.includes(c)), 3 - nCountryCols).map((value) => ({ kind: "club" as const, value })),
     ];
+    // ponekad jedan stupac postaje oznaka (svjetski prvak, najbolji strijelac lige...)
+    if (tagKeys.length && rand() < 0.35) colCrit[colCrit.length - 1] = { kind: "tag", value: tagKeys[Math.floor(rand() * tagKeys.length)] };
     if (new Set(colCrit.map((c) => c.value)).size < 3) continue;
     const g: Grid = { rows: rowClubs.map((value) => ({ kind: "club" as const, value })), cols: colCrit };
     const cands = cellCandidates(idx, g);
@@ -101,7 +104,7 @@ async function generateGrid(date: string): Promise<Grid> {
 }
 
 // SQL uvjet za jedan kriterij (klub ili država)
-const critSql = (c: Crit, n: number) => (c.kind === "club" ? `$${n} = any(clubs)` : `country = $${n}`);
+const critSql = (c: Crit, n: number) => (c.kind === "club" ? `$${n} = any(clubs)` : c.kind === "tag" ? `$${n} = any(tags)` : `country = $${n}`);
 
 export type BingoState = {
   date: string; round: number; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
@@ -148,7 +151,7 @@ export async function bingoGuess(userId: string, cell: number, playerId: number)
   if (play.finished) return "finished";
   if (!Number.isInteger(cell) || cell < 0 || cell > 8 || play.cells[cell]) return "taken";
   if (play.cells.includes(playerId)) return "used";
-  const [p] = await q<P>("select id, name, country, clubs from players where id = $1", [playerId]);
+  const [p] = await q<P>("select id, name, country, clubs, tags from players where id = $1", [playerId]);
   if (!p) return "unknown";
   const g = await gridFor(play.seed ?? play.date);
   const ok = matches(p, g.rows[Math.floor(cell / 3)]) && matches(p, g.cols[cell % 3]);
@@ -169,12 +172,14 @@ export async function bingoGiveUp(userId: string) {
 }
 
 // ---- Admin: provjera i opcije za ručno zadanu mrežu ----
-export async function bingoOptions(): Promise<{ clubs: { v: string; n: number }[]; countries: { v: string; n: number }[] }> {
+export async function bingoOptions(): Promise<{ clubs: { v: string; n: number }[]; countries: { v: string; n: number }[]; tags: { v: string; n: number }[] }> {
   const { players: all } = await load();
   const cl = new Map<string, number>(), co = new Map<string, number>();
   for (const p of all) { for (const c of new Set(p.clubs)) cl.set(c, (cl.get(c) ?? 0) + 1); co.set(p.country, (co.get(p.country) ?? 0) + 1); }
   const f = (m: Map<string, number>) => [...m].map(([v, n]) => ({ v, n })).sort((a, b) => b.n - a.n || a.v.localeCompare(b.v));
-  return { clubs: f(cl), countries: f(co) };
+  const tg = new Map<string, number>();
+  for (const p of all) for (const t of p.tags) tg.set(t, (tg.get(t) ?? 0) + 1);
+  return { clubs: f(cl), countries: f(co), tags: f(tg) };
 }
 export async function gridInfo(g: Grid): Promise<{ counts: number[]; examples: string[][]; solvable: boolean }> {
   const { players: all, idx } = await load();

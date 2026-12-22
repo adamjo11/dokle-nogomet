@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import { tagLabel } from "@/lib/tags";
 
 type Item = { id: string; display: string; hits: number; category: string; edition: string; similar: { id: string; display: string }[]; suggested: number | null; note: string | null; examples: { km: number; display: string }[] };
 type Stats = { users: number; plays: number; finished: number; pending: number };
@@ -237,7 +238,7 @@ function PlayerPicks() {
   );
 }
 
-type BC = { kind: "club" | "country"; value: string };
+type BC = { kind: "club" | "country" | "tag"; value: string };
 type BInfo = { counts: number[]; examples: string[][]; solvable: boolean };
 
 function BingoGrid() {
@@ -246,7 +247,7 @@ function BingoGrid() {
   const [date, setDate] = useState(tomorrow());
   const [rows, setRows] = useState<BC[]>(empty());
   const [cols, setCols] = useState<BC[]>([{ kind: "country", value: "" }, { kind: "club", value: "" }, { kind: "club", value: "" }]);
-  const [opt, setOpt] = useState<{ clubs: { v: string; n: number }[]; countries: { v: string; n: number }[] } | null>(null);
+  const [opt, setOpt] = useState<{ clubs: { v: string; n: number }[]; countries: { v: string; n: number }[]; tags: { v: string; n: number }[] } | null>(null);
   const [up, setUp] = useState<{ date: string; grid: { rows: BC[]; cols: BC[] } }[]>([]);
   const [info, setInfo] = useState<BInfo | null>(null);
   const [err, setErr] = useState("");
@@ -273,17 +274,22 @@ function BingoGrid() {
     <div className="inline" key={label + i} style={{ marginTop: 6 }}>
       <span className="mut" style={{ minWidth: 70 }}>{label} {i + 1}</span>
       <select value={list[i].kind} onChange={(e) => set(list.map((c, j) => (j === i ? { kind: e.target.value as BC["kind"], value: "" } : c)))} aria-label="Vrsta" style={{ width: "auto", padding: 8, fontSize: 16 }}>
-        <option value="club">Klub</option><option value="country">Država</option>
+        <option value="club">Klub</option><option value="country">Država</option><option value="tag">Osvojeno / nagrada</option>
       </select>
-      <input list={list[i].kind === "club" ? "bclubs" : "bcountries"} value={list[i].value} onChange={(e) => set(list.map((c, j) => (j === i ? { ...c, value: e.target.value } : c)))} placeholder={list[i].kind === "club" ? "npr. Arsenal" : "npr. Brazil"} aria-label={label + " " + (i + 1)} />
+      {list[i].kind === "tag" ? (
+        <select value={list[i].value} onChange={(e) => set(list.map((c, j) => (j === i ? { ...c, value: e.target.value } : c)))} aria-label={label + " " + (i + 1)} style={{ width: "auto", padding: 8, fontSize: 16 }}>
+          <option value="">— odaberi —</option>
+          {opt?.tags.map((t) => <option key={t.v} value={t.v}>{tagLabel(t.v, "hr")} ({t.n})</option>)}
+        </select>
+      ) : <input list={list[i].kind === "club" ? "bclubs" : "bcountries"} value={list[i].value} onChange={(e) => set(list.map((c, j) => (j === i ? { ...c, value: e.target.value } : c)))} placeholder={list[i].kind === "club" ? "npr. Arsenal" : "npr. Brazil"} aria-label={label + " " + (i + 1)} />}
     </div>
   );
-  const nm = (c: BC) => (c.kind === "club" ? "🛡️ " : "🌍 ") + c.value;
+  const nm = (c: BC) => (c.kind === "club" ? "🛡️ " : c.kind === "tag" ? "🏅 " : "🌍 ") + (c.kind === "tag" ? tagLabel(c.value, "hr") : c.value);
   return (
     <>
       <div className="card">
         <h2>Bingo mreža dana</h2>
-        <p className="mut" style={{ marginTop: 0 }}>Odaberi datum (od sutra) i 3 retka × 3 stupca uvjeta (klub ili država; države kako se zovu u bazi, npr. Engleska, Brazil). U svako polje mora stati igrač koji zadovoljava oba uvjeta, a igrači se ne smiju ponavljati. Sustav to provjeri prije spremanja. Bez spremljene mreže dan dobiva nasumičnu.</p>
+        <p className="mut" style={{ marginTop: 0 }}>Odaberi datum (od sutra) i 3 retka × 3 stupca uvjeta (klub, država ili oznaka poput Svjetski prvak, Zlatna lopta, najbolji strijelac lige; države kako se zovu u bazi, npr. Engleska, Brazil). U svako polje mora stati igrač koji zadovoljava oba uvjeta, a igrači se ne smiju ponavljati. Sustav to provjeri prije spremanja. Bez spremljene mreže dan dobiva nasumičnu.</p>
         <datalist id="bclubs">{opt?.clubs.map((c) => <option key={c.v} value={c.v}>{c.n} igrača</option>)}</datalist>
         <datalist id="bcountries">{opt?.countries.map((c) => <option key={c.v} value={c.v}>{c.n} igrača</option>)}</datalist>
         <label className="mut" style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>Datum:

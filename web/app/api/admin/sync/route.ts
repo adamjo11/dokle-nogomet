@@ -3,6 +3,7 @@ import { isAdmin } from "@/lib/admin";
 import { q } from "@/lib/db";
 import nogomet from "@/data/nogomet.json";
 import players from "@/data/players.json";
+import tags from "@/data/tags.json";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -24,6 +25,7 @@ export async function POST() {
       console.error("admin/sync players:", e instanceof Error ? e.message : e);
       pl = { error: "igrači nisu učitani (migracija 009?)" };
     }
+    try { await q("select apply_tags($1::jsonb)", [JSON.stringify(tags)]); } catch (e) { console.error("admin/sync tags:", e instanceof Error ? e.message : e); }
     const custom = new Set((await q<{ slug: string }>("select slug from categories where custom")).map((x) => x.slug));
     const res = r.r as { notOnList?: { category: string }[] };
     if (Array.isArray(res.notOnList)) res.notOnList = res.notOnList.filter((n) => !custom.has(n.category));
