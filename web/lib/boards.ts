@@ -8,7 +8,7 @@ const CFG: Record<Game, { t: string; pts: string; tie: string; unit: string; w?:
   kviz_pl: quiz("pl"), kviz_hnl: quiz("hnl"), kviz_bl: quiz("bl"), kviz_la: quiz("la"), kviz_sa: quiz("sa"), kviz_cl: quiz("cl"),
   karijera: { t: "career_plays", pts: WIN, tie: "cardinality(p.guesses)", unit: "bod." },
   igrac: { t: "clue_plays", pts: WIN, tie: "cardinality(p.guesses)", unit: "bod." },
-  bingo: { t: "bingo_plays", pts: "cardinality(array_remove(p.cells, 0))", tie: "p.mistakes", unit: "polja" },
+  bingo: { t: "bingo_plays", pts: "p.score", tie: "coalesce(extract(epoch from p.last_at - p.started_at), 999)", unit: "polja" },
 };
 export const isGame = (g: string): g is Game => g in CFG;
 

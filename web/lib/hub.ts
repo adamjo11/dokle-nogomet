@@ -19,12 +19,12 @@ export async function hubStatus(userId: string | null): Promise<Hub> {
     if (!r.finished) return { state: "playing" as const, k: "hub.s.cluePlaying", v: { n: r.n } };
     return r.won ? { state: "done" as const, k: "hub.s.clueWon", v: { n: r.n } } : { state: "done" as const, k: "hub.s.clueLost" };
   };
-  const [b] = await q<{ finished: boolean; filled: number; mistakes: number }>(
-    `select finished, cardinality(array_remove(cells, 0)) as filled, mistakes from bingo_plays where user_id = $1 and play_date = today_hr() and round = 0`, [userId]);
+  const [b] = await q<{ finished: boolean; filled: number; started: boolean }>(
+    `select finished, score as filled, started_at is not null as started from bingo_plays where user_id = $1 and play_date = today_hr() and round = 0`, [userId]);
   const finale: GameStatus = !f ? NEW : f.fin
     ? { state: "done", k: "hub.s.finaleDone", v: { a: Math.min(f.km, f.goal), b: f.goal } }
     : { state: "playing", k: "hub.s.finalePlaying", v: { n: f.pos } };
-  const bingo: GameStatus = !b ? NEW : b.finished ? { state: "done", k: "hub.s.bingoDone", v: { n: b.filled } } : { state: "playing", k: "hub.s.bingoPlaying", v: { n: b.filled } };
+  const bingo: GameStatus = !b || !b.started ? NEW : b.finished ? { state: "done", k: "hub.s.bingoDone", v: { n: b.filled } } : { state: "playing", k: "hub.s.bingoPlaying", v: { n: b.filled } };
   const karijera = await clue("career_plays"), igrac = await clue("clue_plays");
   const qs = await quizStatus(userId);
   const qDone = qs.filter((x) => x.state === "done").length, qPlay = qs.filter((x) => x.state === "playing").length;
