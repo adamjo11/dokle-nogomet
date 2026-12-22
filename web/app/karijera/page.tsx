@@ -4,6 +4,7 @@ import { readCache, writeCache } from "@/lib/clientCache";
 import NewRound from "../NewRound";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
+import { useI18n } from "@/lib/i18n";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 type GuessView = {
@@ -30,6 +31,7 @@ function untilMidnight() {
 }
 
 export default function Karijera() {
+  const { t, country: cn, pos: pn } = useI18n();
   const [st, setSt] = useState<State | null>(null);
   const [err, setErr] = useState("");
   const [text, setText] = useState("");
@@ -47,7 +49,7 @@ export default function Karijera() {
   useEffect(() => {
     const c = readCache<State>("karijera");
     if (c) setSt(c);
-    post<{ state: State }>("/api/karijera").then((r) => (r.ok ? setSt(r.data.state) : setErr("Igra trenutno nije dostupna. Pokušaj ponovno kasnije.")));
+    post<{ state: State }>("/api/karijera").then((r) => (r.ok ? setSt(r.data.state) : setErr(t("c.unavailable"))));
   }, []);
 
   useEffect(() => {
@@ -75,8 +77,8 @@ export default function Karijera() {
     const r = await post<{ state?: State; result?: string; error?: string }>("/api/karijera/guess", { playerId: it.id });
     setBusy(false);
     if (r.data.state) setSt(r.data.state);
-    if (r.status === 409 && r.data.result === "duplicate") setErr("Taj igrač je već pogođen.");
-    else if (!r.ok && !r.data.state) setErr(r.status === 429 ? "Previše zahtjeva, pričekaj trenutak." : "Slanje nije uspjelo, pokušaj ponovno.");
+    if (r.status === 409 && r.data.result === "duplicate") setErr(t("c.dup"));
+    else if (!r.ok && !r.data.state) setErr(r.status === 429 ? t("c.tooMany") : t("c.sendFail"));
     setTimeout(() => input.current?.focus(), 0);
   }, [busy, st]);
 
@@ -88,43 +90,44 @@ export default function Karijera() {
     else if (e.key === "Escape") setOpen(false);
   }
 
-  if (!st) return <main className="narrow"><h1>Pogodi <span>karijeru</span></h1><p className="sub">{err || "Učitavam…"}</p></main>;
+  if (!st) return <main className="narrow"><h1>{t("career.h1a")} <span>{t("career.h1b")}</span></h1><p className="sub">{err || t("c.loading")}</p></main>;
 
   const used = st.guesses.length;
   const wrong = st.guesses.filter((g) => !g.correct).length;
-  const share = `Pogodi karijeru ⚽ ${st.won ? `${used}/${st.maxGuesses}` : `X/${st.maxGuesses}`}\n${st.guesses.map((g) => (g.correct ? "🟩" : "🟥")).join("")}${st.streak > 0 ? ` 🔥${st.streak}` : ""}`;
+  const share = `${t("career.share")} ⚽ ${st.won ? `${used}/${st.maxGuesses}` : `X/${st.maxGuesses}`}\n${st.guesses.map((g) => (g.correct ? "🟩" : "🟥")).join("")}${st.streak > 0 ? ` 🔥${st.streak}` : ""}`;
   const shownCount = st.clubs.filter(Boolean).length;
 
   return (
     <main className="narrow">
-      <h1>Pogodi <span>karijeru</span></h1>
-      <p className="sub">Tko je igrač čija je karijera ispod? Klubovi su poredani od prvog do zadnjeg. Svaki promašaj otkriva sljedeći klub, a svaki pokušaj uspoređuje državu, poziciju, godište i zajedničke klubove.</p>
+      <h1>{t("career.h1a")} <span>{t("career.h1b")}</span></h1>
+      <p className="sub">{t("career.sub")}</p>
 
       <div className="pills">
-        <span className="pill">🔥 Serija <b>{st.streak}</b></span>
-        <span className="pill">🎯 Pokušaj <b>{Math.min(used + (st.finished ? 0 : 1), st.maxGuesses)}/{st.maxGuesses}</b></span>
-        {st.stats.players > 0 && <span className="pill">👥 Danas pogodilo <b>{st.stats.solved}/{st.stats.players}</b></span>}
+        <span className="pill">🔥 {t("c.streak")} <b>{st.streak}</b></span>
+        <span className="pill">🎯 {t("c.attempt")} <b>{Math.min(used + (st.finished ? 0 : 1), st.maxGuesses)}/{st.maxGuesses}</b></span>
+        {st.stats.players > 0 && <span className="pill">👥 {t("c.solvedToday")} <b>{st.stats.solved}/{st.stats.players}</b></span>}
       </div>
       <NewRound round={st.round} onNew={async () => { const r = await post<{ state: State }>("/api/karijera", { fresh: true }); if (r.ok) setSt(r.data.state); }} />
 
       {st.finished && (
         <div className={"result " + (st.won ? "win" : "lose")} role="status">
+          <div className="whistle">{t("c.ft")}</div>
           <div className="emo">{st.won ? "🏆" : "😅"}</div>
-          <div className="mut">{st.won ? `Pogođeno u ${used}. pokušaju` : "Nije ovaj put. Traženi igrač je bio"}</div>
+          <div className="mut">{st.won ? t("career.won", { n: used }) : t("career.lost")}</div>
           {st.answer && <PlayerCard name={st.answer.name} country={st.answer.country} position={st.answer.position} born={st.answer.born} />}
           <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>
-            {copied ? "Kopirano ✓" : "Kopiraj rezultat"}
+            {copied ? t("c.copied") : t("c.copy")}
           </button>
-          <p className="mut" style={{ marginBottom: 0 }}>Novi igrač za <b style={{ fontVariantNumeric: "tabular-nums" }}>{clock}</b></p>
+          <p className="mut" style={{ marginBottom: 0 }}>{t("c.newPlayerIn")} <b style={{ fontVariantNumeric: "tabular-nums" }}>{clock}</b></p>
         </div>
       )}
 
       <div className="card">
         <div className="row">
-          <h2 style={{ margin: 0 }}>Karijera</h2>
-          <span className="mut">{shownCount} od {st.clubs.length} klubova</span>
+          <h2 style={{ margin: 0 }}>{t("career.card")}</h2>
+          <span className="mut">{t("career.shown", { a: shownCount, b: st.clubs.length })}</span>
         </div>
-        <div className="career" aria-label="Klubovi kroz karijeru">
+        <div className="career" aria-label={t("career.aria")}>
           {st.clubs.map((c, i) => (
             <span key={i} style={{ display: "contents" }}>
               {i > 0 && <span className="arrow" aria-hidden>→</span>}
@@ -141,7 +144,7 @@ export default function Karijera() {
           })}
         </div>
         <p className="mut" style={{ margin: "6px 0 0" }}>
-          {st.finished ? "Cijela karijera je otkrivena." : wrong === 0 ? "Otkrivena su prva dva kluba." : `Otkriveno klubova: ${shownCount}.`}
+          {st.finished ? t("career.allRevealed") : wrong === 0 ? t("career.first2") : t("career.revealedN", { n: shownCount })}
         </p>
 
         {!st.finished && (
@@ -149,7 +152,7 @@ export default function Karijera() {
             <div className="ac">
               <input
                 ref={input} value={text} autoFocus autoComplete="off" autoCapitalize="none" spellCheck={false} maxLength={40}
-                placeholder="Počni tipkati ime igrača…" aria-label="Ime igrača" role="combobox" aria-expanded={open && items.length > 0} aria-autocomplete="list"
+                placeholder={t("c.typeName")} aria-label={t("c.nameLabel")} role="combobox" aria-expanded={open && items.length > 0} aria-autocomplete="list"
                 onChange={(e) => { setText(e.target.value); setOpen(true); }} onFocus={() => setOpen(true)} onBlur={() => setTimeout(() => setOpen(false), 120)} onKeyDown={onKey}
               />
               {open && items.length > 0 && (
@@ -157,14 +160,14 @@ export default function Karijera() {
                   {items.map((it, i) => (
                     <button type="button" key={it.id} role="option" aria-selected={i === hi} className={i === hi ? "hi" : ""}
                       onMouseDown={(e) => e.preventDefault()} onClick={() => void guess(it)}>
-                      <span>{it.name}</span><small>{it.country}</small>
+                      <span>{it.name}</span><small><Flag country={it.country} />{cn(it.country)}</small>
                     </button>
                   ))}
                 </div>
               )}
             </div>
-            <button disabled={busy || !items[hi]}>{busy ? "Provjeravam…" : "Pogodi"}</button>
-            <p className="mut" style={{ marginBottom: 0 }}>Odaberi igrača s popisa. Prazan popis znači da igrača nema u bazi.</p>
+            <button disabled={busy || !items[hi]}>{busy ? t("c.checking") : t("c.guess")}</button>
+            <p className="mut" style={{ marginBottom: 0 }}>{t("career.hint")}</p>
           </form>
         )}
         {err && <div className="err">{err}</div>}
@@ -172,18 +175,18 @@ export default function Karijera() {
 
       {st.guesses.length > 0 && (
         <div className="card">
-          <h2>Tvoji pokušaji</h2>
-          <p className="mut" style={{ marginTop: 0 }}>Zeleno je točno, žuto je blizu, crveno ne odgovara.</p>
+          <h2>{t("career.yours")}</h2>
+          <p className="mut" style={{ marginTop: 0 }}>{t("career.legend")}</p>
           {[...st.guesses].reverse().map((g, i) => {
             const diff = g.bornDir;
             return (
               <div className="guess" key={g.name + i}>
                 <span className="nm">{g.correct ? "✅ " : ""}{g.name}</span>
                 <div className="chips">
-                  <span className={"chip" + (g.countryOk ? " ok" : "")}><Flag country={g.country} /> {g.country}</span>
-                  <span className={"chip" + (g.positionOk ? " ok" : "")}>📍 {g.position}</span>
-                  <span className={"chip" + (diff === "=" ? " ok" : "")}>🎂 {g.born}. {diff === "up" ? "↑ kasnije" : diff === "down" ? "↓ ranije" : ""}</span>
-                  <span className={"chip" + (g.shared > 0 ? " near" : "")}>🔗 zajedničkih klubova: {g.shared}</span>
+                  <span className={"chip" + (g.countryOk ? " ok" : "")}><Flag country={g.country} /> {cn(g.country)}</span>
+                  <span className={"chip" + (g.positionOk ? " ok" : "")}>📍 {pn(g.position)}</span>
+                  <span className={"chip" + (diff === "=" ? " ok" : "")}>🎂 {g.born}. {diff === "up" ? `↑ ${t("career.later")}` : diff === "down" ? `↓ ${t("career.earlier")}` : ""}</span>
+                  <span className={"chip" + (g.shared > 0 ? " near" : "")}>🔗 {t("career.sharedClubs", { n: g.shared })}</span>
                 </div>
               </div>
             );

@@ -37,12 +37,12 @@ async function streakOf(userId: string, today: string): Promise<number> {
 function allClues(t: PlayerRow): Clue[] {
   const initials = t.name.split(/\s+/).map((w) => w[0].toUpperCase() + ".").join(" ");
   return [
-    { label: "Pozicija", value: `${t.position}, ${t.clubs.length} ${t.clubs.length >= 5 ? "klubova" : "kluba"} u karijeri` },
-    { label: "Država", value: t.country },
-    { label: "Godište", value: `${t.born}.` },
-    { label: "Prvi klub", value: t.clubs[0] },
-    { label: "Zadnji klub", value: t.clubs[t.clubs.length - 1] },
-    { label: "Inicijali", value: initials },
+    { label: "pos", value: `${t.position}|${t.clubs.length}` },
+    { label: "country", value: t.country },
+    { label: "born", value: `${t.born}.` },
+    { label: "first", value: t.clubs[0] },
+    { label: "last", value: t.clubs[t.clubs.length - 1] },
+    { label: "initials", value: initials },
   ];
 }
 

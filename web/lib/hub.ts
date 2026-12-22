@@ -1,9 +1,9 @@
 import { q } from "./db";
 
-export type GameStatus = { state: "new" | "playing" | "done"; text: string };
+export type GameStatus = { state: "new" | "playing" | "done"; k: string; v?: Record<string, number> };
 export type Hub = { finale: GameStatus; karijera: GameStatus; igrac: GameStatus; bingo: GameStatus; doneCount: number };
 
-const NEW: GameStatus = { state: "new", text: "Još nisi igrao/la" };
+const NEW: GameStatus = { state: "new", k: "hub.s.new" };
 
 export async function hubStatus(userId: string | null): Promise<Hub> {
   if (!userId) return { finale: NEW, karijera: NEW, igrac: NEW, bingo: NEW, doneCount: 0 };
@@ -15,15 +15,15 @@ export async function hubStatus(userId: string | null): Promise<Hub> {
     const [r] = await q<{ finished: boolean; won: boolean; n: number }>(
       `select finished, won, cardinality(guesses) as n from ${t} where user_id = $1 and play_date = today_hr() and round = 0`, [userId]);
     if (!r) return NEW;
-    if (!r.finished) return { state: "playing" as const, text: `U tijeku, ${r.n}/6 pokušaja` };
-    return { state: "done" as const, text: r.won ? `Pogođeno u ${r.n}. pokušaju` : "Nije pogođeno" };
+    if (!r.finished) return { state: "playing" as const, k: "hub.s.cluePlaying", v: { n: r.n } };
+    return r.won ? { state: "done" as const, k: "hub.s.clueWon", v: { n: r.n } } : { state: "done" as const, k: "hub.s.clueLost" };
   };
   const [b] = await q<{ finished: boolean; filled: number; mistakes: number }>(
     `select finished, cardinality(array_remove(cells, 0)) as filled, mistakes from bingo_plays where user_id = $1 and play_date = today_hr() and round = 0`, [userId]);
   const finale: GameStatus = !f ? NEW : f.fin
-    ? { state: "done", text: `${Math.min(f.km, f.goal)}/${f.goal} koraka` }
-    : { state: "playing", text: `U tijeku, pitanje ${f.pos}` };
-  const bingo: GameStatus = !b ? NEW : b.finished ? { state: "done", text: `${b.filled}/9 polja` } : { state: "playing", text: `U tijeku, ${b.filled}/9 polja` };
+    ? { state: "done", k: "hub.s.finaleDone", v: { a: Math.min(f.km, f.goal), b: f.goal } }
+    : { state: "playing", k: "hub.s.finalePlaying", v: { n: f.pos } };
+  const bingo: GameStatus = !b ? NEW : b.finished ? { state: "done", k: "hub.s.bingoDone", v: { n: b.filled } } : { state: "playing", k: "hub.s.bingoPlaying", v: { n: b.filled } };
   const karijera = await clue("career_plays"), igrac = await clue("clue_plays");
   const doneCount = [finale, karijera, igrac, bingo].filter((g) => g.state === "done").length;
   return { finale, karijera, igrac, bingo, doneCount };

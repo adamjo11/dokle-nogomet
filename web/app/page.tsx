@@ -2,22 +2,24 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { readCache, writeCache } from "@/lib/clientCache";
+import { useT } from "@/lib/i18n";
+import type { Key } from "@/lib/i18n/hr";
 
-type GS = { state: "new" | "playing" | "done"; text: string };
+type GS = { state: "new" | "playing" | "done"; k: string; v?: Record<string, number> };
 type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; doneCount: number };
 type Me = { name: string | null; avatar: string | null };
 
-const GAMES: { key: keyof Omit<Hub, "doneCount">; href: string; ic: string; title: string; desc: string; tag: string; hue: string }[] = [
-  { key: "finale", href: "/finale", ic: "🏆", title: "Do finala", desc: "8 pitanja u 25 sekundi. Što je odgovor rjeđi, to dalje stižeš do finala Lige prvaka.", tag: "8 pitanja · 3 min", hue: "150" },
-  { key: "karijera", href: "/karijera", ic: "🧭", title: "Pogodi karijeru", desc: "Klubovi kroz karijeru, od prvog do zadnjeg. Tko je igrač? Svaki promašaj otkriva novi klub.", tag: "6 pokušaja · 2 min", hue: "200" },
-  { key: "igrac", href: "/igrac", ic: "🕵️", title: "Pogodi igrača", desc: "Tajni nogometaš dana. Tragovi (država, godište, klubovi) otkrivaju se uz svaki promašaj.", tag: "6 pokušaja · 2 min", hue: "280" },
-  { key: "bingo", href: "/bingo", ic: "🎯", title: "Nogometni bingo", desc: "Mreža 3×3: u svako polje upiši igrača koji je igrao za klub i dolazi iz države.", tag: "9 polja · 5 min", hue: "40" },
+const GAMES: { key: keyof Omit<Hub, "doneCount">; href: string; ic: string; title: Key; desc: Key; tag: Key; hue: string }[] = [
+  { key: "finale", href: "/finale", ic: "🏆", title: "nav.finale", desc: "hub.finale.desc", tag: "hub.finale.tag", hue: "46" },
+  { key: "karijera", href: "/karijera", ic: "🧭", title: "career.share", desc: "hub.career.desc", tag: "hub.career.tag", hue: "200" },
+  { key: "igrac", href: "/igrac", ic: "🕵️", title: "player.share", desc: "hub.player.desc", tag: "hub.player.tag", hue: "140" },
+  { key: "bingo", href: "/bingo", ic: "🎯", title: "bingo.share", desc: "hub.bingo.desc", tag: "hub.bingo.tag", hue: "8" },
 ];
-const SOON = [
-  { ic: "📈", t: "Tko je stariji?", d: "Dva igrača, jedan klik. Koliko dugo možeš u nizu?" },
-  { ic: "🏟️", t: "Pogodi stadion", d: "Stadion po opisu i kapacitetu." },
-  { ic: "🔁", t: "Transferi", d: "Iz kojeg kluba u koji, i za koliko?" },
-  { ic: "🌍", t: "Poredaj po godinama", d: "Poredaj trofeje i događaje kronološki." },
+const SOON: { ic: string; t: Key; d: Key }[] = [
+  { ic: "📈", t: "hub.soon1.t", d: "hub.soon1.d" },
+  { ic: "🏟️", t: "hub.soon2.t", d: "hub.soon2.d" },
+  { ic: "🔁", t: "hub.soon3.t", d: "hub.soon3.d" },
+  { ic: "🌍", t: "hub.soon4.t", d: "hub.soon4.d" },
 ];
 
 function untilMidnight() {
@@ -28,6 +30,7 @@ function untilMidnight() {
 }
 
 export default function Home() {
+  const t = useT();
   const [hub, setHub] = useState<Hub | null>(null);
   const [me, setMe] = useState<Me | null>(null);
   const [notice, setNotice] = useState("");
@@ -36,14 +39,8 @@ export default function Home() {
   useEffect(() => {
     const a = new URLSearchParams(window.location.search).get("auth");
     if (a) {
-      const t: Record<string, string> = {
-        ok: "Prijavljen/a si. Tvoj napredak i lige vežu se uz Google račun.",
-        cancelled: "Prijava je otkazana.",
-        unverified: "Google račun nema potvrđenu e-adresu.",
-        unavailable: "Prijava Googlom trenutno nije uključena.",
-        failed: "Prijava nije uspjela. Pokušaj ponovno.",
-      };
-      setNotice(t[a] ?? "");
+      const m: Record<string, Key> = { ok: "auth.ok", cancelled: "auth.cancelled", unverified: "auth.unverified", unavailable: "auth.unavailable", failed: "auth.failed" };
+      setNotice(m[a] ?? "");
       window.history.replaceState(null, "", window.location.pathname);
     }
     const ch = readCache<Hub>("hub"), cm = readCache<Me>("me");
@@ -57,23 +54,19 @@ export default function Home() {
   }, []);
 
   const done = hub?.doneCount ?? 0;
-  const R = 26, C = 2 * Math.PI * R;
-
+  
   return (
     <main>
       <section className="hero">
         <div>
-          <p className="eyebrow">Dnevne nogometne igre</p>
-          <h1>Danas te čeka <span>{GAMES.length} igre</span></h1>
-          <p className="sub">Nova pitanja, igrači i mreže izlaze svaki dan u ponoć. Dijeli rezultat s prijateljima i penji se na ljestvicama.</p>
+          <p className="eyebrow">{t("hub.eyebrow")}</p>
+          <h1>{t("hub.title1")} <span>{t("hub.title2", { n: GAMES.length })}</span></h1>
+          <p className="sub">{t("hub.sub")}</p>
         </div>
-        <div className="ring" aria-label={`Odigrano ${done} od ${GAMES.length}`}>
-          <svg viewBox="0 0 64 64" width="84" height="84">
-            <circle cx="32" cy="32" r={R} fill="none" stroke="rgba(255,255,255,.1)" strokeWidth="7" />
-            <circle cx="32" cy="32" r={R} fill="none" stroke="var(--b)" strokeWidth="7" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - done / GAMES.length)} transform="rotate(-90 32 32)" style={{ transition: "stroke-dashoffset .6s", filter: "drop-shadow(0 0 6px rgba(52,232,160,.6))" }} />
-          </svg>
-          <b>{done}/{GAMES.length}</b>
-          <span className="mut">odigrano</span>
+        <div className="led" role="group" aria-label={`${t("hub.scoreboard")} ${done}/${GAMES.length}`}>
+          <div className="lt">{t("hub.scoreboard")}</div>
+          <div className="ls"><b>{done}</b><i>:</i><b>{GAMES.length}</b></div>
+          <div className="lb">{t("hub.next")} <b>{clock || "--:--:--"}</b></div>
         </div>
       </section>
 
@@ -84,34 +77,33 @@ export default function Home() {
           const s = hub?.[g.key];
           return (
             <Link key={g.key} href={g.href} className={"gcard" + (s?.state === "done" ? " done" : "")} style={{ ["--h" as string]: g.hue, animationDelay: `${i * 60}ms` }}>
+              <span className="gno" aria-hidden>{i + 1}</span>
               <span className="gic">{g.ic}</span>
-              <span className="gt">{g.title}</span>
-              <span className="gd">{g.desc}</span>
+              <span className="gt">{t(g.title)}</span>
+              <span className="gd">{t(g.desc)}</span>
               <span className="gf">
-                <span className="tag">{g.tag}</span>
-                <span className={"st " + (s?.state ?? "new")}>{s?.state === "done" ? "✓ " : ""}{s?.text ?? "…"}</span>
+                <span className="tag">{t(g.tag)}</span>
+                <span className={"st " + (s?.state ?? "new")}>{s?.state === "done" ? "✓ " : s?.state === "playing" ? "● " : ""}{s?.k ? t(s.k as Key, s.v) : "…"}</span>
               </span>
-              <span className="go">{s?.state === "done" ? "Pogledaj rezultat" : s?.state === "playing" ? "Nastavi" : "Igraj"} →</span>
+              <span className="go">{t(s?.state === "done" ? "hub.view" : s?.state === "playing" ? "hub.continue" : "hub.play")} →</span>
             </Link>
           );
         })}
       </div>
 
-      <p className="mut next">Nove igre za <b style={{ fontVariantNumeric: "tabular-nums", color: "var(--fg)" }}>{clock || "--:--:--"}</b></p>
-
-      <h2 className="sec">Uskoro</h2>
+      <h2 className="sec">{t("hub.soon")}</h2>
       <div className="soon">
         {SOON.map((s) => (
-          <div key={s.t} className="scard"><span className="gic">{s.ic}</span><b>{s.t}</b><span className="mut">{s.d}</span><i>Uskoro</i></div>
+          <div key={s.t} className="scard"><span className="gic">{s.ic}</span><b>{t(s.t)}</b><span className="mut">{t(s.d)}</span><i>{t("hub.soonTag")}</i></div>
         ))}
       </div>
 
       <Link href="/profil" className="card prof-link" style={{ marginTop: 22 }}>
         <span className="avatar" style={{ width: 52, height: 52, fontSize: 28, borderRadius: 16 }} aria-hidden>{me?.avatar ?? "👤"}</span>
-        <span style={{ flex: 1 }}><b>{me?.name ?? "Tvoj profil"}</b><br /><span className="mut">Promijeni ime i avatar, pogledaj statistiku, prijava i račun</span></span>
+        <span style={{ flex: 1 }}><b>{me?.name ?? t("hub.profile")}</b><br /><span className="mut">{t("hub.profileSub")}</span></span>
         <span aria-hidden style={{ color: "var(--b)", fontWeight: 800 }}>→</span>
       </Link>
-      <p className="mut fine"><Link href="/privatnost">Pravila privatnosti</Link></p>
+      <p className="mut fine"><Link href="/privatnost">{t("c.privacy")}</Link></p>
     </main>
   );
 }

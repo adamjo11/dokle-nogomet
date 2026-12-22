@@ -1,7 +1,7 @@
 import * as F from "country-flag-icons/react/3x2";
 
 // Nazivi država iz baze igrača -> ISO oznaka zastave
-const CODE: Record<string, keyof typeof F> = {
+export const CODE: Record<string, keyof typeof F> = {
   "Hrvatska": "HR", "Argentina": "AR", "Portugal": "PT", "Brazil": "BR", "Francuska": "FR", "Norveška": "NO", "Poljska": "PL",
   "Švedska": "SE", "Engleska": "GB_ENG", "Obala Slonovače": "CI", "Italija": "IT", "Španjolska": "ES", "Urugvaj": "UY",
   "Wales": "GB_WLS", "Njemačka": "DE", "Belgija": "BE", "Nizozemska": "NL", "Egipat": "EG", "Senegal": "SN", "Južna Koreja": "KR",
