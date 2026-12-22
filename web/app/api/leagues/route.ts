@@ -16,7 +16,7 @@ export async function GET() {
   for (const l of leagues) {
     const board = await q<{ place: number; display_name: string; total_km: number }>(
       `select place::int, display_name, total_km from league_daily_leaderboard
-        where league_id = $1 and game_date = today_hr() order by place, display_name limit 10`,
+        where league_id = $1 and game_date = today_hr() order by place, display_name`,
       [l.id],
     );
     out.push({ code: l.code, name: l.name, members: l.members, today: board.map((b) => ({ place: b.place, name: b.display_name, km: b.total_km })) });
