@@ -5,9 +5,15 @@ import Backdrop from "./Backdrop";
 import ReportNotices from "./ReportNotices";
 import { I18nProvider } from "@/lib/i18n";
 
+const SITE = (process.env.APP_URL?.trim() || "https://dokle-nogomet.vercel.app").replace(/\/+$/, "");
+const TITLE = "Do finala – dnevna nogometna igraonica";
+const DESC = "Pet dnevnih nogometnih igara: Do finala, Pogodi karijeru, Pogodi igrača, Box2Box i kviz. Što je odgovor rjeđi, to dalje stižeš.";
 export const metadata: Metadata = {
-  title: "Do finala – dnevna nogometna kviz igra",
-  description: "8 nogometnih pitanja dnevno, po jedan odgovor. Što je odgovor rjeđi, to dalje stižeš do Lige prvaka.",
+  metadataBase: new URL(SITE),
+  title: TITLE,
+  description: DESC,
+  openGraph: { title: TITLE, description: DESC, url: SITE, siteName: "Do finala", type: "website", locale: "hr_HR" },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESC },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#03140d" };
 

@@ -1,5 +1,6 @@
 "use client";
 import { useT } from "@/lib/i18n";
+import { shareResult } from "@/lib/share";
 import type { Key } from "@/lib/i18n/hr";
 import { stepSound, levelSound, championsSound, soundOn, setSound } from "@/lib/sound";
 import Pyramid, { levelOf } from "./Pyramid";
@@ -302,7 +303,7 @@ function End({ state, name, setName, report }: { state: State; name: string; set
             </li>
           ))}
         </ul>
-        <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => setCopied(true)); }}>{copied ? t("c.copied") : t("c.copy")}</button>
+        <button onClick={() => { void shareResult(share).then((ok) => ok && setCopied(true)); }}>{copied ? t("c.copied") : t("c.copy")}</button>
         <p className="mut" style={{ marginTop: 12 }}>{t("fin.newQ")}</p>
       </div>
 

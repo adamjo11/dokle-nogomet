@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import { shareResult } from "@/lib/share";
 import Board from "../Board";
 import { Flag } from "@/lib/flags";
 import { readCache, writeCache } from "@/lib/clientCache";
@@ -113,7 +114,7 @@ export default function Bingo() {
           <div className="emo">{st.score >= 30 ? "🏆" : st.score >= 12 ? "👏" : "😅"}</div>
           <div className="who">{t("bingo.points", { n: st.score })}</div>
           <div className="mut">{t("bingo.over")}</div>
-          <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>{copied ? t("c.copied") : t("c.copy")}</button>
+          <button onClick={() => { void shareResult(share).then((ok) => { if (!ok) return; setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>{copied ? t("c.copied") : t("c.copy")}</button>
           <p className="mut" style={{ marginBottom: 0 }}>{t("bingo.newGrid")}</p>
         </div>
       )}

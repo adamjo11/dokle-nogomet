@@ -1,5 +1,6 @@
 "use client";
 import Board from "../Board";
+import { shareResult } from "@/lib/share";
 import { readCache, writeCache } from "@/lib/clientCache";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
@@ -113,7 +114,7 @@ export default function Karijera() {
           <div className="emo">{st.won ? "🏆" : "😅"}</div>
           <div className="mut">{st.won ? t("career.won", { n: used }) : t("career.lost")}</div>
           {st.answer && <PlayerCard name={st.answer.name} country={st.answer.country} position={st.answer.position} born={st.answer.born} />}
-          <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>
+          <button onClick={() => { void shareResult(share).then((ok) => { if (!ok) return; setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>
             {copied ? t("c.copied") : t("c.copy")}
           </button>
           <p className="mut" style={{ marginBottom: 0 }}>{t("c.newPlayerIn")} <b style={{ fontVariantNumeric: "tabular-nums" }}>{clock}</b></p>

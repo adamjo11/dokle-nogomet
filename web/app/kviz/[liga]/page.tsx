@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { shareResult } from "@/lib/share";
 import { use, useCallback, useEffect, useRef, useState } from "react";
 import Board from "../../Board";
 import { useT } from "@/lib/i18n";
@@ -144,7 +145,7 @@ export default function QuizPlay({ params }: { params: Promise<{ liga: string }>
         <div className="emo">{st.correct === st.total ? "🏆" : st.correct >= Math.ceil(st.total / 2) ? "👏" : "😅"}</div>
         <div className="who">{t("quiz.result", { n: st.correct, m: st.total })}</div>
         {st.correct === st.total && <div className="mut">{t("quiz.perfect")}</div>}
-        <button onClick={() => { void navigator.clipboard?.writeText(share).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>{copied ? t("c.copied") : t("c.copy")}</button>
+        <button onClick={() => { void shareResult(share).then((ok) => { if (!ok) return; setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}>{copied ? t("c.copied") : t("c.copy")}</button>
       </div>
       <div className="card">
         <h2>{t("quiz.review")}</h2>
