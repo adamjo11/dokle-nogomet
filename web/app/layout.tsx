@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Nav from "./Nav";
+import Backdrop from "./Backdrop";
 import { I18nProvider } from "@/lib/i18n";
 
 export const metadata: Metadata = {
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <path d="M180 270 A62 62 0 0 1 180 370" /><path d="M820 270 A62 62 0 0 0 820 370" />
           </svg>
         </div>
+        <Backdrop />
         <I18nProvider><Nav />{children}</I18nProvider>
       </body>
     </html>

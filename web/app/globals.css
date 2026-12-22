@@ -255,3 +255,48 @@ button.small{white-space:nowrap}
 .chip .flag,.bh .flag,.menu .flag,.clue .flag{margin-right:4px}
 .menu button small{display:flex;align-items:center;gap:6px}
 .newround{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:-4px 0 12px}
+
+/* razmak ispod naslova (podcrtavanje h1 više ne dira gumb) */
+h1+.newround,h1+.sub{margin-top:18px}
+.newround{margin:14px 0 14px}
+.sub+.pills,.sub+.newround{margin-top:0}
+
+/* animirana pozadina */
+.scene{position:fixed;left:0;right:0;bottom:0;height:46vh;min-height:260px;z-index:-1;pointer-events:none;overflow:visible}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.scene .post{fill:none;stroke:rgba(244,248,238,.3);stroke-width:6;stroke-linejoin:round}
+.scene .netfill{stroke:rgba(244,248,238,.12);stroke-width:1.5;fill-opacity:0}
+.scene pattern path{stroke:rgba(244,248,238,.16);stroke-width:1.5}
+.scene .netfill{fill:url(#net);fill-opacity:1;stroke:none}
+.scene .ground{stroke:rgba(244,248,238,.14);stroke-width:2}
+.scene .limb{fill:none;stroke:rgba(244,248,238,.26);stroke-width:9;stroke-linecap:round}
+.scene .body{fill:rgba(244,248,238,.26)}
+.scene .kick{transform-origin:250px 396px;animation:kick 9s ease-in-out infinite}
+@keyframes kick{0%,17%{transform:rotate(0)}19%{transform:rotate(38deg)}22%{transform:rotate(-70deg)}30%,100%{transform:rotate(0)}}
+.scene .striker{animation:run 9s ease-in-out infinite;transform-origin:250px 396px}
+@keyframes run{0%,17%{transform:translateX(-30px)}21%{transform:translateX(0)}100%{transform:translateX(0)}}
+.scene .ball{fill:#fff;stroke:#111;stroke-width:2.5;opacity:.85;filter:drop-shadow(0 0 6px rgba(255,255,255,.5))}
+.scene .goal{transform-origin:1440px 367px;animation:net 9s ease-out infinite}
+@keyframes net{0%,39%{transform:scale(1)}42%{transform:scale(1.07,1.03)}50%,100%{transform:scale(1)}}
+.scene .cf{fill:var(--b);opacity:0;animation:conf 9s ease-out infinite}
+.scene .cf.c1,.scene .cf.c4{fill:var(--a)}.scene .cf.c2,.scene .cf.c5{fill:#fff}
+@keyframes conf{0%,40%{opacity:0;transform:translate(0,0)}42%{opacity:.9}70%,100%{opacity:0}}
+.scene .c0{animation-name:cf0}.scene .c1{animation-name:cf1}.scene .c2{animation-name:cf2}.scene .c3{animation-name:cf3}.scene .c4{animation-name:cf4}.scene .c5{animation-name:cf5}.scene .c6{animation-name:cf6}
+@keyframes cf0{0%,40%{opacity:0;transform:none}42%{opacity:.9}70%{opacity:0;transform:translate(-120px,-150px)}100%{opacity:0}}
+@keyframes cf1{0%,40%{opacity:0;transform:none}42%{opacity:.9}70%{opacity:0;transform:translate(-60px,-200px)}100%{opacity:0}}
+@keyframes cf2{0%,40%{opacity:0;transform:none}42%{opacity:.9}70%{opacity:0;transform:translate(0,-220px)}100%{opacity:0}}
+@keyframes cf3{0%,40%{opacity:0;transform:none}42%{opacity:.9}70%{opacity:0;transform:translate(70px,-190px)}100%{opacity:0}}
+@keyframes cf4{0%,40%{opacity:0;transform:none}42%{opacity:.9}70%{opacity:0;transform:translate(130px,-140px)}100%{opacity:0}}
+@keyframes cf5{0%,40%{opacity:0;transform:none}42%{opacity:.9}70%{opacity:0;transform:translate(-30px,-110px)}100%{opacity:0}}
+@keyframes cf6{0%,40%{opacity:0;transform:none}42%{opacity:.9}70%{opacity:0;transform:translate(40px,-120px)}100%{opacity:0}}
+.scene .crowd{fill:#020d08}
+.scene .flash{fill:#fff;opacity:0;animation:flash 3s linear infinite}
+@keyframes flash{0%,92%{opacity:0}94%{opacity:.95;r:5}100%{opacity:0}}
+/* reflektori */
+.beam{position:fixed;top:-10vh;width:46vw;height:80vh;z-index:-1;pointer-events:none;transform-origin:50% 0;mix-blend-mode:screen;opacity:.55;
+  background:linear-gradient(180deg,rgba(255,244,190,.35),rgba(255,244,190,0) 75%);clip-path:polygon(46% 0,54% 0,100% 100%,0 100%)}
+.beam.b1{left:-8vw;animation:sway1 14s ease-in-out infinite}
+.beam.b2{right:-8vw;animation:sway2 17s ease-in-out infinite}
+@keyframes sway1{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(-4deg)}}
+@keyframes sway2{0%,100%{transform:rotate(18deg)}50%{transform:rotate(4deg)}}
+@media(max-width:700px){.scene{height:34vh;bottom:70px}.beam{opacity:.35}}

@@ -8,9 +8,9 @@ export default function NewRound({ round, onNew }: { round?: number; onNew: () =
   const t = useT();
   return (
     <div className="newround">
-      {!!round && <span className="pill">🧪 {t("c.practice", { n: round })}</span>}
+      {!!round && <span className="pill">⚑ {t("c.practice", { n: round })}</span>}
       <button className="small alt" disabled={busy} onClick={async () => { setBusy(true); try { await onNew(); } finally { setBusy(false); } }}>
-        {busy ? t("c.loadingBtn") : `🔁 ${t("c.newRound")}`}
+        {busy ? t("c.loadingBtn") : `⟳ ${t("c.newRound")}`}
       </button>
     </div>
   );
