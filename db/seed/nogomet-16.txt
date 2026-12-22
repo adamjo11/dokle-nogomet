@@ -1,0 +1,647 @@
+# Dopune (batch 4): igrači klubova.
+@igrac-osijeka-sadasnji-ili-bivsi | x
+Ante Majstorović
+Josip Šutalo
+Marin Jurina
+Dominik Kovačić
+Nikola Vlašić
+Ivan Lendrić
+Ivan Bilić
+Mile Škorić
+Mario Tičinović
+Marko Livaja
+Tomislav Barbarić
+Ante Erceg
+Luka Menalo
+Šimun Hrgović
+Ivan Fiolić
+Danijel Subašić
+Stipe Perica
+Mateo Kovačić
+Josip Knežević
+Marin Pongračić
+Filip Lesjak
+Matija Frigan
+Nermin Haskić
+Dino Perić
+Karlo Muhar
+Marko Sivak
+Franko Andrijašević
+@igrac-rijeke-sadasnji-ili-bivsi | x
+Ivan Močinić
+Marko Pjaca
+Matija Mitrović
+Domagoj Pavičić
+Franko Vešović
+Mario Pašalić
+Lovre Kalinić
+Ivica Vrdoljak
+Mateo Kovačić
+Anas Sharbini
+Josip Mišić
+Antonio Čolak
+Nikola Čumić
+Damir Kreilach
+Robert Mudražija
+Franko Andrijašević
+Mato Jajalo
+Matej Vuk
+Andrej Kramarić
+Davor Vugrinec
+Mate Maleš
+Dario Zuparić
+Matija Špoljarić
+Josip Elez
+Nino Bule
+Said Ahmed Said
+Dario Knežević
+@igrac-benfice-sadasnji-ili-bivsi | x
+Rafa Silva
+João Félix
+Ángel Di María
+Darwin Núñez
+Gonçalo Ramos
+Bernardo Silva
+Nicolás Otamendi
+Julian Weigl
+Odysseas Vlachodimos
+Joao Mario
+Axel Witsel
+Pablo Aimar
+Pizzi
+Óscar Cardozo
+David Luiz
+Fábio Coentrão
+Javi García
+Pablo Aimar
+Rui Costa
+Simão Sabrosa
+Paulo Futre
+Cabral
+Jonas
+Lima
+Ramires
+Nélson Semedo
+Enzo Pérez
+Gaitán
+Salvio
+Maxi Pereira
+Luisão
+Ruben Amorim
+Nuno Mendes
+António Silva
+Florentino
+Ederson
+@igrac-seville-sadasnji-ili-bivsi | x
+Ivan Rakitić
+Jesús Navas
+Dani Alves
+Sergio Ramos
+Luis Fabiano
+Frédéric Kanouté
+Jose Antonio Reyes
+Carlos Bacca
+Grzegorz Krychowiak
+Steven N'Zonzi
+Wissam Ben Yedder
+Kevin Gameiro
+Joaquín Correa
+Jules Koundé
+Diego Carlos
+Lucas Ocampos
+Suso
+Youssef En-Nesyri
+Rafa Mir
+Marcos Acuña
+Gabriel Mercado
+Aleix Vidal
+Julio Baptista
+Adriano
+Federico Fazio
+Andrés Palop
+Palop
+Álvaro Negredo
+Alberto Moreno
+Sergio Escudero
+Bryan Gil
+@igrac-atletico-madrida-sadasnji-ili-bivsi | x
+Raúl García
+Saúl Ñíguez
+Thomas Lemar
+João Félix
+Jan Oblak
+Koke
+Yannick Carrasco
+Álvaro Morata
+Rodrigo De Paul
+Axel Witsel
+Memphis Depay
+Ángel Correa
+Kieran Trippier
+Marcos Llorente
+Stefan Savić
+José Giménez
+Felipe Luis
+Filipe Luís
+Juanfran
+Arda Turan
+Mario Mandžukić
+Tiago
+Gabi
+David Villa
+Sergio Agüero
+Radamel Falcao
+Thibaut Courtois
+Miranda
+Adrián
+Diego Forlán
+Simão
+Maxi Rodríguez
+Antoine Griezmann
+Paulo Futre
+Hugo Sánchez
+Kiko
+Juninho Paulista
+Christian Vieri
+Jimmy Floyd Hasselbaink
+Fernando Torres
+José Antonio Reyes
+Diego Costa
+Bernd Schuster
+@igrac-porta-sadasnji-ili-bivsi | x
+Fernando Couto
+Jorge Costa
+João Pinto
+Domingos
+Rui Barros
+Fernando Gomes
+Paulinho Santos
+Radamel Falcao
+Hulk
+James Rodríguez
+Lucho González
+Lisandro López
+Raul Meireles
+Bruno Alves
+Jackson Martínez
+Moussa Marega
+Éder Militão
+Pepe
+Danilo Pereira
+Yacine Brahimi
+Alex Sandro
+Fernando
+Helton
+Quaresma
+Mario Jardel
+Derlei
+Benni McCarthy
+Hélder Postiga
+Anderson Costa
+Nuno Valente
+Jorge Andrade
+Sérgio Oliveira
+Luis Díaz
+Mehdi Taremi
+Pepê
+Otávio
+Taremi
+Wendell
+João Moutinho
+@igrac-valencije-sadasnji-ili-bivsi | x
+Gaizka Mendieta
+Pablo Aimar
+Rubén Baraja
+Vicente Rodríguez
+Miguel Ángel Angulo
+Carlos Marchena
+Francisco Rufete
+Fabián Ayala
+Roberto Ayala
+Edu Albelda
+Santi Cañizares
+Mista
+Claudio López
+Kily González
+Jaime Gavilán
+Juan Sánchez
+Roberto Soldado
+Dani Parejo
+Jordi Alba
+Jonas
+Andre Gomes
+Paco Alcácer
+Rodrigo Moreno
+Gonçalo Guedes
+Carlos Soler
+Denis Cheryshev
+Geoffrey Kondogbia
+Gabriel Paulista
+Shkodran Mustafi
+Nicolás Otamendi
+Ricardo Oliveira
+Mario Kempes
+Fernando Gago
+Ruben Baraja
+Raúl Albiol
+Joaquín
+@igrac-hajduka-split-sadasnji-ili-bivsi | x
+Mijo Caktaš
+Josip Elez
+Marko Livaja
+Dario Melnjak
+Nikola Kalinić
+Tin Jedvaj
+Ante Ćorić
+Filip Krovinović
+Filip Bradarić
+Hrvoje Milić
+Stipe Biuk
+Marijan Čabraja
+Josip Juranović
+Josip Brekalo
+Lovre Kalinić
+Mario Ančić
+Ante Rukavina
+Goran Vučević
+Nikola Jerkan
+Zoran Mamić
+Mario Stanić
+Robert Jarni
+Alen Bokšić
+Zvonimir Vukić
+Davor Vugrinec
+Jurica Vučko
+Mate Bilić
+Boško Balaban
+Tomislav Erceg
+Ivica Mornar
+Ivan Perišić
+Tomislav Butina
+Jerko Leko
+Stipe Pletikosa
+Ivan Rakitić
+Mladen Petrić
+Josip Skoblar
+Jurica Jerković
+Vedran Rožić
+Dragutin Čelić
+Ante Žanetić
+Šime Vrsaljko
+Duje Čop
+Mijo Caktaš
+@igrac-borussije-dortmund-sadasnji-ili-bivsi | x
+Ousmane Dembélé
+Pierre-Emerick Aubameyang
+Henrikh Mkhitaryan
+Mario Götze
+Marco Reus
+Robert Lewandowski
+Shinji Kagawa
+Mats Hummels
+Łukasz Piszczek
+Nuri Şahin
+Kevin Großkreutz
+Neven Subotić
+Sven Bender
+Lars Bender
+Christian Pulisic
+Jadon Sancho
+Erling Haaland
+Jude Bellingham
+Giovanni Reyna
+Mahmoud Dahoud
+Emre Can
+Axel Witsel
+Thomas Meunier
+Raphaël Guerreiro
+Julian Brandt
+Karim Adeyemi
+Donyell Malen
+Sébastien Haller
+Niklas Süle
+Jürgen Kohler
+Andreas Möller
+Matthias Sammer
+Stefan Reuter
+Karl-Heinz Riedle
+Lars Ricken
+Heiko Herrlich
+Stéphane Chapuisat
+Jörg Heinrich
+Júlio César
+Dédé
+Jan Koller
+Tomáš Rosický
+Dede
+Ebi Smolarek
+Marcio Amoroso
+Roman Weidenfeller
+Mitchell Langerak
+Roman Bürki
+Gregor Kobel
+@igrac-bayera-leverkusen-sadasnji-ili-bivsi | x
+Kai Havertz
+Kevin Volland
+Leon Bailey
+Moussa Diaby
+Florian Wirtz
+Jeremie Frimpong
+Jonathan Tah
+Granit Xhaka
+Patrik Schick
+Victor Boniface
+Alejandro Grimaldo
+Exequiel Palacios
+Edmond Tapsoba
+Charles Aránguiz
+Lars Bender
+Sven Bender
+Hakan Çalhanoğlu
+Son Heung-min
+Karim Bellarabi
+Admir Mehmedi
+Julian Brandt
+Bernd Leno
+Lucas Alario
+Arturo Vidal
+Michael Ballack
+Bernd Schneider
+Ulf Kirsten
+Rudi Völler
+Dimitar Berbatov
+Lúcio
+Zé Roberto
+Ze Roberto
+Oliver Neuville
+Andriy Voronin
+Stefan Kießling
+Simon Rolfes
+Renato Augusto
+Toni Kroos
+Emerson
+Jens Nowotny
+Carsten Ramelow
+Dirk Heinen
+Paulo Sérgio
+Yıldıray Baştürk
+Robson Ponte
+Ioan Ganea
+Eren Derdiyok
+@igrac-rome-sadasnji-ili-bivsi | x
+Francesco Totti
+Daniele De Rossi
+Edin Džeko
+Radja Nainggolan
+Mohamed Salah
+Miralem Pjanić
+Alisson Becker
+Lorenzo Pellegrini
+Paulo Dybala
+Tammy Abraham
+Nicolò Zaniolo
+Gianluca Mancini
+Chris Smalling
+Roger Ibañez
+Leandro Paredes
+Gabriel Batistuta
+Vincent Candela
+Cafu
+Aldair
+Marcos Assunção
+Hidetoshi Nakata
+Rudi Voller
+Amantino Mancini
+Vincenzo Montella
+Marco Delvecchio
+Damiano Tommasi
+Christian Panucci
+Antonio Cassano
+Juan
+Ashley Cole
+Mapou Yanga-Mbiwa
+Maicon
+Mirko Vučinić
+David Pizarro
+Philippe Mexès
+Francesco Aquilani
+Alessandro Florenzi
+Kevin Strootman
+Stephan El Shaarawy
+Patrik Schick
+Gerson
+Lucas Digne
+Bruno Peres
+Kostas Manolas
+Wojciech Szczęsny
+Rick Karsdorp
+Pau López
+Rui Patrício
+@igrac-galatasaraya-sadasnji-ili-bivsi | x
+Hakan Şükür
+Gheorghe Hagi
+Didier Drogba
+Wesley Sneijder
+Felipe Melo
+Burak Yılmaz
+Fernando Muslera
+Emre Belözoğlu
+Selçuk İnan
+Arda Turan
+Mauro Icardi
+Dries Mertens
+Mario Mandžukić
+Radamel Falcao
+Henry Onyekuru
+Lucas Torreira
+Davinson Sánchez
+Tanguy Ndombele
+Victor Osimhen
+Yunus Akgün
+Hakan Balta
+Elano
+Milan Baroš
+Harry Kewell
+Dany Nounkeu
+Jan Vennegoor of Hesselink
+Ümit Davala
+Cláudio Taffarel
+Jardel
+Mario Jardel
+Fatih Terim
+Ergün Penbe
+Okan Buruk
+Tugay Kerimoğlu
+Emmanuel Eboué
+Lukas Podolski
+Bafétimbi Gomis
+Younès Belhanda
+Sofiane Feghouli
+Olimpiu Moruțan
+Kerem Aktürkoğlu
+Zaniolo
+Barış Alper Yılmaz
+Abdülkerim Bardakcı
+@igrac-ajaxa-sadasnji-ili-bivsi | x
+Johan Cruyff
+Marco van Basten
+Dennis Bergkamp
+Patrick Kluivert
+Edgar Davids
+Clarence Seedorf
+Frank Rijkaard
+Frank de Boer
+Ronald de Boer
+Edwin van der Sar
+Jari Litmanen
+Nwankwo Kanu
+Marc Overmars
+Michael Reiziger
+Danny Blind
+Wim Jonk
+Finidi George
+Luis Suárez
+Zlatan Ibrahimović
+Wesley Sneijder
+Rafael van der Vaart
+Nigel de Jong
+Maxwell
+Jan Vertonghen
+Toby Alderweireld
+Christian Eriksen
+Davy Klaassen
+Matthijs de Ligt
+Frenkie de Jong
+Hakim Ziyech
+Donny van de Beek
+David Neres
+Dušan Tadić
+Sébastien Haller
+Mohammed Kudus
+Antony
+Lisandro Martínez
+Jurriën Timber
+Ryan Gravenberch
+Steven Berghuis
+André Onana
+Daley Blind
+Arkadiusz Milik
+Klaas-Jan Huntelaar
+Mido
+Johnny Rep
+Ruud Krol
+Johan Neeskens
+Piet Keizer
+Arie Haan
+Sjaak Swart
+Barry Hulshoff
+Wim Suurbier
+Marco Bizot
+Gerald Vanenburg
+Frank Arnesen
+Søren Lerby
+@igrac-lazija-sadasnji-ili-bivsi | x
+Ciro Immobile
+Sergej Milinković-Savić
+Luis Alberto
+Felipe Anderson
+Lucas Leiva
+Stefan Radu
+Francesco Acerbi
+Joaquín Correa
+Marco Parolo
+Antonio Candreva
+Miroslav Klose
+Hernanes
+Stefan de Vrij
+Keita Baldé
+Senad Lulić
+Pavel Nedvěd
+Juan Sebastián Verón
+Diego Simeone
+Sinisa Mihajlović
+Roberto Mancini
+Alessandro Nesta
+Fernando Couto
+Paul Gascoigne
+Giuseppe Signori
+Dejan Stanković
+Christian Vieri
+Marcelo Salas
+Matías Almeyda
+Alen Bokšić
+Pierluigi Casiraghi
+Gianfranco Zola
+Paolo Di Canio
+Ivan Radovanović
+Matteo Cavanna
+Stefano Mauri
+Mauro Zárate
+Goran Pandev
+Cristian Ledesma
+Fernando Muslera
+Ivan Provedel
+Mattia Zaccagni
+Nicolò Rovella
+Gustav Isaksen
+Mattéo Guendouzi
+Adam Marušić
+Guillermo Maripán
+Danilo Cataldi
+Alessio Romagnoli
+@igrac-napolija-sadasnji-ili-bivsi | x
+Diego Maradona
+Edinson Cavani
+Gonzalo Higuaín
+Marek Hamšík
+Lorenzo Insigne
+Dries Mertens
+Kalidou Koulibaly
+José Callejón
+Jorginho
+Fabián Ruiz
+Piotr Zieliński
+Victor Osimhen
+Khvicha Kvaratskhelia
+Kim Min-jae
+Giovanni Di Lorenzo
+Amir Rrahmani
+Stanislav Lobotka
+Giacomo Raspadori
+Hirving Lozano
+Matteo Politano
+Alex Meret
+Faouzi Ghoulam
+Raúl Albiol
+Pepe Reina
+Gokhan Inler
+Walter Gargano
+Ezequiel Lavezzi
+Paolo Cannavaro
+Fabio Cannavaro
+Blerim Džemaili
+Goran Pandev
+Careca
+Alemão
+Ciro Ferrara
+Salvatore Bagni
+Fernando De Napoli
+Giuseppe Bruscolotti
+Antonio Juliano
+Ruud Krol
+Allan
+Elseid Hysaj
+Ángelo Ogbonna
+Tanguy Ndombele
+Eljif Elmas
+Leandro Paredes
+Mario Rui
+Nikola Maksimović
+Mathías Olivera
+Andre-Frank Zambo Anguissa
+Scott McTominay
+Rasmus Højlund
+Romelu Lukaku
+Kevin De Bruyne
+David Neres
+Noa Lang
