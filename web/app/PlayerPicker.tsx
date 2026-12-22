@@ -3,9 +3,10 @@ import { useEffect, useRef, useState } from "react";
 import { Flag } from "@/lib/flags";
 
 export type Item = { id: number; name: string; country: string };
+const NONE: string[] = []; // stabilna zadana vrijednost (nova [] pri svakom renderu stvarala je beskonačnu petlju)
 
 // Polje s autocompleteom igrača (pretraga ne ovisi o dijakritici). onPick dobiva odabranog igrača.
-export default function PlayerPicker({ onPick, busy, label = "Pogodi", exclude = [] }: { onPick: (it: Item) => void; busy: boolean; label?: string; exclude?: string[] }) {
+export default function PlayerPicker({ onPick, busy, label = "Pogodi", exclude = NONE }: { onPick: (it: Item) => void; busy: boolean; label?: string; exclude?: string[] }) {
   const [text, setText] = useState("");
   const [items, setItems] = useState<Item[]>([]);
   const [hi, setHi] = useState(0);
@@ -15,7 +16,7 @@ export default function PlayerPicker({ onPick, busy, label = "Pogodi", exclude =
 
   useEffect(() => {
     const term = text.trim();
-    if (term.length < 2) { setItems([]); return; }
+    if (term.length < 2) { setItems((cur) => (cur.length ? [] : cur)); return; }
     const mine = ++seq.current;
     const t = setTimeout(async () => {
       const r = await fetch("/api/karijera/search?q=" + encodeURIComponent(term)).then((x) => x.json()).catch(() => null);
