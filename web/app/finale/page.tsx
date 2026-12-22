@@ -1,7 +1,7 @@
 "use client";
 import { useT } from "@/lib/i18n";
 import type { Key } from "@/lib/i18n/hr";
-import { stepSound, levelSound, soundOn, setSound } from "@/lib/sound";
+import { stepSound, levelSound, championsSound, soundOn, setSound } from "@/lib/sound";
 import Pyramid, { levelOf } from "./Pyramid";
 import { useCallback, useEffect, useRef, useState } from "react";
 
@@ -111,7 +111,9 @@ export default function Home() {
     if (r.ok && r.data.result && r.data.state) {
       const before = levelOf(state.totalKm, state.goalKm), after = levelOf(r.data.state.totalKm, r.data.state.goalKm);
       stepSound(r.data.result.km > 0 ? r.data.result.transport : "stoji");
-      if (after > before) { setLevelMsg(after); setTimeout(() => levelSound(after), 450); setTimeout(() => setLevelMsg(null), 4500); }
+      const won = state.totalKm < state.goalKm && r.data.state.totalKm >= r.data.state.goalKm;
+      if (won) { setLevelMsg(after); setTimeout(() => championsSound(), 1200); setTimeout(() => setLevelMsg(null), 9000); }
+      else if (after > before) { setLevelMsg(after); setTimeout(() => levelSound(after), 450); setTimeout(() => setLevelMsg(null), 4500); }
       setLast(r.data.result);
       apply(r.data.state);
       setTimeout(() => inputRef.current?.focus(), 0);
