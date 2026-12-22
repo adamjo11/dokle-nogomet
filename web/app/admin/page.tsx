@@ -244,7 +244,7 @@ export default function Admin() {
         <div className="card" key={it.id}>
           <div className="row"><b style={{ fontSize: 18 }}>{it.display}</b><span className="mut">{it.hits}× upisano</span></div>
           <div className="mut">{it.category} · {it.edition}</div>
-          {it.suggested && <p style={{ margin: "6px 0" }}>💡 Prijedlog Claudea: <b>{it.suggested} bodova</b>{it.note ? ` – ${it.note}` : ""}</p>}
+          {(it.suggested || it.note) && <p style={{ margin: "6px 0" }}>💡 Prijedlog Claudea: {it.suggested ? <b>{it.suggested} bodova</b> : <b>bez prijedloga bodova</b>}{it.note ? ` – ${it.note}` : ""}</p>}
           {it.examples.length > 0 && <p className="mut" style={{ margin: "4px 0" }}>Za usporedbu: {it.examples.map((e) => `${e.km} ${e.display}`).join(" · ")}</p>}
           <div className="inline">
             <select value={pick[it.id] ?? it.suggested ?? 300} onChange={(e) => setPick({ ...pick, [it.id]: Number(e.target.value) })} aria-label="Bodovi" style={{ width: "auto", padding: 8, fontSize: 16 }}>
