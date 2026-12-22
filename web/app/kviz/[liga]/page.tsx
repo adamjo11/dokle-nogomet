@@ -27,7 +27,7 @@ export default function QuizPlay({ params }: { params: Promise<{ liga: string }>
   const [none, setNone] = useState(false);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const [left, setLeft] = useState(20);
+  const [left, setLeft] = useState(30);
   const [fb, setFb] = useState<Fb | null>(null);
   const [copied, setCopied] = useState(false);
   const [snd, setSnd] = useState(true);
@@ -95,7 +95,7 @@ export default function QuizPlay({ params }: { params: Promise<{ liga: string }>
       <div className="card">
         <h2>{t("quiz.introTitle")}</h2>
         <p>{t("quiz.intro1", { n: intro })}</p>
-        <p>{t("quiz.intro2", { s: 20 })}</p>
+        <p>{t("quiz.intro2", { s: 30 })}</p>
         <p className="mut">{t("quiz.intro3")}</p>
         <button disabled={busy} onClick={() => void begin()}>{t("fin.start")}</button>
         {error && <div className="err">{error}</div>}

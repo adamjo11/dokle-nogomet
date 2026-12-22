@@ -3,7 +3,7 @@ import { q } from "./db";
 export const LEAGUES = ["pl", "hnl", "bl", "la", "sa", "cl"] as const;
 export type League = (typeof LEAGUES)[number];
 export const isLeague = (l: unknown): l is League => typeof l === "string" && (LEAGUES as readonly string[]).includes(l);
-export const SECS = 20, PER_DAY = 6, GRACE_S = 3; // GRACE_S: vrijeme za prikaz rezultata prije sljedećeg pitanja
+export const SECS = 30, PER_DAY = 6, GRACE_S = 3; // GRACE_S: vrijeme za prikaz rezultata prije sljedećeg pitanja
 
 type Q = { id: number; question: string; options: string[]; correct: number; explanation: string | null };
 export type QuizLog = { q: string; options: string[]; correct: number; mine: number; explanation: string | null };
