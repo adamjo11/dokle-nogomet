@@ -237,6 +237,99 @@ function PlayerPicks() {
   );
 }
 
+type BC = { kind: "club" | "country"; value: string };
+type BInfo = { counts: number[]; examples: string[][]; solvable: boolean };
+
+function BingoGrid() {
+  const tomorrow = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(new Date(Date.now() + 86400000));
+  const empty = (): BC[] => [{ kind: "club", value: "" }, { kind: "club", value: "" }, { kind: "club", value: "" }];
+  const [date, setDate] = useState(tomorrow());
+  const [rows, setRows] = useState<BC[]>(empty());
+  const [cols, setCols] = useState<BC[]>([{ kind: "country", value: "" }, { kind: "club", value: "" }, { kind: "club", value: "" }]);
+  const [opt, setOpt] = useState<{ clubs: { v: string; n: number }[]; countries: { v: string; n: number }[] } | null>(null);
+  const [up, setUp] = useState<{ date: string; grid: { rows: BC[]; cols: BC[] } }[]>([]);
+  const [info, setInfo] = useState<BInfo | null>(null);
+  const [err, setErr] = useState("");
+  const [ok, setOk] = useState("");
+  const [busy, setBusy] = useState(false);
+  const load = useCallback(async () => { const r = await fetch("/api/admin/bingo", { cache: "no-store" }); if (r.ok) { const d = await r.json(); setOpt(d.options); setUp(d.upcoming); } }, []);
+  useEffect(() => { void load(); }, [load]);
+  const cur = up.find((u) => u.date === date);
+
+  async function send(preview: boolean) {
+    setBusy(true); setErr(""); setOk("");
+    const r = await fetch("/api/admin/bingo", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ date, rows, cols, preview }) });
+    const d = await r.json().catch(() => ({}));
+    setBusy(false);
+    if (d.counts) setInfo(d as BInfo); else setInfo(null);
+    if (!r.ok) { setErr(d.error ?? "Nije uspjelo."); return; }
+    if (d.saved) { setOk(`Mreža je spremljena za ${date}.`); void load(); }
+  }
+  async function del(d: string) {
+    await fetch("/api/admin/bingo", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ date: d }) });
+    void load();
+  }
+  const slot = (list: BC[], set: (x: BC[]) => void, i: number, label: string) => (
+    <div className="inline" key={label + i} style={{ marginTop: 6 }}>
+      <span className="mut" style={{ minWidth: 70 }}>{label} {i + 1}</span>
+      <select value={list[i].kind} onChange={(e) => set(list.map((c, j) => (j === i ? { kind: e.target.value as BC["kind"], value: "" } : c)))} aria-label="Vrsta" style={{ width: "auto", padding: 8, fontSize: 16 }}>
+        <option value="club">Klub</option><option value="country">Država</option>
+      </select>
+      <input list={list[i].kind === "club" ? "bclubs" : "bcountries"} value={list[i].value} onChange={(e) => set(list.map((c, j) => (j === i ? { ...c, value: e.target.value } : c)))} placeholder={list[i].kind === "club" ? "npr. Arsenal" : "npr. Brazil"} aria-label={label + " " + (i + 1)} />
+    </div>
+  );
+  const nm = (c: BC) => (c.kind === "club" ? "🛡️ " : "🌍 ") + c.value;
+  return (
+    <>
+      <div className="card">
+        <h2>Bingo mreža dana</h2>
+        <p className="mut" style={{ marginTop: 0 }}>Odaberi datum (od sutra) i 3 retka × 3 stupca uvjeta (klub ili država; države kako se zovu u bazi, npr. Engleska, Brazil). U svako polje mora stati igrač koji zadovoljava oba uvjeta, a igrači se ne smiju ponavljati. Sustav to provjeri prije spremanja. Bez spremljene mreže dan dobiva nasumičnu.</p>
+        <datalist id="bclubs">{opt?.clubs.map((c) => <option key={c.v} value={c.v}>{c.n} igrača</option>)}</datalist>
+        <datalist id="bcountries">{opt?.countries.map((c) => <option key={c.v} value={c.v}>{c.n} igrača</option>)}</datalist>
+        <label className="mut" style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>Datum:
+          <input type="date" value={date} onChange={(e) => { setDate(e.target.value); setInfo(null); setOk(""); setErr(""); }} style={{ width: "auto" }} />
+        </label>
+        {cur && <p style={{ margin: "8px 0" }}>Za ovaj datum već je spremljena mreža: <b>{cur.grid.rows.map(nm).join(", ")}</b> × <b>{cur.grid.cols.map(nm).join(", ")}</b></p>}
+        <h3 style={{ marginBottom: 0 }}>Retci</h3>
+        {rows.map((_, i) => slot(rows, setRows, i, "Redak"))}
+        <h3 style={{ marginBottom: 0 }}>Stupci</h3>
+        {cols.map((_, i) => slot(cols, setCols, i, "Stupac"))}
+        <div className="inline" style={{ marginTop: 12 }}>
+          <button className="small alt" disabled={busy} onClick={() => void send(true)}>Provjeri mrežu</button>
+          <button className="small" disabled={busy} onClick={() => void send(false)}>Spremi za {date}</button>
+        </div>
+        {err && <div className="err" style={{ marginTop: 8 }}>{err}</div>}
+        {ok && <p style={{ marginTop: 8 }}>{ok}</p>}
+        {info && (
+          <table style={{ width: "100%", marginTop: 10, borderCollapse: "collapse", fontSize: 14 }}>
+            <thead><tr><th />{cols.map((c, j) => <th key={j} style={{ textAlign: "left" }}>{nm(c)}</th>)}</tr></thead>
+            <tbody>
+              {rows.map((r, i) => (
+                <tr key={i}>
+                  <th style={{ textAlign: "left" }}>{nm(r)}</th>
+                  {[0, 1, 2].map((j) => <td key={j} style={{ padding: 4, verticalAlign: "top" }}><b>{info.counts[i * 3 + j]}</b> <span className="mut">{info.examples[i * 3 + j].join(", ")}</span></td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+      </div>
+      <div className="card">
+        <h2>Raspored bingo mreža</h2>
+        {up.length === 0 && <p className="mut">Nema unaprijed spremljenih mreža.</p>}
+        <ul className="list">
+          {up.map((u) => (
+            <li key={u.date} style={{ display: "block" }}>
+              <div className="row"><b>{u.date}</b>{u.date > new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(new Date()) && <button className="small alt" onClick={() => void del(u.date)}>Ukloni</button>}</div>
+              <div className="mut">Retci: {u.grid.rows.map(nm).join(", ")}<br />Stupci: {u.grid.cols.map(nm).join(", ")}</div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+}
+
 const QL: Record<string, string> = { pl: "Premier liga", hnl: "HNL", bl: "Bundesliga", la: "La Liga", sa: "Serie A", cl: "Liga prvaka" };
 type QItem = { id: number; league: string; question: string; options: string[]; correct: number; date: string | null };
 
@@ -332,7 +425,7 @@ export default function Admin() {
   const [busy, setBusy] = useState(false);
   const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
   const [catKey, setCatKey] = useState(0);
-  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci">("kategorije");
+  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci" | "bingo">("kategorije");
   useEffect(() => {
     void fetch("/api/admin/answers", { cache: "no-store" }).then(async (r) => { if (r.ok) setCats((await r.json()).categories); });
   }, [catKey]);
@@ -386,6 +479,7 @@ export default function Admin() {
       <div className="inline" style={{ marginBottom: 12 }} role="tablist">
         <button role="tab" aria-selected={tab === "kategorije"} className={"small" + (tab === "kategorije" ? "" : " alt")} onClick={() => setTab("kategorije")}>Dodaj kategoriju</button>
         <button role="tab" aria-selected={tab === "igraci"} className={"small" + (tab === "igraci" ? "" : " alt")} onClick={() => setTab("igraci")}>Igrači dana</button>
+        <button role="tab" aria-selected={tab === "bingo"} className={"small" + (tab === "bingo" ? "" : " alt")} onClick={() => setTab("bingo")}>Bingo</button>
         <button role="tab" aria-selected={tab === "kviz"} className={"small" + (tab === "kviz" ? "" : " alt")} onClick={() => setTab("kviz")}>Kvizovi</button>
         <button role="tab" aria-selected={tab === "odgovori"} className={"small" + (tab === "odgovori" ? "" : " alt")} onClick={() => setTab("odgovori")}>Pristigli odgovori{stats ? ` (${stats.pending})` : ""}</button>
       </div>
@@ -398,6 +492,7 @@ export default function Admin() {
       )}
       {tab === "kviz" && <Quiz />}
       {tab === "igraci" && <PlayerPicks />}
+      {tab === "bingo" && <BingoGrid />}
       {tab === "odgovori" && (
         <>
           <p className="mut">Odgovori koje su igrači prijavili na provjeru (0 bodova dok ih ne odobriš).</p>

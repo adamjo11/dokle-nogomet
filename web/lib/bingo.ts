@@ -167,3 +167,18 @@ export async function bingoGiveUp(userId: string) {
   await ensure(userId);
   await q("update bingo_plays set finished = true, finished_at = now() where user_id = $1 and play_date = today_hr() and round = (select max(round) from bingo_plays where user_id = $1 and play_date = today_hr()) and not finished", [userId]);
 }
+
+// ---- Admin: provjera i opcije za ručno zadanu mrežu ----
+export async function bingoOptions(): Promise<{ clubs: { v: string; n: number }[]; countries: { v: string; n: number }[] }> {
+  const { players: all } = await load();
+  const cl = new Map<string, number>(), co = new Map<string, number>();
+  for (const p of all) { for (const c of new Set(p.clubs)) cl.set(c, (cl.get(c) ?? 0) + 1); co.set(p.country, (co.get(p.country) ?? 0) + 1); }
+  const f = (m: Map<string, number>) => [...m].map(([v, n]) => ({ v, n })).sort((a, b) => b.n - a.n || a.v.localeCompare(b.v));
+  return { clubs: f(cl), countries: f(co) };
+}
+export async function gridInfo(g: Grid): Promise<{ counts: number[]; examples: string[][]; solvable: boolean }> {
+  const { players: all, idx } = await load();
+  const names = new Map(all.map((p) => [p.id, p.name]));
+  const cands = cellCandidates(idx, g);
+  return { counts: cands.map((c) => c.length), examples: cands.map((c) => c.slice(0, 3).map((id) => names.get(id) ?? "?")), solvable: cands.every((c) => c.length > 0) && solvable(cands) };
+}
