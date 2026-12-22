@@ -111,7 +111,7 @@ export default function Home() {
     if (r.ok && r.data.result && r.data.state) {
       const before = levelOf(state.totalKm, state.goalKm), after = levelOf(r.data.state.totalKm, r.data.state.goalKm);
       stepSound(r.data.result.km > 0 ? r.data.result.transport : "stoji");
-      const won = state.totalKm < state.goalKm && r.data.state.totalKm >= r.data.state.goalKm;
+      const won = after >= 6 && before < 6;
       if (won) { setLevelMsg(after); setTimeout(() => championsSound(), 1200); setTimeout(() => setLevelMsg(null), 9000); }
       else if (after > before) { setLevelMsg(after); setTimeout(() => levelSound(after), 450); setTimeout(() => setLevelMsg(null), 4500); }
       setLast(r.data.result);
@@ -145,7 +145,7 @@ export default function Home() {
           {TIER_PTS.map(([km, k]) => <li key={k}><span>{ICON[k]} {t(`fin.t.${k}` as Key)}</span><b>{km}</b></li>)}
         </ul>
         <p>{t("fin.intro3")}</p>
-        <p>{t("fin.intro4", { goal: intro.goalKm })}</p>
+        <p>{t("fin.intro4", { goal: intro.goalKm, final: Math.round(intro.goalKm * 1150 / 1300) })}</p>
         <p className="mut">{t("fin.intro5")}</p>
         <button disabled={busy} onClick={() => void begin()}>{t("fin.start")}</button>
         {error && <div className="err">{error}</div>}
@@ -258,6 +258,7 @@ function End({ state, name, setName, report }: { state: State; name: string; set
   useEffect(load, [load]);
 
   const reached = state.totalKm >= state.goalKm;
+  const finalKm = Math.round(state.goalKm * 1150 / 1300);
   const share = `${t("fin.share")} ⚽ ${t("fin.steps", { a: Math.min(state.totalKm, state.goalKm), b: state.goalKm })} – ${t(tier(state.totalKm, state.goalKm))}${state.streak > 0 ? ` 🔥${state.streak}` : ""}`;
 
   async function rename() {
@@ -271,7 +272,7 @@ function End({ state, name, setName, report }: { state: State; name: string; set
         <div className="whistle">{t("c.ft")}</div>
         <p className="mut" style={{ margin: 0 }}>{t("fin.resultToday")}</p>
         <p className="big">{t("fin.resultKm", { n: state.totalKm })}</p>
-        <p>{reached ? t("fin.reached") : t("fin.remaining", { n: state.goalKm - state.totalKm, tier: t(tier(state.totalKm, state.goalKm)) })}</p>
+        <p>{reached ? t("fin.reached") : state.totalKm >= finalKm ? t("fin.final", { n: state.goalKm - state.totalKm }) : t("fin.remaining", { n: finalKm - state.totalKm, tier: t(tier(state.totalKm, state.goalKm)) })}</p>
         <ul className="list">
           {state.log.map((l, i) => (
             <li key={i} style={{ flexWrap: "wrap" }}>
