@@ -14,6 +14,11 @@ export async function POST(req: Request) {
   if (cur.status !== "pending") return NextResponse.json({ error: "odgovor više nije na čekanju" }, { status: 409 });
 
   if (action === "approve") {
+    const km = body.km === undefined || body.km === null ? null : Number(body.km);
+    if (km !== null) {
+      if (![20, 40, 80, 120, 160, 200, 300].includes(km)) return NextResponse.json({ error: "neispravna razina bodova" }, { status: 400 });
+      await q("select set_answer_tier($1, $2)", [id, km]);
+    }
     await q("select approve_answer($1)", [id]);
   } else if (action === "reject") {
     await q("select reject_answer($1)", [id]);

@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 
-type Item = { id: string; display: string; hits: number; category: string; edition: string; similar: { id: string; display: string }[] };
+type Item = { id: string; display: string; hits: number; category: string; edition: string; similar: { id: string; display: string }[]; suggested: number | null; note: string | null; examples: { km: number; display: string }[] };
 type Stats = { users: number; plays: number; finished: number; pending: number };
 
 type AnsRow = { id: string; display: string; hits: number; prior: number; km: number; percent: number };
@@ -196,9 +196,10 @@ export default function Admin() {
     if (r.ok) { setToken(""); await load(); } else setMsg(d.error ?? "Prijava nije uspjela.");
   }
 
-  async function act(id: string, action: "approve" | "reject" | "merge", into?: string) {
+  const [pick, setPick] = useState<Record<string, number>>({});
+  async function act(id: string, action: "approve" | "reject" | "merge", into?: string, km?: number) {
     setBusy(true); setMsg("");
-    const r = await fetch("/api/admin/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(id), action, into: into ? Number(into) : undefined }) });
+    const r = await fetch("/api/admin/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(id), action, into: into ? Number(into) : undefined, km }) });
     const d = await r.json().catch(() => ({}));
     setBusy(false);
     if (!r.ok) setMsg(d.error ?? "Nije uspjelo.");
@@ -243,8 +244,13 @@ export default function Admin() {
         <div className="card" key={it.id}>
           <div className="row"><b style={{ fontSize: 18 }}>{it.display}</b><span className="mut">{it.hits}× upisano</span></div>
           <div className="mut">{it.category} · {it.edition}</div>
+          {it.suggested && <p style={{ margin: "6px 0" }}>💡 Prijedlog Claudea: <b>{it.suggested} bodova</b>{it.note ? ` – ${it.note}` : ""}</p>}
+          {it.examples.length > 0 && <p className="mut" style={{ margin: "4px 0" }}>Za usporedbu: {it.examples.map((e) => `${e.km} ${e.display}`).join(" · ")}</p>}
           <div className="inline">
-            <button className="small" disabled={busy} onClick={() => act(it.id, "approve")}>Odobri kao novi</button>
+            <select value={pick[it.id] ?? it.suggested ?? 300} onChange={(e) => setPick({ ...pick, [it.id]: Number(e.target.value) })} aria-label="Bodovi" style={{ width: "auto", padding: 8, fontSize: 16 }}>
+              {[20, 40, 80, 120, 160, 200, 300].map((k) => <option key={k} value={k}>{k} bodova</option>)}
+            </select>
+            <button className="small" disabled={busy} onClick={() => act(it.id, "approve", undefined, pick[it.id] ?? it.suggested ?? 300)}>Odobri s {pick[it.id] ?? it.suggested ?? 300} bodova</button>
             <button className="small alt" disabled={busy} onClick={() => act(it.id, "reject")}>Odbij</button>
           </div>
           {it.similar.length > 0 && (
