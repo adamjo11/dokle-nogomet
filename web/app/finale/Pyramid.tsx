@@ -16,14 +16,14 @@ export function levelOf(km: number, goal: number) {
 export default function Pyramid({ km, goal }: { km: number; goal: number }) {
   const t = useT();
   const cur = levelOf(km, goal);
-  const H = 44, G = 4, top = 8, cx = 200;
-  const hw = (y: number) => 46 + ((y - top) / (7 * (H + G))) * 140;
+  const H = 44, G = 4, top = 30, cx = 200;
+  const hw = (y: number) => 3 + ((y - top) / (7 * (H + G))) * 183; // vrh je šiljak
   const next = cur < 6 ? TH[cur + 1] : 1, prev = TH[cur];
   const frac = cur >= 6 ? 1 : Math.max(0, Math.min(1, (km / goal - prev) / (next - prev)));
   const by = top + (6 - cur) * (H + G) + H / 2;
-  const bx = cx + (frac - 0.5) * hw(by) * 1.3;
+  const bx = cur >= 6 ? cx : cx + (frac - 0.5) * hw(by) * 1.3;
   return (
-    <svg viewBox="0 0 400 352" width="100%" className="pyr" role="img" aria-label={t(STATIONS[cur])}>
+    <svg viewBox="0 0 400 372" width="100%" className="pyr" role="img" aria-label={t(STATIONS[cur])}>
       {STATIONS.map((k, i) => {
         const j = 6 - i; // 0 = vrh
         const y1 = top + j * (H + G), y2 = y1 + H;
@@ -32,7 +32,9 @@ export default function Pyramid({ km, goal }: { km: number; goal: number }) {
         return (
           <g key={k} className={"lv " + cls}>
             <polygon points={pts} />
-            <text x={cx} y={(y1 + y2) / 2 + 5} textAnchor="middle" style={i === 6 ? { fontSize: 13 } : undefined}>{i === 6 ? "🏆 " : ""}{t(k)}</text>
+            {i === 6
+              ? <><text x={cx} y={y2 - 9} textAnchor="middle" style={{ fontSize: 22 }}>🏆</text><text x={cx} y={top - 8} textAnchor="middle" style={{ fontSize: 15 }}>{t(k)}</text></>
+              : <text x={cx} y={(y1 + y2) / 2 + 5} textAnchor="middle">{t(k)}</text>}
           </g>
         );
       })}
