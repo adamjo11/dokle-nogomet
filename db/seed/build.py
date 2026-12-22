@@ -23,6 +23,8 @@ for f in sorted(glob.glob(f"db/seed/{EDITION}-*.txt")):
             slug = re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", norm(parts[0]))).strip("-")
             cur = bys.get(slug) or {"slug": slug, "name": parts[0], "person": "person" in parts[1:], "answers": [], "seen": {}, "alias_owner": {}}
             if slug not in bys: cats.append(cur)
+            elif cur["name"] == "x" and parts[0] != "x":
+                cur["name"] = parts[0]; cur["person"] = cur["person"] or "person" in parts[1:]
             bys[slug] = cur; continue
         if line.startswith(">"):
             items = [x.strip() for x in line[1:].split(";") if x.strip()]
@@ -32,6 +34,8 @@ for f in sorted(glob.glob(f"db/seed/{EDITION}-*.txt")):
             parts = [p.strip() for p in line[1:].split("|")]
             cur = bys.get(parts[0]) or {"slug": parts[0], "name": parts[1], "person": "person" in parts[2:], "answers": [], "seen": {}, "alias_owner": {}}
             if parts[0] not in bys: cats.append(cur)
+            elif cur["name"] == "x" and parts[1] != "x":
+                cur["name"] = parts[1]; cur["person"] = cur["person"] or "person" in parts[2:]
             bys[parts[0]] = cur; continue
         for item in (items if items is not None else [line]):
             disp, _, al = item.partition("|")

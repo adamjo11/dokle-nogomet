@@ -24972,7 +24972,7 @@
 },
 {
 "slug": "trener-hrvatske-reprezentacije-kroz-povijest",
-"name": "x",
+"name": "Trener hrvatske reprezentacije kroz povijest",
 "answers": [
 {
 "display": "Zlatko Kranjčar",
@@ -25031,7 +25031,8 @@
 {
 "display": "Niko Kovač",
 "aliases": [
-"niko kovac"
+"niko kovac",
+"kovac"
 ],
 "weight": 120
 },
@@ -25047,7 +25048,7 @@
 },
 {
 "slug": "trener-liverpoola",
-"name": "x",
+"name": "Trener Liverpoola",
 "answers": [
 {
 "display": "Arne Slot",
@@ -25167,7 +25168,7 @@
 },
 {
 "slug": "trener-manchester-uniteda",
-"name": "x",
+"name": "Trener Manchester Uniteda",
 "answers": [
 {
 "display": "Erik ten Hag",
@@ -25261,7 +25262,8 @@
 "display": "Louis van Gaal",
 "aliases": [
 "louis van gaal",
-"van gaal"
+"van gaal",
+"gaal"
 ],
 "weight": 151
 },
@@ -25299,7 +25301,7 @@
 },
 {
 "slug": "trener-dinama-zagreb",
-"name": "x",
+"name": "Trener Dinama Zagreb",
 "answers": [
 {
 "display": "Igor Bišćan",
@@ -25484,7 +25486,7 @@
 },
 {
 "slug": "trener-hajduka",
-"name": "x",
+"name": "Trener Hajduka",
 "answers": [
 {
 "display": "Mislav Karoglan",
@@ -25736,7 +25738,7 @@
 },
 {
 "slug": "ruski-nogometni-klub",
-"name": "x",
+"name": "Ruski nogometni klub",
 "answers": [
 {
 "display": "Krasnodar",
@@ -25924,7 +25926,7 @@
 },
 {
 "slug": "grcki-nogometni-klub",
-"name": "x",
+"name": "Grčki nogometni klub",
 "answers": [
 {
 "display": "OFI Kreta",
@@ -26077,7 +26079,7 @@
 },
 {
 "slug": "austrijski-nogometni-klub",
-"name": "x",
+"name": "Austrijski nogometni klub",
 "answers": [
 {
 "display": "Admira Wacker",
@@ -26237,7 +26239,7 @@
 },
 {
 "slug": "svicarski-nogometni-klub",
-"name": "x",
+"name": "Švicarski nogometni klub",
 "answers": [
 {
 "display": "Sion",
@@ -26389,7 +26391,7 @@
 },
 {
 "slug": "bugarski-nogometni-klub",
-"name": "x",
+"name": "Bugarski nogometni klub",
 "answers": [
 {
 "display": "Cherno More Varna",
@@ -26566,7 +26568,7 @@
 },
 {
 "slug": "ukrajinski-nogometni-klub",
-"name": "x",
+"name": "Ukrajinski nogometni klub",
 "answers": [
 {
 "display": "Vorskla Poltava",
@@ -26762,7 +26764,7 @@
 },
 {
 "slug": "slovenski-nogometni-klub",
-"name": "x",
+"name": "Slovenski nogometni klub",
 "answers": [
 {
 "display": "Gorica",
@@ -26933,7 +26935,7 @@
 },
 {
 "slug": "poljski-nogometni-klub",
-"name": "x",
+"name": "Poljski nogometni klub",
 "answers": [
 {
 "display": "Jagiellonia Białystok",
@@ -27091,7 +27093,7 @@
 },
 {
 "slug": "madarski-nogometni-klub",
-"name": "x",
+"name": "Mađarski nogometni klub",
 "answers": [
 {
 "display": "Ferencváros",
@@ -27271,7 +27273,7 @@
 },
 {
 "slug": "rumunjski-nogometni-klub",
-"name": "x",
+"name": "Rumunjski nogometni klub",
 "answers": [
 {
 "display": "FCSB",
@@ -27470,7 +27472,7 @@
 },
 {
 "slug": "meksicki-nogometni-klub",
-"name": "x",
+"name": "Meksički nogometni klub",
 "answers": [
 {
 "display": "Toluca",
@@ -27651,7 +27653,7 @@
 },
 {
 "slug": "ceski-nogometni-klub",
-"name": "x",
+"name": "Češki nogometni klub",
 "answers": [
 {
 "display": "Bohemians 1905",
@@ -27822,7 +27824,7 @@
 },
 {
 "slug": "bosanskohercegovacki-nogometni-klub",
-"name": "x",
+"name": "Bosanskohercegovački nogometni klub",
 "answers": [
 {
 "display": "Sloboda Tuzla",
@@ -27995,7 +27997,7 @@
 },
 {
 "slug": "belgijski-nogometni-klub",
-"name": "x",
+"name": "Belgijski nogometni klub",
 "answers": [
 {
 "display": "Charleroi",
@@ -28190,7 +28192,7 @@
 },
 {
 "slug": "nizozemski-nogometni-klub",
-"name": "x",
+"name": "Nizozemski nogometni klub",
 "answers": [
 {
 "display": "Heerenveen",
@@ -28389,7 +28391,7 @@
 },
 {
 "slug": "skotski-nogometni-klub",
-"name": "x",
+"name": "Škotski nogometni klub",
 "answers": [
 {
 "display": "Motherwell",
@@ -28591,7 +28593,7 @@
 },
 {
 "slug": "turski-nogometni-klub",
-"name": "x",
+"name": "Turski nogometni klub",
 "answers": [
 {
 "display": "Konyaspor",
@@ -28784,7 +28786,7 @@
 },
 {
 "slug": "portugalski-nogometni-klub",
-"name": "x",
+"name": "Portugalski nogometni klub",
 "answers": [
 {
 "display": "Estoril",
@@ -29010,7 +29012,7 @@
 },
 {
 "slug": "argentinski-nogometni-klub",
-"name": "x",
+"name": "Argentinski nogometni klub",
 "answers": [
 {
 "display": "Newell's Old Boys",
@@ -29232,7 +29234,7 @@
 },
 {
 "slug": "brazilski-nogometni-klub",
-"name": "x",
+"name": "Brazilski nogometni klub",
 "answers": [
 {
 "display": "Internacional",
@@ -29462,7 +29464,7 @@
 },
 {
 "slug": "americki-nogometni-klub",
-"name": "x",
+"name": "Američki nogometni klub",
 "answers": [
 {
 "display": "Atlanta United",
@@ -29715,7 +29717,7 @@
 },
 {
 "slug": "francuski-nogometni-klub",
-"name": "x",
+"name": "Francuski nogometni klub",
 "answers": [
 {
 "display": "Rennes",
@@ -29982,7 +29984,7 @@
 },
 {
 "slug": "njemacki-klub",
-"name": "x",
+"name": "Njemački nogometni klub",
 "answers": [
 {
 "display": "RB Leipzig",
@@ -30339,7 +30341,7 @@
 },
 {
 "slug": "spanjolski-klub",
-"name": "x",
+"name": "Španjolski nogometni klub",
 "answers": [
 {
 "display": "Real Betis",
@@ -30644,7 +30646,7 @@
 },
 {
 "slug": "talijanski-klub",
-"name": "x",
+"name": "Talijanski nogometni klub",
 "answers": [
 {
 "display": "Atalanta",
@@ -30997,7 +30999,7 @@
 },
 {
 "slug": "srpski-nogometni-klub",
-"name": "x",
+"name": "Srpski nogometni klub",
 "answers": [
 {
 "display": "Mačva Šabac",
@@ -31205,7 +31207,7 @@
 },
 {
 "slug": "danski-svedski-ili-norveski-klub",
-"name": "x",
+"name": "Danski, švedski ili norveški klub",
 "answers": [
 {
 "display": "Malmö FF",
@@ -31507,7 +31509,7 @@
 },
 {
 "slug": "nogometni-stadion-u-hrvatskoj",
-"name": "x",
+"name": "Nogometni stadion u Hrvatskoj",
 "answers": [
 {
 "display": "Stadion Park mladeži",
@@ -31631,7 +31633,7 @@
 },
 {
 "slug": "nogometni-stadion-u-italiji",
-"name": "x",
+"name": "Nogometni stadion u Italiji",
 "answers": [
 {
 "display": "Stadio Renato Dall'Ara",
@@ -31927,7 +31929,7 @@
 },
 {
 "slug": "nogometni-stadion-u-njemackoj",
-"name": "x",
+"name": "Nogometni stadion u Njemačkoj",
 "answers": [
 {
 "display": "Borussia-Park",
@@ -32169,7 +32171,7 @@
 },
 {
 "slug": "nogometni-stadion-u-spanjolskoj",
-"name": "x",
+"name": "Nogometni stadion u Španjolskoj",
 "answers": [
 {
 "display": "Estadio de la Cerámica",
@@ -32487,7 +32489,7 @@
 },
 {
 "slug": "nogometni-stadion-u-engleskoj",
-"name": "x",
+"name": "Nogometni stadion u Engleskoj",
 "answers": [
 {
 "display": "Tottenham Hotspur Stadium",
@@ -32833,7 +32835,7 @@
 },
 {
 "slug": "juznoamericki-nogometni-stadion",
-"name": "x",
+"name": "Južnoamerički nogometni stadion",
 "answers": [
 {
 "display": "Estadio Nacional Lima",
@@ -33136,7 +33138,7 @@
 },
 {
 "slug": "nogometni-stadion",
-"name": "x",
+"name": "Nogometni stadion",
 "answers": [
 {
 "display": "Stade Vélodrome",
@@ -33852,7 +33854,7 @@
 },
 {
 "slug": "bosanskohercegovacki-nogometas",
-"name": "x",
+"name": "Bosanskohercegovački nogometaš",
 "answers": [
 {
 "display": "Vedad Ibišević",
@@ -34116,7 +34118,8 @@
 {
 "display": "Blaž Sliškovič",
 "aliases": [
-"blaz sliskovic"
+"blaz sliskovic",
+"sliskovic"
 ],
 "weight": 121
 },
@@ -34211,7 +34214,7 @@
 },
 {
 "slug": "turski-nogometas",
-"name": "x",
+"name": "Turski nogometaš",
 "answers": [
 {
 "display": "Yusuf Yazıcı",
@@ -34456,7 +34459,8 @@
 "display": "Rüştü Reçber",
 "aliases": [
 "rustu recber",
-"rustu"
+"rustu",
+"recber"
 ],
 "weight": 128
 },
@@ -34464,7 +34468,8 @@
 "display": "Emre Belözoğlu",
 "aliases": [
 "emre belozoglu",
-"emre"
+"emre",
+"belozoglu"
 ],
 "weight": 124
 },
@@ -34472,7 +34477,8 @@
 "display": "Arda Turan",
 "aliases": [
 "arda turan",
-"arda"
+"arda",
+"turan"
 ],
 "weight": 121
 },
@@ -34488,7 +34494,8 @@
 "display": "İlhan Mansız",
 "aliases": [
 "ilhan mans z",
-"mansiz"
+"mansiz",
+"mans z"
 ],
 "weight": 114
 },
@@ -34512,7 +34519,8 @@
 "display": "Ferdi Kadıoğlu",
 "aliases": [
 "ferdi kad oglu",
-"kadioglu"
+"kadioglu",
+"kad oglu"
 ],
 "weight": 106
 },
@@ -34527,7 +34535,8 @@
 {
 "display": "Mehmet Zeki Çelik",
 "aliases": [
-"mehmet zeki celik"
+"mehmet zeki celik",
+"celik"
 ],
 "weight": 101
 },
@@ -34551,7 +34560,8 @@
 "display": "Hami Mandıralı",
 "aliases": [
 "hami mand ral",
-"mandirali"
+"mandirali",
+"mand ral"
 ],
 "weight": 95
 },
@@ -34567,7 +34577,8 @@
 "display": "Lefter Küçükandonyadis",
 "aliases": [
 "lefter kucukandonyadis",
-"lefter"
+"lefter",
+"kucukandonyadis"
 ],
 "weight": 91
 }
@@ -34575,7 +34586,7 @@
 },
 {
 "slug": "urugvajski-nogometas",
-"name": "x",
+"name": "Urugvajski nogometaš",
 "answers": [
 {
 "display": "Federico Valverde",
@@ -34923,7 +34934,8 @@
 "display": "Egidio Arévalo Ríos",
 "aliases": [
 "egidio arevalo rios",
-"arevalo rios"
+"arevalo rios",
+"rios"
 ],
 "weight": 91
 },
@@ -34986,7 +34998,7 @@
 },
 {
 "slug": "svedski-nogometas",
-"name": "x",
+"name": "Švedski nogometaš",
 "answers": [
 {
 "display": "Alexander Isak",
@@ -35390,7 +35402,7 @@
 },
 {
 "slug": "svicarski-nogometas",
-"name": "x",
+"name": "Švicarski nogometaš",
 "answers": [
 {
 "display": "Denis Zakaria",
@@ -35730,7 +35742,7 @@
 },
 {
 "slug": "belgijski-nogometas",
-"name": "x",
+"name": "Belgijski nogometaš",
 "answers": [
 {
 "display": "Romelu Lukaku",
@@ -36056,7 +36068,8 @@
 "display": "Wilfried Van Moer",
 "aliases": [
 "wilfried van moer",
-"van moer"
+"van moer",
+"moer"
 ],
 "weight": 107
 },
@@ -36072,7 +36085,8 @@
 "display": "Gilles De Bilde",
 "aliases": [
 "gilles de bilde",
-"de bilde"
+"de bilde",
+"bilde"
 ],
 "weight": 103
 },
@@ -36080,7 +36094,8 @@
 "display": "Daniel Van Buyten",
 "aliases": [
 "daniel van buyten",
-"van buyten"
+"van buyten",
+"buyten"
 ],
 "weight": 101
 },
@@ -36096,7 +36111,7 @@
 },
 {
 "slug": "danski-nogometas",
-"name": "x",
+"name": "Danski nogometaš",
 "answers": [
 {
 "display": "Christian Eriksen",
@@ -36451,7 +36466,8 @@
 {
 "display": "Lars Olsen",
 "aliases": [
-"lars olsen"
+"lars olsen",
+"olsen"
 ],
 "weight": 101
 },
@@ -36467,7 +36483,7 @@
 },
 {
 "slug": "kolumbijski-nogometas",
-"name": "x",
+"name": "Kolumbijski nogometaš",
 "answers": [
 {
 "display": "James Rodríguez",
@@ -36822,7 +36838,7 @@
 },
 {
 "slug": "velski-nogometas",
-"name": "x",
+"name": "Velški nogometaš",
 "answers": [
 {
 "display": "Ben Davies",
@@ -37116,7 +37132,8 @@
 {
 "display": "Tyler Roberts",
 "aliases": [
-"tyler roberts"
+"tyler roberts",
+"roberts"
 ],
 "weight": 116
 },
@@ -37146,7 +37163,8 @@
 {
 "display": "Ian Walsh",
 "aliases": [
-"ian walsh"
+"ian walsh",
+"walsh"
 ],
 "weight": 106
 },
@@ -37201,7 +37219,7 @@
 },
 {
 "slug": "poljski-nogometas",
-"name": "x",
+"name": "Poljski nogometaš",
 "answers": [
 {
 "display": "Piotr Zieliński",
@@ -37632,7 +37650,7 @@
 },
 {
 "slug": "srpski-nogometas",
-"name": "x",
+"name": "Srpski nogometaš",
 "answers": [
 {
 "display": "Dušan Tadić",
@@ -37913,7 +37931,8 @@
 "display": "Albert Nađ",
 "aliases": [
 "albert nad",
-"nadj"
+"nadj",
+"nad"
 ],
 "weight": 109
 },
@@ -38041,7 +38060,7 @@
 },
 {
 "slug": "slovenski-nogometas",
-"name": "x",
+"name": "Slovenski nogometaš",
 "answers": [
 {
 "display": "Jan Oblak",
@@ -38265,7 +38284,8 @@
 "display": "Adam Gnezda Čerin",
 "aliases": [
 "adam gnezda cerin",
-"gnezda cerin"
+"gnezda cerin",
+"cerin"
 ],
 "weight": 149
 },
@@ -38440,7 +38460,7 @@
 },
 {
 "slug": "skotski-nogometas",
-"name": "x",
+"name": "Škotski nogometaš",
 "answers": [
 {
 "display": "Andy Robertson",
@@ -38926,7 +38946,7 @@
 },
 {
 "slug": "igrac-osijeka-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Osijeka (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Ante Majstorović",
@@ -39225,7 +39245,7 @@
 },
 {
 "slug": "igrac-rijeke-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Rijeke (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Ivan Močinić",
@@ -39508,7 +39528,7 @@
 },
 {
 "slug": "igrac-hajduka-split-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Hajduka Split (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Mijo Caktaš",
@@ -40031,7 +40051,7 @@
 },
 {
 "slug": "igrac-real-madrida-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Real Madrida (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Marc Cucurella",
@@ -40164,14 +40184,16 @@
 {
 "display": "Zinedine Zidane",
 "aliases": [
-"zinedine zidane"
+"zinedine zidane",
+"zidane"
 ],
 "weight": 196
 },
 {
 "display": "Luka Modrić",
 "aliases": [
-"luka modric"
+"luka modric",
+"modric"
 ],
 "weight": 186
 },
@@ -40185,28 +40207,32 @@
 {
 "display": "Sergio Ramos",
 "aliases": [
-"sergio ramos"
+"sergio ramos",
+"ramos"
 ],
 "weight": 168
 },
 {
 "display": "Karim Benzema",
 "aliases": [
-"karim benzema"
+"karim benzema",
+"benzema"
 ],
 "weight": 160
 },
 {
 "display": "Iker Casillas",
 "aliases": [
-"iker casillas"
+"iker casillas",
+"casillas"
 ],
 "weight": 153
 },
 {
 "display": "Roberto Carlos",
 "aliases": [
-"roberto carlos"
+"roberto carlos",
+"carlos"
 ],
 "weight": 147
 },
@@ -40221,21 +40247,24 @@
 {
 "display": "David Beckham",
 "aliases": [
-"david beckham"
+"david beckham",
+"beckham"
 ],
 "weight": 136
 },
 {
 "display": "Gareth Bale",
 "aliases": [
-"gareth bale"
+"gareth bale",
+"bale"
 ],
 "weight": 131
 },
 {
 "display": "Toni Kroos",
 "aliases": [
-"toni kroos"
+"toni kroos",
+"kroos"
 ],
 "weight": 126
 },
@@ -40265,7 +40294,8 @@
 "display": "Alfredo Di Stéfano",
 "aliases": [
 "alfredo di stefano",
-"di stefano"
+"di stefano",
+"stefano"
 ],
 "weight": 110
 },
@@ -40288,7 +40318,8 @@
 {
 "display": "Fernando Hierro",
 "aliases": [
-"fernando hierro"
+"fernando hierro",
+"hierro"
 ],
 "weight": 100
 },
@@ -40310,14 +40341,16 @@
 {
 "display": "Hugo Sánchez",
 "aliases": [
-"hugo sanchez"
+"hugo sanchez",
+"sanchez"
 ],
 "weight": 92
 },
 {
 "display": "Fabio Cannavaro",
 "aliases": [
-"fabio cannavaro"
+"fabio cannavaro",
+"cannavaro"
 ],
 "weight": 90
 },
@@ -40339,7 +40372,8 @@
 {
 "display": "Xabi Alonso",
 "aliases": [
-"xabi alonso"
+"xabi alonso",
+"alonso"
 ],
 "weight": 83
 },
@@ -40355,7 +40389,8 @@
 "display": "Ángel Di María",
 "aliases": [
 "angel di maria",
-"di maria"
+"di maria",
+"maria"
 ],
 "weight": 79
 },
@@ -40393,7 +40428,8 @@
 "display": "Rafael van der Vaart",
 "aliases": [
 "rafael van der vaart",
-"van der vaart"
+"van der vaart",
+"vaart"
 ],
 "weight": 71
 },
@@ -40409,14 +40445,16 @@
 "display": "Ruud van Nistelrooy",
 "aliases": [
 "ruud van nistelrooy",
-"van nistelrooy"
+"van nistelrooy",
+"nistelrooy"
 ],
 "weight": 68
 },
 {
 "display": "Michael Owen",
 "aliases": [
-"michael owen"
+"michael owen",
+"owen"
 ],
 "weight": 67
 },
@@ -40462,7 +40500,8 @@
 {
 "display": "Lucas Vázquez",
 "aliases": [
-"lucas vazquez"
+"lucas vazquez",
+"vazquez"
 ],
 "weight": 60
 },
@@ -40477,7 +40516,8 @@
 "display": "James Rodríguez",
 "aliases": [
 "james rodriguez",
-"james"
+"james",
+"rodriguez"
 ],
 "weight": 58
 },
@@ -40494,7 +40534,8 @@
 "aliases": [
 "vinicius junior",
 "vinicius",
-"vini jr"
+"vini jr",
+"junior"
 ],
 "weight": 56
 },
@@ -40707,7 +40748,8 @@
 "display": "Brahim Díaz",
 "aliases": [
 "brahim diaz",
-"brahim"
+"brahim",
+"diaz"
 ],
 "weight": 38
 },
@@ -40731,7 +40773,7 @@
 },
 {
 "slug": "igrac-barcelone-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Barcelone (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Anthony Gordon",
@@ -40876,7 +40918,8 @@
 {
 "display": "Lionel Messi",
 "aliases": [
-"lionel messi"
+"lionel messi",
+"messi"
 ],
 "weight": 180
 },
@@ -41128,7 +41171,8 @@
 "display": "Frenkie de Jong",
 "aliases": [
 "frenkie de jong",
-"de jong"
+"de jong",
+"jong"
 ],
 "weight": 68
 },
@@ -41183,7 +41227,8 @@
 "display": "Thiago Alcântara",
 "aliases": [
 "thiago alcantara",
-"thiago"
+"thiago",
+"alcantara"
 ],
 "weight": 60
 },
@@ -41198,7 +41243,8 @@
 "display": "Bojan Krkić",
 "aliases": [
 "bojan krkic",
-"bojan"
+"bojan",
+"krkic"
 ],
 "weight": 58
 },
@@ -41213,7 +41259,8 @@
 {
 "display": "Alexis Sánchez",
 "aliases": [
-"alexis sanchez"
+"alexis sanchez",
+"sanchez"
 ],
 "weight": 56
 },
@@ -41315,7 +41362,8 @@
 "display": "Giovanni van Bronckhorst",
 "aliases": [
 "giovanni van bronckhorst",
-"van bronckhorst"
+"van bronckhorst",
+"bronckhorst"
 ],
 "weight": 46
 },
@@ -41345,7 +41393,8 @@
 "display": "Mark van Bommel",
 "aliases": [
 "mark van bommel",
-"van bommel"
+"van bommel",
+"bommel"
 ],
 "weight": 44
 },
@@ -41368,7 +41417,7 @@
 },
 {
 "slug": "igrac-liverpoola-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Liverpoola (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Florian Wirtz",
@@ -41617,7 +41666,8 @@
 "display": "Alisson Becker",
 "aliases": [
 "alisson becker",
-"alisson"
+"alisson",
+"becker"
 ],
 "weight": 106
 },
@@ -41849,7 +41899,8 @@
 {
 "display": "Maxi Rodríguez",
 "aliases": [
-"maxi rodriguez"
+"maxi rodriguez",
+"rodriguez"
 ],
 "weight": 56
 },
@@ -41935,7 +41986,8 @@
 {
 "display": "Luis Díaz",
 "aliases": [
-"luis diaz"
+"luis diaz",
+"diaz"
 ],
 "weight": 47
 },
@@ -41967,7 +42019,8 @@
 "display": "Alexis Mac Allister",
 "aliases": [
 "alexis mac allister",
-"mac allister"
+"mac allister",
+"allister"
 ],
 "weight": 45
 },
@@ -41999,14 +42052,16 @@
 "display": "Lucas Leiva",
 "aliases": [
 "lucas leiva",
-"lucas"
+"lucas",
+"leiva"
 ],
 "weight": 42
 },
 {
 "display": "Mark Gonzalez",
 "aliases": [
-"mark gonzalez"
+"mark gonzalez",
+"gonzalez"
 ],
 "weight": 42
 },
@@ -42086,7 +42141,7 @@
 },
 {
 "slug": "igrac-manchester-uniteda-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Manchester Uniteda (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Bryan Mbeumo",
@@ -42320,7 +42375,8 @@
 {
 "display": "Bruno Fernandes",
 "aliases": [
-"bruno fernandes"
+"bruno fernandes",
+"fernandes"
 ],
 "weight": 113
 },
@@ -42375,7 +42431,8 @@
 "display": "Edwin van der Sar",
 "aliases": [
 "edwin van der sar",
-"van der sar"
+"van der sar",
+"sar"
 ],
 "weight": 92
 },
@@ -42383,7 +42440,8 @@
 "display": "Ruud van Nistelrooy",
 "aliases": [
 "ruud van nistelrooy",
-"van nistelrooy"
+"van nistelrooy",
+"nistelrooy"
 ],
 "weight": 90
 },
@@ -42455,7 +42513,8 @@
 "display": "Robin van Persie",
 "aliases": [
 "robin van persie",
-"van persie"
+"van persie",
+"persie"
 ],
 "weight": 72
 },
@@ -42503,7 +42562,8 @@
 "display": "Ángel Di María",
 "aliases": [
 "angel di maria",
-"di maria"
+"di maria",
+"maria"
 ],
 "weight": 64
 },
@@ -42552,7 +42612,8 @@
 "display": "Park Ji-sung",
 "aliases": [
 "park ji sung",
-"park"
+"park",
+"ji sung"
 ],
 "weight": 58
 },
@@ -42600,7 +42661,8 @@
 "display": "David de Gea",
 "aliases": [
 "david de gea",
-"de gea"
+"de gea",
+"gea"
 ],
 "weight": 52
 },
@@ -42663,7 +42725,8 @@
 {
 "display": "Lisandro Martínez",
 "aliases": [
-"lisandro martinez"
+"lisandro martinez",
+"martinez"
 ],
 "weight": 46
 },
@@ -42814,7 +42877,7 @@
 },
 {
 "slug": "igrac-arsenala-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Arsenala (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Piero Hincapié",
@@ -43089,7 +43152,8 @@
 "display": "Robin van Persie",
 "aliases": [
 "robin van persie",
-"van persie"
+"van persie",
+"persie"
 ],
 "weight": 98
 },
@@ -43112,7 +43176,8 @@
 {
 "display": "Alexis Sánchez",
 "aliases": [
-"alexis sanchez"
+"alexis sanchez",
+"sanchez"
 ],
 "weight": 90
 },
@@ -43240,7 +43305,8 @@
 "display": "Gabriel Magalhães",
 "aliases": [
 "gabriel magalhaes",
-"gabriel"
+"gabriel",
+"magalhaes"
 ],
 "weight": 63
 },
@@ -43304,7 +43370,8 @@
 "display": "Emile Smith Rowe",
 "aliases": [
 "emile smith rowe",
-"smith rowe"
+"smith rowe",
+"rowe"
 ],
 "weight": 55
 },
@@ -43374,7 +43441,8 @@
 "display": "Gilberto Silva",
 "aliases": [
 "gilberto silva",
-"gilberto"
+"gilberto",
+"silva"
 ],
 "weight": 48
 },
@@ -43517,7 +43585,7 @@
 },
 {
 "slug": "igrac-chelseaja-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Chelseaja (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Emmanuel Emegha",
@@ -43750,7 +43818,8 @@
 "display": "Roberto Di Matteo",
 "aliases": [
 "roberto di matteo",
-"di matteo"
+"di matteo",
+"matteo"
 ],
 "weight": 111
 },
@@ -44121,7 +44190,8 @@
 "display": "Kepa Arrizabalaga",
 "aliases": [
 "kepa arrizabalaga",
-"kepa"
+"kepa",
+"arrizabalaga"
 ],
 "weight": 43
 },
@@ -44199,14 +44269,16 @@
 {
 "display": "Joao Felix",
 "aliases": [
-"joao felix"
+"joao felix",
+"felix"
 ],
 "weight": 38
 },
 {
 "display": "Ruud Gullit",
 "aliases": [
-"ruud gullit"
+"ruud gullit",
+"gullit"
 ],
 "weight": 38
 },
@@ -44277,7 +44349,8 @@
 "display": "Tiago Mendes",
 "aliases": [
 "tiago mendes",
-"tiago"
+"tiago",
+"mendes"
 ],
 "weight": 34
 },
@@ -44301,14 +44374,16 @@
 "display": "Asier Del Horno",
 "aliases": [
 "asier del horno",
-"del horno"
+"del horno",
+"horno"
 ],
 "weight": 33
 },
 {
 "display": "Andriy Shevchenko",
 "aliases": [
-"andriy shevchenko"
+"andriy shevchenko",
+"shevchenko"
 ],
 "weight": 33
 }
@@ -44316,7 +44391,7 @@
 },
 {
 "slug": "igrac-manchester-cityja-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Manchester Cityja (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Antoine Semenyo",
@@ -44448,7 +44523,8 @@
 "display": "Kevin De Bruyne",
 "aliases": [
 "kevin de bruyne",
-"de bruyne"
+"de bruyne",
+"bruyne"
 ],
 "weight": 199
 },
@@ -44850,7 +44926,8 @@
 {
 "display": "Nicolas Anelka",
 "aliases": [
-"nicolas anelka"
+"nicolas anelka",
+"anelka"
 ],
 "weight": 51
 },
@@ -44961,7 +45038,8 @@
 "display": "Roque Santa Cruz",
 "aliases": [
 "roque santa cruz",
-"santa cruz"
+"santa cruz",
+"cruz"
 ],
 "weight": 42
 }
@@ -44969,7 +45047,7 @@
 },
 {
 "slug": "igrac-bayerna-iz-munchena-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Bayerna iz Münchena (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Michael Olise",
@@ -45387,14 +45465,16 @@
 "display": "Thiago Alcântara",
 "aliases": [
 "thiago alcantara",
-"thiago"
+"thiago",
+"alcantara"
 ],
 "weight": 73
 },
 {
 "display": "Javi Martínez",
 "aliases": [
-"javi martinez"
+"javi martinez",
+"martinez"
 ],
 "weight": 72
 },
@@ -45409,7 +45489,8 @@
 {
 "display": "Douglas Costa",
 "aliases": [
-"douglas costa"
+"douglas costa",
+"costa"
 ],
 "weight": 69
 },
@@ -45448,7 +45529,8 @@
 {
 "display": "Zé Roberto",
 "aliases": [
-"ze roberto"
+"ze roberto",
+"roberto"
 ],
 "weight": 64
 },
@@ -45518,7 +45600,8 @@
 {
 "display": "Paulo Sérgio",
 "aliases": [
-"paulo sergio"
+"paulo sergio",
+"sergio"
 ],
 "weight": 56
 },
@@ -45534,7 +45617,8 @@
 "display": "Mark van Bommel",
 "aliases": [
 "mark van bommel",
-"van bommel"
+"van bommel",
+"bommel"
 ],
 "weight": 54
 },
@@ -45542,7 +45626,8 @@
 "display": "Daniel van Buyten",
 "aliases": [
 "daniel van buyten",
-"van buyten"
+"van buyten",
+"buyten"
 ],
 "weight": 53
 },
@@ -45550,7 +45635,8 @@
 "display": "Hamit Altıntop",
 "aliases": [
 "hamit alt ntop",
-"altintop"
+"altintop",
+"alt ntop"
 ],
 "weight": 53
 },
@@ -45581,7 +45667,8 @@
 "display": "Matthijs de Ligt",
 "aliases": [
 "matthijs de ligt",
-"de ligt"
+"de ligt",
+"ligt"
 ],
 "weight": 50
 },
@@ -45597,7 +45684,8 @@
 "display": "Kim Min-jae",
 "aliases": [
 "kim min jae",
-"kim"
+"kim",
+"min jae"
 ],
 "weight": 49
 }
@@ -45605,7 +45693,7 @@
 },
 {
 "slug": "igrac-paris-saint-germaina-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Paris Saint-Germaina (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Khvicha Kvaratskhelia",
@@ -45821,7 +45909,8 @@
 "display": "Ángel Di María",
 "aliases": [
 "angel di maria",
-"di maria"
+"di maria",
+"maria"
 ],
 "weight": 135
 },
@@ -45986,7 +46075,8 @@
 {
 "display": "Zoumana Camara",
 "aliases": [
-"zoumana camara"
+"zoumana camara",
+"camara"
 ],
 "weight": 80
 },
@@ -46132,7 +46222,8 @@
 {
 "display": "Youri Djorkaeff",
 "aliases": [
-"youri djorkaeff"
+"youri djorkaeff",
+"djorkaeff"
 ],
 "weight": 58
 },
@@ -46195,7 +46286,7 @@
 },
 {
 "slug": "igrac-juventusa-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Juventusa (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Kenan Yıldız",
@@ -46362,7 +46453,8 @@
 "display": "Alessandro Del Piero",
 "aliases": [
 "alessandro del piero",
-"del piero"
+"del piero",
+"piero"
 ],
 "weight": 154
 },
@@ -46706,7 +46798,8 @@
 {
 "display": "Douglas Costa",
 "aliases": [
-"douglas costa"
+"douglas costa",
+"costa"
 ],
 "weight": 53
 },
@@ -46753,7 +46846,8 @@
 {
 "display": "Alex Sandro",
 "aliases": [
-"alex sandro"
+"alex sandro",
+"sandro"
 ],
 "weight": 48
 },
@@ -46769,7 +46863,8 @@
 "display": "Matthijs de Ligt",
 "aliases": [
 "matthijs de ligt",
-"de ligt"
+"de ligt",
+"ligt"
 ],
 "weight": 47
 },
@@ -46887,7 +46982,7 @@
 },
 {
 "slug": "igrac-intera-sadasnji-ili-bivsi",
-"name": "x",
+"name": "Igrač Intera (sadašnji ili bivši)",
 "answers": [
 {
 "display": "Manuel Akanji",
@@ -47099,7 +47194,8 @@
 {
 "display": "Júlio César",
 "aliases": [
-"julio cesar"
+"julio cesar",
+"cesar"
 ],
 "weight": 139
 },
@@ -47177,7 +47273,8 @@
 {
 "display": "Alexis Sánchez",
 "aliases": [
-"alexis sanchez"
+"alexis sanchez",
+"sanchez"
 ],
 "weight": 103
 },
@@ -47335,7 +47432,8 @@
 {
 "display": "Fabio Cannavaro",
 "aliases": [
-"fabio cannavaro"
+"fabio cannavaro",
+"cannavaro"
 ],
 "weight": 68
 },
@@ -47365,14 +47463,16 @@
 {
 "display": "Clarence Seedorf",
 "aliases": [
-"clarence seedorf"
+"clarence seedorf",
+"seedorf"
 ],
 "weight": 64
 },
 {
 "display": "Edgar Davids",
 "aliases": [
-"edgar davids"
+"edgar davids",
+"davids"
 ],
 "weight": 63
 },
