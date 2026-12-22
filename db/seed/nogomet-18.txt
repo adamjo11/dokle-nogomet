@@ -1,0 +1,263 @@
+# Dopune (batch 6): sastavi 2026./27. (drugi krug) i nove kategorije.
+@igrac-atletico-madrida-sadasnji-ili-bivsi | x
+Julián Álvarez
+Álex Baena
+Ademola Lookman
+Cristian Romero
+Álex Grimaldo
+Jonathan David
+Morten Hjulmand
+Lee Kang-in
+Johnny Cardoso
+Pablo Barrios
+Marc Pubill
+Alexander Sørloth
+Giuliano Simeone
+Robin Le Normand
+Dávid Hancko
+Jan Oblak
+Juan Musso
+Antoine Griezmann
+José Giménez
+Nahuel Molina
+Thomas Lemar
+Clément Lenglet
+@igrac-borussije-dortmund-sadasnji-ili-bivsi | x
+Jobe Bellingham
+Felix Nmecha
+Serhou Guirassy
+Maximilian Beier
+Carney Chukwuemeka
+Ethan Nwaneri
+Konstantinos Karetsas
+Fábio Silva
+Joey Veerman
+Giannis Konstantelias
+Waldemar Anton
+Nico Schlotterbeck
+Ramy Bensebaini
+Gregor Kobel
+Emre Can
+Daniel Svensson
+Julian Ryerson
+Marcel Sabitzer
+Julian Brandt
+Niklas Süle
+Karim Adeyemi
+Yan Couto
+@igrac-rome-sadasnji-ili-bivsi | x
+Donyell Malen
+Santiago Castro
+Konstantinos Koulierakis
+Nahuel Molina
+Rodrigo Mora
+Marten de Roon
+Leonardo Balerdi
+Mile Svilar
+Evan Ndicka
+Mario Hermoso
+Gianluca Mancini
+Manu Koné
+Lorenzo Pellegrini
+Bryan Cristante
+Paulo Dybala
+Matías Soulé
+Niccolò Pisilli
+Artem Dovbyk
+Evan Ferguson
+Angeliño
+@igrac-napolija-sadasnji-ili-bivsi | x
+Kevin De Bruyne
+Scott McTominay
+Rasmus Højlund
+Noa Lang
+Alisson Santos
+Vanja Milinković-Savić
+Benoît Badiashile
+Sam Beukema
+Leonardo Spinazzola
+Billy Gilmour
+Alessandro Buongiorno
+David Neres
+Matteo Politano
+Lorenzo Lucca
+Stanislav Lobotka
+Giovanni Di Lorenzo
+Romelu Lukaku
+Antonio Vergara
+Amir Rrahmani
+Alex Meret
+@igrac-ac-milana-sadasnji-ili-bivsi | x
+Luka Modrić
+Adrien Rabiot
+Christian Pulisic
+Gonçalo Ramos
+Mario Gila
+Ardon Jashari
+Samuel Chukwueze
+Yunus Musah
+Francesco Camarda
+Ruben Loftus-Cheek
+Mike Maignan
+Fikayo Tomori
+Strahinja Pavlović
+Matteo Gabbia
+Davide Bartesaghi
+Alexis Saelemaekers
+Pervis Estupiñán
+Rafael Leão
+Santiago Giménez
+Christopher Nkunku
+Youssouf Fofana
+Álvaro Morata
+@igrac-evertona-sadasnji-ili-bivsi | x
+Jack Grealish
+Brennan Johnson
+Thierno Barry
+Kiernan Dewsbury-Hall
+Jordan Pickford
+Jarrad Branthwaite
+James Tarkowski
+Jake O'Brien
+Vitaliy Mykolenko
+Charly Alcaraz
+Tyler Dibling
+Hayden Hackney
+Merlin Röhl
+James Garner
+Christian Nørgaard
+Iliman Ndiaye
+Dwight McNeil
+Idrissa Gueye
+@igrac-aston-ville-sadasnji-ili-bivsi | x
+Leon Goretzka
+Nicolas Jackson
+Alejandro Garnacho
+João Gomes
+Johan Manzambi
+Zion Suzuki
+Matteo Ruggeri
+Victor Lindelöf
+Tammy Abraham
+Aaron Wan-Bissaka
+Amadou Onana
+Boubacar Kamara
+John McGinn
+Morgan Rogers
+Ollie Watkins
+Emiliano Martínez
+Ezri Konsa
+Youri Tielemans
+@igrac-west-hama-sadasnji-ili-bivsi | x
+Jarrod Bowen
+Tomáš Souček
+Edson Álvarez
+Arne Engels
+Joël Piroe
+Manor Solomon
+Joël Veltman
+Mads Hermansen
+Alphonse Areola
+Konstantinos Mavropanos
+Taty Castellanos
+Maxwel Cornet
+Callum Wilson
+James Ward-Prowse
+Niclas Füllkrug
+Crysencio Summerville
+Mateus Fernandes
+@@Igrač Leicestera (sadašnji ili bivši) | person
+Jamie Vardy
+Riyad Mahrez
+N'Golo Kanté
+Kasper Schmeichel
+Wes Morgan
+Robert Huth
+Danny Drinkwater
+Christian Fuchs
+Marc Albrighton
+Shinji Okazaki
+Leonardo Ulloa
+Danny Simpson
+Jeffrey Schlupp
+Demarai Gray
+James Maddison
+Harvey Barnes
+Youri Tielemans
+Wilfred Ndidi
+Ben Chilwell
+Kelechi Iheanacho
+James Justin
+Jonny Evans
+Çağlar Söyüncü
+Harry Maguire
+Ayoze Pérez
+Patson Daka
+Gary Lineker
+Emile Heskey
+Muzzy Izzet
+@@Igrač Atalante (sadašnji ili bivši) | person
+Papu Gómez
+Josip Iličić
+Duván Zapata
+Robin Gosens
+Hans Hateboer
+Marten de Roon
+Remo Freuler
+Teun Koopmeiners
+Ademola Lookman
+Mateo Retegui
+Gianluca Scamacca
+Éderson
+Mario Pašalić
+Luis Muriel
+Rafael Tolói
+Berat Djimsiti
+Pierluigi Gollini
+Marco Carnesecchi
+Sead Kolašinac
+Davide Zappacosta
+Franck Kessié
+Andrea Conti
+Mattia Caldara
+Alessandro Bastoni
+Roberto Gagliardini
+Bryan Cristante
+Musa Barrow
+Jérémie Boga
+Giorgio Scalvini
+Charles De Ketelaere
+Rasmus Højlund
+Gian Piero Gasperini
+@@Igrač Fenerbahçea (sadašnji ili bivši) | person
+Alex de Souza
+Emre Belözoğlu
+Roberto Carlos
+Nicolas Anelka
+Dirk Kuyt
+Robin van Persie
+Diego Lugano
+Mehmet Topal
+Volkan Demirel
+Mesut Özil
+Edin Džeko
+Fred
+Dušan Tadić
+Enner Valencia
+Filip Kostić
+İsmail Yüksek
+Cengiz Ünder
+Youssef En-Nesyri
+Sofyan Amrabat
+Alexander Djiku
+Bright Osayi-Samuel
+Sebastian Szymański
+Jhon Durán
+Milan Škriniar
+Anderson Talisca
+Moussa Sow
+Raul Meireles
+Bruno Alves
+Joseph Yobo
+Mateja Kežman
+Deivid
