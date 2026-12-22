@@ -956,7 +956,7 @@ create index if not exists clue_plays_date_idx on clue_plays (play_date, won);
 create or replace function clue_player_of(p_date date) returns int
 language sql stable as $$
   select id from players
-   where active and id <> career_player_of(p_date)
+   where active and id <> (select career_player_of(p_date))
    order by md5('g' || id::text || p_date::text) limit 1
 $$;
 -- Nogometni bingo: mreža 3x3 (klub/država x klub/država), u svako polje ide igrač koji zadovoljava oba uvjeta.

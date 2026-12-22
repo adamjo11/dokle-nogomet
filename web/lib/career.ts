@@ -22,25 +22,18 @@ export type CareerState = {
 };
 
 async function ensurePlay(userId: string): Promise<PlayRow & { date: string }> {
-  await q(
-    `insert into career_plays(user_id, play_date, player_id)
-     values ($1, today_hr(), career_player_of(today_hr())) on conflict do nothing`,
-    [userId],
-  );
-  const [r] = await q<PlayRow & { date: string }>(
-    `select player_id, guesses, finished, won, play_date::text as date
-       from career_plays where user_id = $1 and play_date = today_hr()`,
-    [userId],
-  );
-  return r;
+  const sel = `select player_id, guesses, finished, won, play_date::text as date from career_plays where user_id = $1 and play_date = today_hr()`;
+  const [hit] = await q<PlayRow & { date: string }>(sel, [userId]);
+  if (hit) return hit;
+  await q(`insert into career_plays(user_id, play_date, player_id) values ($1, today_hr(), career_player_of(today_hr())) on conflict do nothing`, [userId]);
+  return (await q<PlayRow & { date: string }>(sel, [userId]))[0];
 }
 
-async function streakOf(userId: string): Promise<number> {
+async function streakOf(userId: string, today: string): Promise<number> {
   const r = await q<{ d: string }>(
     "select play_date::text as d from career_plays where user_id = $1 and won order by play_date desc limit 400",
     [userId],
   );
-  const today = (await q<{ t: string }>("select today_hr()::text as t"))[0].t;
   let cur = new Date(today + "T00:00:00Z").getTime();
   let n = 0;
   const days = new Set(r.map((x) => x.d));
@@ -63,18 +56,19 @@ function compare(g: PlayerRow, t: PlayerRow): GuessView {
 
 export async function buildState(userId: string): Promise<CareerState> {
   const play = await ensurePlay(userId);
-  const [target] = await q<PlayerRow>("select id, name, country, position, born, clubs from players where id = $1", [play.player_id]);
-  const gs = play.guesses.length
-    ? await q<PlayerRow>("select id, name, country, position, born, clubs from players where id = any($1::int[])", [play.guesses])
-    : [];
+  const [[target], gs, [stats], streak] = await Promise.all([
+    q<PlayerRow>("select id, name, country, position, born, clubs from players where id = $1", [play.player_id]),
+    play.guesses.length
+      ? q<PlayerRow>("select id, name, country, position, born, clubs from players where id = any($1::int[])", [play.guesses])
+      : Promise.resolve([] as PlayerRow[]),
+    q<{ players: string; solved: string }>(`select count(*) as players, count(*) filter (where won) as solved from career_plays where play_date = today_hr() and finished`),
+    streakOf(userId, play.date),
+  ]);
   const byId = new Map(gs.map((g) => [g.id, g]));
   const guesses = play.guesses.map((id) => compare(byId.get(id)!, target));
   const wrong = guesses.filter((g) => !g.correct).length;
   const shown = play.finished ? target.clubs.length : Math.min(target.clubs.length, 2 + wrong);
   const clubs = target.clubs.map((c, i) => (i < shown ? c : null));
-  const [stats] = await q<{ players: string; solved: string }>(
-    `select count(*) as players, count(*) filter (where won) as solved from career_plays where play_date = today_hr() and finished`,
-  );
   return {
     date: play.date,
     maxGuesses: MAX_GUESSES,
@@ -83,7 +77,7 @@ export async function buildState(userId: string): Promise<CareerState> {
     finished: play.finished,
     won: play.won,
     answer: play.finished ? { name: target.name, country: target.country, position: target.position, born: target.born } : null,
-    streak: await streakOf(userId),
+    streak,
     stats: { players: Number(stats.players), solved: Number(stats.solved) },
   };
 }

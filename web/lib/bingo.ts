@@ -6,13 +6,20 @@ type P = { id: number; name: string; country: string; clubs: string[] };
 
 const matches = (p: P, c: Crit) => (c.kind === "club" ? p.clubs.includes(c.value) : p.country === c.value);
 
-let cache: { at: number; players: P[] } | null = null;
-async function players(): Promise<P[]> {
-  if (cache && Date.now() - cache.at < 10 * 60_000) return cache.players;
+// Indeks klub/država -> skup id-eva igrača (pretraga kandidata bez prolaska kroz sve igrače)
+type Idx = { club: Map<string, Set<number>>; country: Map<string, Set<number>> };
+let cache: { at: number; players: P[]; idx: Idx } | null = null;
+async function load() {
+  if (cache && Date.now() - cache.at < 10 * 60_000) return cache;
   const rows = await q<P>("select id, name, country, clubs from players where active order by id");
-  cache = { at: Date.now(), players: rows };
-  return rows;
+  const idx: Idx = { club: new Map(), country: new Map() };
+  const add = (m: Map<string, Set<number>>, k: string, id: number) => { let s = m.get(k); if (!s) m.set(k, (s = new Set())); s.add(id); };
+  for (const p of rows) { for (const c of p.clubs) add(idx.club, c, p.id); add(idx.country, p.country, p.id); }
+  cache = { at: Date.now(), players: rows, idx };
+  return cache;
 }
+async function players(): Promise<P[]> { return (await load()).players; }
+const setOf = (idx: Idx, c: Crit) => (c.kind === "club" ? idx.club : idx.country).get(c.value) ?? new Set<number>();
 
 function rng(seed: string) {
   let h = 1779033703 ^ seed.length;
@@ -39,9 +46,13 @@ function solvable(cands: number[][]): boolean {
 
 export type Grid = { rows: Crit[]; cols: Crit[] };
 
-export function cellCandidates(all: P[], g: Grid): number[][] {
+export function cellCandidates(idx: Idx, g: Grid): number[][] {
   const out: number[][] = [];
-  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) out.push(all.filter((p) => matches(p, g.rows[r]) && matches(p, g.cols[c])).map((p) => p.id));
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) {
+    const a = setOf(idx, g.rows[r]), b = setOf(idx, g.cols[c]);
+    const [small, big] = a.size <= b.size ? [a, b] : [b, a];
+    out.push([...small].filter((id) => big.has(id)).sort((x, y) => x - y));
+  }
   return out;
 }
 
@@ -49,7 +60,7 @@ const grids = new Map<string, Grid>();
 export async function gridFor(date: string): Promise<Grid> {
   const hit = grids.get(date);
   if (hit) return hit;
-  const all = await players();
+  const { players: all, idx } = await load();
   const clubCount = new Map<string, number>(), countryCount = new Map<string, number>();
   for (const p of all) { for (const c of new Set(p.clubs)) clubCount.set(c, (clubCount.get(c) ?? 0) + 1); countryCount.set(p.country, (countryCount.get(p.country) ?? 0) + 1); }
   const clubs = [...clubCount].filter(([, n]) => n >= 7).map(([c]) => c).sort();
@@ -66,7 +77,7 @@ export async function gridFor(date: string): Promise<Grid> {
     ];
     if (new Set(colCrit.map((c) => c.value)).size < 3) continue;
     const g: Grid = { rows: rowClubs.map((value) => ({ kind: "club" as const, value })), cols: colCrit };
-    const cands = cellCandidates(all, g);
+    const cands = cellCandidates(idx, g);
     const min = Math.min(...cands.map((c) => c.length));
     if (min < 1 || !solvable(cands)) continue;
     const score = Math.min(min, 3) * 100 + cands.reduce((s, c) => s + Math.min(c.length, 4), 0);
@@ -100,7 +111,7 @@ export async function bingoState(userId: string): Promise<BingoState> {
   const cells = play.cells.map((id) => (id ? { name: byId.get(id)?.name ?? "?" } : null));
   let reveal: (string | null)[] | null = null;
   if (play.finished) {
-    const cands = cellCandidates(all, g);
+    const cands = cellCandidates((await load()).idx, g);
     const used = new Set(play.cells.filter(Boolean));
     reveal = play.cells.map((id, i) => {
       if (id) return null;
