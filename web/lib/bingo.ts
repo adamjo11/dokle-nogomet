@@ -76,8 +76,8 @@ async function generateGrid(date: string): Promise<Grid> {
   const { players: all, idx } = await load();
   const clubCount = new Map<string, number>(), countryCount = new Map<string, number>();
   for (const p of all) { for (const c of new Set(p.clubs)) clubCount.set(c, (clubCount.get(c) ?? 0) + 1); countryCount.set(p.country, (countryCount.get(p.country) ?? 0) + 1); }
-  const clubs = [...clubCount].filter(([, n]) => n >= 7).map(([c]) => c).sort();
-  const countries = [...countryCount].filter(([, n]) => n >= 7).map(([c]) => c).sort();
+  const clubs = [...clubCount].filter(([, n]) => n >= 40).map(([c]) => c).sort();
+  const countries = [...countryCount].filter(([, n]) => n >= 30).map(([c]) => c).sort();
   const tagKeys = [...idx.tag].filter(([, set]) => set.size >= 12).map(([k]) => k).sort();
   const rand = rng("bingo:" + date);
   const pick = <T,>(a: T[], n: number) => { const b = [...a]; const o: T[] = []; while (o.length < n && b.length) o.push(b.splice(Math.floor(rand() * b.length), 1)[0]); return o; };
