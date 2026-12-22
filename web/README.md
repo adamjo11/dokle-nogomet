@@ -15,7 +15,12 @@ Provjera: `npm run typecheck` i `npm run build`.
 |---|---|
 | `POST /api/play/start` | započne ili nastavi današnju partiju, vraća stanje |
 | `POST /api/play/answer` | `{pos, answer}` – odgovor na trenutno pitanje; `pos` sprječava dvostruko slanje |
-| `GET /api/leaderboard` | današnja ljestvica |
+| `GET /api/leaderboard`, `GET /api/board` | ljestvice (Do finala / po igri) |
+| `/api/karijera/*`, `/api/igrac/*` | igre Pogodi karijeru i Pogodi igrača |
+| `POST /api/bingo/start`, `GET/POST /api/bingo/*` | Box2Box: start (180 s mjeri server), stanje, unos igrača, završetak |
+| `/api/kviz/*` | dnevni kvizovi po ligama (30 s po pitanju) |
+| `POST /api/reports` | prijava pogrešnog odgovora |
+| `POST /api/admin/tags` | primjena oznaka igrača (pobjednici SP/EP, strijelci, Zlatna lopta) iz `data/tags.json` |
 | `GET/POST /api/leagues`, `POST /api/leagues/join` | lige s prijateljima (kod od 6 znakova) |
 | `POST /api/me/delete` | trajno brisanje vlastitog računa (`{"confirm":true}`) |
 | `/privatnost` | pravila privatnosti (kontakt iz `CONTACT_EMAIL`) |
@@ -24,6 +29,9 @@ Provjera: `npm run typecheck` i `npm run build`.
 | `/admin` (+ `/api/admin/*`) | moderacija nepoznatih odgovora; zaštićeno varijablom `ADMIN_TOKEN` |
 
 Klijent nikad ne dobiva popis odgovora ni bodove unaprijed. Vrijeme za pitanje mjeri baza (`question_started_at`), a klijentov tajmer služi samo za prikaz.
+
+## Jezici
+Prijevodi su u `lib/i18n/{hr,en,de,es,it}.ts`; svi moraju imati iste ključeve (hr je zadani).
 
 ## Korisnici i prijava
 - Svatko počinje kao gost ("Gost 1234"): red u `users` i sesija u `sessions`; cookie `sid` nosi nasumični ID sesije (30 dana).
