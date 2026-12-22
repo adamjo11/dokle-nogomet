@@ -2,6 +2,8 @@
 import NewRound from "../NewRound";
 import { useT } from "@/lib/i18n";
 import type { Key } from "@/lib/i18n/hr";
+import { stepSound, levelSound, soundOn, setSound } from "@/lib/sound";
+import Pyramid, { levelOf } from "./Pyramid";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 type LogItem = { category: string; input: string | null; status: string; km: number; answer: string | null };
@@ -9,27 +11,24 @@ type State = {
   pos: number; total: number; category: string | null; secondsLeft: number; finished: boolean;
   totalKm: number; goalKm: number; secondsPerQ: number; streak: number; log: LogItem[];
 };
+const TIER_PTS: [number, string][] = [[20, "centrsut"], [40, "pas"], [80, "progresivan"], [120, "sansa"], [160, "asistencija"], [200, "gol"], [300, "hattrick"]];
 type Result = { status: string; km: number; answer: string | null; transport: string; totalKm: number };
 type Board = { top: { place: number; name: string; km: number; me: boolean }[]; players: number; mine: { place: number; total_km: number } | null };
 type PointsRow = { id: string; display: string; km: number; percent: number; hits: number; mine: boolean };
 type PointsCat = { category: string; mine: { input: string | null; status: string; km: number } | null; top: PointsRow[]; total: number };
 type League = { code: string; name: string; members: number; today: { place: number; name: string; km: number }[] };
 
-const STATIONS: Key[] = ["fin.s1", "fin.s2", "fin.s3", "fin.s4", "fin.s5"];
-const TIERS = [0, 0.25, 0.55, 0.8, 1];
-const ICON: Record<string, string> = { pješice: "🚶", bicikl: "🚲", auto: "🚗", vlak: "🚆", avion: "✈️", helikopter: "🚁", stoji: "⏸️" };
+import { STATIONS } from "./Pyramid";
+const ICON: Record<string, string> = { centrsut: "🌀", pas: "👟", progresivan: "↗️", sansa: "🎯", asistencija: "🅰️", gol: "⚽", hattrick: "🎩", stoji: "⏸️" };
 
 function tier(km: number, goal: number): Key {
-  const r = km / goal;
-  let t = 0;
-  TIERS.forEach((x, i) => { if (r >= x) t = i; });
-  return STATIONS[t];
+  return STATIONS[levelOf(km, goal)];
 }
 
 function describe(r: Result, t: (k: Key, v?: Record<string, string | number>) => string) {
   switch (r.status) {
-    case "matched": return `${ICON[r.transport] ?? ""} ${t("fin.matched", { answer: r.answer ?? "", km: r.km })}`;
-    case "pending": return t("fin.pending", { km: r.km });
+    case "matched": return `${ICON[r.transport] ?? ""} ${t(`fin.t.${r.transport}` as Key)} · ${t("fin.matched", { answer: r.answer ?? "", km: r.km })}`;
+    case "pending": return `${ICON[r.transport] ?? ""} ${t("fin.pending", { km: r.km })}`;
     case "late": return t("fin.late");
     case "empty": return t("fin.empty");
     default: return t("fin.rejected");
@@ -53,6 +52,9 @@ export default function Home() {
   const [last, setLast] = useState<Result | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [levelMsg, setLevelMsg] = useState<number | null>(null);
+  const [sound, setSnd] = useState(true);
+  useEffect(() => setSnd(soundOn()), []);
   const deadline = useRef(0);
   const posRef = useRef(0);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -92,6 +94,9 @@ export default function Home() {
     const r = await api<{ result?: Result; state?: State; error?: string }>("/api/play/answer", { pos: posRef.current, answer: text });
     setBusy(false);
     if (r.ok && r.data.result && r.data.state) {
+      const before = levelOf(state.totalKm, state.goalKm), after = levelOf(r.data.state.totalKm, r.data.state.goalKm);
+      stepSound(r.data.result.km > 0 ? r.data.result.transport : "stoji");
+      if (after > before) { setLevelMsg(after); setTimeout(() => levelSound(after), 450); setTimeout(() => setLevelMsg(null), 4500); }
       setLast(r.data.result);
       apply(r.data.state);
       setTimeout(() => inputRef.current?.focus(), 0);
@@ -125,8 +130,6 @@ export default function Home() {
     window.location.reload();
   }
 
-  const pct = Math.min(state.totalKm, state.goalKm) / state.goalKm;
-  const x = 20 + pct * 360;
 
   return (
     <main>
@@ -148,17 +151,23 @@ export default function Home() {
 
       <div className="cols">
       <div className="card">
-        <svg viewBox="0 0 400 50" width="100%" role="img" aria-label={t("fin.steps", { a: Math.min(state.totalKm, state.goalKm), b: state.goalKm })}>
-          <line x1="20" y1="25" x2="380" y2="25" stroke="var(--line)" strokeWidth="4" strokeLinecap="round" />
-          <line x1="20" y1="25" x2={x} y2="25" stroke="var(--b)" strokeWidth="4" strokeLinecap="round" />
-          {TIERS.map((tv, i) => <circle key={i} cx={20 + tv * 360} cy="25" r="6" fill={pct >= tv ? "var(--b)" : "var(--line)"} />)}
-          <circle cx={x} cy="25" r="10" fill="var(--a)" stroke="var(--card)" strokeWidth="3" />
-        </svg>
-        <div className="stations">{STATIONS.map((s) => <span key={s}>{t(s)}</span>)}</div>
+        <div className="row" style={{ marginBottom: 6 }}>
+          <h2 style={{ margin: 0 }}>{t("fin.pyr")}</h2>
+          <button type="button" className="small alt" onClick={() => { const n = !sound; setSound(n); setSnd(n); if (n) stepSound("pas"); }} aria-pressed={sound} aria-label={t("fin.sound")}>{sound ? "🔊" : "🔇"} {t("fin.sound")}</button>
+        </div>
+        <Pyramid km={state.totalKm} goal={state.goalKm} />
+        {levelMsg !== null && <div className="lvlup" role="status">🏆 {t("fin.lvl", { tier: t(STATIONS[levelMsg]) })}</div>}
         <div className="row" style={{ marginTop: 8 }}>
           <b>{t("fin.steps", { a: Math.min(state.totalKm, state.goalKm), b: state.goalKm })}</b>
           <span className="mut">{t(tier(state.totalKm, state.goalKm))}{state.streak > 0 ? ` · 🔥 ${state.streak}` : ""}</span>
         </div>
+        <details className="legend">
+          <summary>{t("fin.legend")}</summary>
+          <ul className="list">
+            {TIER_PTS.map(([km, k]) => <li key={k}><span>{ICON[k]} {t(`fin.t.${k}` as Key)}</span><b>{km}</b></li>)}
+          </ul>
+          <p className="mut" style={{ marginBottom: 0 }}>{t("fin.goal", { n: state.goalKm })}</p>
+        </details>
       </div>
 
       {!state.finished ? (
@@ -237,6 +246,8 @@ function End({ state, name, setName }: { state: State; name: string; setName: (n
   );
 }
 
+const kindOf = (km: number) => (km >= 300 ? "hattrick" : km >= 200 ? "gol" : km >= 160 ? "asistencija" : km >= 120 ? "sansa" : km >= 80 ? "progresivan" : km >= 40 ? "pas" : "centrsut");
+
 function Points() {
   const t = useT();
   const [cats, setCats] = useState<PointsCat[] | null>(null);
@@ -260,7 +271,7 @@ function Points() {
                 {c.top.slice(0, more[i] ? 25 : 10).map((r, k) => (
                   <li key={r.id} className={r.mine ? "me" : ""}>
                     <span>{k + 1}. {r.display}{r.mine ? ` ← ${t("pts.you")}` : ""}</span>
-                    <span className="mut">{r.percent}%</span>
+                    <span className="mut">{r.percent}% · {t(`fin.t.${kindOf(r.km)}` as Key)}</span>
                     <b>+{r.km}</b>
                   </li>
                 ))}
