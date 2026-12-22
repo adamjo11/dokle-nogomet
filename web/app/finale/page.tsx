@@ -1,6 +1,7 @@
 "use client";
 import { useT } from "@/lib/i18n";
 import { shareResult } from "@/lib/share";
+import GoogleButton from "../GoogleButton";
 import type { Key } from "@/lib/i18n/hr";
 import { stepSound, levelSound, championsSound, soundOn, setSound } from "@/lib/sound";
 import Pyramid, { levelOf } from "./Pyramid";
@@ -188,7 +189,7 @@ export default function Home() {
           {signedIn ? (
             <button className="small alt" onClick={logout}>{t("c.logout")}</button>
           ) : (
-            <a className="linkbtn" href="/api/auth/google">{t("c.google")}</a>
+            <GoogleButton />
           )}
         </div>
       )}
@@ -255,7 +256,7 @@ export default function Home() {
           {error && <div className="err">{error}</div>}
         </div>
       ) : (
-        <End state={state} name={name} setName={setName} report={report} />
+        <End state={state} name={name} setName={setName} report={report} nudge={!signedIn && googleEnabled} />
       )}
       <Leagues />
       </div>
@@ -266,7 +267,7 @@ export default function Home() {
   );
 }
 
-function End({ state, name, setName, report }: { state: State; name: string; setName: (n: string) => void; report: (pos: number) => Promise<void> }) {
+function End({ state, name, setName, report, nudge }: { state: State; name: string; setName: (n: string) => void; report: (pos: number) => Promise<void>; nudge?: boolean }) {
   const t = useT();
   const [board, setBoard] = useState<Board | null>(null);
   const [copied, setCopied] = useState(false);
@@ -306,6 +307,13 @@ function End({ state, name, setName, report }: { state: State; name: string; set
         <button onClick={() => { void shareResult(share).then((ok) => ok && setCopied(true)); }}>{copied ? t("c.copied") : t("c.copy")}</button>
         <p className="mut" style={{ marginTop: 12 }}>{t("fin.newQ")}</p>
       </div>
+
+      {nudge && (
+        <div className="card nudge">
+          <p style={{ marginTop: 0 }}>{t("fin.nudge", { n: state.streak })}</p>
+          <GoogleButton big />
+        </div>
+      )}
 
       <Points />
 

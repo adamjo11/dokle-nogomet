@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import GoogleButton from "../GoogleButton";
 import { useEffect, useState } from "react";
 import { AVATARS } from "@/lib/avatars";
 import { useI18n } from "@/lib/i18n";
@@ -122,7 +123,7 @@ export default function Profil() {
         ) : me.googleEnabled ? (
           <>
             <p className="mut" style={{ marginTop: 0 }}>{t("prof.googleHint")}</p>
-            <a className="linkbtn" href="/api/auth/google">{t("c.google")}</a>
+            <GoogleButton big />
           </>
         ) : <p className="mut" style={{ margin: 0 }}>{t("prof.googleOff")}</p>}
         <p className="mut" style={{ marginBottom: 0 }}><Link href="/privatnost">{t("c.privacy")}</Link> · <button className="linklike" onClick={del}>{t("c.deleteAcc")}</button></p>

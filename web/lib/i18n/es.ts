@@ -48,7 +48,7 @@ export const es: Dict = {
   "fin.matched": "{answer}: +{km}", "fin.pending": "Respuesta en revisión, 0 puntos hasta que se apruebe", "fin.unlisted": "Respuesta no válida (no está en la lista), 0 puntos. Puedes pedir que la revisemos.", "fin.report": "Pedir revisión", "fin.late": "Demasiado tarde, 0 puntos", "fin.empty": "Sin respuesta, 0 puntos", "fin.rejected": "Respuesta no aceptada, 0 puntos",
   "fin.resultToday": "Tu resultado de hoy", "fin.resultKm": "{n} puntos", "fin.reached": "¡Has ganado la Champions! 🏆", "fin.final": "¡Juegas la final de la Champions! Te faltan {n} puntos para ganarla. 🏟️", "fin.remaining": "Te faltan {n} puntos para la final. Has llegado a: {tier}.",
   "fin.newQ": "Las preguntas nuevas salen a medianoche (hora croata).", "fin.todayBoard": "Clasificación de hoy", "fin.players": "{n} jugadores", "fin.myPlace": "Tu puesto: {n}.",
-  "fin.rename": "Cambiar nombre", "fin.yourName": "Tu nombre", "fin.nameSaved": "Nombre guardado.", "fin.share": "A la final",
+  "fin.rename": "Cambiar nombre", "fin.yourName": "Tu nombre", "fin.nameSaved": "Nombre guardado.", "fin.nudge": "Inicia sesión con Google para conservar tu racha ({n} días), tu clasificación y tus ligas en cualquier dispositivo.", "fin.share": "A la final",
   "pts.title": "Respuestas y puntos", "pts.sub": "Cuántos puntos vale cada respuesta. Cuanto más rara entre los jugadores, mayor el salto.", "pts.none": "sin respuesta", "pts.you": "tú",
   "pts.more": "Mostrar más", "pts.total": "{n} respuestas conocidas en total; las nuevas se añaden tras revisarlas.",
   "lg.title": "Ligas con amigos", "lg.code": "código {code} · {n} miembros", "lg.none": "Hoy aún nadie ha terminado.", "lg.newName": "Nombre de la nueva liga", "lg.create": "Crear", "lg.codePh": "Código de liga",

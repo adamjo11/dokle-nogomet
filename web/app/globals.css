@@ -333,3 +333,9 @@ button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}
 .notice ul{margin:8px 0;padding-left:18px}
 .notice li{margin:4px 0}
 @media(max-width:800px){.notice{margin:10px 12px 0}}
+
+.gbtn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#3c4043;font-family:Roboto,Arial,sans-serif;font-size:14px;font-weight:500;padding:8px 14px;border-radius:8px;border:1px solid #dadce0;text-decoration:none;box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.gbtn:hover{background:#f7f8f8}
+.gbtn.big{font-size:16px;padding:11px 20px}
+.gbtn.big svg{width:22px;height:22px}
+.nudge{border:1px solid var(--b2,#f5c542)}
