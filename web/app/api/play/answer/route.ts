@@ -30,9 +30,14 @@ export async function POST(req: Request) {
     if (aid) {
       const [d] = await q<{ d: string | null }>("select answer_display_for($1, $2::bigint) as d", [pl.id, aid]);
       if (d?.d) text = d.d;
-    } else if (body.force !== true) {
+    } else if (body.force !== true && body.noSuggest !== true) {
       const [sg] = await q<{ answer_id: string; display: string }>("select * from suggest_for($1, $2)", [pl.id, answer]);
       if (sg) return NextResponse.json({ suggest: { id: String(sg.answer_id), display: sg.display } });
+    }
+    if (!aid && body.force !== true) {
+      // nepoznat odgovor ne troši pitanje: igrač može upisati drugi dok ima vremena
+      const [pr] = await q<{ r: string }>("select probe_answer($1, $2) as r", [pl.id, text]);
+      if (pr?.r === "retry") return NextResponse.json({ retry: { text } });
     }
     const [r] = await q<Res>("select * from submit_answer_at($1, $2, $3)", [pl.id, text, pos]);
     const state = await stateFor(pl.id, me.id, edition);

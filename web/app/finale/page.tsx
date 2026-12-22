@@ -52,6 +52,7 @@ export default function Home() {
   const [last, setLast] = useState<Result | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [retry, setRetry] = useState<{ text: string; reported: boolean } | null>(null);
   const [suggest, setSuggest] = useState<{ id: string; display: string; text: string } | null>(null);
   const [intro, setIntro] = useState<{ total: number; secondsPerQ: number; goalKm: number } | null>(null);
   const [levelMsg, setLevelMsg] = useState<number | null>(null);
@@ -67,6 +68,7 @@ export default function Home() {
     deadline.current = Date.now() + s.secondsLeft * 1000;
     setLeft(s.secondsLeft);
     setAnswer("");
+    setRetry(null);
   }, []);
 
   useEffect(() => {
@@ -92,6 +94,11 @@ export default function Home() {
     if (r.ok) { setIntro(null); apply(r.data.state); setTimeout(() => inputRef.current?.focus(), 0); } else setError(t("c.unavailable"));
   }, [apply, t]);
 
+  const reportText = useCallback(async (text: string) => {
+    const r = await api<{ result?: string }>("/api/play/report", { text });
+    if (r.ok) setRetry((x) => (x && x.text === text ? { ...x, reported: true } : x)); else setError(t("c.sendFail"));
+  }, [t]);
+
   const report = useCallback(async (pos: number) => {
     const r = await api<{ result?: string; state?: State }>("/api/play/report", { pos });
     if (r.ok && r.data.state) {
@@ -101,13 +108,14 @@ export default function Home() {
     } else setError(t("c.sendFail"));
   }, [t]);
 
-  const submit = useCallback(async (text: string, opt?: { force?: boolean; answerId?: string }) => {
+  const submit = useCallback(async (text: string, opt?: { force?: boolean; noSuggest?: boolean; answerId?: string }) => {
     if (busy || !state || state.finished) return;
     setBusy(true); setError("");
-    const r = await api<{ result?: Result; state?: State; suggest?: { id: string; display: string }; error?: string }>("/api/play/answer", { pos: posRef.current, answer: text, ...opt });
+    const r = await api<{ result?: Result; state?: State; suggest?: { id: string; display: string }; retry?: { text: string }; error?: string }>("/api/play/answer", { pos: posRef.current, answer: text, ...opt });
     setBusy(false);
     if (r.ok && r.data.suggest) { setSuggest({ ...r.data.suggest, text }); return; }
     setSuggest(null);
+    if (r.ok && r.data.retry) { setRetry({ text: r.data.retry.text, reported: false }); setAnswer(""); setTimeout(() => inputRef.current?.focus(), 0); return; }
     if (r.ok && r.data.result && r.data.state) {
       const before = levelOf(state.totalKm, state.goalKm), after = levelOf(r.data.state.totalKm, r.data.state.goalKm);
       stepSound(r.data.result.km > 0 ? r.data.result.transport : "stoji");
@@ -218,6 +226,16 @@ export default function Home() {
               )}
             </div>
           )}
+          {retry && (
+            <div className="err" role="status" style={{ marginBottom: 12 }}>
+              {t("fin.retry", { a: retry.text })}
+              <div style={{ marginTop: 8 }}>
+                {retry.reported
+                  ? <b>{t("fin.reported")}</b>
+                  : <button type="button" className="small alt" onClick={() => void reportText(retry.text)}>{t("fin.report")}</button>}
+              </div>
+            </div>
+          )}
           <form onSubmit={(e) => { e.preventDefault(); void submit(answer); }}>
             <input ref={inputRef} value={answer} onChange={(e) => { setAnswer(e.target.value); setSuggest(null); }} placeholder={t("fin.answerPh")} aria-label={t("fin.answerAria")} autoComplete="off" autoCapitalize="none" maxLength={80} autoFocus />
             {suggest ? (
@@ -225,7 +243,7 @@ export default function Home() {
                 <p>{t("fin.didYouMean")} <b>{suggest.display}</b>?</p>
                 <div className="sg-btns">
                   <button type="button" disabled={busy} onClick={() => void submit(suggest.display, { answerId: suggest.id })}>{t("fin.yes")}</button>
-                  <button type="button" className="alt" disabled={busy} onClick={() => void submit(suggest.text, { force: true })}>{t("fin.no")}</button>
+                  <button type="button" className="alt" disabled={busy} onClick={() => void submit(suggest.text, { noSuggest: true })}>{t("fin.no")}</button>
                 </div>
                 <button type="button" className="linklike" onClick={() => { setSuggest(null); setTimeout(() => inputRef.current?.focus(), 0); }}>{t("fin.edit")}</button>
               </div>
