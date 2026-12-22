@@ -57,7 +57,7 @@ export const hr = {
   "prof.avatar": "Avatar", "prof.avatarSaved": "Avatar je spremljen.", "prof.avatarRemoved": "Avatar je uklonjen.", "prof.avatarRemove": "Ukloni avatar", "prof.stats": "Statistika", "prof.noStats": "Još nema odigranih partija.",
   "prof.games": "partija", "prof.record": "rekord {n} bodova", "prof.solved": "{a}/{b} pogođeno", "prof.avg": "prosjek {n} pokušaja", "prof.bestBingo": "najbolje {n}/9 polja",
   "prof.account": "Račun", "prof.googleHint": "Prijavom Googlom tvoj napredak, ime i lige prate te na svakom uređaju.", "prof.googleOff": "Prijava Googlom trenutno nije uključena.",
-  "c.ft": "Kraj utakmice", "fin.t.centrsut": "Loš centaršut", "fin.t.pas": "Jednostavan pas", "fin.t.progresivan": "Progresivan pas", "fin.t.sansa": "Kreirana velika šansa", "fin.t.asistencija": "Asistencija", "fin.t.gol": "Gol", "fin.t.hattrick": "Hatt trick", "fin.s6": "Finale", "fin.legend": "Bodovna ljestvica", "fin.goal": "{n} bodova se mora skupiti", "fin.sound": "Zvuk", "fin.lvl": "Nova razina: {tier}!", "fin.pyr": "Put do finala", "lang.title": "Jezik",
+  "c.ft": "Kraj utakmice", "fin.t.centrsut": "Loš centaršut", "fin.t.pas": "Jednostavan pas", "fin.t.progresivan": "Progresivan pas", "fin.t.sansa": "Kreirana velika šansa", "fin.t.asistencija": "Asistencija", "fin.t.gol": "Gol", "fin.t.hattrick": "Hatt trick", "fin.s6": "Finale", "fin.legend": "Bodovna ljestvica", "fin.goal": "{n} bodova se mora skupiti", "fin.sound": "Zvuk", "fin.lvl": "Nova razina: {tier}!", "fin.pyr": "Put do finala", "fin.didYouMean": "Jesi li mislio na", "fin.yes": "Da, to je to", "fin.no": "Ne, pošalji moje", "fin.edit": "Ispravi upis", "lang.title": "Jezik",
 } as const;
 export type Key = keyof typeof hr;
 export type Dict = Record<Key, string>;

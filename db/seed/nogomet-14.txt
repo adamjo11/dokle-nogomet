@@ -1,0 +1,743 @@
+# Dopune (batch 2): klubovi po državama i stadioni.
+@ruski-nogometni-klub | x
+Krasnodar
+Dinamo Moskva
+Rostov
+Ural Jekaterinburg
+Krylia Sovetov Samara
+Akhmat Groznij | terek groznij
+Anži Mahačkala | anzhi
+Amkar Perm
+Kuban Krasnodar
+Torpedo Moskva
+Fakel Voronjež
+Nižnji Novgorod
+Sochi
+Baltika Kalinjingrad
+@grcki-nogometni-klub | x
+OFI Kreta
+Panionios
+Asteras Tripolis
+Panetolikos
+Larissa
+Volos
+Levadiakos
+Xanthi
+Skoda Xanthi
+Ergotelis
+Iraklis
+Kallithea
+@austrijski-nogometni-klub | x
+Admira Wacker
+Wacker Innsbruck
+Austria Klagenfurt
+Hartberg
+Altach
+Ried
+Mattersburg
+Grazer AK
+Rheindorf Altach
+WSG Tirol
+Blau-Weiß Linz
+Kapfenberg
+@svicarski-nogometni-klub | x
+Sion
+St. Gallen
+Luzern
+Thun
+Neuchâtel Xamax
+Aarau
+Winterthur
+Lausanne-Sport
+Vaduz
+Yverdon-Sport
+Lugano
+Schaffhausen
+@bugarski-nogometni-klub | x
+Cherno More Varna
+Beroe Stara Zagora
+Slavia Sofija
+Etar Veliko Tarnovo
+Lokomotiv Sofija
+Spartak Varna
+Botev Vratsa
+Montana
+Septemvri Sofija
+Arda Kardžali
+Pirin Blagoevgrad
+@ukrajinski-nogometni-klub | x
+Vorskla Poltava
+Olimpik Donjeck
+Kryvbas Kryvyi Rih
+Oleksandriya
+Chornomorets Odesa
+Shakhtar Donetsk
+Dinamo Kijev
+Arsenal Kijev
+Metalurh Zaporizhia
+Polissya Žitomir
+Rukh Lviv
+Veres Rivne
+@slovenski-nogometni-klub | x
+Gorica
+Nafta Lendava
+Rudar Velenje
+Domžale
+Triglav Kranj
+Bravo
+Aluminij
+Krško
+Primorje
+Tabor Sežana
+Drava Ptuj
+@poljski-nogometni-klub | x
+Jagiellonia Białystok
+Pogoń Szczecin
+Śląsk Wrocław
+Raków Częstochowa
+Zagłębie Lubin
+Lechia Gdańsk
+Piast Gliwice
+Korona Kielce
+Ruch Chorzów
+Arka Gdynia
+GKS Katowice
+Motor Lublin
+Widzew Łódź
+ŁKS Łódź
+Polonia Warszawa
+Stal Mielec
+@madarski-nogometni-klub | x
+Ferencváros
+Győr
+ETO Győr
+Paks
+Mezőkövesd
+Kecskemét
+Zalaegerszeg
+Diósgyőr
+Vasas
+Haladás
+Fehérvár
+Puskás Akadémia
+Kisvárda
+Budapest Honvéd
+Szombathely
+@rumunjski-nogometni-klub | x
+FCSB
+Sepsi
+UTA Arad
+Petrolul Ploiești
+Poli Timișoara
+Oțelul Galați
+Farul Constanța
+Gaz Metan Mediaș
+FC Botoșani
+Hermannstadt
+Politehnica Iași
+Gloria Bistrița
+Argeș Pitești
+Viitorul Constanța
+Unirea Urziceni
+Ceahlăul Piatra Neamț
+@meksicki-nogometni-klub | x
+Toluca
+Santos Laguna
+Pachuca
+León
+Atlas
+Necaxa
+Puebla
+Querétaro
+Tijuana
+Mazatlán
+Juárez
+San Luis
+Morelia
+Veracruz
+Monarcas Morelia
+Atlante
+Club Tijuana
+@ceski-nogometni-klub | x
+Bohemians 1905
+Mladá Boleslav
+Jablonec
+Teplice
+Slovácko
+Zlín
+Dukla Prag
+Sparta Prag
+Hradec Králové
+Pardubice
+Příbram
+Karviná
+Fastav Zlín
+Slavia Prag
+Viktoria Žižkov
+@bosanskohercegovacki-nogometni-klub | x
+Sloboda Tuzla
+Čelik Zenica
+Tuzla City
+Radnik Bijeljina
+Posušje
+Velež Mostar
+Mladost Doboj Kakanj
+Leotar Trebinje
+Krupa
+Zvijezda 09
+Olimpik Sarajevo
+Igman Konjic
+Rudar Prijedor
+@belgijski-nogometni-klub | x
+Charleroi
+Union Saint-Gilloise
+Mechelen
+Kortrijk
+Cercle Brugge
+Oostende
+Westerlo
+Sint-Truiden
+Zulte Waregem
+Eupen
+OH Leuven
+Lokeren
+Beerschot
+Lierse
+Germinal Beerschot
+KV Mechelen
+Sporting Charleroi
+@nizozemski-nogometni-klub | x
+Heerenveen
+Vitesse
+NEC Nijmegen
+Groningen
+Willem II
+Heracles Almelo
+Go Ahead Eagles
+Fortuna Sittard
+RKC Waalwijk
+Sparta Rotterdam
+NAC Breda
+PEC Zwolle
+Excelsior
+ADO Den Haag
+Roda JC
+Cambuur
+FC Volendam
+Almere City
+@skotski-nogometni-klub | x
+Motherwell
+St Mirren
+St Johnstone
+Ross County
+Livingston
+Dundee
+Kilmarnock
+Partick Thistle
+Inverness
+Hamilton Academical
+Falkirk
+Raith Rovers
+Queen of the South
+Dunfermline
+Greenock Morton
+@turski-nogometni-klub | x
+Konyaspor
+Sivasspor
+Alanyaspor
+Kayserispor
+Gaziantep
+Antalyaspor
+Rizespor
+Samsunspor
+Eskişehirspor
+Gençlerbirliği
+Hatayspor
+Adana Demirspor
+Kasımpaşa
+Ankaragücü
+Göztepe
+Denizlispor
+@portugalski-nogometni-klub | x
+Estoril
+Gil Vicente
+Rio Ave
+Famalicão
+Marítimo
+Nacional
+Moreirense
+Vitória Setúbal
+Académica
+Paços de Ferreira
+Santa Clara
+Arouca
+Portimonense
+Belenenses
+Boavista
+Farense
+Casa Pia
+União de Leiria
+@argentinski-nogometni-klub | x
+Newell's Old Boys
+Rosario Central
+Vélez Sarsfield
+Lanús
+Banfield
+Argentinos Juniors
+Huracán
+Talleres
+Defensa y Justicia
+Godoy Cruz
+Colón
+Unión Santa Fe
+Gimnasia La Plata
+Tigre
+Belgrano
+Platense
+Sarmiento
+@brazilski-nogometni-klub | x
+Internacional
+Grêmio
+Atlético Mineiro
+Cruzeiro
+Botafogo
+Vasco da Gama
+Bahia
+Fortaleza
+Athletico Paranaense
+Coritiba
+Goiás
+Sport Recife
+Vitória
+Ceará
+Chapecoense
+Red Bull Bragantino
+Cuiabá
+América Mineiro
+Juventude
+@americki-nogometni-klub | x
+Atlanta United
+Portland Timbers
+Columbus Crew
+Philadelphia Union
+Sporting Kansas City
+Toronto FC
+Vancouver Whitecaps
+CF Montréal
+D.C. United
+New England Revolution
+Houston Dynamo
+Orlando City
+Nashville SC
+FC Dallas
+Real Salt Lake
+Colorado Rapids
+Minnesota United
+FC Cincinnati
+Chicago Fire
+San Jose Earthquakes
+Charlotte FC
+Austin FC
+St. Louis City
+@francuski-nogometni-klub | x
+Rennes
+Lens
+Strasbourg
+Montpellier
+Nantes
+Reims
+Toulouse
+Bordeaux
+Metz
+Saint-Étienne
+Lorient
+Angers
+Auxerre
+Brest
+Le Havre
+Sochaux
+Guingamp
+Bastia
+Nancy
+Caen
+Troyes
+Dijon
+Valenciennes
+@njemacki-klub | x
+RB Leipzig
+VfL Wolfsburg
+Eintracht Frankfurt
+Borussia Mönchengladbach
+VfB Stuttgart
+Hertha Berlin
+Hannover 96
+1. FC Köln
+Union Berlin
+Mainz 05
+FC Augsburg
+Freiburg
+Hoffenheim
+Fortuna Düsseldorf
+1. FC Nürnberg
+Kaiserslautern
+Hansa Rostock
+Eintracht Braunschweig
+Arminia Bielefeld
+Holstein Kiel
+St. Pauli
+Karlsruher SC
+Darmstadt 98
+@spanjolski-klub | x
+Real Betis
+Real Sociedad
+Athletic Bilbao
+Celta Vigo
+Espanyol
+Getafe
+Osasuna
+Mallorca
+Villarreal
+Girona
+Rayo Vallecano
+Deportivo La Coruña
+Levante
+Alavés
+Real Valladolid
+Málaga
+Granada
+Elche
+Almería
+Cádiz
+Las Palmas
+Sporting Gijón
+Real Zaragoza
+Racing Santander
+Real Oviedo
+Tenerife
+@talijanski-klub | x
+Atalanta
+Fiorentina
+Lazio
+Roma
+Napoli
+Torino
+Bologna
+Sassuolo
+Udinese
+Sampdoria
+Genoa
+Hellas Verona
+Cagliari
+Empoli
+Parma
+Lecce
+Palermo
+Chievo
+Brescia
+Salernitana
+Spezia
+Monza
+Como
+Venezia
+Cremonese
+Perugia
+Reggina
+Bari
+Catania
+Livorno
+@hrvatski-klub | x
+Slaven Belupo
+Istra 1961
+Lokomotiva
+Varaždin
+Gorica
+Šibenik
+Inter Zaprešić
+Cibalia
+Zadar
+Karlovac
+Pomorac
+Sesvete
+Vukovar 1991
+Međimurje
+Hrvatski dragovoljac
+Marsonia
+Istra
+Solin
+@srpski-nogometni-klub | x
+Mačva Šabac
+TSC Bačka Topola
+Javor Ivanjica
+Novi Pazar
+Voždovac
+Napredak Kruševac
+Radnik Surdulica
+Železničar Pančevo
+Proleter Novi Sad
+Rad
+OFK Beograd
+Borac Čačak
+Mladost Lučani
+Jagodina
+Smederevo
+Metalac Gornji Milanovac
+IMT Novi Beograd
+Hajduk Kula
+@danski-svedski-ili-norveski-klub | x
+Malmö FF
+IFK Göteborg
+AIK
+Djurgården
+Hammarby
+Häcken
+Elfsborg
+Norrköping
+Molde
+Rosenborg
+Bodø/Glimt
+Brann
+Vålerenga
+Viking
+Lillestrøm
+Odd
+Silkeborg
+Randers
+Vejle
+Odense
+Lyngby
+Aalborg
+Viborg
+Sønderjyske
+@klub-iz-londona | x
+Brentford
+Millwall
+Queens Park Rangers
+Charlton Athletic
+Leyton Orient
+Watford
+Wimbledon
+AFC Wimbledon
+Barnet
+Dagenham & Redbridge
+Sutton United
+Bromley
+Brentford
+@klub-iz-madrida-i-barcelone | x
+Atlético Madrid
+Getafe
+Leganés
+Alcorcón
+Rayo Majadahonda
+Espanyol
+Badalona
+Hospitalet
+Sant Andreu
+Cornellà
+Terrassa
+Castilla
+Real Madrid Castilla
+Barça B
+@klub-iz-manchestera-i-okolice | x
+Salford City
+Rochdale
+Stockport County
+Altrincham
+Macclesfield
+Wigan Athletic
+Bolton Wanderers
+Oldham Athletic
+Bury
+Stockport
+FC United of Manchester
+Blackburn
+Burnley
+@nogometni-stadion-u-hrvatskoj | x
+Stadion Park mladeži
+Stadion Šubićevac
+Stadion Varteks
+Stadion Cibalia
+Stadion Stanovi
+Stadion Kranjčevićeva
+Stadion Gradski stadion Koprivnica
+Stadion Šalata
+Stadion Aldo Drosina
+Stadion Kantrida
+@nogometni-stadion-u-italiji | x
+Stadio Renato Dall'Ara
+Stadio Marc'Antonio Bentegodi
+Stadio Friuli
+Stadio Olimpico Grande Torino
+Stadio Giuseppe Meazza
+Stadio Ennio Tardini
+Stadio Via del Mare
+Stadio Carlo Castellani
+Stadio Mapei
+Stadio Arechi
+Stadio Barbera
+Stadio San Nicola
+Stadio Ferraris
+Stadio Sant'Elia
+Stadio Penzo
+Stadio Dino Manuzzi
+Stadio Cino e Lillo Del Duca
+Stadio Adriatico
+Stadio Tombolato
+Stadio Brianteo
+Gewiss Stadium
+Stadio Ezio Scida
+Stadio Nereo Rocco
+@nogometni-stadion-u-njemackoj | x
+Borussia-Park
+Commerzbank-Arena
+Deutsche Bank Park
+Red Bull Arena Leipzig
+Mercedes-Benz Arena
+BayArena
+Rhein-Energie-Stadion
+Volkswagen Arena
+Mewa Arena
+Wohninvest Arena
+Europa-Park Stadion
+Merkur Spiel-Arena
+PreZero Arena
+Millerntor-Stadion
+Alte Försterei
+Fritz-Walter-Stadion
+Max-Morlock-Stadion
+Ruhrstadion
+Weserstadion
+Olympiastadion München
+Waldstadion
+Rheinstadion
+Westfalenstadion
+@nogometni-stadion-u-spanjolskoj | x
+Estadio de la Cerámica
+Estadio Benito Villamarín
+Estadio Ramón Sánchez-Pizjuán
+San Mamés
+Reale Arena
+Anoeta
+Balaídos
+Riazor
+Estadio de Gran Canaria
+Estadio Martínez Valero
+Estadio de Mendizorroza
+El Sadar
+Son Moix
+Coliseum Alfonso Pérez
+Butarque
+Vallecas
+Estadio Nuevo Los Cármenes
+La Rosaleda
+Estadio José Zorrilla
+Montilivi
+RCDE Stadium
+Cornellà-El Prat
+Estadio Alfredo Di Stéfano
+Estadio El Molinón
+@nogometni-stadion-u-engleskoj | x
+Tottenham Hotspur Stadium
+London Stadium
+Selhurst Park
+Craven Cottage
+Goodison Park
+Villa Park
+St James' Park
+Elland Road
+King Power Stadium
+Molineux
+The Hawthorns
+City Ground
+Turf Moor
+Bramall Lane
+St Mary's
+Vitality Stadium
+Falmer Stadium
+Brentford Community Stadium
+Carrow Road
+Portman Road
+Ewood Park
+Riverside Stadium
+Stadium of Light
+Hillsborough
+Pride Park
+Bloomfield Road
+Gtech Community Stadium
+Highbury
+White Hart Lane
+Upton Park
+The Dell
+Roker Park
+Maine Road
+Ayresome Park
+Burnden Park
+@juznoamericki-nogometni-stadion | x
+Estadio Nacional Lima
+Estadio Nacional de Chile
+Estadio Atanasio Girardot
+Estadio Metropolitano Roberto Meléndez
+Estadio El Campín
+Estadio Olímpico Atahualpa
+Estadio Monumental Antonio Vespucio Liberti
+Estadio Defensores del Chaco
+Estadio Hernando Siles
+Estadio Libertadores de América
+Estadio José Amalfitani
+Estadio Ciudad de La Plata
+Estadio Único Madre de Ciudades
+Estadio Gigante de Arroyito
+Arena Corinthians
+Arena do Grêmio
+Beira-Rio
+Allianz Parque
+Arena da Baixada
+Mané Garrincha
+Estádio do Mineirão
+Estádio Nilton Santos
+Estadio Mario Alberto Kempes
+Estadio Monumental de Guayaquil
+Estadio Monumental Isidro Romero Carbo
+@nogometni-stadion | x
+Stade Vélodrome
+Parc des Princes
+Groupama Stadium
+Allianz Riviera
+Stade Pierre-Mauroy
+Stade de France
+Johan Cruyff Arena
+De Kuip
+Philips Stadion
+Estádio da Luz
+Estádio do Dragão
+Estádio José Alvalade
+Estádio Municipal de Braga
+Celtic Park
+Ibrox
+Hampden Park
+Tehelné pole
+Stadion Letná
+Puskás Aréna
+Stadionul Național
+Stadionul Steaua
+Ullevi
+Friends Arena
+Parken
+Ullevaal
+Atatürk Olimpiyat Stadyumu
+Ali Sami Yen
+Vodafone Park
+Şükrü Saracoğlu
+Rajko Mitić
+Partizan Stadium
+Marakana
+Estadio Azteca
+Estadio BBVA
+Soccer City
+Lusail Stadium
+Al Bayt Stadium
+Khalifa International Stadium
+Aviva Stadium
+Windsor Park
+Millennium Stadium
+Principality Stadium
+Cardiff City Stadium

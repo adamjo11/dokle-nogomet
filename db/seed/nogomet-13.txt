@@ -1,0 +1,176 @@
+# Dopune (batch 1): treneri, izbornici, prvaci. Redoslijed = popularnost unutar dopune.
+@trener-hrvatske-reprezentacije-kroz-povijest | x
+Zlatko Kranjčar
+Otto Barić
+Mirko Jozić
+@trener-atletico-madrida | x
+Radomir Antić | antic
+Helenio Herrera
+Ron Atkinson
+Tomislav Ivić | ivic
+@izbornik-francuske | x
+Michel Hidalgo
+Gérard Houllier
+Henri Michel
+Michel Platini | platini
+@trener-manchester-cityja | x
+Joe Mercer
+Malcolm Allison
+Sven-Göran Eriksson
+Stuart Pearce
+Kevin Keegan
+Alan Ball
+Howard Kendall
+Joe Royle
+@trener-paris-saint-germaina | x
+Antoine Kombouaré
+Paul Le Guen
+Vahid Halilhodžić | halilhodzic
+Artur Jorge
+Ricardo Gomes
+Luis Fernandez
+Gérard Houllier
+Guy Lacombe
+Alain Giresse
+Christophe Galtier
+@izbornik-argentine-ili-urugvaja | x
+Óscar Tabárez | tabarez
+Marcelo Bielsa
+José Pekerman | pekerman
+Jorge Sampaoli | sampaoli
+Gerardo Martino | tata martino
+Diego Alonso
+Daniel Passarella
+Edgardo Bauza
+Gustavo Matosas
+@klub-iz-istanbula-ili-ankare | x
+Gençlerbirliği
+Ankaragücü
+Fatih Karagümrük
+İstanbulspor
+Ankaraspor
+Pendikspor
+Göztepe
+@trener-arsenala | x
+Terry Neill
+Don Howe
+Bertie Mee
+Billy Wright
+Pat Rice
+Freddie Ljungberg
+Stewart Houston
+@izbornik-brazila | x
+Tite
+Dorival Júnior
+Fernando Diniz
+Mano Menezes
+Cláudio Coutinho
+Carlo Ancelotti
+Abel Braga
+@izbornik-spanjolske | x
+Javier Clemente
+José Antonio Camacho
+Iñaki Sáez
+Miguel Muñoz
+Luis Suárez Miramontes
+Luis de la Fuente
+Julen Lopetegui
+Pedro Escartín
+@izbornik-italije | x
+Roberto Mancini
+Luciano Spalletti
+Gian Piero Ventura
+Antonio Conte
+Cesare Prandelli
+Marcello Lippi
+Azeglio Vicini
+Ferruccio Valcareggi
+Fulvio Bernardini
+Gennaro Gattuso
+@trener-borussije-dortmund | x
+Ottmar Hitzfeld
+Matthias Sammer
+Bert van Marwijk
+Nuri Şahin
+Marco Rose
+Niko Kovač
+Udo Lattek
+@izbornik-njemacke | x
+Hansi Flick
+Julian Nagelsmann
+Erich Ribbeck
+Sepp Herberger
+Jupp Derwall
+Helmut Schön
+@trener-liverpoola | x
+Arne Slot
+Gérard Houllier
+Roy Hodgson
+Roy Evans
+Graeme Souness
+Joe Fagan
+@trener-ajaxa | x
+Erik ten Hag
+Peter Bosz
+Marco van Basten
+Frank de Boer
+Co Adriaanse
+Leo Beenhakker
+Martin Jol
+Dick Advocaat
+Ruud Krol
+Mark van Bommel
+Alfred Schreuder
+@trener-milana | x
+Stefano Pioli
+Sergio Conceição
+Gennaro Gattuso
+Vincenzo Montella
+Clarence Seedorf
+Marco van Basten
+Leonardo Araújo | leonardo
+Cesare Maldini
+Mario Beretta
+@trener-manchester-uniteda | x
+Erik ten Hag
+Rúben Amorim
+Ralf Rangnick
+Michael Carrick
+Wilf McGuinness
+Tommy Docherty
+Dave Sexton
+Ron Atkinson
+Frank O'Farrell
+@trener-dinama-zagreb | x
+Igor Bišćan
+Sergej Jakirović
+Mario Gjurčić
+Marko Pavličić
+Ivan Katalinić
+Mihajlo Pjanović
+Ivica Kralj
+Branko Ivanković
+Velimir Zajec
+Mirko Jozić
+Josip Skoblar
+Luka Kaliterna
+Vinko Begović
+Zlatko Dalić
+@trener-hajduka | x
+Mislav Karoglan
+Gordon Schildenfeld
+Siniša Oreščanin
+Jens Gustafsson
+Valdas Dambrauskas
+Paolo Tramezzani
+Damir Burić
+Joe Montemurro
+Ivan Leko
+Sergej Jakirović
+Mario Gjurčić
+Josip Skoblar
+Ljubo Benčić
+Luka Kaliterna
+Blaž Slišković
+Branko Ivanković
+Ante Mladinić

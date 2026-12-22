@@ -25,7 +25,16 @@ export async function POST(req: Request) {
   if (!pl) return NextResponse.json({ error: "partija nije započeta" }, { status: 409 });
 
   try {
-    const [r] = await q<Res>("select * from submit_answer_at($1, $2, $3)", [pl.id, answer, pos]);
+    let text = answer;
+    const aid = typeof body.answerId === "string" && /^\d{1,18}$/.test(body.answerId) ? body.answerId : null;
+    if (aid) {
+      const [d] = await q<{ d: string | null }>("select answer_display_for($1, $2::bigint) as d", [pl.id, aid]);
+      if (d?.d) text = d.d;
+    } else if (body.force !== true) {
+      const [sg] = await q<{ answer_id: string; display: string }>("select * from suggest_for($1, $2)", [pl.id, answer]);
+      if (sg) return NextResponse.json({ suggest: { id: String(sg.answer_id), display: sg.display } });
+    }
+    const [r] = await q<Res>("select * from submit_answer_at($1, $2, $3)", [pl.id, text, pos]);
     const state = await stateFor(pl.id, me.id, edition);
     return NextResponse.json({
       result: { status: r.o_status, km: r.o_km, answer: r.o_answer, transport: r.o_transport, totalKm: r.o_total_km },

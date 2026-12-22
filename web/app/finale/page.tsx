@@ -52,6 +52,7 @@ export default function Home() {
   const [last, setLast] = useState<Result | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [suggest, setSuggest] = useState<{ id: string; display: string; text: string } | null>(null);
   const [levelMsg, setLevelMsg] = useState<number | null>(null);
   const [sound, setSnd] = useState(true);
   useEffect(() => setSnd(soundOn()), []);
@@ -88,11 +89,13 @@ export default function Home() {
     if (r.ok) { setLast(null); setError(""); apply(r.data.state); }
   }, [apply]);
 
-  const submit = useCallback(async (text: string) => {
+  const submit = useCallback(async (text: string, opt?: { force?: boolean; answerId?: string }) => {
     if (busy || !state || state.finished) return;
     setBusy(true); setError("");
-    const r = await api<{ result?: Result; state?: State; error?: string }>("/api/play/answer", { pos: posRef.current, answer: text });
+    const r = await api<{ result?: Result; state?: State; suggest?: { id: string; display: string }; error?: string }>("/api/play/answer", { pos: posRef.current, answer: text, ...opt });
     setBusy(false);
+    if (r.ok && r.data.suggest) { setSuggest({ ...r.data.suggest, text }); return; }
+    setSuggest(null);
     if (r.ok && r.data.result && r.data.state) {
       const before = levelOf(state.totalKm, state.goalKm), after = levelOf(r.data.state.totalKm, r.data.state.goalKm);
       stepSound(r.data.result.km > 0 ? r.data.result.transport : "stoji");
@@ -112,7 +115,7 @@ export default function Home() {
     const t = setInterval(() => {
       const s = Math.max(0, Math.ceil((deadline.current - Date.now()) / 1000));
       setLeft(s);
-      if (s <= 0) { clearInterval(t); void submit(inputRef.current?.value ?? ""); }
+      if (s <= 0) { clearInterval(t); void submit(inputRef.current?.value ?? "", { force: true }); }
     }, 250);
     return () => clearInterval(t);
   }, [state, submit]);
@@ -177,8 +180,19 @@ export default function Home() {
           <div className="bar"><i style={{ width: `${(left / state.secondsPerQ) * 100}%` }} /></div>
           {last && <div className="last">{t("fin.previous")} <b>{describe(last, t)}</b></div>}
           <form onSubmit={(e) => { e.preventDefault(); void submit(answer); }}>
-            <input ref={inputRef} value={answer} onChange={(e) => setAnswer(e.target.value)} placeholder={t("fin.answerPh")} aria-label={t("fin.answerAria")} autoComplete="off" autoCapitalize="none" maxLength={80} autoFocus />
-            <button disabled={busy}>{state.pos === state.total ? t("fin.finish") : t("fin.confirm")}</button>
+            <input ref={inputRef} value={answer} onChange={(e) => { setAnswer(e.target.value); setSuggest(null); }} placeholder={t("fin.answerPh")} aria-label={t("fin.answerAria")} autoComplete="off" autoCapitalize="none" maxLength={80} autoFocus />
+            {suggest ? (
+              <div className="suggest" role="alertdialog">
+                <p>{t("fin.didYouMean")} <b>{suggest.display}</b>?</p>
+                <div className="sg-btns">
+                  <button type="button" disabled={busy} onClick={() => void submit(suggest.display, { answerId: suggest.id })}>{t("fin.yes")}</button>
+                  <button type="button" className="alt" disabled={busy} onClick={() => void submit(suggest.text, { force: true })}>{t("fin.no")}</button>
+                </div>
+                <button type="button" className="linklike" onClick={() => { setSuggest(null); setTimeout(() => inputRef.current?.focus(), 0); }}>{t("fin.edit")}</button>
+              </div>
+            ) : (
+              <button disabled={busy}>{state.pos === state.total ? t("fin.finish") : t("fin.confirm")}</button>
+            )}
           </form>
           {error && <div className="err">{error}</div>}
         </div>

@@ -315,3 +315,7 @@ h1+.newround,h1+.sub{margin-top:18px}
 .lvlup{margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--b);color:#1b1500;font-family:var(--hd);font-size:22px;font-weight:800;text-transform:uppercase;text-align:center;animation:pop .4s cubic-bezier(.2,1.4,.4,1) both}
 .legend{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
 .legend summary{cursor:pointer;font-family:var(--hd);font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--b)}
+.suggest{margin-top:12px;padding:12px 14px;border-radius:10px;background:rgba(255,210,63,.12);border:1.5px solid rgba(255,210,63,.55);border-left:6px solid var(--b)}
+.suggest p{margin:0 0 8px;font-size:18px}.suggest b{color:var(--b)}
+.sg-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sg-btns button{margin-top:0;font-size:18px}
+.suggest .linklike{margin-top:8px}
