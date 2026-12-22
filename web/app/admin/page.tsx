@@ -70,17 +70,18 @@ function AddCategory({ onDone }: { onDone: () => void }) {
   const [err, setErr] = useState("");
   const [ok, setOk] = useState("");
   const [busy, setBusy] = useState(false);
+  const [tab, setTab] = useState<"unos" | "odgovori">("unos");
 
   async function send(preview: boolean) {
     setBusy(true); setErr(""); setOk("");
     const r = await fetch("/api/admin/category", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name, text, person, date, preview }) });
     const d = await r.json().catch(() => ({}));
     setBusy(false);
-    if (d && d.answers) setPrev(d as Prev);
+    if (d && d.answers) { setPrev(d as Prev); if (preview && r.ok) setTab("odgovori"); }
     if (!r.ok) { setErr(d.error ?? "Nije uspjelo."); return; }
     if (d.saved) {
       setOk(`Spremljeno: ${d.count} odgovora, ${d.tiers}/7 razina bodova` + (d.active ? "." : " – kategorija je neaktivna dok nema 20 odgovora.") + (d.scheduled ? ` Zakazano za ${d.scheduled}.` : ""));
-      setName(""); setText(""); setDate(""); setPrev(null); onDone();
+      setName(""); setText(""); setDate(""); setPrev(null); setTab("unos"); onDone();
     }
   }
 
@@ -89,6 +90,12 @@ function AddCategory({ onDone }: { onDone: () => void }) {
     <div className="card">
       <h2>Dodaj kategoriju</h2>
       <p className="mut" style={{ marginTop: 0 }}>Upiši naziv i zalijepi odgovore, jedan po retku, od najpoznatijeg do najmanje poznatog. Bodovi se računaju iz redoslijeda. Alternativni nazivi: <code>Jamie Vardy | vardy, jv9</code>. Treba barem 20 odgovora.</p>
+      <div className="inline" style={{ marginBottom: 10 }} role="tablist">
+        <button role="tab" aria-selected={tab === "unos"} className={"small" + (tab === "unos" ? "" : " alt")} onClick={() => setTab("unos")}>Unos</button>
+        <button role="tab" aria-selected={tab === "odgovori"} className={"small" + (tab === "odgovori" ? "" : " alt")} onClick={() => setTab("odgovori")}>Odgovori{prev ? ` (${prev.count})` : ""}</button>
+      </div>
+      {tab === "unos" && (
+        <>
       <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Naziv, npr. Igrač Leicestera (sadašnji ili bivši)" aria-label="Naziv kategorije" maxLength={90} />
       <textarea value={text} onChange={(e) => setText(e.target.value)} placeholder={"Jamie Vardy\nRiyad Mahrez\nN'Golo Kanté\n…"} aria-label="Popis odgovora" rows={10} style={{ width: "100%", marginTop: 8, padding: 10, fontSize: 16, fontFamily: "inherit" }} />
       <label className="mut" style={{ display: "flex", gap: 8, alignItems: "center", marginTop: 8 }}>
@@ -102,15 +109,22 @@ function AddCategory({ onDone }: { onDone: () => void }) {
         <button className="small alt" disabled={busy || !name || !text} onClick={() => void send(true)}>Pregled bodova</button>
         <button className="small" disabled={busy || !name || !text} onClick={() => void send(false)}>Spremi kategoriju</button>
       </div>
+        </>
+      )}
       {err && <div className="err" style={{ marginTop: 8 }}>{err}</div>}
       {ok && <p style={{ marginTop: 8 }}>{ok}</p>}
-      {prev && (
+      {tab === "odgovori" && !prev && <p className="mut">Još nema pregleda. Na kartici Unos klikni „Pregled bodova”.</p>}
+      {tab === "odgovori" && prev && (
         <>
           <p className="mut" style={{ marginBottom: 4 }}>
             {prev.count} odgovora · {prev.tiers}/7 razina bodova · {prev.active ? "bit će aktivna" : `neaktivna, fali još ${missing}`}{prev.exists ? " · naziv već postoji" : ""}
           </p>
           {prev.warnings.length > 0 && <p className="err" style={{ margin: "4px 0" }}>{prev.warnings.slice(0, 8).join(" · ")}</p>}
-          <ul className="list" style={{ maxHeight: 360, overflow: "auto" }}>
+          <div className="inline" style={{ margin: "8px 0" }}>
+            <button className="small alt" onClick={() => setTab("unos")}>← Uredi popis</button>
+            <button className="small" disabled={busy || !name || !text} onClick={() => void send(false)}>Spremi kategoriju</button>
+          </div>
+          <ul className="list" style={{ maxHeight: 420, overflow: "auto" }}>
             {prev.answers.map((a, i) => (
               <li key={i}><span>{i + 1}. {a.display}</span><span className="mut" style={{ marginLeft: "auto", marginRight: 12 }}>{a.percent}%</span><b>+{a.points}</b></li>
             ))}
