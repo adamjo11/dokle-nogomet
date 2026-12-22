@@ -21525,31 +21525,15 @@
 "mauricio pochettino",
 "pochettino"
 ],
-"weight": 9973
+"weight": 7375
 },
 {
-"display": "Harry Redknapp",
+"display": "José Mourinho",
 "aliases": [
-"harry redknapp",
-"redknapp"
+"jose mourinho",
+"mourinho"
 ],
-"weight": 3290
-},
-{
-"display": "Tim Sherwood",
-"aliases": [
-"tim sherwood",
-"sherwood"
-],
-"weight": 1720
-},
-{
-"display": "André Villas-Boas",
-"aliases": [
-"andre villas boas",
-"villas boas"
-],
-"weight": 1085
+"weight": 2995
 },
 {
 "display": "Antonio Conte",
@@ -21557,15 +21541,15 @@
 "antonio conte",
 "conte"
 ],
-"weight": 759
+"weight": 1768
 },
 {
-"display": "Jose Mourinho",
+"display": "Harry Redknapp",
 "aliases": [
-"jose mourinho",
-"mourinho"
+"harry redknapp",
+"redknapp"
 ],
-"weight": 567
+"weight": 1216
 },
 {
 "display": "Ange Postecoglou",
@@ -21573,7 +21557,15 @@
 "ange postecoglou",
 "postecoglou"
 ],
-"weight": 443
+"weight": 910
+},
+{
+"display": "André Villas-Boas",
+"aliases": [
+"andre villas boas",
+"villas boas"
+],
+"weight": 718
 },
 {
 "display": "Thomas Frank",
@@ -21581,7 +21573,33 @@
 "thomas frank",
 "frank"
 ],
-"weight": 358
+"weight": 588
+},
+{
+"display": "Roberto De Zerbi",
+"aliases": [
+"roberto de zerbi",
+"de zerbi",
+"dezerbi",
+"zerbi"
+],
+"weight": 494
+},
+{
+"display": "Igor Tudor",
+"aliases": [
+"igor tudor",
+"tudor"
+],
+"weight": 424
+},
+{
+"display": "Tim Sherwood",
+"aliases": [
+"tim sherwood",
+"sherwood"
+],
+"weight": 370
 },
 {
 "display": "Nuno Espírito Santo",
@@ -21590,7 +21608,7 @@
 "nuno",
 "santo"
 ],
-"weight": 297
+"weight": 327
 },
 {
 "display": "Juande Ramos",
@@ -21598,15 +21616,7 @@
 "juande ramos",
 "ramos"
 ],
-"weight": 251
-},
-{
-"display": "Martin Jol",
-"aliases": [
-"martin jol",
-"jol"
-],
-"weight": 215
+"weight": 292
 },
 {
 "display": "Glenn Hoddle",
@@ -21614,39 +21624,15 @@
 "glenn hoddle",
 "hoddle"
 ],
-"weight": 187
+"weight": 263
 },
 {
-"display": "Christian Gross",
+"display": "Martin Jol",
 "aliases": [
-"christian gross",
-"gross"
+"martin jol",
+"jol"
 ],
-"weight": 165
-},
-{
-"display": "George Graham",
-"aliases": [
-"george graham",
-"graham"
-],
-"weight": 146
-},
-{
-"display": "Bill Nicholson",
-"aliases": [
-"bill nicholson",
-"nicholson"
-],
-"weight": 131
-},
-{
-"display": "Ossie Ardiles",
-"aliases": [
-"ossie ardiles",
-"ardiles"
-],
-"weight": 118
+"weight": 239
 },
 {
 "display": "Terry Venables",
@@ -21654,7 +21640,39 @@
 "terry venables",
 "venables"
 ],
-"weight": 107
+"weight": 218
+},
+{
+"display": "George Graham",
+"aliases": [
+"george graham",
+"graham"
+],
+"weight": 201
+},
+{
+"display": "Bill Nicholson",
+"aliases": [
+"bill nicholson",
+"nicholson"
+],
+"weight": 185
+},
+{
+"display": "Ossie Ardiles",
+"aliases": [
+"ossie ardiles",
+"ardiles"
+],
+"weight": 172
+},
+{
+"display": "Christian Gross",
+"aliases": [
+"christian gross",
+"gross"
+],
+"weight": 160
 },
 {
 "display": "Gerry Francis",
@@ -21662,7 +21680,7 @@
 "gerry francis",
 "francis"
 ],
-"weight": 98
+"weight": 150
 },
 {
 "display": "Jacques Santini",
@@ -21670,7 +21688,63 @@
 "jacques santini",
 "santini"
 ],
-"weight": 90
+"weight": 141
+},
+{
+"display": "Keith Burkinshaw",
+"aliases": [
+"keith burkinshaw",
+"burkinshaw"
+],
+"weight": 133
+},
+{
+"display": "Ryan Mason",
+"aliases": [
+"ryan mason",
+"mason"
+],
+"weight": 125
+},
+{
+"display": "Cristian Stellini",
+"aliases": [
+"cristian stellini",
+"stellini"
+],
+"weight": 118
+},
+{
+"display": "David Pleat",
+"aliases": [
+"david pleat",
+"pleat"
+],
+"weight": 112
+},
+{
+"display": "Doug Livermore",
+"aliases": [
+"doug livermore",
+"livermore"
+],
+"weight": 107
+},
+{
+"display": "Steve Perryman",
+"aliases": [
+"steve perryman",
+"perryman"
+],
+"weight": 102
+},
+{
+"display": "Arthur Rowe",
+"aliases": [
+"arthur rowe",
+"rowe"
+],
+"weight": 97
 }
 ]
 },
