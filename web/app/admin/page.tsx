@@ -167,6 +167,76 @@ function Schedule({ cats }: { cats: { slug: string; name: string; n: number }[] 
 }
 
 
+type PP = { id: number; name: string; country: string };
+const PG: Record<string, string> = { karijera: "🧭 Pogodi karijeru", igrac: "🕵️ Pogodi igrača" };
+
+function PlayerPicks() {
+  const tomorrow = () => { const d = new Date(Date.now() + 86400000); return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(d); };
+  const [date, setDate] = useState(tomorrow());
+  const [data, setData] = useState<{ pick: { game: string; id: number; name: string; country: string; clubs: string[]; chosen: boolean }[]; upcoming: { game: string; date: string; name: string; country: string }[] } | null>(null);
+  const [term, setTerm] = useState<Record<string, string>>({});
+  const [found, setFound] = useState<Record<string, PP[]>>({});
+  const [err, setErr] = useState("");
+  const load = useCallback(async () => { const r = await fetch("/api/admin/players?date=" + date, { cache: "no-store" }); if (r.ok) setData(await r.json()); }, [date]);
+  useEffect(() => { void load(); }, [load]);
+
+  async function search(game: string, v: string) {
+    setTerm((t) => ({ ...t, [game]: v }));
+    if (v.trim().length < 2) { setFound((f) => ({ ...f, [game]: [] })); return; }
+    const r = await fetch("/api/admin/players?search=" + encodeURIComponent(v), { cache: "no-store" });
+    if (r.ok) { const d = await r.json(); setFound((f) => ({ ...f, [game]: d.items })); }
+  }
+  async function set(game: string, playerId: number) {
+    setErr("");
+    const r = await fetch("/api/admin/players", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, date, playerId }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) setErr(d.error ?? "Nije uspjelo."); else { setTerm((t) => ({ ...t, [game]: "" })); setFound((f) => ({ ...f, [game]: [] })); }
+    void load();
+  }
+  async function clear(game: string, d: string) {
+    await fetch("/api/admin/players", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, date: d }) });
+    void load();
+  }
+  return (
+    <>
+      <div className="card">
+        <h2>Igrač dana</h2>
+        <p className="mut" style={{ marginTop: 0 }}>Odaberi datum (od sutra) i igrača za „Pogodi karijeru” i „Pogodi igrača”. Bez odabira igrač je nasumičan. Ista osoba ne može biti u obje igre istog dana.</p>
+        <label className="mut" style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>Datum:
+          <input type="date" value={date} onChange={(e) => setDate(e.target.value)} style={{ width: "auto" }} />
+        </label>
+        {err && <div className="err">{err}</div>}
+        {["karijera", "igrac"].map((g) => {
+          const p = data?.pick.find((x) => x.game === g);
+          return (
+            <div key={g} style={{ marginTop: 14 }}>
+              <b>{PG[g]}</b>
+              <div className="mut">{p ? <>{p.chosen ? "Odabrano: " : "Nasumično bi bio: "}<b style={{ color: "var(--fg)" }}>{p.name}</b> ({p.country})</> : "…"}</div>
+              <input value={term[g] ?? ""} onChange={(e) => void search(g, e.target.value)} placeholder="Traži igrača po imenu…" aria-label={"Traži igrača: " + PG[g]} style={{ marginTop: 6 }} />
+              {(found[g] ?? []).length > 0 && (
+                <ul className="list">
+                  {found[g].map((f) => <li key={f.id}><span>{f.name} <span className="mut">· {f.country}</span></span><button className="small" onClick={() => void set(g, f.id)}>Postavi za {date}</button></li>)}
+                </ul>
+              )}
+              {p?.chosen && <button className="small alt" style={{ marginTop: 8 }} onClick={() => void clear(g, date)}>Ukloni odabir (vrati na nasumično)</button>}
+            </div>
+          );
+        })}
+      </div>
+      <div className="card">
+        <h2>Raspored igrača</h2>
+        {data && data.upcoming.length === 0 && <p className="mut">Nema unaprijed odabranih igrača.</p>}
+        <ul className="list">
+          {data?.upcoming.map((u) => (
+            <li key={u.game + u.date}><span>{u.date} · {PG[u.game]} · <b>{u.name}</b> <span className="mut">({u.country})</span></span>
+              {u.date > new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(new Date()) && <button className="small alt" onClick={() => void clear(u.game, u.date)}>Ukloni</button>}</li>
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+}
+
 const QL: Record<string, string> = { pl: "Premier liga", hnl: "HNL", bl: "Bundesliga", la: "La Liga", sa: "Serie A", cl: "Liga prvaka" };
 type QItem = { id: number; league: string; question: string; options: string[]; correct: number; date: string | null };
 
@@ -262,7 +332,7 @@ export default function Admin() {
   const [busy, setBusy] = useState(false);
   const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
   const [catKey, setCatKey] = useState(0);
-  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz">("kategorije");
+  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci">("kategorije");
   useEffect(() => {
     void fetch("/api/admin/answers", { cache: "no-store" }).then(async (r) => { if (r.ok) setCats((await r.json()).categories); });
   }, [catKey]);
@@ -315,6 +385,7 @@ export default function Admin() {
       {msg && <div className="err">{msg}</div>}
       <div className="inline" style={{ marginBottom: 12 }} role="tablist">
         <button role="tab" aria-selected={tab === "kategorije"} className={"small" + (tab === "kategorije" ? "" : " alt")} onClick={() => setTab("kategorije")}>Dodaj kategoriju</button>
+        <button role="tab" aria-selected={tab === "igraci"} className={"small" + (tab === "igraci" ? "" : " alt")} onClick={() => setTab("igraci")}>Igrači dana</button>
         <button role="tab" aria-selected={tab === "kviz"} className={"small" + (tab === "kviz" ? "" : " alt")} onClick={() => setTab("kviz")}>Kvizovi</button>
         <button role="tab" aria-selected={tab === "odgovori"} className={"small" + (tab === "odgovori" ? "" : " alt")} onClick={() => setTab("odgovori")}>Pristigli odgovori{stats ? ` (${stats.pending})` : ""}</button>
       </div>
@@ -326,6 +397,7 @@ export default function Admin() {
         </>
       )}
       {tab === "kviz" && <Quiz />}
+      {tab === "igraci" && <PlayerPicks />}
       {tab === "odgovori" && (
         <>
           <p className="mut">Odgovori koje su igrači prijavili na provjeru (0 bodova dok ih ne odobriš).</p>
