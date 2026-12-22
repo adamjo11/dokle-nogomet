@@ -1,8 +1,11 @@
 import { q } from "./db";
 
-export type Game = "karijera" | "igrac" | "bingo";
+export type Game = "karijera" | "igrac" | "bingo" | "kviz_pl" | "kviz_hnl" | "kviz_bl" | "kviz_la" | "kviz_sa" | "kviz_cl";
+const QUIZ_PTS = "(select count(*)::int from unnest(p.answers) with ordinality as a(ans, i) join quiz_questions z on z.id = p.qids[a.i] where z.correct = a.ans)";
+const quiz = (l: string) => ({ t: "quiz_plays", pts: QUIZ_PTS, tie: "p.total_ms", unit: "tocnih", w: ` and p.league = '${l}'` });
 const WIN = "case when p.won then 7 - cardinality(p.guesses) else 0 end"; // 6 bodova za 1. pokušaj ... 1 bod za 6.
-const CFG: Record<Game, { t: string; pts: string; tie: string; unit: string }> = {
+const CFG: Record<Game, { t: string; pts: string; tie: string; unit: string; w?: string }> = {
+  kviz_pl: quiz("pl"), kviz_hnl: quiz("hnl"), kviz_bl: quiz("bl"), kviz_la: quiz("la"), kviz_sa: quiz("sa"), kviz_cl: quiz("cl"),
   karijera: { t: "career_plays", pts: WIN, tie: "cardinality(p.guesses)", unit: "bod." },
   igrac: { t: "clue_plays", pts: WIN, tie: "cardinality(p.guesses)", unit: "bod." },
   bingo: { t: "bingo_plays", pts: "cardinality(array_remove(p.cells, 0))", tie: "p.mistakes", unit: "polja" },
@@ -18,7 +21,7 @@ export async function board(game: Game, userId: string): Promise<Board> {
     with d as (
       select p.user_id, case when u.avatar is null then u.display_name else u.avatar || ' ' || u.display_name end as display_name, p.play_date, ${c.pts} as pts, ${c.tie} as tie, coalesce(p.finished_at, p.created_at) as fin
         from ${c.t} p join users u on u.id = p.user_id
-       where p.finished and p.round = 0 and p.play_date > today_hr() - 7)`;
+       where p.finished and p.round = 0 and p.play_date > today_hr() - 7${c.w ?? ""})`;
   const todayRows = await q<{ place: string; user_id: string; display_name: string; pts: number }>(
     `${base}
      select * from (

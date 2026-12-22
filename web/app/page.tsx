@@ -6,7 +6,7 @@ import { useT } from "@/lib/i18n";
 import type { Key } from "@/lib/i18n/hr";
 
 type GS = { state: "new" | "playing" | "done"; k: string; v?: Record<string, number> };
-type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; doneCount: number };
+type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; kviz: GS; doneCount: number };
 type Me = { name: string | null; avatar: string | null };
 
 const GAMES: { key: keyof Omit<Hub, "doneCount">; href: string; ic: string; title: Key; desc: Key; tag: Key; hue: string }[] = [
@@ -14,6 +14,7 @@ const GAMES: { key: keyof Omit<Hub, "doneCount">; href: string; ic: string; titl
   { key: "karijera", href: "/karijera", ic: "🧭", title: "career.share", desc: "hub.career.desc", tag: "hub.career.tag", hue: "200" },
   { key: "igrac", href: "/igrac", ic: "🕵️", title: "player.share", desc: "hub.player.desc", tag: "hub.player.tag", hue: "140" },
   { key: "bingo", href: "/bingo", ic: "🎯", title: "bingo.share", desc: "hub.bingo.desc", tag: "hub.bingo.tag", hue: "8" },
+  { key: "kviz", href: "/kviz", ic: "🧠", title: "hub.kviz.t", desc: "hub.kviz.desc", tag: "hub.kviz.tag", hue: "280" },
 ];
 const SOON: { ic: string; t: Key; d: Key }[] = [
   { ic: "📈", t: "hub.soon1.t", d: "hub.soon1.d" },

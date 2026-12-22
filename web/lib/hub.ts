@@ -1,12 +1,13 @@
 import { q } from "./db";
+import { quizStatus } from "./quiz";
 
 export type GameStatus = { state: "new" | "playing" | "done"; k: string; v?: Record<string, number> };
-export type Hub = { finale: GameStatus; karijera: GameStatus; igrac: GameStatus; bingo: GameStatus; doneCount: number };
+export type Hub = { finale: GameStatus; karijera: GameStatus; igrac: GameStatus; bingo: GameStatus; kviz: GameStatus; doneCount: number };
 
 const NEW: GameStatus = { state: "new", k: "hub.s.new" };
 
 export async function hubStatus(userId: string | null): Promise<Hub> {
-  if (!userId) return { finale: NEW, karijera: NEW, igrac: NEW, bingo: NEW, doneCount: 0 };
+  if (!userId) return { finale: NEW, karijera: NEW, igrac: NEW, bingo: NEW, kviz: NEW, doneCount: 0 };
   const [f] = await q<{ fin: boolean; km: number; goal: number; pos: number }>(
     `select p.finished_at is not null as fin, p.total_km as km, e.goal_km as goal, p.current_pos as pos
        from plays p join editions e on e.id = p.edition_id
@@ -25,6 +26,9 @@ export async function hubStatus(userId: string | null): Promise<Hub> {
     : { state: "playing", k: "hub.s.finalePlaying", v: { n: f.pos } };
   const bingo: GameStatus = !b ? NEW : b.finished ? { state: "done", k: "hub.s.bingoDone", v: { n: b.filled } } : { state: "playing", k: "hub.s.bingoPlaying", v: { n: b.filled } };
   const karijera = await clue("career_plays"), igrac = await clue("clue_plays");
-  const doneCount = [finale, karijera, igrac, bingo].filter((g) => g.state === "done").length;
-  return { finale, karijera, igrac, bingo, doneCount };
+  const qs = await quizStatus(userId);
+  const qDone = qs.filter((x) => x.state === "done").length, qPlay = qs.filter((x) => x.state === "playing").length;
+  const kviz: GameStatus = qDone === 0 && qPlay === 0 ? NEW : { state: qDone > 0 ? "done" : "playing", k: "hub.s.kviz", v: { n: qDone, m: qs.length } };
+  const doneCount = [finale, karijera, igrac, bingo, kviz].filter((g) => g.state === "done").length;
+  return { finale, karijera, igrac, bingo, kviz, doneCount };
 }

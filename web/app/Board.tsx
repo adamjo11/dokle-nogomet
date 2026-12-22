@@ -7,7 +7,7 @@ type B = { unit: string; today: { top: Row[]; players: number; mine: Row | null 
 const MEDAL = ["🥇", "🥈", "🥉"];
 
 // Zasebna ljestvica jedne igre: današnja i tjedna (zbroj zadnjih 7 dana). refresh: promijeni vrijednost da se ponovno učita.
-export default function Board({ game, refresh }: { game: "karijera" | "igrac" | "bingo"; refresh: string | number }) {
+export default function Board({ game, refresh }: { game: string; refresh: string | number }) {
   const t = useT();
   const [b, setB] = useState<B | null>(null);
   const [tab, setTab] = useState<"today" | "week">("today");
@@ -16,7 +16,7 @@ export default function Board({ game, refresh }: { game: "karijera" | "igrac" | 
   }, [game, refresh]);
   if (!b) return null;
   const cur = tab === "today" ? b.today : b.week;
-  const unit = t(b.unit === "polja" ? "c.cellsUnit" : "c.ptsUnit");
+  const unit = t(b.unit === "polja" ? "c.cellsUnit" : b.unit === "tocnih" ? "c.correctUnit" : "c.ptsUnit");
   const tied = (r: Row) => (r.place <= 3 ? MEDAL[r.place - 1] : `${r.place}.`);
   return (
     <div className="card">
@@ -38,7 +38,7 @@ export default function Board({ game, refresh }: { game: "karijera" | "igrac" | 
           {cur.mine && cur.mine.place > 10 && <li className="me"><span>{cur.mine.place}. {cur.mine.name} ({t("c.you")})</span><b>{cur.mine.pts} {unit}</b></li>}
         </ul>
       )}
-      {tab === "today" && <p className="mut" style={{ marginBottom: 0 }}>{t(b.unit === "polja" ? "board.ruleCells" : "board.rulePts")}</p>}
+      {tab === "today" && <p className="mut" style={{ marginBottom: 0 }}>{t(b.unit === "polja" ? "board.ruleCells" : b.unit === "tocnih" ? "board.ruleQuiz" : "board.rulePts")}</p>}
     </div>
   );
 }

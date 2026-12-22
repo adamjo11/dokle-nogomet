@@ -14,6 +14,7 @@ const GAMES: { href: string; k: Key; no: number }[] = [
   { href: "/karijera", k: "nav.career", no: 3 },
   { href: "/igrac", k: "nav.player", no: 4 },
   { href: "/bingo", k: "nav.bingo", no: 5 },
+  { href: "/kviz", k: "nav.quiz", no: 6 },
 ];
 
 function LFlag({ l }: { l: Lang }) {

@@ -319,3 +319,13 @@ h1+.newround,h1+.sub{margin-top:18px}
 .suggest p{margin:0 0 8px;font-size:18px}.suggest b{color:var(--b)}
 .sg-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sg-btns button{margin-top:0;font-size:18px}
 .suggest .linklike{margin-top:8px}
+.qtext{font-size:clamp(18px,3.4vw,22px);font-weight:700;line-height:1.3;margin:6px 0 14px}
+.qopts{display:grid;gap:10px}
+button.qo{text-transform:none;font-size:18px;letter-spacing:0;text-align:left;margin:0;font-family:inherit;font-weight:700}
+button.qo.ok{background:rgba(46,226,122,.28);box-shadow:inset 0 0 0 2px var(--g)}
+button.qo.bad{background:rgba(255,75,62,.3);box-shadow:inset 0 0 0 2px var(--a)}
+button.qo.dim{opacity:.45}
+.qrev{padding:3px 0;color:var(--mut);font-size:15px}
+.qrev.ok{color:var(--g);font-weight:700}
+.qrev.bad{color:#ff8a80}
+button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}

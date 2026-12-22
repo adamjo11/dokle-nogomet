@@ -166,6 +166,93 @@ function Schedule({ cats }: { cats: { slug: string; name: string; n: number }[] 
   );
 }
 
+
+const QL: Record<string, string> = { pl: "Premier liga", hnl: "HNL", bl: "Bundesliga", la: "La Liga", sa: "Serie A", cl: "Liga prvaka" };
+type QItem = { id: number; league: string; question: string; options: string[]; correct: number; date: string | null };
+
+function Quiz() {
+  const [league, setLeague] = useState("pl");
+  const [date, setDate] = useState("");
+  const [text, setText] = useState("");
+  const [prev, setPrev] = useState<{ question: string; options: string[]; correct: number; explanation: string | null }[] | null>(null);
+  const [data, setData] = useState<{ summary: { league: string; pool: number; upcoming: number }[]; items: QItem[] } | null>(null);
+  const [err, setErr] = useState("");
+  const [ok, setOk] = useState("");
+  const [busy, setBusy] = useState(false);
+  const load = useCallback(async () => { const r = await fetch("/api/admin/quiz", { cache: "no-store" }); if (r.ok) setData(await r.json()); }, []);
+  useEffect(() => { void load(); }, [load]);
+
+  async function send(preview: boolean) {
+    setBusy(true); setErr(""); setOk("");
+    const r = await fetch("/api/admin/quiz", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ league, date, text, preview }) });
+    const d = await r.json().catch(() => ({}));
+    setBusy(false);
+    if (!r.ok) { setErr(d.error ?? "Nije uspjelo."); setPrev(null); return; }
+    if (preview) { setPrev(d.items); return; }
+    setOk(`Spremljeno ${d.saved} pitanja za ${QL[league]}` + (d.scheduled ? `, zakazano za ${d.scheduled}.` : " u zajednički fond."));
+    setText(""); setPrev(null); void load();
+  }
+  async function del(id: number) {
+    if (!window.confirm("Ukloniti ovo pitanje?")) return;
+    await fetch("/api/admin/quiz", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id }) });
+    void load();
+  }
+  return (
+    <>
+      <div className="card">
+        <h2>Dodaj kviz pitanja</h2>
+        <p className="mut" style={{ marginTop: 0 }}>
+          Pitanja odvoji praznim retkom. Prvi redak je pitanje, zatim 4 odgovora; točan označi zvjezdicom na početku retka. Redak koji počinje s <code>&gt;</code> je neobavezno objašnjenje. Redoslijed odgovora se promiješa pri spremanju.
+        </p>
+        <pre className="mut" style={{ whiteSpace: "pre-wrap", margin: "0 0 8px" }}>{"Tko je osvojio Ligu prvaka 2019.?\nManchester City\n*Liverpool\nTottenham\nChelsea\n> Liverpool je pobijedio Tottenham 2:0 u Madridu."}</pre>
+        <div className="inline" style={{ flexWrap: "wrap" }}>
+          <select value={league} onChange={(e) => setLeague(e.target.value)} aria-label="Liga" style={{ width: "auto", padding: 8, fontSize: 16 }}>
+            {Object.entries(QL).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+          </select>
+          <label className="mut" style={{ display: "flex", gap: 8, alignItems: "center" }}>Datum (neobavezno, najviše 6 po ligi i danu):
+            <input type="date" value={date} onChange={(e) => setDate(e.target.value)} style={{ width: "auto" }} />
+          </label>
+        </div>
+        <textarea value={text} onChange={(e) => setText(e.target.value)} rows={12} aria-label="Pitanja" placeholder={"Pitanje?\n*Točan\nNetočan\nNetočan\nNetočan"} style={{ width: "100%", marginTop: 8, padding: 10, fontSize: 16, fontFamily: "inherit" }} />
+        <div className="inline" style={{ marginTop: 10 }}>
+          <button className="small alt" disabled={busy || !text} onClick={() => void send(true)}>Pregled</button>
+          <button className="small" disabled={busy || !text} onClick={() => void send(false)}>Spremi pitanja</button>
+        </div>
+        {err && <div className="err" style={{ marginTop: 8 }}>{err}</div>}
+        {ok && <p style={{ marginTop: 8 }}>{ok}</p>}
+        {prev && (
+          <ul className="list">
+            {prev.map((p, i) => <li key={i} style={{ display: "block" }}><b>{i + 1}. {p.question}</b><br /><span className="mut">{p.options.map((o, j) => (j === p.correct ? `✓ ${o}` : o)).join(" · ")}</span>{p.explanation && <><br /><span className="mut">{p.explanation}</span></>}</li>)}
+          </ul>
+        )}
+      </div>
+      <div className="card">
+        <h2>Stanje po ligama</h2>
+        <p className="mut" style={{ marginTop: 0 }}>Fond = pitanja bez datuma ili s prošlim datumom (koriste se kao nadopuna). Dnevni kviz ima 6 pitanja: prvo zakazana za taj dan, zatim nasumično iz fonda.</p>
+        <ul className="list">
+          {Object.entries(QL).map(([k, v]) => {
+            const r = data?.summary.find((x) => x.league === k);
+            return <li key={k}><span>{v}</span><span className="mut">{r?.pool ?? 0} u fondu · {r?.upcoming ?? 0} zakazanih unaprijed{(r?.pool ?? 0) < 6 ? " · ⚠️ premalo za pun kviz" : ""}</span></li>;
+          })}
+        </ul>
+      </div>
+      <div className="card">
+        <h2>Pitanja</h2>
+        {data && data.items.length === 0 && <p className="mut">Još nema pitanja.</p>}
+        <ul className="list">
+          {data?.items.map((it) => (
+            <li key={it.id} style={{ display: "block" }}>
+              <div className="row"><b>{QL[it.league]}{it.date ? ` · ${it.date}` : " · fond"}</b><button className="small alt" onClick={() => void del(it.id)}>Ukloni</button></div>
+              <div>{it.question}</div>
+              <div className="mut">{it.options.map((o, j) => (j === it.correct ? `✓ ${o}` : o)).join(" · ")}</div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+}
+
 export default function Admin() {
   const [state, setState] = useState<"loading" | "login" | "ready">("loading");
   const [items, setItems] = useState<Item[]>([]);
@@ -175,7 +262,7 @@ export default function Admin() {
   const [busy, setBusy] = useState(false);
   const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
   const [catKey, setCatKey] = useState(0);
-  const [tab, setTab] = useState<"kategorije" | "odgovori">("kategorije");
+  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz">("kategorije");
   useEffect(() => {
     void fetch("/api/admin/answers", { cache: "no-store" }).then(async (r) => { if (r.ok) setCats((await r.json()).categories); });
   }, [catKey]);
@@ -227,6 +314,7 @@ export default function Admin() {
       {msg && <div className="err">{msg}</div>}
       <div className="inline" style={{ marginBottom: 12 }} role="tablist">
         <button role="tab" aria-selected={tab === "kategorije"} className={"small" + (tab === "kategorije" ? "" : " alt")} onClick={() => setTab("kategorije")}>Dodaj kategoriju</button>
+        <button role="tab" aria-selected={tab === "kviz"} className={"small" + (tab === "kviz" ? "" : " alt")} onClick={() => setTab("kviz")}>Kvizovi</button>
         <button role="tab" aria-selected={tab === "odgovori"} className={"small" + (tab === "odgovori" ? "" : " alt")} onClick={() => setTab("odgovori")}>Pristigli odgovori{stats ? ` (${stats.pending})` : ""}</button>
       </div>
       {tab === "kategorije" && (
@@ -236,6 +324,7 @@ export default function Admin() {
           <Lists key={catKey} onMsg={setMsg} />
         </>
       )}
+      {tab === "kviz" && <Quiz />}
       {tab === "odgovori" && (
         <>
           <p className="mut">Odgovori koje su igrači prijavili na provjeru (0 bodova dok ih ne odobriš).</p>
