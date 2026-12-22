@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getUser } from "@/lib/session";
-import { startOrGet, editionExists, DEFAULT_EDITION } from "@/lib/game";
+import { startOrGet, peekPlay, editionExists, DEFAULT_EDITION } from "@/lib/game";
 import { limited } from "@/lib/ratelimit";
 import { googleConfigured } from "@/lib/google";
 
@@ -20,6 +20,10 @@ async function handle(req: Request) {
   const body = await req.json().catch(() => ({}));
   const edition = typeof body.edition === "string" ? body.edition : DEFAULT_EDITION;
   if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
+  if (body.peek === true) {
+    const p = await peekPlay(me.id, edition);
+    return NextResponse.json({ me: { display_name: me.display_name, signedIn: me.signedIn }, googleEnabled: googleConfigured(), edition, state: p.state, info: p.info });
+  }
   const state = await startOrGet(me.id, edition);
   return NextResponse.json({ me: { display_name: me.display_name, signedIn: me.signedIn }, googleEnabled: googleConfigured(), edition, state });
 }

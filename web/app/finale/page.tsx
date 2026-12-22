@@ -53,6 +53,7 @@ export default function Home() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [suggest, setSuggest] = useState<{ id: string; display: string; text: string } | null>(null);
+  const [intro, setIntro] = useState<{ total: number; secondsPerQ: number; goalKm: number } | null>(null);
   const [levelMsg, setLevelMsg] = useState<number | null>(null);
   const [sound, setSnd] = useState(true);
   useEffect(() => setSnd(soundOn()), []);
@@ -75,14 +76,21 @@ export default function Home() {
       setNotice(m[a] ? t(m[a]) : "");
       window.history.replaceState(null, "", window.location.pathname);
     }
-    api<{ me: { display_name: string; signedIn: boolean }; googleEnabled: boolean; state: State }>("/api/play/start", {}).then((r) => {
+    api<{ me: { display_name: string; signedIn: boolean }; googleEnabled: boolean; state: State | null; info: { total: number; secondsPerQ: number; goalKm: number } }>("/api/play/start", { peek: true }).then((r) => {
       if (!r.ok) { setError(t("c.unavailable")); return; }
       setName(r.data.me.display_name);
       setSignedIn(r.data.me.signedIn);
       setGoogleEnabled(r.data.googleEnabled);
-      apply(r.data.state);
+      if (r.data.state) apply(r.data.state); else setIntro(r.data.info);
     });
   }, [apply]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const begin = useCallback(async () => {
+    setBusy(true);
+    const r = await api<{ state: State }>("/api/play/start", {});
+    setBusy(false);
+    if (r.ok) { setIntro(null); apply(r.data.state); setTimeout(() => inputRef.current?.focus(), 0); } else setError(t("c.unavailable"));
+  }, [apply, t]);
 
   const report = useCallback(async (pos: number) => {
     const r = await api<{ result?: string; state?: State }>("/api/play/report", { pos });
@@ -123,6 +131,25 @@ export default function Home() {
     }, 250);
     return () => clearInterval(t);
   }, [state, submit]);
+
+  if (!state && intro) return (
+    <main>
+      <h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span></h1>
+      <div className="card">
+        <h2>{t("fin.introTitle")}</h2>
+        <p>{t("fin.intro1", { n: intro.total, s: intro.secondsPerQ })}</p>
+        <p>{t("fin.intro2")}</p>
+        <ul className="list">
+          {TIER_PTS.map(([km, k]) => <li key={k}><span>{ICON[k]} {t(`fin.t.${k}` as Key)}</span><b>{km}</b></li>)}
+        </ul>
+        <p>{t("fin.intro3")}</p>
+        <p>{t("fin.intro4", { goal: intro.goalKm })}</p>
+        <p className="mut">{t("fin.intro5")}</p>
+        <button disabled={busy} onClick={() => void begin()}>{t("fin.start")}</button>
+        {error && <div className="err">{error}</div>}
+      </div>
+    </main>
+  );
 
   if (!state) return <main><h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span> ⚽</h1><p className="sub">{error || t("c.loading")}</p></main>;
 

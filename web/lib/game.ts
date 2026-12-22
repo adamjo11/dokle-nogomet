@@ -57,3 +57,12 @@ export async function stateFor(playId: string, userId: string, edition: string):
     log,
   };
 }
+
+// Pregled bez pokretanja: postoji li već današnja partija (sat se ne pokreće).
+export async function peekPlay(userId: string, edition: string): Promise<{ state: State | null; info: { total: number; secondsPerQ: number; goalKm: number } }> {
+  const [ed] = await q<{ goal_km: number; seconds_per_q: number; questions_per_day: number }>(
+    "select goal_km, seconds_per_q, questions_per_day from editions where slug = $1", [edition]);
+  const [pl] = await q<{ id: string | null }>("select id from current_play($1, $2)", [userId, edition]);
+  const info = { total: ed.questions_per_day, secondsPerQ: ed.seconds_per_q, goalKm: ed.goal_km };
+  return { state: pl?.id ? await stateFor(pl.id, userId, edition) : null, info };
+}
