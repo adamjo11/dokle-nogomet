@@ -3,13 +3,14 @@ import { useCallback, useEffect, useState } from "react";
 import Board from "../Board";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
+import NewRound from "../NewRound";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
 type State = {
   date: string; maxGuesses: number; clues: ({ label: string; value: string } | null)[];
   guesses: { name: string; correct: boolean }[]; finished: boolean; won: boolean;
   answer: { name: string; country: string; position: string; born: number; clubs: string[] } | null;
-  streak: number; stats: { players: number; solved: number };
+  streak: number; round?: number; stats: { players: number; solved: number };
 };
 
 async function post<T>(url: string, body?: unknown) {
@@ -65,6 +66,7 @@ export default function Igrac() {
         <span className="pill">🎯 Pokušaj <b>{Math.min(used + (st.finished ? 0 : 1), st.maxGuesses)}/{st.maxGuesses}</b></span>
         {st.stats.players > 0 && <span className="pill">👥 Danas pogodilo <b>{st.stats.solved}/{st.stats.players}</b></span>}
       </div>
+      <NewRound round={st.round} onNew={async () => { const r = await post<{ state: State }>("/api/igrac", { fresh: true }); if (r.ok) setSt(r.data.state); }} />
 
       {st.finished && st.answer && (
         <div className={"result " + (st.won ? "win" : "lose")} role="status">

@@ -3,7 +3,7 @@ import { q } from "./db";
 export const MAX_GUESSES = 6;
 
 type PlayerRow = { id: number; name: string; country: string; position: string; born: number; clubs: string[] };
-type PlayRow = { player_id: number; guesses: number[]; finished: boolean; won: boolean };
+type PlayRow = { player_id: number; guesses: number[]; finished: boolean; won: boolean; round: number };
 
 export type GuessView = {
   name: string; country: string; position: string; born: number;
@@ -18,11 +18,12 @@ export type CareerState = {
   won: boolean;
   answer: { name: string; country: string; position: string; born: number } | null;
   streak: number;
+  round: number;
   stats: { players: number; solved: number };
 };
 
 async function ensurePlay(userId: string): Promise<PlayRow & { date: string }> {
-  const sel = `select player_id, guesses, finished, won, play_date::text as date from career_plays where user_id = $1 and play_date = today_hr()`;
+  const sel = "select player_id, guesses, finished, won, round, play_date::text as date from career_plays where user_id = $1 and play_date = today_hr() order by round desc limit 1";
   const [hit] = await q<PlayRow & { date: string }>(sel, [userId]);
   if (hit) return hit;
   await q(`insert into career_plays(user_id, play_date, player_id) values ($1, today_hr(), career_player_of(today_hr())) on conflict do nothing`, [userId]);
@@ -31,7 +32,7 @@ async function ensurePlay(userId: string): Promise<PlayRow & { date: string }> {
 
 async function streakOf(userId: string, today: string): Promise<number> {
   const r = await q<{ d: string }>(
-    "select play_date::text as d from career_plays where user_id = $1 and won order by play_date desc limit 400",
+    "select play_date::text as d from career_plays where user_id = $1 and won and round = 0 order by play_date desc limit 400",
     [userId],
   );
   let cur = new Date(today + "T00:00:00Z").getTime();
@@ -61,7 +62,7 @@ export async function buildState(userId: string): Promise<CareerState> {
     play.guesses.length
       ? q<PlayerRow>("select id, name, country, position, born, clubs from players where id = any($1::int[])", [play.guesses])
       : Promise.resolve([] as PlayerRow[]),
-    q<{ players: string; solved: string }>(`select count(*) as players, count(*) filter (where won) as solved from career_plays where play_date = today_hr() and finished`),
+    q<{ players: string; solved: string }>(`select count(*) as players, count(*) filter (where won) as solved from career_plays where play_date = today_hr() and round = 0 and finished`),
     streakOf(userId, play.date),
   ]);
   const byId = new Map(gs.map((g) => [g.id, g]));
@@ -78,6 +79,7 @@ export async function buildState(userId: string): Promise<CareerState> {
     won: play.won,
     answer: play.finished ? { name: target.name, country: target.country, position: target.position, born: target.born } : null,
     streak,
+    round: play.round,
     stats: { players: Number(stats.players), solved: Number(stats.solved) },
   };
 }
@@ -94,8 +96,8 @@ export async function submitGuess(userId: string, playerId: number): Promise<"ok
   await q(
     `update career_plays set guesses = guesses || $2::int, finished = $3, won = $4,
             finished_at = case when $3 then now() end
-      where user_id = $1 and play_date = today_hr() and not finished and cardinality(guesses) = $5`,
-    [userId, playerId, finished, won, play.guesses.length],
+      where user_id = $1 and play_date = today_hr() and round = $6 and not finished and cardinality(guesses) = $5`,
+    [userId, playerId, finished, won, play.guesses.length, play.round],
   );
   return "ok";
 }
@@ -106,5 +108,16 @@ export async function searchPlayers(term: string): Promise<{ id: number; name: s
       where s.t <> '' and active and (norm like s.t || '%' or norm like '% ' || s.t || '%' or exists (select 1 from unnest(aliases) a where a like s.t || '%'))
       order by (norm like s.t || '%') desc, name limit 8`,
     [term.slice(0, 40)],
+  );
+}
+
+// Dodatna (probna) runda sa slucajnim igracem; ne ulazi u ljestvice ni serije.
+export async function newCareerRound(userId: string): Promise<void> {
+  await ensurePlay(userId);
+  await q(
+    `insert into career_plays(user_id, play_date, round, player_id)
+     select $1, today_hr(), coalesce(max(round), 0) + 1, (select id from players where active order by random() limit 1)
+       from career_plays where user_id = $1 and play_date = today_hr()`,
+    [userId],
   );
 }

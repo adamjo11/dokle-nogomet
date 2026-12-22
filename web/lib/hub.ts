@@ -13,13 +13,13 @@ export async function hubStatus(userId: string | null): Promise<Hub> {
       where p.user_id = $1 and e.slug = 'nogomet' and p.game_date = today_hr()`, [userId]);
   const clue = async (t: "career_plays" | "clue_plays") => {
     const [r] = await q<{ finished: boolean; won: boolean; n: number }>(
-      `select finished, won, cardinality(guesses) as n from ${t} where user_id = $1 and play_date = today_hr()`, [userId]);
+      `select finished, won, cardinality(guesses) as n from ${t} where user_id = $1 and play_date = today_hr() and round = 0`, [userId]);
     if (!r) return NEW;
     if (!r.finished) return { state: "playing" as const, text: `U tijeku, ${r.n}/6 pokušaja` };
     return { state: "done" as const, text: r.won ? `Pogođeno u ${r.n}. pokušaju` : "Nije pogođeno" };
   };
   const [b] = await q<{ finished: boolean; filled: number; mistakes: number }>(
-    `select finished, cardinality(array_remove(cells, 0)) as filled, mistakes from bingo_plays where user_id = $1 and play_date = today_hr()`, [userId]);
+    `select finished, cardinality(array_remove(cells, 0)) as filled, mistakes from bingo_plays where user_id = $1 and play_date = today_hr() and round = 0`, [userId]);
   const finale: GameStatus = !f ? NEW : f.fin
     ? { state: "done", text: `${Math.min(f.km, f.goal)}/${f.goal} koraka` }
     : { state: "playing", text: `U tijeku, pitanje ${f.pos}` };

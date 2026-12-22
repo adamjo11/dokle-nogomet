@@ -1,4 +1,5 @@
 "use client";
+import NewRound from "../NewRound";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 type LogItem = { category: string; input: string | null; status: string; km: number; answer: string | null };
@@ -83,6 +84,11 @@ export default function Home() {
     });
   }, [apply]);
 
+  const newRound = useCallback(async () => {
+    const r = await api<{ state: State }>("/api/play/start", { fresh: true });
+    if (r.ok) { setLast(null); setError(""); apply(r.data.state); }
+  }, [apply]);
+
   const submit = useCallback(async (text: string) => {
     if (busy || !state || state.finished) return;
     setBusy(true); setError("");
@@ -128,6 +134,7 @@ export default function Home() {
   return (
     <main>
       <h1>Do <span>finala</span></h1>
+      <NewRound onNew={newRound} />
       <p className="sub">Dnevna igra: {state.total} pitanja, po jedan odgovor. Što je odgovor rjeđi, to dalje stižeš.</p>
 
       {notice && <div className="last" role="status">{notice}</div>}

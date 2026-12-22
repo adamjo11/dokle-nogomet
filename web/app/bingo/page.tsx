@@ -2,11 +2,12 @@
 import { useCallback, useEffect, useState } from "react";
 import Board from "../Board";
 import { Flag } from "@/lib/flags";
+import NewRound from "../NewRound";
 import PlayerPicker, { type Item } from "../PlayerPicker";
 
 type Crit = { kind: "club" | "country"; value: string };
 type State = {
-  date: string; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
+  round?: number; date: string; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
   cells: ({ name: string } | null)[]; filled: number; finished: boolean; reveal: (string | null)[] | null;
 };
 
@@ -61,6 +62,7 @@ export default function Bingo() {
         <span className="pill">✅ Popunjeno <b>{st.filled}/9</b></span>
         <span className="pill">❤️ Životi <b>{Math.max(left, 0)}</b></span>
       </div>
+      <NewRound round={st.round} onNew={async () => { const r = await post<{ state: State }>("/api/bingo", { fresh: true }); if (r.ok) setSt(r.data.state); }} />
 
       {st.finished && (
         <div className={"result " + (win ? "win" : "lose")} role="status">

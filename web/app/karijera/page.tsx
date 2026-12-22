@@ -1,5 +1,6 @@
 "use client";
 import Board from "../Board";
+import NewRound from "../NewRound";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -10,7 +11,7 @@ type GuessView = {
 };
 type State = {
   date: string; maxGuesses: number; clubs: (string | null)[]; guesses: GuessView[];
-  finished: boolean; won: boolean; answer: { name: string; country: string; position: string; born: number } | null;
+  round?: number; finished: boolean; won: boolean; answer: { name: string; country: string; position: string; born: number } | null;
   streak: number; stats: { players: number; solved: number };
 };
 type Item = { id: number; name: string; country: string };
@@ -99,6 +100,7 @@ export default function Karijera() {
         <span className="pill">🎯 Pokušaj <b>{Math.min(used + (st.finished ? 0 : 1), st.maxGuesses)}/{st.maxGuesses}</b></span>
         {st.stats.players > 0 && <span className="pill">👥 Danas pogodilo <b>{st.stats.solved}/{st.stats.players}</b></span>}
       </div>
+      <NewRound round={st.round} onNew={async () => { const r = await post<{ state: State }>("/api/karijera", { fresh: true }); if (r.ok) setSt(r.data.state); }} />
 
       {st.finished && (
         <div className={"result " + (st.won ? "win" : "lose")} role="status">

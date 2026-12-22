@@ -19,8 +19,7 @@ export async function POST(req: Request) {
   if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
 
   const [pl] = await q<{ id: string }>(
-    `select p.id from plays p join editions e on e.id = p.edition_id
-      where p.user_id = $1 and e.slug = $2 and p.game_date = today_hr()`,
+    `select id from current_play($1, $2) where id is not null`,
     [me.id, edition],
   );
   if (!pl) return NextResponse.json({ error: "partija nije započeta" }, { status: 409 });

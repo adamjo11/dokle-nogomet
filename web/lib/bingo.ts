@@ -86,26 +86,39 @@ export async function gridFor(date: string): Promise<Grid> {
   }
   const g = best?.g ?? { rows: clubs.slice(0, 3).map((value) => ({ kind: "club" as const, value })), cols: countries.slice(0, 3).map((value) => ({ kind: "country" as const, value })) };
   grids.set(date, g);
-  if (grids.size > 5) grids.delete(grids.keys().next().value as string);
+  if (grids.size > 300) grids.delete(grids.keys().next().value as string);
   return g;
 }
 
 export type BingoState = {
-  date: string; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
+  date: string; round: number; rows: Crit[]; cols: Crit[]; maxMistakes: number; mistakes: number;
   cells: ({ name: string } | null)[]; filled: number; finished: boolean;
   reveal: (string | null)[] | null; // po jedan primjer za prazna polja nakon kraja
 };
 
-async function ensure(userId: string) {
+const SEL = "select cells, mistakes, finished, round, seed, play_date::text as date from bingo_plays where user_id = $1 and play_date = today_hr() order by round desc limit 1";
+type Play = { cells: number[]; mistakes: number; finished: boolean; round: number; seed: string | null; date: string };
+async function ensure(userId: string): Promise<Play> {
+  const [hit] = await q<Play>(SEL, [userId]);
+  if (hit) return hit;
   await q("insert into bingo_plays(user_id, play_date) values ($1, today_hr()) on conflict do nothing", [userId]);
-  const [r] = await q<{ cells: number[]; mistakes: number; finished: boolean; date: string }>(
-    "select cells, mistakes, finished, play_date::text as date from bingo_plays where user_id = $1 and play_date = today_hr()", [userId]);
-  return r;
+  return (await q<Play>(SEL, [userId]))[0];
+}
+
+// Dodatna (probna) runda s novom slucajnom mrezom; ne ulazi u ljestvice.
+export async function newBingoRound(userId: string) {
+  await ensure(userId);
+  const seed = Math.random().toString(36).slice(2, 10);
+  await q(
+    `insert into bingo_plays(user_id, play_date, round, seed)
+     select $1, today_hr(), coalesce(max(round), 0) + 1, $2 from bingo_plays where user_id = $1 and play_date = today_hr()`,
+    [userId, seed],
+  );
 }
 
 export async function bingoState(userId: string): Promise<BingoState> {
   const play = await ensure(userId);
-  const g = await gridFor(play.date);
+  const g = await gridFor(play.seed ?? play.date);
   const all = await players();
   const byId = new Map(all.map((p) => [p.id, p]));
   const cells = play.cells.map((id) => (id ? { name: byId.get(id)?.name ?? "?" } : null));
@@ -120,7 +133,7 @@ export async function bingoState(userId: string): Promise<BingoState> {
       return byId.get(pick)?.name ?? null;
     });
   }
-  return { date: play.date, rows: g.rows, cols: g.cols, maxMistakes: MAX_MISTAKES, mistakes: play.mistakes, cells, filled: play.cells.filter(Boolean).length, finished: play.finished, reveal };
+  return { date: play.date, round: play.round, rows: g.rows, cols: g.cols, maxMistakes: MAX_MISTAKES, mistakes: play.mistakes, cells, filled: play.cells.filter(Boolean).length, finished: play.finished, reveal };
 }
 
 export async function bingoGuess(userId: string, cell: number, playerId: number): Promise<"ok" | "wrong" | "used" | "taken" | "finished" | "unknown"> {
@@ -131,20 +144,20 @@ export async function bingoGuess(userId: string, cell: number, playerId: number)
   const all = await players();
   const p = all.find((x) => x.id === playerId);
   if (!p) return "unknown";
-  const g = await gridFor(play.date);
+  const g = await gridFor(play.seed ?? play.date);
   const ok = matches(p, g.rows[Math.floor(cell / 3)]) && matches(p, g.cols[cell % 3]);
   const cells = [...play.cells];
   if (ok) cells[cell] = playerId;
   const mistakes = play.mistakes + (ok ? 0 : 1);
   const finished = mistakes >= MAX_MISTAKES || cells.every(Boolean);
   await q(
-    "update bingo_plays set cells = $2::int[], mistakes = $3, finished = $4, finished_at = case when $4 then now() end where user_id = $1 and play_date = today_hr() and not finished and cells = $5::int[]",
-    [userId, cells, mistakes, finished, play.cells],
+    "update bingo_plays set cells = $2::int[], mistakes = $3, finished = $4, finished_at = case when $4 then now() end where user_id = $1 and play_date = today_hr() and round = $6 and not finished and cells = $5::int[]",
+    [userId, cells, mistakes, finished, play.cells, play.round],
   );
   return ok ? "ok" : "wrong";
 }
 
 export async function bingoGiveUp(userId: string) {
   await ensure(userId);
-  await q("update bingo_plays set finished = true, finished_at = now() where user_id = $1 and play_date = today_hr() and not finished", [userId]);
+  await q("update bingo_plays set finished = true, finished_at = now() where user_id = $1 and play_date = today_hr() and round = (select max(round) from bingo_plays where user_id = $1 and play_date = today_hr()) and not finished", [userId]);
 }

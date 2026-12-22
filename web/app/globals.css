@@ -209,3 +209,4 @@ button.small{white-space:nowrap}
 .menu button small{display:flex;align-items:center;gap:6px}
 .bh .flag{display:block;margin:0 auto 4px}
 .bh{flex-direction:column}
+.newround{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:-4px 0 12px}

@@ -20,8 +20,8 @@ export type State = {
   log: { category: string; input: string | null; status: string; km: number; answer: string | null }[];
 };
 
-export async function startOrGet(userId: string, edition: string): Promise<State> {
-  const [pl] = await q<{ id: string }>("select id from start_play($1, $2)", [userId, edition]);
+export async function startOrGet(userId: string, edition: string, fresh = false): Promise<State> {
+  const [pl] = await q<{ id: string }>(fresh ? "select id from new_round($1, $2)" : "select id from start_play_current($1, $2)", [userId, edition]);
   return stateFor(pl.id, userId, edition);
 }
 

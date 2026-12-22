@@ -15,8 +15,7 @@ export async function GET(req: Request) {
   const edition = new URL(req.url).searchParams.get("edition") ?? DEFAULT_EDITION;
   if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
   const [pl] = await q<{ id: string }>(
-    `select p.id from plays p join editions e on e.id = p.edition_id
-      where p.user_id = $1 and e.slug = $2 and p.game_date = today_hr() and p.finished_at is not null`,
+    `select id from current_play($1, $2) where id is not null and finished_at is not null`,
     [me.id, edition],
   );
   if (!pl) return NextResponse.json({ error: "završi današnju partiju da vidiš odgovore" }, { status: 403 });
