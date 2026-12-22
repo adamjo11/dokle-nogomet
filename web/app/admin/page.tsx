@@ -84,11 +84,11 @@ function AddCategory({ onDone }: { onDone: () => void }) {
     }
   }
 
-  const missing = prev ? Math.max(0, 20 - prev.count) : 0;
+  const missing = prev ? Math.max(0, 10 - prev.count) : 0;
   return (
     <div className="card">
       <h2>Dodaj kategoriju</h2>
-      <p className="mut" style={{ marginTop: 0 }}>Upiši naziv i zalijepi odgovore, jedan po retku, od najpoznatijeg do najmanje poznatog. Bodovi se računaju iz redoslijeda. Alternativni nazivi: <code>Jamie Vardy | vardy, jv9</code>. Treba barem 20 odgovora.</p>
+      <p className="mut" style={{ marginTop: 0 }}>Upiši naziv i zalijepi odgovore, jedan po retku, od najpoznatijeg do najmanje poznatog. Bodovi se računaju iz redoslijeda. Alternativni nazivi: <code>Jamie Vardy | vardy, jv9</code>. Preporuka je barem 20 odgovora, a najmanje 10.</p>
       <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Naziv, npr. Igrač Leicestera (sadašnji ili bivši)" aria-label="Naziv kategorije" maxLength={90} />
       <textarea value={text} onChange={(e) => setText(e.target.value)} placeholder={"Jamie Vardy\nRiyad Mahrez\nN'Golo Kanté\n…"} aria-label="Popis odgovora" rows={10} style={{ width: "100%", marginTop: 8, padding: 10, fontSize: 16, fontFamily: "inherit" }} />
       <label className="mut" style={{ display: "flex", gap: 8, alignItems: "center", marginTop: 8 }}>
@@ -148,7 +148,7 @@ function Schedule({ cats }: { cats: { slug: string; name: string; n: number }[] 
       <p className="mut" style={{ marginTop: 0 }}>Odaberi postojeću kategoriju i dan (od sutra, najviše 8 po danu). Ostatak dnevne igre popunjava se nasumično.</p>
       <select value={slug} onChange={(e) => setSlug(e.target.value)} aria-label="Kategorija za raspored" style={{ width: "100%", padding: 10, fontSize: 16 }}>
         <option value="">Odaberi kategoriju…</option>
-        {cats.filter((c) => c.n >= 20).map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
+        {cats.filter((c) => c.n >= 10).map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
       </select>
       <div className="inline" style={{ marginTop: 8 }}>
         <input type="date" value={date} onChange={(e) => setDate(e.target.value)} style={{ width: "auto" }} />

@@ -6,7 +6,7 @@ import { parseAnswers, slugify } from "@/lib/catparse";
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
-const MIN = 20, MAX = 600;
+const MIN = 10, MAX = 600; // preporuka je 20; od 10 odgovora svih 7 razina bodova je zajamčeno
 
 function todayHr(): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(new Date());

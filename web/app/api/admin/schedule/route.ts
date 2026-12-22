@@ -31,7 +31,7 @@ export async function POST(req: Request) {
   const c = await q<{ id: number; active: boolean }>(
     "select c.id, c.active from categories c join editions e on e.id = c.edition_id where e.slug = 'nogomet' and c.slug = $1", [slug]);
   if (!c.length) return NextResponse.json({ error: "Nepoznata kategorija." }, { status: 404 });
-  if (!c[0].active) return NextResponse.json({ error: "Kategorija nije aktivna (treba barem 20 odgovora)." }, { status: 400 });
+  if (!c[0].active) return NextResponse.json({ error: "Kategorija nije aktivna (treba barem 10 odgovora)." }, { status: 400 });
   const gen = await q("select 1 from daily_games d join editions e on e.id = d.edition_id where e.slug='nogomet' and d.game_date = $1::date", [date]);
   if (gen.length) return NextResponse.json({ error: "Igra za taj dan je već generirana." }, { status: 409 });
   const n = await q<{ n: number }>("select count(*)::int n from scheduled_categories where game_date = $1::date", [date]);

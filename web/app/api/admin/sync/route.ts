@@ -15,7 +15,7 @@ export async function POST() {
     // Kategorije s manje od 20 odgovora ne ulaze u igru (svaka kategorija mora imati svih 7 razina bodova)
     await q(
       `update categories c set active = (select count(*) from answers a where a.category_id = c.id and a.status = 'approved') >= 20
-        where c.edition_id = (select id from editions where slug = 'nogomet')`,
+        where c.edition_id = (select id from editions where slug = 'nogomet') and not c.custom`,
     );
     let pl: unknown = null;
     try {
