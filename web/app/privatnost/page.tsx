@@ -4,7 +4,7 @@ export const metadata: Metadata = { title: "Pravila privatnosti – Do finala" }
 export const dynamic = "force-dynamic"; // CONTACT_EMAIL se čita pri svakom zahtjevu
 
 export default function Privatnost() {
-  const contact = process.env.CONTACT_EMAIL?.trim();
+  const contact = (process.env.CONTACT_EMAIL ?? "nogometdokle@gmail.com").trim();
   return (
     <main>
       <h1>Pravila <span>privatnosti</span></h1>
