@@ -12,6 +12,11 @@ export async function POST() {
   if (!(await isAdmin())) return NextResponse.json({ error: "nije dopušteno" }, { status: 401 });
   try {
     const [r] = await q<{ r: unknown }>("select sync_edition($1::jsonb) as r", [JSON.stringify(nogomet)]);
+    // Kategorije s manje od 20 odgovora ne ulaze u igru (svaka kategorija mora imati svih 7 razina bodova)
+    await q(
+      `update categories c set active = (select count(*) from answers a where a.category_id = c.id and a.status = 'approved') >= 20
+        where c.edition_id = (select id from editions where slug = 'nogomet')`,
+    );
     let pl: unknown = null;
     try {
       pl = (await q<{ r: unknown }>("select sync_players($1::jsonb) as r", [JSON.stringify(players)]))[0].r;
