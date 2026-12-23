@@ -119,6 +119,8 @@ export default function Home() {
         })}
       </div>
 
+      <a className="card" href="/lige" style={{ display: "block", textDecoration: "none", color: "inherit", margin: "16px 0" }}><b>👥 {t("lg.link")}</b><br /><span className="mut">{t("lg.linkSub")}</span></a>
+
       <h2 className="sec">{t("hub.soon")}</h2>
       <div className="soon">
         {SOON.map((s) => (

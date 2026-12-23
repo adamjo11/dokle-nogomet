@@ -17,7 +17,6 @@ type Result = { pos?: number; status: string; km: number; answer: string | null;
 type Board = { top: { place: number; name: string; km: number; me: boolean }[]; players: number; mine: { place: number; total_km: number } | null };
 type PointsRow = { id: string; display: string; km: number; percent: number; hits: number; mine: boolean };
 type PointsCat = { category: string; mine: { input: string | null; status: string; km: number } | null; top: PointsRow[]; total: number };
-type League = { code: string; name: string; members: number; today: { place: number; name: string; km: number }[] };
 
 import { STATIONS } from "./Pyramid";
 const ICON: Record<string, string> = { centrsut: "🌀", pas: "👟", progresivan: "↗️", sansa: "🎯", asistencija: "🅰️", gol: "⚽", hattrick: "🎩", stoji: "⏸️" };
@@ -289,7 +288,7 @@ export default function Home() {
       ) : (
         <End state={state} name={name} setName={setName} report={report} nudge={!signedIn && googleEnabled} />
       )}
-      <Leagues />
+      <a className="card" href="/lige" style={{ display: "block", textDecoration: "none", color: "inherit" }}><b>{t("lg.link")}</b><br /><span className="mut">{t("lg.linkSub")}</span></a>
       </div>
       <p className="mut fine">
         <a href="/privatnost">{t("c.privacy")}</a> · <button className="linklike" onClick={deleteAccount}>{t("c.deleteAcc")}</button>
@@ -424,38 +423,3 @@ function Answers({ log, report }: { log: LogItem[]; report: (pos: number) => Pro
   );
 }
 
-function Leagues() {
-  const t = useT();
-  const [leagues, setLeagues] = useState<League[]>([]);
-  const [code, setCode] = useState("");
-  const [lname, setLname] = useState("");
-  const [msg, setMsg] = useState("");
-
-  const load = useCallback(() => { api<{ leagues: League[] }>("/api/leagues").then((r) => r.ok && setLeagues(r.data.leagues)); }, []);
-  useEffect(load, [load]);
-
-  async function create() {
-    const r = await api<{ code?: string; error?: string }>("/api/leagues", { name: lname });
-    if (r.ok) { setMsg(t("lg.created", { code: r.data.code ?? "" })); setLname(""); load(); } else setMsg(r.data.error ?? t("c.failed"));
-  }
-  async function join() {
-    const r = await api<{ error?: string }>("/api/leagues/join", { code });
-    if (r.ok) { setMsg(t("lg.joined")); setCode(""); load(); } else setMsg(r.data.error ?? t("c.failed"));
-  }
-
-  return (
-    <div className="card">
-      <h2>{t("lg.title")}</h2>
-      {leagues.map((l) => (
-        <div key={l.code} style={{ marginBottom: 12 }}>
-          <div className="row"><b>{l.name}</b><span className="mut">{t("lg.code", { code: l.code, n: l.members })}</span></div>
-          <ul className="list">{l.today.map((t) => <li key={t.name + t.place}><span>{t.place}. {t.name}</span><b>{t.km}</b></li>)}</ul>
-          {l.today.length === 0 && <p className="mut">{t("lg.none")}</p>}
-        </div>
-      ))}
-      <div className="inline"><input value={lname} onChange={(e) => setLname(e.target.value)} placeholder={t("lg.newName")} maxLength={40} /><button className="small" onClick={create}>{t("lg.create")}</button></div>
-      <div className="inline"><input value={code} onChange={(e) => setCode(e.target.value)} placeholder={t("lg.codePh")} maxLength={12} /><button className="small alt" onClick={join}>{t("lg.join")}</button></div>
-      {msg && <p className="mut">{msg}</p>}
-    </div>
-  );
-}
