@@ -4,6 +4,8 @@ import { q } from "@/lib/db";
 import { limited } from "@/lib/ratelimit";
 import { stateFor, editionExists, DEFAULT_EDITION } from "@/lib/game";
 
+const finishedPlay = async (id: string) => !!(await q<{ f: boolean }>("select finished_at is not null as f from plays where id = $1", [id]))[0]?.f;
+
 // Igrač prijavljuje svoj odgovor koji nije bio na popisu (0 bodova) na provjeru.
 export async function POST(req: Request) {
   const me = await getUser(false);
@@ -15,6 +17,7 @@ export async function POST(req: Request) {
     if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
     const [pt] = await q<{ id: string }>("select id from current_play($1, $2) where id is not null", [me.id, edition]);
     if (!pt) return NextResponse.json({ error: "partija nije započeta" }, { status: 409 });
+    if (!(await finishedPlay(pt.id))) return NextResponse.json({ error: "prijava je moguća tek nakon završene partije" }, { status: 409 });
     const [rt] = await q<{ r: string }>("select report_text($1, $2) as r", [pt.id, body.text.slice(0, 80)]);
     return NextResponse.json({ result: rt.r });
   }
@@ -23,6 +26,7 @@ export async function POST(req: Request) {
   if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
   const [pl] = await q<{ id: string }>("select id from current_play($1, $2) where id is not null", [me.id, edition]);
   if (!pl) return NextResponse.json({ error: "partija nije započeta" }, { status: 409 });
+  if (!(await finishedPlay(pl.id))) return NextResponse.json({ error: "prijava je moguća tek nakon završene partije" }, { status: 409 });
   const [r] = await q<{ r: string }>("select report_answer($1, $2) as r", [pl.id, pos]);
   return NextResponse.json({ result: r.r, state: await stateFor(pl.id, me.id, edition) });
 }

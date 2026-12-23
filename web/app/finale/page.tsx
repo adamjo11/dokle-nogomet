@@ -54,7 +54,7 @@ export default function Home() {
   const [prep, setPrep] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const [retry, setRetry] = useState<{ text: string; reported: boolean } | null>(null);
+  const [retry, setRetry] = useState<{ text: string } | null>(null);
   const [suggest, setSuggest] = useState<{ id: string; display: string; text: string } | null>(null);
   const [intro, setIntro] = useState<{ total: number; secondsPerQ: number; goalKm: number } | null>(null);
   const [levelMsg, setLevelMsg] = useState<number | null>(null);
@@ -97,11 +97,6 @@ export default function Home() {
     if (r.ok) { setIntro(null); apply(r.data.state); setTimeout(() => inputRef.current?.focus(), 0); } else setError(t("c.unavailable"));
   }, [apply, t]);
 
-  const reportText = useCallback(async (text: string) => {
-    const r = await api<{ result?: string }>("/api/play/report", { text });
-    if (r.ok) setRetry((x) => (x && x.text === text ? { ...x, reported: true } : x)); else setError(t("c.sendFail"));
-  }, [t]);
-
   const report = useCallback(async (pos: number) => {
     const r = await api<{ result?: string; state?: State }>("/api/play/report", { pos });
     if (r.ok && r.data.state) {
@@ -118,7 +113,7 @@ export default function Home() {
     setBusy(false);
     if (r.ok && r.data.suggest) { setSuggest({ ...r.data.suggest, text }); return; }
     setSuggest(null);
-    if (r.ok && r.data.retry) { setRetry({ text: r.data.retry.text, reported: false }); setAnswer(""); setTimeout(() => inputRef.current?.focus(), 0); return; }
+    if (r.ok && r.data.retry) { setRetry({ text: r.data.retry.text }); setAnswer(""); setTimeout(() => inputRef.current?.focus(), 0); return; }
     if (r.ok && r.data.result && r.data.state) {
       const before = levelOf(state.totalKm, state.goalKm), after = levelOf(r.data.state.totalKm, r.data.state.goalKm);
       stepSound(r.data.result.km > 0 ? r.data.result.transport : "stoji");
@@ -239,7 +234,7 @@ export default function Home() {
             {l && <div className="cat" style={{ fontSize: 18 }}>{l.category}</div>}
             <p className="big" style={{ margin: "4px 0" }}>{shown || "—"} <span style={{ color: "var(--b)" }}>+{l?.km ?? 0}</span></p>
             {last && last.pos === l?.pos && <p className="last" style={{ marginTop: 6 }}><b>{describe(last, t)}</b></p>}
-            {l?.status === "unlisted" && <p><button type="button" className="small alt" onClick={() => void report(l.pos)}>{t("fin.report")}</button></p>}
+            {l?.status === "unlisted" && <p className="mut">{t("fin.reportLater")}</p>}
             {l?.status === "pending" && <p className="mut">{t("fin.pending")}</p>}
             <button autoFocus disabled={busy} onClick={() => void goNext()}>{t("fin.next")}</button>
             {error && <div className="err">{error}</div>}
@@ -253,19 +248,11 @@ export default function Home() {
           <div className="bar"><i style={{ width: `${(left / state.secondsPerQ) * 100}%` }} /></div>
           {last && (
             <div className="last">{t("fin.previous")} <b>{describe(last, t)}</b>
-              {last.status === "unlisted" && last.pos !== undefined && (
-                <div><button type="button" className="small alt" onClick={() => void report(last.pos as number)}>{t("fin.report")}</button></div>
-              )}
             </div>
           )}
           {retry && (
             <div className="err" role="status" style={{ marginBottom: 12 }}>
               {t("fin.retry", { a: retry.text })}
-              <div style={{ marginTop: 8 }}>
-                {retry.reported
-                  ? <b>{t("fin.reported")}</b>
-                  : <button type="button" className="small alt" onClick={() => void reportText(retry.text)}>{t("fin.report")}</button>}
-              </div>
             </div>
           )}
           <form onSubmit={(e) => { e.preventDefault(); void submit(answer); }}>

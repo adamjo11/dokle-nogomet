@@ -181,9 +181,21 @@ function DayUsers() {
   useEffect(() => { void load(); }, [load]);
   const shift = (n: number) => { const d = new Date(date + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); setDate(d.toISOString().slice(0, 10)); };
   const mark = (done: boolean) => (done ? "" : " (u tijeku)");
+  const [tmsg, setTmsg] = useState("");
+  async function resetMine() {
+    if (!window.confirm("Obrisati tvoju današnju partiju Do finala (iz ovog preglednika) da je možeš ponovno odigrati?")) return;
+    const r = await fetch("/api/admin/test-reset", { method: "POST" });
+    const j = await r.json().catch(() => ({}));
+    setTmsg(r.ok ? (j.deleted ? "Obrisano. Otvori /finale i igraj ispočetka." : "Danas nemaš partiju, možeš odmah igrati.") : (j.error ?? "Greška"));
+    void load();
+  }
   return (
     <div className="card">
-      <h2>Tko je igrao</h2>
+      <h2>Test</h2>
+      <p className="mut">Ponovno igranje Do finala radi testiranja (briše samo tvoju današnju partiju iz ovog preglednika).</p>
+      <button className="small alt" style={{ width: "auto" }} onClick={() => void resetMine()}>Resetiraj moju današnju partiju</button>
+      {tmsg && <p className="mut" role="status">{tmsg}</p>}
+      <h2 style={{ marginTop: 20 }}>Tko je igrao</h2>
       <div className="row" style={{ gap: 8, flexWrap: "wrap" }}>
         <button className="small alt" style={{ width: "auto" }} onClick={() => shift(-1)}>◀</button>
         <input type="date" style={{ width: "auto" }} value={date} onChange={(e) => e.target.value && setDate(e.target.value)} />
