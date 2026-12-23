@@ -293,7 +293,17 @@ function End({ state, name, setName, report, nudge }: { state: State; name: stri
         <p className="mut" style={{ margin: 0 }}>{t("fin.resultToday")}</p>
         <p className="big">{t("fin.resultKm", { n: state.totalKm })}</p>
         <p>{reached ? t("fin.reached") : state.totalKm >= finalKm ? t("fin.final", { n: state.goalKm - state.totalKm }) : t("fin.remaining", { n: finalKm - state.totalKm, tier: t(tier(state.totalKm, state.goalKm)) })}</p>
-        <Points log={state.log} report={report} />
+        <ul className="list">
+          {state.log.map((l, i) => (
+            <li key={i} style={{ flexWrap: "wrap" }}>
+              <span>{l.category}: {l.input || "—"}</span><b>+{l.km}</b>
+              {l.status === "unlisted" && (
+                <span style={{ flexBasis: "100%" }}><span className="mut">{t("fin.unlisted")}</span> <button type="button" className="small alt" onClick={() => void report(l.pos)}>{t("fin.report")}</button></span>
+              )}
+              {l.status === "pending" && <span className="mut" style={{ flexBasis: "100%" }}>{t("fin.pending")}</span>}
+            </li>
+          ))}
+        </ul>
         <button onClick={() => { void shareResult(share).then((ok) => ok && setCopied(true)); }}>{copied ? t("c.copied") : t("c.copy")}</button>
         <p className="mut" style={{ marginTop: 12 }}>{t("fin.newQ")}</p>
       </div>
@@ -304,6 +314,8 @@ function End({ state, name, setName, report, nudge }: { state: State; name: stri
           <GoogleButton big />
         </div>
       )}
+
+      <Points />
 
       <div className="card">
         <h2>{t("fin.todayBoard")} {board ? `(${t("fin.players", { n: board.players })})` : ""}</h2>
@@ -323,69 +335,35 @@ function End({ state, name, setName, report, nudge }: { state: State; name: stri
 
 const kindOf = (km: number) => (km >= 300 ? "hattrick" : km >= 200 ? "gol" : km >= 160 ? "asistencija" : km >= 120 ? "sansa" : km >= 80 ? "progresivan" : km >= 40 ? "pas" : "centrsut");
 
-function Points({ log, report }: { log: LogItem[]; report: (pos: number) => Promise<void> }) {
+function Points() {
   const t = useT();
   const [cats, setCats] = useState<PointsCat[] | null>(null);
   const [open, setOpen] = useState<number | null>(null);
-  const [tab, setTab] = useState<Record<number, number>>({});
-  const [sel, setSel] = useState<Record<number, string | null>>({});
+  const [more, setMore] = useState<Record<number, boolean>>({});
   useEffect(() => { api<{ categories: PointsCat[] }>("/api/play/answers").then((r) => r.ok && setCats(r.data.categories)); }, []);
-  const note = (l?: LogItem) => l && (
-    <>
-      {l.status === "unlisted" && <p className="mut" style={{ margin: "2px 0 6px" }}>{t("fin.unlisted")} <button type="button" className="small alt" onClick={() => void report(l.pos)}>{t("fin.report")}</button></p>}
-      {l.status === "pending" && <p className="mut" style={{ margin: "2px 0 6px" }}>{t("fin.pending")}</p>}
-    </>
-  );
-  if (!cats) return (
-    <ul className="list">
-      {log.map((l, i) => <li key={i} style={{ flexWrap: "wrap" }}><span>{l.category}: {l.input || "—"}</span><b>+{l.km}</b></li>)}
-    </ul>
-  );
+  if (!cats) return null;
   return (
-    <div>
-      <p className="mut" style={{ margin: "0 0 6px" }}>{t("pts.sub")}</p>
+    <div className="card">
+      <h2>{t("pts.title")}</h2>
+      <p className="mut" style={{ marginTop: 0 }}>{t("pts.sub")}</p>
       {cats.map((c, i) => (
         <div key={c.category} className="pts">
           <button className="linklike pts-head" onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i}>
             <span>{open === i ? "▾" : "▸"} {c.category}</span>
             <b>{c.mine && c.mine.status !== "empty" && c.mine.status !== "late" ? `${c.mine.input}: +${c.mine.km}` : t("pts.none")}</b>
           </button>
-          {note(log[i])}
           {open === i && (
             <>
-              <div className="tabs" role="tablist">
-                {[0, 20, 40, 80, 120, 160, 200, 300].map((km) => {
-                  const n = km ? c.top.filter((r) => r.km === km).length : c.top.length;
-                  if (!n) return null;
-                  const on = (tab[i] ?? 0) === km;
-                  return (
-                    <button key={km} role="tab" aria-selected={on} className={"tab" + (on ? " on" : "")} onClick={() => setTab({ ...tab, [i]: km })} title={km ? `${t(`fin.t.${kindOf(km)}` as Key)} · +${km}` : undefined}>
-                      {km ? <span className="tab-ico">{ICON[kindOf(km)]}</span> : <b>{t("pts.all")}</b>}
-                      <span className="tab-n">{n}</span>
-                    </button>
-                  );
-                })}
-              </div>
-              {(tab[i] ?? 0) > 0 && <p className="mut" style={{ margin: "0 0 8px" }}>{ICON[kindOf(tab[i])]} {t(`fin.t.${kindOf(tab[i])}` as Key)} · <b>+{tab[i]}</b></p>}
-              <div className="chips">
-                {c.top.map((r, k) => ({ r, k })).filter(({ r }) => !(tab[i] ?? 0) || r.km === tab[i]).map(({ r, k }) => (
-                  <button key={r.id} className={"chip2" + (r.mine ? " mine" : "") + (sel[i] === r.id ? " sel" : "")} onClick={() => setSel({ ...sel, [i]: sel[i] === r.id ? null : r.id })} title={`${k + 1}.`}>
-                    {r.display}{r.mine ? " ★" : ""}
-                  </button>
+              <ul className="list">
+                {c.top.slice(0, more[i] ? 25 : 10).map((r, k) => (
+                  <li key={r.id} className={r.mine ? "me" : ""}>
+                    <span>{k + 1}. {r.display}{r.mine ? ` ← ${t("pts.you")}` : ""}</span>
+                    <span className="mut">{r.percent}% · {t(`fin.t.${kindOf(r.km)}` as Key)}</span>
+                    <b>+{r.km}</b>
+                  </li>
                 ))}
-              </div>
-              {(() => {
-                const k = c.top.findIndex((r) => r.id === sel[i]);
-                if (k < 0) return <p className="mut" style={{ margin: "8px 0 0" }}>{t("pts.pick")}</p>;
-                const r = c.top[k];
-                return (
-                  <div className="detail">
-                    <b>{r.display}{r.mine ? ` ← ${t("pts.you")}` : ""}</b>
-                    <span>{ICON[kindOf(r.km)]} {t(`fin.t.${kindOf(r.km)}` as Key)} · <b>+{r.km}</b></span>
-                    <span className="mut">{t("pts.rank", { n: k + 1, m: c.total })} · {r.percent}%</span>
-                  </div>
-                );
-              })()}
+              </ul>
+              {!more[i] && c.top.length > 10 && <button className="small alt" onClick={() => setMore({ ...more, [i]: true })}>{t("pts.more")}</button>}
               <p className="mut" style={{ marginBottom: 0 }}>{t("pts.total", { n: c.total })}</p>
             </>
           )}
