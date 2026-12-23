@@ -50,7 +50,7 @@ export const en: Dict = {
   "fin.newQ": "New questions appear at midnight (Croatian time).", "fin.todayBoard": "Today's leaderboard", "fin.players": "{n} players", "fin.myPlace": "Your place: {n}.",
   "fin.rename": "Change name", "fin.yourName": "Your name", "fin.nameSaved": "Name saved.", "fin.nudge": "Sign in with Google to keep your streak ({n} days), ranking and leagues on every device.", "fin.share": "To the Final",
   "pts.title": "Answers and points", "pts.sub": "How many points each answer is worth. The rarer an answer among players, the bigger the jump.", "pts.none": "no answer", "pts.you": "you",
-  "pts.more": "Show more", "pts.total": "{n} known answers in total; new player answers are added after review.",
+  "pts.all": "All", "pts.pick": "Tap an answer to see its points.", "pts.rank": "#{n} of {m} answers", "pts.more": "Show more", "pts.total": "{n} known answers in total; new player answers are added after review.",
   "lg.title": "Leagues with friends", "lg.code": "code {code} · {n} members", "lg.none": "Nobody has finished today yet.", "lg.newName": "New league name", "lg.create": "Create", "lg.codePh": "League code",
   "lg.join": "Join", "lg.created": "League created. Code for friends: {code}", "lg.joined": "You joined the league.",
   "prof.h1a": "My", "prof.h1b": "profile", "prof.empty": "Your profile is created when you play your first game.", "prof.toGames": "To the games", "prof.googleAs": "Signed in with Google", "prof.since": "since {d}",

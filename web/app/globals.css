@@ -344,3 +344,12 @@ button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}
 .tier-head b{margin-left:auto;color:var(--b2,#f5c542)}
 .tier-list{margin:6px 0 0;line-height:1.55;font-size:14px}
 .me-chip{color:var(--b2,#f5c542);font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tab{background:rgba(255,255,255,.06);color:inherit;border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 10px;font-size:13px;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0;font-weight:600}
+.tab.on{background:var(--b2,#f5c542);color:#1b1500;border-color:transparent}
+.tab.on .mut{color:#1b1500;opacity:.7}
+.chips{display:flex;flex-wrap:wrap;gap:6px;max-height:260px;overflow:auto;padding:2px}
+.chip2{background:rgba(255,255,255,.05);color:inherit;border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:5px 9px;font-size:14px;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0;font-weight:500}
+.chip2.mine{border-color:var(--b2,#f5c542);color:var(--b2,#f5c542)}
+.chip2.sel{background:var(--b2,#f5c542);color:#1b1500;border-color:transparent}
+.detail{display:flex;flex-direction:column;gap:2px;margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.07);border-left:4px solid var(--b2,#f5c542)}

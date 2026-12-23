@@ -339,6 +339,8 @@ function Points() {
   const t = useT();
   const [cats, setCats] = useState<PointsCat[] | null>(null);
   const [open, setOpen] = useState<number | null>(null);
+  const [tab, setTab] = useState<Record<number, number>>({});
+  const [sel, setSel] = useState<Record<number, string | null>>({});
   useEffect(() => { api<{ categories: PointsCat[] }>("/api/play/answers").then((r) => r.ok && setCats(r.data.categories)); }, []);
   if (!cats) return null;
   return (
@@ -353,20 +355,37 @@ function Points() {
           </button>
           {open === i && (
             <>
-              {[300, 200, 160, 120, 80, 40, 20].map((km) => {
-                const rows = c.top.filter((r) => r.km === km);
-                if (!rows.length) return null;
+              <div className="tabs" role="tablist">
+                {[0, 300, 200, 160, 120, 80, 40, 20].map((km) => {
+                  const n = km ? c.top.filter((r) => r.km === km).length : c.top.length;
+                  if (!n) return null;
+                  const on = (tab[i] ?? 0) === km;
+                  return (
+                    <button key={km} role="tab" aria-selected={on} className={"tab" + (on ? " on" : "")} onClick={() => setTab({ ...tab, [i]: km })}>
+                      {km ? `${ICON[kindOf(km)]} +${km}` : t("pts.all")} <span className="mut">{n}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="chips">
+                {c.top.map((r, k) => ({ r, k })).filter(({ r }) => !(tab[i] ?? 0) || r.km === tab[i]).map(({ r, k }) => (
+                  <button key={r.id} className={"chip2" + (r.mine ? " mine" : "") + (sel[i] === r.id ? " sel" : "")} onClick={() => setSel({ ...sel, [i]: sel[i] === r.id ? null : r.id })} title={`${k + 1}.`}>
+                    {r.display}{r.mine ? " ★" : ""}
+                  </button>
+                ))}
+              </div>
+              {(() => {
+                const k = c.top.findIndex((r) => r.id === sel[i]);
+                if (k < 0) return <p className="mut" style={{ margin: "8px 0 0" }}>{t("pts.pick")}</p>;
+                const r = c.top[k];
                 return (
-                  <div key={km} className="tier">
-                    <div className="tier-head"><span>{ICON[kindOf(km)]} {t(`fin.t.${kindOf(km)}` as Key)}</span><b>+{km}</b><span className="mut">{rows.length}</span></div>
-                    <p className="tier-list">
-                      {rows.map((r, k) => (
-                        <span key={r.id} className={r.mine ? "me-chip" : ""}>{r.display}{r.mine ? " ★" : ""}{k < rows.length - 1 ? ", " : ""}</span>
-                      ))}
-                    </p>
+                  <div className="detail">
+                    <b>{r.display}{r.mine ? ` ← ${t("pts.you")}` : ""}</b>
+                    <span>{ICON[kindOf(r.km)]} {t(`fin.t.${kindOf(r.km)}` as Key)} · <b>+{r.km}</b></span>
+                    <span className="mut">{t("pts.rank", { n: k + 1, m: c.total })} · {r.percent}%</span>
                   </div>
                 );
-              })}
+              })()}
               <p className="mut" style={{ marginBottom: 0 }}>{t("pts.total", { n: c.total })}</p>
             </>
           )}

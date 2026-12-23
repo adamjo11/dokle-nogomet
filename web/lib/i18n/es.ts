@@ -50,7 +50,7 @@ export const es: Dict = {
   "fin.newQ": "Las preguntas nuevas salen a medianoche (hora croata).", "fin.todayBoard": "Clasificación de hoy", "fin.players": "{n} jugadores", "fin.myPlace": "Tu puesto: {n}.",
   "fin.rename": "Cambiar nombre", "fin.yourName": "Tu nombre", "fin.nameSaved": "Nombre guardado.", "fin.nudge": "Inicia sesión con Google para conservar tu racha ({n} días), tu clasificación y tus ligas en cualquier dispositivo.", "fin.share": "A la final",
   "pts.title": "Respuestas y puntos", "pts.sub": "Cuántos puntos vale cada respuesta. Cuanto más rara entre los jugadores, mayor el salto.", "pts.none": "sin respuesta", "pts.you": "tú",
-  "pts.more": "Mostrar más", "pts.total": "{n} respuestas conocidas en total; las nuevas se añaden tras revisarlas.",
+  "pts.all": "Todas", "pts.pick": "Toca una respuesta para ver sus puntos.", "pts.rank": "{n}.ª de {m} respuestas", "pts.more": "Mostrar más", "pts.total": "{n} respuestas conocidas en total; las nuevas se añaden tras revisarlas.",
   "lg.title": "Ligas con amigos", "lg.code": "código {code} · {n} miembros", "lg.none": "Hoy aún nadie ha terminado.", "lg.newName": "Nombre de la nueva liga", "lg.create": "Crear", "lg.codePh": "Código de liga",
   "lg.join": "Unirse", "lg.created": "Liga creada. Código para amigos: {code}", "lg.joined": "Te has unido a la liga.",
   "prof.h1a": "Mi", "prof.h1b": "perfil", "prof.empty": "Tu perfil se crea cuando juegas tu primera partida.", "prof.toGames": "A los juegos", "prof.googleAs": "Sesión con Google", "prof.since": "desde {d}",

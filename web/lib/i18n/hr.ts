@@ -50,7 +50,7 @@ export const hr = {
   "fin.newQ": "Nova pitanja izlaze u ponoć (po hrvatskom vremenu).", "fin.todayBoard": "Današnja ljestvica", "fin.players": "{n} igrača", "fin.myPlace": "Tvoje mjesto: {n}.",
   "fin.rename": "Promijeni ime", "fin.yourName": "Tvoje ime", "fin.nameSaved": "Ime spremljeno.", "fin.nudge": "Prijavi se Googlom da ne izgubiš svoj niz ({n} dana), ljestvicu i lige. Vrijedi na svakom uređaju.", "fin.share": "Do finala",
   "pts.title": "Odgovori i bodovi", "pts.sub": "Koliko bodova nosi koji odgovor. Što je odgovor rjeđi među igračima, to je veći skok.", "pts.none": "bez odgovora", "pts.you": "ti",
-  "pts.more": "Prikaži još", "pts.total": "Ukupno {n} poznatih odgovora; novi odgovori igrača dodaju se nakon provjere.",
+  "pts.all": "Svi", "pts.pick": "Dodirni odgovor da vidiš njegove bodove.", "pts.rank": "{n}. od {m} odgovora", "pts.more": "Prikaži još", "pts.total": "Ukupno {n} poznatih odgovora; novi odgovori igrača dodaju se nakon provjere.",
   "lg.title": "Lige s prijateljima", "lg.code": "kod {code} · {n} članova", "lg.none": "Danas još nitko nije završio.", "lg.newName": "Naziv nove lige", "lg.create": "Stvori", "lg.codePh": "Kod lige",
   "lg.join": "Pridruži se", "lg.created": "Liga stvorena. Kod za prijatelje: {code}", "lg.joined": "Pridružio/la si se ligi.",
   "prof.h1a": "Moj", "prof.h1b": "profil", "prof.empty": "Profil nastaje kad odigraš prvu igru.", "prof.toGames": "Na igre", "prof.googleAs": "Prijavljen/a Googlom", "prof.since": "od {d}",
