@@ -339,3 +339,8 @@ button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}
 .gbtn.big{font-size:16px;padding:11px 20px}
 .gbtn.big svg{width:22px;height:22px}
 .nudge{border:1px solid var(--b2,#f5c542)}
+.tier{margin:10px 0;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.04)}
+.tier-head{display:flex;gap:10px;align-items:baseline;justify-content:space-between;font-weight:700}
+.tier-head b{margin-left:auto;color:var(--b2,#f5c542)}
+.tier-list{margin:6px 0 0;line-height:1.55;font-size:14px}
+.me-chip{color:var(--b2,#f5c542);font-weight:700}

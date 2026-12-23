@@ -339,7 +339,6 @@ function Points() {
   const t = useT();
   const [cats, setCats] = useState<PointsCat[] | null>(null);
   const [open, setOpen] = useState<number | null>(null);
-  const [more, setMore] = useState<Record<number, boolean>>({});
   useEffect(() => { api<{ categories: PointsCat[] }>("/api/play/answers").then((r) => r.ok && setCats(r.data.categories)); }, []);
   if (!cats) return null;
   return (
@@ -354,16 +353,20 @@ function Points() {
           </button>
           {open === i && (
             <>
-              <ul className="list">
-                {c.top.slice(0, more[i] ? 25 : 10).map((r, k) => (
-                  <li key={r.id} className={r.mine ? "me" : ""}>
-                    <span>{k + 1}. {r.display}{r.mine ? ` ← ${t("pts.you")}` : ""}</span>
-                    <span className="mut">{r.percent}% · {t(`fin.t.${kindOf(r.km)}` as Key)}</span>
-                    <b>+{r.km}</b>
-                  </li>
-                ))}
-              </ul>
-              {!more[i] && c.top.length > 10 && <button className="small alt" onClick={() => setMore({ ...more, [i]: true })}>{t("pts.more")}</button>}
+              {[300, 200, 160, 120, 80, 40, 20].map((km) => {
+                const rows = c.top.filter((r) => r.km === km);
+                if (!rows.length) return null;
+                return (
+                  <div key={km} className="tier">
+                    <div className="tier-head"><span>{ICON[kindOf(km)]} {t(`fin.t.${kindOf(km)}` as Key)}</span><b>+{km}</b><span className="mut">{rows.length}</span></div>
+                    <p className="tier-list">
+                      {rows.map((r, k) => (
+                        <span key={r.id} className={r.mine ? "me-chip" : ""}>{r.display}{r.mine ? " ★" : ""}{k < rows.length - 1 ? ", " : ""}</span>
+                      ))}
+                    </p>
+                  </div>
+                );
+              })}
               <p className="mut" style={{ marginBottom: 0 }}>{t("pts.total", { n: c.total })}</p>
             </>
           )}
