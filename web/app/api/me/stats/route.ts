@@ -17,7 +17,7 @@ export async function GET() {
       return { played: Number(r.played), wins: Number(r.wins), avg: r.avg ? Number(r.avg) : null };
     };
     const [b] = await q<{ played: string; best: number | null }>(
-      "select count(*) filter (where finished) as played, max(cardinality(array_remove(cells, 0))) as best from bingo_plays where user_id = $1", [me.id]);
+      "select count(*) filter (where finished) as played, max(score) as best from bingo_plays where user_id = $1", [me.id]);
     const [since] = await q<{ d: string }>("select to_char(created_at, 'DD.MM.YYYY.') as d from users where id = $1", [me.id]);
     return NextResponse.json({
       since: since?.d ?? null,

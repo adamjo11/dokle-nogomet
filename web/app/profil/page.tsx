@@ -19,6 +19,65 @@ async function send(body: unknown) {
   return { ok: r.ok, data: await r.json().catch(() => ({})) as { name?: string; avatar?: string | null; error?: string } };
 }
 
+
+type Hist = {
+  days: string[]; date?: string; isToday?: boolean;
+  finale?: { km: number; done: boolean; rank: number | null; of: number; answers: { pos: number; category: string; input: string | null; km: number; mult: number; status: string }[] } | null;
+  karijera?: { won: boolean; done: boolean; n: number; name: string | null } | null;
+  igrac?: { won: boolean; done: boolean; n: number; name: string | null } | null;
+  box?: { score: number; done: boolean; rank: number; of: number } | null;
+  kviz?: { league: string; done: boolean; total: number; correct: number }[];
+};
+const LEAGUES: Record<string, string> = { pl: "Premier liga", hnl: "HNL", bl: "Bundesliga", la: "La Liga", sa: "Serie A", cl: "Liga prvaka" };
+const fmtDay = (d: string) => `${d.slice(8, 10)}.${d.slice(5, 7)}.${d.slice(0, 4)}.`;
+
+function History() {
+  const { t } = useI18n();
+  const [h, setH] = useState<Hist | null>(null);
+  const [date, setDate] = useState<string | null>(null);
+  useEffect(() => {
+    fetch("/api/me/history" + (date ? "?date=" + date : ""), { cache: "no-store" }).then((r) => r.json()).then((j: Hist) => {
+      setH(j);
+      if (!date && j.days?.length) setDate(j.days[0]);
+    }).catch(() => {});
+  }, [date]);
+  if (!h || !h.days?.length) return null;
+  const clueLine = (g?: { won: boolean; done: boolean; n: number; name: string | null } | null) =>
+    !g ? "—" : !g.done ? t("hist.live") : `${g.won ? t("hist.won") : t("hist.lost")} · ${t("hist.tries", { n: g.n })}${g.name ? ` · ${g.name}` : ""}`;
+  return (
+    <div className="card">
+      <h2>{t("hist.title")}</h2>
+      <select value={date ?? ""} onChange={(e) => setDate(e.target.value)} aria-label={t("hist.pick")}>
+        {h.days.map((d) => <option key={d} value={d}>{fmtDay(d)}</option>)}
+      </select>
+      {h.date === date && (
+        <div className="stats" style={{ marginTop: 12 }}>
+          <div><span className="mut">🏆 {t("nav.finale")}</span><b>{h.finale ? h.finale.km : "—"}</b><small>{h.finale ? (h.finale.done ? (h.finale.rank ? t("hist.rank", { n: h.finale.rank, m: h.finale.of }) : "") : t("hist.live")) : t("hist.none")}</small></div>
+          <div><span className="mut">🧭 {t("career.share")}</span><small style={{ fontSize: 14 }}>{clueLine(h.karijera)}</small></div>
+          <div><span className="mut">🕵️ {t("player.share")}</span><small style={{ fontSize: 14 }}>{clueLine(h.igrac)}</small></div>
+          <div><span className="mut">🧩 Box2Box</span><b>{h.box ? h.box.score : "—"}</b><small>{h.box ? (h.box.done ? t("hist.rank", { n: h.box.rank, m: h.box.of }) : t("hist.live")) : t("hist.none")}</small></div>
+        </div>
+      )}
+      {h.date === date && !!h.kviz?.length && (
+        <p style={{ margin: "10px 0 0" }}>❓ {t("nav.quiz")}: {h.kviz.map((k) => `${LEAGUES[k.league] ?? k.league} ${k.done ? `${k.correct}/${k.total}` : "…"}`).join(" · ")}</p>
+      )}
+      {h.date === date && !!h.finale?.answers.length && (
+        <>
+          <h3 style={{ margin: "14px 0 6px" }}>{t("hist.answers")}</h3>
+          <ul className="list">
+            {h.finale.answers.map((a) => (
+              <li key={a.pos} style={{ flexWrap: "wrap" }}>
+                <span><span className="mut">{a.category}:</span> {a.input || "—"}{a.status === "pending" ? " ⏳" : ""}{a.mult !== 1 ? ` ×${String(a.mult).replace(".", ",")}` : ""}</span>
+                <b>+{a.km}</b>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+  );
+}
+
 export default function Profil() {
   const { t } = useI18n();
   const [me, setMe] = useState<Me | null>(null);
@@ -88,11 +147,12 @@ export default function Profil() {
         {msg && <div className={msg.ok ? "last" : "err"} style={{ marginTop: 12 }} role="status">{msg.t}</div>}
       </div>
 
+      <History />
       <div className="card">
         <h2>{t("prof.stats")}</h2>
         {!st || st.empty ? <p className="mut">{t("prof.noStats")}</p> : (
           <div className="stats">
-            <div><span className="mut">🏆 {t("nav.finale")}</span><b>{st.finale.played}</b><small>{t("prof.games")}{st.finale.best !== null ? ` · ${t("prof.record", { n: Math.min(st.finale.best, 1000) })}` : ""}</small></div>
+            <div><span className="mut">🏆 {t("nav.finale")}</span><b>{st.finale.played}</b><small>{t("prof.games")}{st.finale.best !== null ? ` · ${t("prof.record", { n: st.finale.best })}` : ""}</small></div>
             <div><span className="mut">🧭 {t("career.share")}</span><b>{winRate(st.karijera)}</b><small>{t("prof.solved", { a: st.karijera.wins, b: st.karijera.played })}{st.karijera.avg ? ` · ${t("prof.avg", { n: st.karijera.avg })}` : ""}</small></div>
             <div><span className="mut">🕵️ {t("player.share")}</span><b>{winRate(st.igrac)}</b><small>{t("prof.solved", { a: st.igrac.wins, b: st.igrac.played })}{st.igrac.avg ? ` · ${t("prof.avg", { n: st.igrac.avg })}` : ""}</small></div>
             <div><span className="mut">🎯 {t("nav.bingo")}</span><b>{st.bingo.played}</b><small>{t("prof.games")}{st.bingo.best !== null && st.bingo.played > 0 ? ` · ${t("prof.bestBingo", { n: st.bingo.best })}` : ""}</small></div>
