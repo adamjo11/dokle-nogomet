@@ -41,7 +41,7 @@ export async function POST(req: Request) {
     if (!aid && body.force !== true) {
       // nepoznat odgovor ne troši pitanje: igrač može upisati drugi dok ima vremena
       const [pr] = await q<{ r: string }>("select probe_answer($1, $2) as r", [pl.id, text]);
-      if (pr?.r === "retry") return NextResponse.json({ retry: { text } });
+      if (pr?.r === "retry") { await q("select note_miss($1, $2)", [pl.id, text]); return NextResponse.json({ retry: { text } }); }
     }
     const [r] = await q<Res>("select * from submit_answer_at($1, $2, $3)", [pl.id, text, pos]);
     if (!r.o_finished) await q("update plays set waiting = true where id = $1 and finished_at is null", [pl.id]);

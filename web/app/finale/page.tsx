@@ -16,6 +16,7 @@ const TIER_PTS: [number, string][] = [[20, "centrsut"], [40, "pas"], [80, "progr
 type Result = { pos?: number; status: string; km: number; answer: string | null; transport: string; totalKm: number; mult?: number };
 type Board = { top: { place: number; name: string; km: number; me: boolean }[]; players: number; mine: { place: number; total_km: number } | null };
 type PointsRow = { id: string; display: string; km: number; percent: number; hits: number; mine: boolean };
+type Miss = { pos: number; norm: string; text: string; reported: boolean };
 type PointsCat = { category: string; mine: { input: string | null; status: string; km: number } | null; top: PointsRow[]; total: number };
 
 import { STATIONS } from "./Pyramid";
@@ -349,7 +350,12 @@ function Answers({ log, report }: { log: LogItem[]; report: (pos: number) => Pro
   const [open, setOpen] = useState<number | null>(null);
   const [tab, setTab] = useState<Record<number, number>>({});
   const [qs, setQs] = useState<Record<number, string>>({});
-  useEffect(() => { api<{ categories: PointsCat[] }>("/api/play/answers").then((r) => r.ok && setCats(r.data.categories)); }, []);
+  const [misses, setMisses] = useState<Miss[]>([]);
+  useEffect(() => { api<{ categories: PointsCat[]; misses?: Miss[] }>("/api/play/answers").then((r) => { if (r.ok) { setCats(r.data.categories); setMisses(r.data.misses ?? []); } }); }, []);
+  const reportMiss = async (m: Miss) => {
+    const r = await api<{ result?: string }>("/api/play/report", { pos: m.pos, text: m.norm });
+    if (r.ok) setMisses((xs) => xs.map((x) => (x.pos === m.pos && x.norm === m.norm ? { ...x, reported: true } : x)));
+  };
   const rows = cats ?? log.map((l) => ({ category: l.category, mine: { input: l.input, status: l.status, km: l.km }, top: [] as PointsRow[], total: 0 }));
   return (
     <div className="ans">
@@ -374,6 +380,9 @@ function Answers({ log, report }: { log: LogItem[]; report: (pos: number) => Pro
             </button>
             {l?.status === "unlisted" && <p className="mut ans-note">{t("fin.unlisted")} <button type="button" className="small alt" onClick={() => void report(l.pos)}>{t("fin.report")}</button></p>}
             {l?.status === "pending" && <p className="mut ans-note">{t("fin.pending")}</p>}
+            {misses.filter((m) => m.pos === i + 1).map((m) => (
+              <p key={m.norm} className="mut ans-note">{t("fin.miss", { a: m.text })} {m.reported ? <b>{t("fin.reported")}</b> : <button type="button" className="small alt" onClick={() => void reportMiss(m)}>{t("fin.report")}</button>}</p>
+            ))}
             {isOpen && (
               <div className="ans-body">
                 <div className="ans-pills">

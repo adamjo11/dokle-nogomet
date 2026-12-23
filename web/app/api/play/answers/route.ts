@@ -19,5 +19,7 @@ export async function GET(req: Request) {
     [me.id, edition],
   );
   if (!pl) return NextResponse.json({ error: "završi današnju partiju da vidiš odgovore" }, { status: 403 });
-  return NextResponse.json({ categories: await pointsForPlay(pl.id, edition) });
+  const misses = await q<{ pos: number; norm: string; text: string; reported: boolean }>(
+    "select pos, norm, raw as text, reported from play_misses where play_id = $1 order by pos, norm", [pl.id]);
+  return NextResponse.json({ categories: await pointsForPlay(pl.id, edition), misses });
 }
