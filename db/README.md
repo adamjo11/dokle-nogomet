@@ -12,7 +12,7 @@ Radi i na Supabaseu/Neonu: u SQL editoru izvrši 001, 002 i 003 redom.
 - `003_seed.sql` – edicije `nogomet` i `geometrija` s početnim odgovorima
 - `005_submit_guard.sql`, `006_pending_km.sql` – zaštita od dvostrukog slanja i bodovi za nepoznate odgovore
 - `007_sessions.sql` – sesije (prijava, odjava)
-- `008`–`033` – sinkronizacija popisa, karijere, tragovi, bingo/Box2Box (`011`, `016`, `029` oznake, `030` Box2Box), ljestvice, runde, piramida, kvizovi (`025`), prijave odgovora (`027`), bodovi za priznate prijave (`033`) i ostalo
+- `008`–`034` – sinkronizacija popisa, karijere, tragovi, bingo/Box2Box (`011`, `016`, `029` oznake, `030` Box2Box), ljestvice, runde, piramida, kvizovi (`025`), prijave odgovora (`027`), bodovi za priznate prijave (`033`, bodovi u obavijesti `034`) i ostalo
 - `setup.sql` – sve migracije u jednoj datoteci za Neon SQL Editor (novu bazu); postojeću bazu ažuriraj samo novim migracijama
 - `004_smoke_test.sql` – automatski test cijelog toka igre (pokreni nakon 001–006)
 

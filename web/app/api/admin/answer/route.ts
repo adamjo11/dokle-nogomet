@@ -13,6 +13,10 @@ export async function POST(req: Request) {
   if (!cur) return NextResponse.json({ error: "odgovor ne postoji" }, { status: 404 });
   if (cur.status !== "pending") return NextResponse.json({ error: "odgovor više nije na čekanju" }, { status: 409 });
 
+  // ispravak načina pisanja (npr. "Victor munoz" -> "Victor Munoz"); prepoznavanje ostaje isto jer se ne mijenja norm
+  const fixed = typeof body.display === "string" ? body.display.replace(/[<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60) : "";
+  if (fixed && action !== "reject") await q("update answers set display = $2 where id = $1", [id, fixed]);
+
   if (action === "approve") {
     const km = body.km === undefined || body.km === null ? null : Number(body.km);
     if (km !== null) {
@@ -21,6 +25,7 @@ export async function POST(req: Request) {
     }
     await q("select decide_reports($1, 'approved', null, null)", [id]);
     await q("select approve_answer($1)", [id]);
+    await q("update answer_reports set km = km_for_share(answer_share($1)) where answer_id = $1 and status = 'approved' and km is null", [id]);
   } else if (action === "reject") {
     const reason = typeof body.reason === "string" ? body.reason.replace(/[<>]/g, "").trim().slice(0, 300) : "";
     await q("select decide_reports($1, 'rejected', $2, null)", [id, reason || "Odgovor nije prihvaćen jer nije točan za ovu kategoriju."]);
@@ -35,6 +40,7 @@ export async function POST(req: Request) {
     const [tg] = await q<{ display: string }>("select display from answers where id = $1", [into]);
     await q("select decide_reports($1, 'approved', null, $2)", [id, tg?.display ?? null]);
     await q("select approve_answer($1, $2)", [id, into]);
+    await q("update answer_reports set km = km_for_share(answer_share($1)), answer_id = $1 where answer_id = $2 and status = 'approved' and km is null", [into, id]);
   } else {
     return NextResponse.json({ error: "nepoznata radnja" }, { status: 400 });
   }

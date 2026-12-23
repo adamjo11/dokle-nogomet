@@ -4,7 +4,7 @@ import { q } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
-type Row = { id: string; text: string; category: string; status: "pending" | "approved" | "rejected"; reason: string | null; merged_to: string | null; date: string; unseen: boolean };
+type Row = { id: string; text: string; category: string; status: "pending" | "approved" | "rejected"; reason: string | null; merged_to: string | null; km: number | null; date: string; unseen: boolean };
 
 // GET: moje prijave odgovora (zadnjih 40) + koliko je novih odluka. POST {seen:true}: označi odluke kao viđene.
 export async function GET() {
@@ -13,6 +13,7 @@ export async function GET() {
     if (!me) return NextResponse.json({ items: [], unseen: 0 });
     const items = await q<Row>(
       `select r.id::text, r.text, c.name as category, r.status, r.reason, r.merged_to,
+              case when r.status = 'approved' then coalesce(r.km, (select km_for_share(answer_share(r.answer_id)) from answers a where a.id = r.answer_id)) end as km,
               to_char(r.created_at at time zone 'Europe/Zagreb', 'DD.MM.YYYY.') as date,
               (r.status <> 'pending' and r.seen_at is null) as unseen
          from answer_reports r join categories c on c.id = r.category_id

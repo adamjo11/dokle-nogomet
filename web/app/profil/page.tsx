@@ -85,7 +85,7 @@ export default function Profil() {
   const [name, setName] = useState("");
   const [msg, setMsg] = useState<{ ok: boolean; t: string } | null>(null);
   const [busy, setBusy] = useState(false);
-  const [reps, setReps] = useState<{ id: string; text: string; category: string; status: "pending" | "approved" | "rejected"; reason: string | null; merged_to: string | null; date: string }[]>([]);
+  const [reps, setReps] = useState<{ id: string; text: string; category: string; status: "pending" | "approved" | "rejected"; reason: string | null; merged_to: string | null; km?: number | null; date: string }[]>([]);
 
   useEffect(() => {
     fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => { setMe(j); setName(j.name ?? ""); }).catch(() => {});
@@ -168,6 +168,7 @@ export default function Profil() {
               <li key={r.id} style={{ display: "block" }}>
                 <div className="row"><b>{r.text}</b><span>{r.status === "approved" ? `✅ ${t("rep.approved")}` : r.status === "rejected" ? `❌ ${t("rep.rejected")}` : `⏳ ${t("rep.pending")}`}</span></div>
                 <div className="mut">{r.category} · {r.date}</div>
+                {r.status === "approved" && !!r.km && <div className="mut">{t("rep.points", { km: r.km })}</div>}
                 {r.status === "approved" && r.merged_to && <div className="mut">{t("rep.mergedTo", { a: r.merged_to })}</div>}
                 {r.status === "rejected" && r.reason && <div className="mut">{t("rep.reason")}: {r.reason}</div>}
               </li>

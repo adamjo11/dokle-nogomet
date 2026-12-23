@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { useT } from "@/lib/i18n";
 
-type Item = { id: string; text: string; category: string; status: "pending" | "approved" | "rejected"; reason: string | null; merged_to: string | null; unseen: boolean };
+type Item = { id: string; text: string; category: string; status: "pending" | "approved" | "rejected"; reason: string | null; merged_to: string | null; km: number | null; unseen: boolean };
 
 // Pri ulasku na stranicu: obavijest o odlukama za igračeve prijave odgovora (prihvaćeno / odbijeno + objašnjenje).
 export default function ReportNotices() {
@@ -20,7 +20,7 @@ export default function ReportNotices() {
         {items.map((i) => (
           <li key={i.id}>
             {i.status === "approved"
-              ? <>✅ {t("rep.approvedMsg", { a: i.text, c: i.category })}{i.merged_to ? ` ${t("rep.mergedTo", { a: i.merged_to })}` : ""}</>
+              ? <>✅ {t(i.km ? "rep.approvedPts" : "rep.approvedMsg", { a: i.text, c: i.category, km: i.km ?? 0 })}{i.merged_to ? ` ${t("rep.mergedTo", { a: i.merged_to })}` : ""}</>
               : <>❌ {t("rep.rejectedMsg", { a: i.text, c: i.category })}{i.reason ? <><br /><span className="mut">{t("rep.reason")}: {i.reason}</span></> : null}</>}
           </li>
         ))}

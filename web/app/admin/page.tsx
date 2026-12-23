@@ -510,9 +510,10 @@ export default function Admin() {
 
   const [pick, setPick] = useState<Record<string, number>>({});
   const [why, setWhy] = useState<Record<string, string>>({});
-  async function act(id: string, action: "approve" | "reject" | "merge", into?: string, km?: number, reason?: string) {
+  const [fix, setFix] = useState<Record<string, string>>({});
+  async function act(id: string, action: "approve" | "reject" | "merge", into?: string, km?: number, reason?: string, display?: string) {
     setBusy(true); setMsg("");
-    const r = await fetch("/api/admin/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(id), action, into: into ? Number(into) : undefined, km, reason }) });
+    const r = await fetch("/api/admin/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(id), action, into: into ? Number(into) : undefined, km, reason, display }) });
     const d = await r.json().catch(() => ({}));
     setBusy(false);
     if (!r.ok) setMsg(d.error ?? "Nije uspjelo.");
@@ -573,11 +574,14 @@ export default function Admin() {
           <div className="mut">{it.category} · {it.edition}</div>
           {(it.suggested || it.note) && <p style={{ margin: "6px 0" }}>💡 Prijedlog Claudea: {it.suggested ? <b>{it.suggested} bodova</b> : <b>bez prijedloga bodova</b>}{it.note ? ` – ${it.note}` : ""}</p>}
           {it.examples.length > 0 && <p className="mut" style={{ margin: "4px 0" }}>Za usporedbu: {it.examples.map((e) => `${e.km} ${e.display}`).join(" · ")}</p>}
+          <label className="mut" style={{ display: "block", marginTop: 8 }}>Ispravan zapis (vidi se igračima):
+            <input value={fix[it.id] ?? it.display} onChange={(e) => setFix({ ...fix, [it.id]: e.target.value })} maxLength={60} aria-label="Ispravan zapis odgovora" style={{ marginTop: 4 }} />
+          </label>
           <div className="inline">
             <select value={pick[it.id] ?? it.suggested ?? 300} onChange={(e) => setPick({ ...pick, [it.id]: Number(e.target.value) })} aria-label="Bodovi" style={{ width: "auto", padding: 8, fontSize: 16 }}>
               {[20, 40, 80, 120, 160, 200, 300].map((k) => <option key={k} value={k}>{k} bodova</option>)}
             </select>
-            <button className="small" disabled={busy} onClick={() => act(it.id, "approve", undefined, pick[it.id] ?? it.suggested ?? 300)}>Odobri s {pick[it.id] ?? it.suggested ?? 300} bodova</button>
+            <button className="small" disabled={busy} onClick={() => act(it.id, "approve", undefined, pick[it.id] ?? it.suggested ?? 300, undefined, fix[it.id] ?? it.display)}>Odobri s {pick[it.id] ?? it.suggested ?? 300} bodova</button>
             <button className="small alt" disabled={busy} onClick={() => act(it.id, "reject", undefined, undefined, why[it.id] ?? (it.suggested ? "" : it.note ?? ""))}>Odbij</button>
           </div>
           <input value={why[it.id] ?? (it.suggested ? "" : it.note ?? "")} onChange={(e) => setWhy({ ...why, [it.id]: e.target.value })} maxLength={300} aria-label="Objašnjenje za igrača" list="razlozi" placeholder="Objašnjenje koje vidi igrač ako odbiješ (neobavezno)" style={{ marginTop: 8 }} />
