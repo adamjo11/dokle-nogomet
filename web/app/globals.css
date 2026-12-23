@@ -377,3 +377,7 @@ button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}
 .lg-chip:hover,.lg-chip.on{background:rgba(255,200,40,.18);border-color:rgba(255,200,40,.6)}
 
 .ans-note button{width:auto;display:inline-block;margin-left:6px}
+
+.fin-row{display:flex;gap:10px;align-items:stretch}
+.fin-row input{flex:1;min-width:0;margin:0}
+.fin-row>button{width:auto;margin-top:0;flex:none;white-space:nowrap;padding:11px 20px}

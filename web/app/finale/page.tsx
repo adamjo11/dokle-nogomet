@@ -256,7 +256,7 @@ export default function Home() {
               {t("fin.retry", { a: retry.text })}
             </div>
           )}
-          <form onSubmit={(e) => { e.preventDefault(); void submit(answer); }}>
+          <form className={suggest ? undefined : "fin-row"} onSubmit={(e) => { e.preventDefault(); void submit(answer); }}>
             <input ref={inputRef} disabled={prep > 0} value={answer} onChange={(e) => { setAnswer(e.target.value); setSuggest(null); }} placeholder={t("fin.answerPh")} aria-label={t("fin.answerAria")} autoComplete="off" autoCapitalize="none" maxLength={80} autoFocus />
             {suggest ? (
               <div className="suggest" role="alertdialog">
