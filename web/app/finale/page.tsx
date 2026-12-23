@@ -9,7 +9,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 type LogItem = { pos: number; category: string; input: string | null; status: string; km: number; answer: string | null };
 type State = {
-  pos: number; total: number; category: string | null; secondsLeft: number; finished: boolean;
+  pos: number; total: number; category: string | null; secondsLeft: number; finished: boolean; waiting?: boolean;
   totalKm: number; goalKm: number; secondsPerQ: number; streak: number; log: LogItem[];
 };
 const TIER_PTS: [number, string][] = [[20, "centrsut"], [40, "pas"], [80, "progresivan"], [120, "sansa"], [160, "asistencija"], [200, "gol"], [300, "hattrick"]];
@@ -134,8 +134,17 @@ export default function Home() {
     }
   }, [busy, state, apply, t]);
 
+  const goNext = useCallback(async () => {
+    if (busy) return;
+    setBusy(true); setError("");
+    const r = await api<{ state?: State }>("/api/play/next", {});
+    setBusy(false);
+    if (r.ok && r.data.state) { setLast(null); apply(r.data.state); setTimeout(() => inputRef.current?.focus(), 0); }
+    else setError(t("c.sendFail"));
+  }, [busy, apply, t]);
+
   useEffect(() => {
-    if (!state || state.finished) return;
+    if (!state || state.finished || state.waiting) return;
     const t = setInterval(() => {
       const s = Math.max(0, Math.ceil((deadline.current - Date.now()) / 1000));
       setLeft(s);
@@ -216,7 +225,22 @@ export default function Home() {
         </details>
       </div>
 
-      {!state.finished ? (
+      {!state.finished && state.waiting ? (() => {
+        const l = state.log[state.log.length - 1];
+        const shown = l ? (l.answer ?? l.input) : null;
+        return (
+          <div className="card">
+            <div className="row"><span className="mut">{t("fin.answeredN", { a: state.pos - 1, b: state.total })}</span></div>
+            {l && <div className="cat" style={{ fontSize: 18 }}>{l.category}</div>}
+            <p className="big" style={{ margin: "4px 0" }}>{shown || "—"} <span style={{ color: "var(--b)" }}>+{l?.km ?? 0}</span></p>
+            {last && last.pos === l?.pos && <p className="last" style={{ marginTop: 6 }}><b>{describe(last, t)}</b></p>}
+            {l?.status === "unlisted" && <p><button type="button" className="small alt" onClick={() => void report(l.pos)}>{t("fin.report")}</button></p>}
+            {l?.status === "pending" && <p className="mut">{t("fin.pending")}</p>}
+            <button autoFocus disabled={busy} onClick={() => void goNext()}>{t("fin.next")}</button>
+            {error && <div className="err">{error}</div>}
+          </div>
+        );
+      })() : !state.finished ? (
         <div className="card">
           <div className="row"><span className="mut">{t("fin.question", { a: state.pos, b: state.total })}</span><span className="timer" aria-live="off">{left}</span></div>
           <div className="cat">{state.category}</div>

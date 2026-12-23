@@ -24,6 +24,9 @@ export async function POST(req: Request) {
   );
   if (!pl) return NextResponse.json({ error: "partija nije započeta" }, { status: 409 });
 
+  const [wt] = await q<{ waiting: boolean }>("select waiting from plays where id = $1", [pl.id]);
+  if (wt?.waiting) return NextResponse.json({ error: "zastarjelo", state: await stateFor(pl.id, me.id, edition) }, { status: 409 });
+
   try {
     let text = answer;
     const aid = typeof body.answerId === "string" && /^\d{1,18}$/.test(body.answerId) ? body.answerId : null;
@@ -40,6 +43,7 @@ export async function POST(req: Request) {
       if (pr?.r === "retry") return NextResponse.json({ retry: { text } });
     }
     const [r] = await q<Res>("select * from submit_answer_at($1, $2, $3)", [pl.id, text, pos]);
+    if (!r.o_finished) await q("update plays set waiting = true where id = $1 and finished_at is null", [pl.id]);
     const state = await stateFor(pl.id, me.id, edition);
     return NextResponse.json({
       result: { pos, status: r.o_status, km: r.o_km, answer: r.o_answer, transport: r.o_transport, mult: Number(r.o_mult), totalKm: r.o_total_km },

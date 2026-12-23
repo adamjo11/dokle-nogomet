@@ -13,6 +13,7 @@ export type State = {
   category: string | null;
   secondsLeft: number;
   finished: boolean;
+  waiting: boolean;
   totalKm: number;
   goalKm: number;
   secondsPerQ: number;
@@ -35,6 +36,8 @@ export async function stateFor(playId: string, userId: string, edition: string):
     [edition],
   );
   const [st] = await q<{ s: number }>("select user_streak($1, $2) as s", [userId, edition]);
+  const [wt] = await q<{ waiting: boolean }>("select waiting from plays where id = $1", [playId]);
+  const waiting = !cur.finished && !!wt?.waiting;
   const log = await q<{ pos: number; category: string; input: string | null; status: string; km: number; answer: string | null }>(
     `select pa.pos, c.name as category, pa.raw_input as input, pa.status, pa.km, a.display as answer
        from play_answers pa
@@ -47,9 +50,10 @@ export async function stateFor(playId: string, userId: string, edition: string):
     playId,
     pos: cur.pos,
     total: ed.questions_per_day,
-    category: cur.finished ? null : cur.category,
-    secondsLeft: cur.seconds_left,
+    category: cur.finished || waiting ? null : cur.category, // iduće pitanje se otkriva tek na gumb
+    secondsLeft: waiting ? ed.seconds_per_q : cur.seconds_left,
     finished: cur.finished,
+    waiting,
     totalKm: cur.total_km,
     goalKm: ed.goal_km,
     secondsPerQ: ed.seconds_per_q,
