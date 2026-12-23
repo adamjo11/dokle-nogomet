@@ -4,10 +4,12 @@ import { useEffect, useState } from "react";
 import { readCache, writeCache } from "@/lib/clientCache";
 import { useT } from "@/lib/i18n";
 import type { Key } from "@/lib/i18n/hr";
+import GoogleButton from "./GoogleButton";
 
 type GS = { state: "new" | "playing" | "done"; k: string; v?: Record<string, number> };
 type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; kviz: GS; doneCount: number };
-type Me = { name: string | null; avatar: string | null };
+type Me = { name: string | null; avatar: string | null; signedIn?: boolean; googleEnabled?: boolean };
+const WELCOME_KEY = "dn_welcome";
 
 const GAMES: { key: keyof Omit<Hub, "doneCount">; href: string; ic: string; title: Key; desc: Key; tag: Key; hue: string }[] = [
   { key: "finale", href: "/finale", ic: "🏆", title: "nav.finale", desc: "hub.finale.desc", tag: "hub.finale.tag", hue: "46" },
@@ -36,6 +38,7 @@ export default function Home() {
   const [me, setMe] = useState<Me | null>(null);
   const [notice, setNotice] = useState("");
   const [clock, setClock] = useState("");
+  const [ask, setAsk] = useState(false);
 
   useEffect(() => {
     const a = new URLSearchParams(window.location.search).get("auth");
@@ -48,16 +51,40 @@ export default function Home() {
     if (ch) setHub(ch);
     if (cm) setMe(cm);
     fetch("/api/hub", { cache: "no-store" }).then((r) => r.json()).then((j) => { if (!j.error) { setHub(j); writeCache("hub", j); } }).catch(() => {});
-    fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => { setMe(j); writeCache("me", j); }).catch(() => {});
+    fetch("/api/me", { cache: "no-store" }).then((r) => r.json()).then((j: Me) => {
+      setMe(j); writeCache("me", j);
+      let seen = false;
+      try { seen = !!localStorage.getItem(WELCOME_KEY); } catch { /* privatni način */ }
+      if (!j.signedIn && j.googleEnabled && !seen) setAsk(true);
+    }).catch(() => {});
     setClock(untilMidnight());
     const t = setInterval(() => setClock(untilMidnight()), 1000);
     return () => clearInterval(t);
   }, []);
 
+  const asGuest = () => { try { localStorage.setItem(WELCOME_KEY, "1"); } catch { /* ignore */ } setAsk(false); };
+  useEffect(() => {
+    if (!ask) return;
+    const k = (e: KeyboardEvent) => { if (e.key === "Escape") asGuest(); };
+    window.addEventListener("keydown", k);
+    return () => window.removeEventListener("keydown", k);
+  }, [ask]);
+
   const done = hub?.doneCount ?? 0;
   
   return (
     <main>
+      {ask && (
+        <div className="welcome" role="dialog" aria-modal="true" aria-labelledby="wl-t">
+          <div className="welcome-box">
+            <h2 id="wl-t">{t("welcome.title")}</h2>
+            <p className="mut">{t("welcome.sub")}</p>
+            <GoogleButton big />
+            <button type="button" className="alt" onClick={asGuest}>{t("welcome.guest")}</button>
+            <p className="mut" style={{ fontSize: 13, margin: "8px 0 0" }}>{t("welcome.note")}</p>
+          </div>
+        </div>
+      )}
       <section className="hero">
         <div>
           <p className="eyebrow">{t("hub.eyebrow")}</p>

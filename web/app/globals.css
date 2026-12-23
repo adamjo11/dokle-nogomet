@@ -365,3 +365,9 @@ button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}
 .ans-rn{min-width:0;overflow:hidden;text-overflow:ellipsis;font-weight:600}
 .ans-rp{color:var(--mut);font-variant-numeric:tabular-nums;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
 .ans-rk{text-align:right;font-variant-numeric:tabular-nums}
+
+.welcome{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(2,10,7,.78);backdrop-filter:blur(3px)}
+.welcome-box{width:100%;max-width:380px;display:flex;flex-direction:column;gap:12px;align-items:stretch;text-align:center;padding:24px 20px;border-radius:18px;background:linear-gradient(160deg,#0d2a1d,#08150f);border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.welcome-box h2{margin:0}
+.welcome-box p{margin:0}
+.welcome-box .gbtn{justify-content:center}
