@@ -25,7 +25,8 @@ export async function POST(req: Request) {
   if (!pl) return NextResponse.json({ error: "partija nije započeta" }, { status: 409 });
 
   const [wt] = await q<{ waiting: boolean }>("select waiting from plays where id = $1", [pl.id]);
-  if (wt?.waiting) return NextResponse.json({ error: "zastarjelo", state: await stateFor(pl.id, me.id, edition) }, { status: 409 });
+  const [early] = await q<{ early: boolean }>("select question_started_at > now() as early from plays where id = $1", [pl.id]);
+  if (wt?.waiting || early?.early) return NextResponse.json({ error: "zastarjelo", state: await stateFor(pl.id, me.id, edition) }, { status: 409 });
 
   try {
     let text = answer;

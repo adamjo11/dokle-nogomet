@@ -1,6 +1,7 @@
 import { q } from "./db";
 
 export const DEFAULT_EDITION = "nogomet";
+export const PREP_S = 5; // sekunde za čitanje pitanja prije nego kreće sat
 
 export async function editionExists(slug: string): Promise<boolean> {
   return (await q("select 1 from editions where slug = $1", [slug])).length > 0;
@@ -23,6 +24,14 @@ export type State = {
 
 export async function startOrGet(userId: string, edition: string): Promise<State> {
   const [pl] = await q<{ id: string }>("select id from start_play_current($1, $2)", [userId, edition]);
+  // tek započeta partija: prvo pitanje također dobiva vrijeme za čitanje
+  await q(
+    `update plays set question_started_at = now() + make_interval(secs => $2)
+      where id = $1 and finished_at is null and not waiting
+        and question_started_at <= now() and question_started_at > now() - interval '3 seconds'
+        and not exists (select 1 from play_answers where play_id = plays.id)`,
+    [pl.id, PREP_S],
+  );
   return stateFor(pl.id, userId, edition);
 }
 

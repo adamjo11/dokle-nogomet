@@ -52,6 +52,7 @@ export default function Home() {
   const [answer, setAnswer] = useState("");
   const [left, setLeft] = useState(0);
   const [last, setLast] = useState<Result | null>(null);
+  const [prep, setPrep] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [retry, setRetry] = useState<{ text: string; reported: boolean } | null>(null);
@@ -68,7 +69,8 @@ export default function Home() {
     setState(s);
     posRef.current = s.pos;
     deadline.current = Date.now() + s.secondsLeft * 1000;
-    setLeft(s.secondsLeft);
+    setLeft(Math.min(s.secondsPerQ, s.secondsLeft));
+    setPrep(Math.max(0, s.secondsLeft - s.secondsPerQ));
     setAnswer("");
     setRetry(null);
   }, []);
@@ -134,6 +136,8 @@ export default function Home() {
     }
   }, [busy, state, apply, t]);
 
+  useEffect(() => { if (prep === 0 && state && !state.finished && !state.waiting) inputRef.current?.focus(); }, [prep, state?.pos, state?.waiting]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const goNext = useCallback(async () => {
     if (busy) return;
     setBusy(true); setError("");
@@ -146,8 +150,10 @@ export default function Home() {
   useEffect(() => {
     if (!state || state.finished || state.waiting) return;
     const t = setInterval(() => {
+      const sec = state.secondsPerQ;
       const s = Math.max(0, Math.ceil((deadline.current - Date.now()) / 1000));
-      setLeft(s);
+      setPrep(Math.max(0, s - sec));
+      setLeft(Math.min(sec, s));
       if (s <= 0) { clearInterval(t); void submit(inputRef.current?.value ?? "", { force: true }); }
     }, 250);
     return () => clearInterval(t);
@@ -242,8 +248,9 @@ export default function Home() {
         );
       })() : !state.finished ? (
         <div className="card">
-          <div className="row"><span className="mut">{t("fin.question", { a: state.pos, b: state.total })}</span><span className="timer" aria-live="off">{left}</span></div>
+          <div className="row"><span className="mut">{t("fin.question", { a: state.pos, b: state.total })}</span><span className="timer" aria-live="off">{prep > 0 ? state.secondsPerQ : left}</span></div>
           <div className="cat">{state.category}</div>
+          {prep > 0 && <div className="last" role="status">⏳ {t("fin.prep", { n: prep })}</div>}
           <div className="bar"><i style={{ width: `${(left / state.secondsPerQ) * 100}%` }} /></div>
           {last && (
             <div className="last">{t("fin.previous")} <b>{describe(last, t)}</b>
@@ -263,7 +270,7 @@ export default function Home() {
             </div>
           )}
           <form onSubmit={(e) => { e.preventDefault(); void submit(answer); }}>
-            <input ref={inputRef} value={answer} onChange={(e) => { setAnswer(e.target.value); setSuggest(null); }} placeholder={t("fin.answerPh")} aria-label={t("fin.answerAria")} autoComplete="off" autoCapitalize="none" maxLength={80} autoFocus />
+            <input ref={inputRef} disabled={prep > 0} value={answer} onChange={(e) => { setAnswer(e.target.value); setSuggest(null); }} placeholder={t("fin.answerPh")} aria-label={t("fin.answerAria")} autoComplete="off" autoCapitalize="none" maxLength={80} autoFocus />
             {suggest ? (
               <div className="suggest" role="alertdialog">
                 <p>{t("fin.didYouMean")} <b>{suggest.display}</b>?</p>
@@ -274,7 +281,7 @@ export default function Home() {
                 <button type="button" className="linklike" onClick={() => { setSuggest(null); setTimeout(() => inputRef.current?.focus(), 0); }}>{t("fin.edit")}</button>
               </div>
             ) : (
-              <button disabled={busy}>{state.pos === state.total ? t("fin.finish") : t("fin.confirm")}</button>
+              <button disabled={busy || prep > 0}>{state.pos === state.total ? t("fin.finish") : t("fin.confirm")}</button>
             )}
           </form>
           {error && <div className="err">{error}</div>}
