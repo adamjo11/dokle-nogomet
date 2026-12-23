@@ -171,6 +171,50 @@ function Schedule({ cats }: { cats: { slug: string; name: string; n: number }[] 
 type PP = { id: number; name: string; country: string };
 const PG: Record<string, string> = { karijera: "🧭 Pogodi karijeru", igrac: "🕵️ Pogodi igrača" };
 
+
+type UserRow = { id: string; name: string; google: boolean; finale?: { km: number; done: boolean }; karijera?: { won: boolean; done: boolean; n: number }; igrac?: { won: boolean; done: boolean; n: number }; box?: { score: number; done: boolean }; kviz?: { league: string; done: boolean }[] };
+function DayUsers() {
+  const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(new Date());
+  const [date, setDate] = useState(today());
+  const [data, setData] = useState<{ total: number; registered: number; items: UserRow[] } | null>(null);
+  const load = useCallback(async () => { const r = await fetch("/api/admin/users?date=" + date, { cache: "no-store" }); if (r.ok) setData(await r.json()); }, [date]);
+  useEffect(() => { void load(); }, [load]);
+  const shift = (n: number) => { const d = new Date(date + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); setDate(d.toISOString().slice(0, 10)); };
+  const mark = (done: boolean) => (done ? "" : " (u tijeku)");
+  return (
+    <div className="card">
+      <h2>Tko je igrao</h2>
+      <div className="row" style={{ gap: 8, flexWrap: "wrap" }}>
+        <button className="small alt" style={{ width: "auto" }} onClick={() => shift(-1)}>◀</button>
+        <input type="date" style={{ width: "auto" }} value={date} onChange={(e) => e.target.value && setDate(e.target.value)} />
+        <button className="small alt" style={{ width: "auto" }} onClick={() => shift(1)}>▶</button>
+        <button className="small alt" style={{ width: "auto" }} onClick={() => void load()}>Osvježi</button>
+      </div>
+      {data && <p className="mut">Ukupno igrača: <b>{data.total}</b> (prijavljenih Googlom: {data.registered}, gostiju: {data.total - data.registered})</p>}
+      {data && !data.items.length && <p className="mut">Nitko nije igrao tog dana.</p>}
+      {data && data.items.length > 0 && (
+        <div style={{ overflowX: "auto" }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }}>
+            <thead><tr style={{ textAlign: "left" }}><th>Igrač</th><th>Do finala</th><th>Karijera</th><th>Igrač</th><th>Box2Box</th><th>Kviz</th></tr></thead>
+            <tbody>
+              {data.items.map((u) => (
+                <tr key={u.id} style={{ borderTop: "1px solid rgba(255,255,255,.1)" }}>
+                  <td>{u.name || "—"} <span className="mut">{u.google ? "Google" : "gost"}</span></td>
+                  <td>{u.finale ? `${u.finale.km}${mark(u.finale.done)}` : "—"}</td>
+                  <td>{u.karijera ? `${u.karijera.won ? "pogođeno" : u.karijera.done ? "nije" : "u tijeku"} (${u.karijera.n})` : "—"}</td>
+                  <td>{u.igrac ? `${u.igrac.won ? "pogođeno" : u.igrac.done ? "nije" : "u tijeku"} (${u.igrac.n})` : "—"}</td>
+                  <td>{u.box ? `${u.box.score}${mark(u.box.done)}` : "—"}</td>
+                  <td>{u.kviz?.length ? u.kviz.map((k) => k.league.toUpperCase() + (k.done ? "" : "…")).join(", ") : "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function PlayerPicks() {
   const tomorrow = () => { const d = new Date(Date.now() + 86400000); return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(d); };
   const [date, setDate] = useState(tomorrow());
@@ -431,7 +475,7 @@ export default function Admin() {
   const [busy, setBusy] = useState(false);
   const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
   const [catKey, setCatKey] = useState(0);
-  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci" | "bingo">("kategorije");
+  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci" | "bingo" | "korisnici">("kategorije");
   useEffect(() => {
     void fetch("/api/admin/answers", { cache: "no-store" }).then(async (r) => { if (r.ok) setCats((await r.json()).categories); });
   }, [catKey]);
@@ -485,6 +529,7 @@ export default function Admin() {
       <div className="inline" style={{ marginBottom: 12 }} role="tablist">
         <button role="tab" aria-selected={tab === "kategorije"} className={"small" + (tab === "kategorije" ? "" : " alt")} onClick={() => setTab("kategorije")}>Dodaj kategoriju</button>
         <button role="tab" aria-selected={tab === "igraci"} className={"small" + (tab === "igraci" ? "" : " alt")} onClick={() => setTab("igraci")}>Igrači dana</button>
+        <button role="tab" aria-selected={tab === "korisnici"} className={"small" + (tab === "korisnici" ? "" : " alt")} onClick={() => setTab("korisnici")}>Tko je igrao</button>
         <button role="tab" aria-selected={tab === "bingo"} className={"small" + (tab === "bingo" ? "" : " alt")} onClick={() => setTab("bingo")}>Bingo</button>
         <button role="tab" aria-selected={tab === "kviz"} className={"small" + (tab === "kviz" ? "" : " alt")} onClick={() => setTab("kviz")}>Kvizovi</button>
         <button role="tab" aria-selected={tab === "odgovori"} className={"small" + (tab === "odgovori" ? "" : " alt")} onClick={() => setTab("odgovori")}>Pristigli odgovori{stats ? ` (${stats.pending})` : ""}</button>
@@ -498,6 +543,7 @@ export default function Admin() {
       )}
       {tab === "kviz" && <Quiz />}
       {tab === "igraci" && <PlayerPicks />}
+      {tab === "korisnici" && <DayUsers />}
       {tab === "bingo" && <BingoGrid />}
       {tab === "odgovori" && (
         <>
