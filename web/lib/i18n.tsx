@@ -37,9 +37,10 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
         // množina: {n|jedan|dva-četiri|pet+} (hrvatska pravila: 1 bod, 2 boda, 5 bodova, 11 bodova, 21 bod)
         if (v) s = s.replace(/\{(\w+)\|([^|{}]*)\|([^|{}]*)\|([^|{}]*)\}/g, (_m, name: string, one: string, few: string, many: string) => {
           const n = Math.abs(Number(v[name]));
-          if (!Number.isInteger(n)) return many;
+          const num = String(v[name]);
+          if (!Number.isInteger(n)) return `${num} ${many}`;
           const m10 = n % 10, m100 = n % 100;
-          return m10 === 1 && m100 !== 11 ? one : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? few : many;
+          return `${num} ${m10 === 1 && m100 !== 11 ? one : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? few : many}`;
         });
         if (v) for (const x in v) s = s.split(`{${x}}`).join(String(v[x]));
         return s;
