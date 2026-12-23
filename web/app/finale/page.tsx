@@ -356,17 +356,19 @@ function Points() {
           {open === i && (
             <>
               <div className="tabs" role="tablist">
-                {[0, 300, 200, 160, 120, 80, 40, 20].map((km) => {
+                {[0, 20, 40, 80, 120, 160, 200, 300].map((km) => {
                   const n = km ? c.top.filter((r) => r.km === km).length : c.top.length;
                   if (!n) return null;
                   const on = (tab[i] ?? 0) === km;
                   return (
-                    <button key={km} role="tab" aria-selected={on} className={"tab" + (on ? " on" : "")} onClick={() => setTab({ ...tab, [i]: km })}>
-                      {km ? `${ICON[kindOf(km)]} +${km}` : t("pts.all")} <span className="mut">{n}</span>
+                    <button key={km} role="tab" aria-selected={on} className={"tab" + (on ? " on" : "")} onClick={() => setTab({ ...tab, [i]: km })} title={km ? `${t(`fin.t.${kindOf(km)}` as Key)} · +${km}` : undefined}>
+                      {km ? <span className="tab-ico">{ICON[kindOf(km)]}</span> : <b>{t("pts.all")}</b>}
+                      <span className="tab-n">{n}</span>
                     </button>
                   );
                 })}
               </div>
+              {(tab[i] ?? 0) > 0 && <p className="mut" style={{ margin: "0 0 8px" }}>{ICON[kindOf(tab[i])]} {t(`fin.t.${kindOf(tab[i])}` as Key)} · <b>+{tab[i]}</b></p>}
               <div className="chips">
                 {c.top.map((r, k) => ({ r, k })).filter(({ r }) => !(tab[i] ?? 0) || r.km === tab[i]).map(({ r, k }) => (
                   <button key={r.id} className={"chip2" + (r.mine ? " mine" : "") + (sel[i] === r.id ? " sel" : "")} onClick={() => setSel({ ...sel, [i]: sel[i] === r.id ? null : r.id })} title={`${k + 1}.`}>
