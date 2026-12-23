@@ -350,7 +350,7 @@ function Answers({ log, report }: { log: LogItem[]; report: (pos: number) => Pro
               <span className="ans-ico">{mineRow ? ICON[kindOf(mineRow.km)] : "—"}</span>
               <span className="ans-txt">
                 <small>{c.category}</small>
-                <b>{has ? c.mine!.input : t("pts.none")}</b>
+                <b>{has ? (mineRow?.display ?? c.mine!.input) : t("pts.none")}</b>
               </span>
               <span className="ans-km">+{c.mine?.km ?? 0}</span>
               {cats && <span className="ans-chev">{isOpen ? "▴" : "▾"}</span>}
