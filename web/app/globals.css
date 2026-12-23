@@ -371,3 +371,7 @@ button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}
 .welcome-box h2{margin:0}
 .welcome-box p{margin:0}
 .welcome-box .gbtn{justify-content:center}
+
+.lg-chip{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);text-decoration:none;font-size:20px;line-height:1}
+.lg-chip i{font-style:normal}
+.lg-chip:hover,.lg-chip.on{background:rgba(255,200,40,.18);border-color:rgba(255,200,40,.6)}

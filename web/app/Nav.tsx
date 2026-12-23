@@ -77,6 +77,7 @@ export default function Nav() {
               </Link>
             ))}
           </nav>
+          <Link href="/lige" className={"lg-chip" + (on("/lige") ? " on" : "")} aria-label={t("nav.leagues")} title={t("nav.leagues")}><i aria-hidden>🏆</i></Link>
           <LangPicker />
           <Link href="/profil" className="me-chip" aria-label={t("nav.profile")}><i>{me?.avatar ?? "👤"}</i><span>{me?.name ?? t("nav.profile")}</span></Link>
         </div>
