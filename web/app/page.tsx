@@ -6,6 +6,7 @@ import { useT } from "@/lib/i18n";
 import type { Key } from "@/lib/i18n/hr";
 import GoogleButton from "./GoogleButton";
 import InstallApp from "./InstallApp";
+import GuestNudge from "./GuestNudge";
 
 type GS = { state: "new" | "playing" | "done"; k: string; v?: Record<string, number> };
 type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; kviz: GS; doneCount: number };
@@ -87,6 +88,7 @@ export default function Home() {
         </div>
       )}
       <InstallApp />
+      <GuestNudge signedIn={!!me?.signedIn} googleEnabled={!!me?.googleEnabled} done={done} />
       <section className="hero">
         <div>
           <p className="eyebrow">{t("hub.eyebrow")}</p>

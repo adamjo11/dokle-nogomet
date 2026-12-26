@@ -37,3 +37,25 @@ export async function sendAll(subs: Sub[], payload: { title: string; body: strin
   if (dead.length) await q("delete from push_subs where endpoint = any($1)", [dead]);
   return { sent, failed, removed: dead.length };
 }
+
+// Personalizirano slanje: svaka pretplata dobiva vlastiti sadržaj.
+export async function sendEach(items: { sub: Sub; payload: { title: string; body: string; url: string } }[]) {
+  const k = await vapid();
+  webpush.setVapidDetails(SUBJECT, k.publicKey, k.privateKey);
+  let sent = 0, failed = 0;
+  const dead: string[] = [];
+  for (let i = 0; i < items.length; i += 25) {
+    await Promise.all(items.slice(i, i + 25).map(async ({ sub, payload }) => {
+      try {
+        await webpush.sendNotification({ endpoint: sub.endpoint, keys: { p256dh: sub.p256dh, auth: sub.auth } }, JSON.stringify(payload), { TTL: 3 * 3600 });
+        sent++;
+      } catch (e) {
+        failed++;
+        const code = (e as { statusCode?: number }).statusCode;
+        if (code === 404 || code === 410) dead.push(sub.endpoint);
+      }
+    }));
+  }
+  if (dead.length) await q("delete from push_subs where endpoint = any($1)", [dead]);
+  return { sent, failed, removed: dead.length };
+}

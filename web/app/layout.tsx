@@ -3,6 +3,7 @@ import "./globals.css";
 import Nav from "./Nav";
 import Backdrop from "./Backdrop";
 import ReportNotices from "./ReportNotices";
+import AppBadge from "./AppBadge";
 import { I18nProvider } from "@/lib/i18n";
 
 const SITE = (process.env.APP_URL?.trim() || "https://dokle-nogomet.vercel.app").replace(/\/+$/, "");
@@ -34,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </svg>
         </div>
         <Backdrop />
-        <I18nProvider><Nav /><ReportNotices />{children}</I18nProvider>
+        <I18nProvider><Nav /><AppBadge /><ReportNotices />{children}</I18nProvider>
       </body>
     </html>
   );

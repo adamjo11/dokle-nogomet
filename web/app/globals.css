@@ -381,3 +381,10 @@ button.qo.ok:disabled,button.qo.bad:disabled{opacity:1}
 .fin-row{display:flex;gap:10px;align-items:stretch}
 .fin-row input{flex:1;min-width:0;margin:0}
 .fin-row>button{width:auto;margin-top:0;flex:none;white-space:nowrap;padding:11px 20px}
+
+/* Mobitel: brži dodir bez kašnjenja, tipkovnica ne prekriva polje, bez povlačenja za osvježavanje u instaliranoj aplikaciji */
+html{-webkit-text-size-adjust:100%}
+a,button,input,select,summary{touch-action:manipulation}
+input,select{scroll-margin-block:35vh;font-size:max(16px,1em)}
+@media (display-mode: standalone){body{overscroll-behavior-y:contain;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}}
+@media (pointer:coarse){.tab,.lg-chip,.lang>button,.av{min-height:44px}}
