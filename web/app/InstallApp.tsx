@@ -32,9 +32,9 @@ export default function InstallApp() {
   }
 
   return (
-    <div className="card" style={{ margin: "16px 0" }}>
+    <div className="card" style={{ margin: "0 0 14px", padding: 12 }}>
       <button type="button" onClick={click} style={{ width: "100%" }}>📲 {t("pwa.install")}</button>
-      <p className="mut" style={{ margin: "8px 0 0", fontSize: 14 }}>{t("pwa.sub")}</p>
+      <p className="mut" style={{ margin: "6px 0 0", fontSize: 13, textAlign: "center" }}>{t("pwa.sub")}</p>
       {help && <p style={{ margin: "10px 0 0" }}><b>{t("pwa.iosTitle")}</b><br />{t("pwa.iosSteps")}</p>}
     </div>
   );

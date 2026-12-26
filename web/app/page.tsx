@@ -86,6 +86,7 @@ export default function Home() {
           </div>
         </div>
       )}
+      <InstallApp />
       <section className="hero">
         <div>
           <p className="eyebrow">{t("hub.eyebrow")}</p>
@@ -121,8 +122,6 @@ export default function Home() {
       </div>
 
       <a className="card" href="/lige" style={{ display: "block", textDecoration: "none", color: "inherit", margin: "16px 0" }}><b>👥 {t("lg.link")}</b><br /><span className="mut">{t("lg.linkSub")}</span></a>
-
-      <InstallApp />
 
       <h2 className="sec">{t("hub.soon")}</h2>
       <div className="soon">
