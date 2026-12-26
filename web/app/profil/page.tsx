@@ -4,6 +4,7 @@ import GoogleButton from "../GoogleButton";
 import { useEffect, useState } from "react";
 import { AVATARS } from "@/lib/avatars";
 import { useI18n } from "@/lib/i18n";
+import PushToggle from "../PushToggle";
 
 type Me = { name: string | null; email: string | null; signedIn: boolean; googleEnabled: boolean; avatar: string | null };
 type Stats = {
@@ -146,6 +147,8 @@ export default function Profil() {
         {me.avatar && <button className="linklike" style={{ marginTop: 10 }} onClick={() => saveAvatar(null)}>{t("prof.avatarRemove")}</button>}
         {msg && <div className={msg.ok ? "last" : "err"} style={{ marginTop: 12 }} role="status">{msg.t}</div>}
       </div>
+
+      <PushToggle />
 
       <History />
       <div className="card">
