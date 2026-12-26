@@ -5,6 +5,7 @@ import { readCache, writeCache } from "@/lib/clientCache";
 import { useT } from "@/lib/i18n";
 import type { Key } from "@/lib/i18n/hr";
 import GoogleButton from "./GoogleButton";
+import InstallApp from "./InstallApp";
 
 type GS = { state: "new" | "playing" | "done"; k: string; v?: Record<string, number> };
 type Hub = { finale: GS; karijera: GS; igrac: GS; bingo: GS; kviz: GS; doneCount: number };
@@ -120,6 +121,8 @@ export default function Home() {
       </div>
 
       <a className="card" href="/lige" style={{ display: "block", textDecoration: "none", color: "inherit", margin: "16px 0" }}><b>👥 {t("lg.link")}</b><br /><span className="mut">{t("lg.linkSub")}</span></a>
+
+      <InstallApp />
 
       <h2 className="sec">{t("hub.soon")}</h2>
       <div className="soon">

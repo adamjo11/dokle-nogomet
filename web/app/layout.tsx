@@ -14,6 +14,8 @@ export const metadata: Metadata = {
   description: DESC,
   openGraph: { title: TITLE, description: DESC, url: SITE, siteName: "Do finala", type: "website", locale: "hr_HR" },
   twitter: { card: "summary_large_image", title: TITLE, description: DESC },
+  icons: { icon: [{ url: "/icon-192.png", sizes: "192x192", type: "image/png" }, { url: "/icon-512.png", sizes: "512x512", type: "image/png" }], apple: "/apple-touch-icon.png" },
+  appleWebApp: { capable: true, title: "Do finala", statusBarStyle: "black-translucent" },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#03140d" };
 
