@@ -14,11 +14,11 @@ export async function GET(req: Request) {
   const day = validDate(d) ? d : todayHr();
 
   const [fin, car, clue, box, quiz] = await Promise.all([
-    q<{ user_id: string; km: number; done: boolean }>("select user_id, total_km as km, finished_at is not null as done from plays where game_date = $1::date", [day]),
-    q<{ user_id: string; won: boolean; done: boolean; n: number }>("select user_id, won, finished as done, coalesce(array_length(guesses, 1), 0) as n from career_plays where play_date = $1::date", [day]),
-    q<{ user_id: string; won: boolean; done: boolean; n: number }>("select user_id, won, finished as done, coalesce(array_length(guesses, 1), 0) as n from clue_plays where play_date = $1::date", [day]),
-    q<{ user_id: string; score: number; done: boolean }>("select user_id, score, finished as done from bingo_plays where play_date = $1::date", [day]),
-    q<{ user_id: string; league: string; done: boolean }>("select user_id, league, finished as done from quiz_plays where play_date = $1::date", [day]),
+    q<{ user_id: string; km: number; done: boolean }>("select user_id, total_km as km, finished_at is not null as done from plays where game_date = $1::date and not archive", [day]),
+    q<{ user_id: string; won: boolean; done: boolean; n: number }>("select user_id, won, finished as done, coalesce(array_length(guesses, 1), 0) as n from career_plays where play_date = $1::date and round = 0", [day]),
+    q<{ user_id: string; won: boolean; done: boolean; n: number }>("select user_id, won, finished as done, coalesce(array_length(guesses, 1), 0) as n from clue_plays where play_date = $1::date and round = 0", [day]),
+    q<{ user_id: string; score: number; done: boolean }>("select user_id, score, finished as done from bingo_plays where play_date = $1::date and round = 0", [day]),
+    q<{ user_id: string; league: string; done: boolean }>("select user_id, league, finished as done from quiz_plays where play_date = $1::date and round = 0", [day]),
   ]);
 
   type Row = { id: string; name: string; google: boolean; finale?: { km: number; done: boolean }; karijera?: { won: boolean; done: boolean; n: number }; igrac?: { won: boolean; done: boolean; n: number }; box?: { score: number; done: boolean }; kviz?: { league: string; done: boolean }[] };

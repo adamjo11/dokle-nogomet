@@ -3,6 +3,7 @@ import { getUser } from "@/lib/session";
 import { q } from "@/lib/db";
 import { stateFor, editionExists, DEFAULT_EDITION } from "@/lib/game";
 import { limited } from "@/lib/ratelimit";
+import { archiveDate, badDate } from "@/lib/archive";
 
 type Res = { o_pos: number; o_status: string; o_km: number; o_answer: string | null; o_total_km: number; o_finished: boolean; o_transport: string; o_mult: string };
 
@@ -18,9 +19,11 @@ export async function POST(req: Request) {
   if (!Number.isInteger(pos)) return NextResponse.json({ error: "neispravan zahtjev" }, { status: 400 });
   if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
 
+  const ad = await archiveDate(body.date);
+  if (ad.bad) return badDate();
   const [pl] = await q<{ id: string }>(
-    `select id from current_play($1, $2) where id is not null`,
-    [me.id, edition],
+    `select id from play_for($1, $2, $3::date) where id is not null`,
+    [me.id, edition, ad.date],
   );
   if (!pl) return NextResponse.json({ error: "partija nije započeta" }, { status: 409 });
 

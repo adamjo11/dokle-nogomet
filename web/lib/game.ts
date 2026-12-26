@@ -22,8 +22,8 @@ export type State = {
   log: { pos: number; category: string; input: string | null; status: string; km: number; answer: string | null }[];
 };
 
-export async function startOrGet(userId: string, edition: string): Promise<State> {
-  const [pl] = await q<{ id: string }>("select id from start_play_current($1, $2)", [userId, edition]);
+export async function startOrGet(userId: string, edition: string, date: string | null = null): Promise<State> {
+  const [pl] = await q<{ id: string }>("select id from start_play_for($1, $2, $3::date)", [userId, edition, date]);
   // tek započeta partija: prvo pitanje također dobiva vrijeme za čitanje
   await q(
     `update plays set question_started_at = now() + make_interval(secs => $2)
@@ -72,10 +72,10 @@ export async function stateFor(playId: string, userId: string, edition: string):
 }
 
 // Pregled bez pokretanja: postoji li već današnja partija (sat se ne pokreće).
-export async function peekPlay(userId: string, edition: string): Promise<{ state: State | null; info: { total: number; secondsPerQ: number; goalKm: number } }> {
+export async function peekPlay(userId: string, edition: string, date: string | null = null): Promise<{ state: State | null; info: { total: number; secondsPerQ: number; goalKm: number } }> {
   const [ed] = await q<{ goal_km: number; seconds_per_q: number; questions_per_day: number }>(
     "select goal_km, seconds_per_q, questions_per_day from editions where slug = $1", [edition]);
-  const [pl] = await q<{ id: string | null }>("select id from current_play($1, $2)", [userId, edition]);
+  const [pl] = await q<{ id: string | null }>("select id from play_for($1, $2, $3::date)", [userId, edition, date]);
   const info = { total: ed.questions_per_day, secondsPerQ: ed.seconds_per_q, goalKm: ed.goal_km };
   return { state: pl?.id ? await stateFor(pl.id, userId, edition) : null, info };
 }

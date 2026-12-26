@@ -15,12 +15,13 @@ export type ClueState = {
   streak: number; round: number; stats: { players: number; solved: number };
 };
 
-async function ensurePlay(userId: string): Promise<PlayRow & { date: string }> {
-  const sel = "select player_id, guesses, finished, won, round, play_date::text as date from clue_plays where user_id = $1 and play_date = today_hr() and round = 0 limit 1";
-  const [hit] = await q<PlayRow & { date: string }>(sel, [userId]);
+async function ensurePlay(userId: string, date: string | null): Promise<PlayRow & { date: string }> {
+  const sel = "select player_id, guesses, finished, won, round, play_date::text as date from clue_plays where user_id = $1 and play_date = coalesce($2::date, today_hr()) and round = $3 limit 1";
+  const args = [userId, date, date ? 1 : 0];
+  const [hit] = await q<PlayRow & { date: string }>(sel, args);
   if (hit) return hit;
-  await q(`insert into clue_plays(user_id, play_date, player_id) values ($1, today_hr(), clue_player_of(today_hr())) on conflict do nothing`, [userId]);
-  return (await q<PlayRow & { date: string }>(sel, [userId]))[0];
+  await q(`insert into clue_plays(user_id, play_date, player_id, round) values ($1, coalesce($2::date, today_hr()), clue_player_of(coalesce($2::date, today_hr())), $3) on conflict do nothing`, args);
+  return (await q<PlayRow & { date: string }>(sel, args))[0];
 }
 
 async function streakOf(userId: string, today: string): Promise<number> {
@@ -46,13 +47,13 @@ function allClues(t: PlayerRow): Clue[] {
   ];
 }
 
-export async function buildClueState(userId: string): Promise<ClueState> {
-  const play = await ensurePlay(userId);
+export async function buildClueState(userId: string, date: string | null = null): Promise<ClueState> {
+  const play = await ensurePlay(userId, date);
   const [[t], gs, [stats], streak] = await Promise.all([
     q<PlayerRow>("select id, name, country, position, born, clubs from players where id = $1", [play.player_id]),
     play.guesses.length ? q<PlayerRow>("select id, name, country, position, born, clubs from players where id = any($1::int[])", [play.guesses]) : Promise.resolve([] as PlayerRow[]),
-    q<{ players: string; solved: string }>("select count(*) as players, count(*) filter (where won) as solved from clue_plays where play_date = today_hr() and round = 0 and finished"),
-    streakOf(userId, play.date),
+    date ? Promise.resolve([{ players: "0", solved: "0" }]) : q<{ players: string; solved: string }>("select count(*) as players, count(*) filter (where won) as solved from clue_plays where play_date = today_hr() and round = 0 and finished"),
+    date ? Promise.resolve(0) : streakOf(userId, play.date),
   ]);
   const by = new Map(gs.map((g) => [g.id, g]));
   const guesses = play.guesses.map((id) => ({ name: by.get(id)!.name, correct: id === t.id }));
@@ -66,8 +67,8 @@ export async function buildClueState(userId: string): Promise<ClueState> {
   };
 }
 
-export async function submitClueGuess(userId: string, playerId: number): Promise<"ok" | "finished" | "duplicate" | "unknown"> {
-  const play = await ensurePlay(userId);
+export async function submitClueGuess(userId: string, playerId: number, date: string | null = null): Promise<"ok" | "finished" | "duplicate" | "unknown"> {
+  const play = await ensurePlay(userId, date);
   if (play.finished) return "finished";
   if (play.guesses.includes(playerId)) return "duplicate";
   if (!(await q("select 1 from players where id = $1", [playerId])).length) return "unknown";
@@ -76,8 +77,8 @@ export async function submitClueGuess(userId: string, playerId: number): Promise
   await q(
     `update clue_plays set guesses = guesses || $2::int, finished = $3, won = $4,
             finished_at = case when $3 then now() end
-      where user_id = $1 and play_date = today_hr() and round = $6 and not finished and cardinality(guesses) = $5`,
-    [userId, playerId, finished, won, play.guesses.length, play.round],
+      where user_id = $1 and play_date = coalesce($7::date, today_hr()) and round = $6 and not finished and cardinality(guesses) = $5`,
+    [userId, playerId, finished, won, play.guesses.length, play.round, date],
   );
   return "ok";
 }

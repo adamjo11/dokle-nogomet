@@ -13,6 +13,7 @@ export async function POST(req: Request) {
   if (limited("rep:" + me.id, 20, 60_000)) return NextResponse.json({ error: "previše zahtjeva" }, { status: 429 });
   const body = await req.json().catch(() => ({}));
   const edition = typeof body.edition === "string" ? body.edition : DEFAULT_EDITION;
+  if (body.date) return NextResponse.json({ error: "u arhivi nije moguće prijaviti odgovor" }, { status: 403 });
   if (typeof body.text === "string" && Number.isInteger(Number(body.pos))) {
     if (!(await editionExists(edition))) return NextResponse.json({ error: "nepoznata edicija" }, { status: 404 });
     const [pt] = await q<{ id: string }>("select id from current_play($1, $2) where id is not null", [me.id, edition]);

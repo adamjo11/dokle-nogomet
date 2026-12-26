@@ -1,6 +1,8 @@
 "use client";
 import { useT } from "@/lib/i18n";
 import { shareResult } from "@/lib/share";
+import { useArchive, withDate, readArchive } from "@/lib/archiveClient";
+import ArchiveBanner from "../ArchiveBanner";
 import GoogleButton from "../GoogleButton";
 import type { Key } from "@/lib/i18n/hr";
 import { stepSound, levelSound, championsSound, soundOn, setSound } from "@/lib/sound";
@@ -38,12 +40,16 @@ function describe(r: Result, t: (k: Key, v?: Record<string, string | number>) =>
 }
 
 async function api<T>(url: string, body?: unknown): Promise<{ ok: boolean; status: number; data: T }> {
+  const ad = url.startsWith("/api/play/") ? readArchive() : null;
+  if (ad && body === undefined) url += (url.includes("?") ? "&" : "?") + "date=" + ad;
+  if (ad && body !== undefined) body = withDate(body);
   const r = await fetch(url, body === undefined ? undefined : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
 }
 
 export default function Home() {
   const t = useT();
+  const arch = useArchive();
   const [state, setState] = useState<State | null>(null);
   const [name, setName] = useState("");
   const [signedIn, setSignedIn] = useState(false);
@@ -156,7 +162,7 @@ export default function Home() {
 
   if (!state && intro) return (
     <main>
-      <h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span></h1>
+      <h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span></h1><ArchiveBanner />
       <div className="card">
         <h2>{t("fin.introTitle")}</h2>
         <p>{t("fin.intro1", { n: intro.total, s: intro.secondsPerQ })}</p>
@@ -173,7 +179,7 @@ export default function Home() {
     </main>
   );
 
-  if (!state) return <main><h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span> ⚽</h1><p className="sub">{error || t("c.loading")}</p></main>;
+  if (!state) return <main><h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span> ⚽</h1><ArchiveBanner /><p className="sub">{error || t("c.loading")}</p></main>;
 
   async function deleteAccount() {
     if (!window.confirm(t("c.confirmDelete"))) return;
@@ -189,7 +195,7 @@ export default function Home() {
 
   return (
     <main>
-      <h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span></h1>
+      <h1>{t("fin.h1a")} <span>{t("fin.h1b")}</span></h1><ArchiveBanner />
       <p className="sub">{t("fin.sub", { n: state.total })}</p>
 
       {notice && <div className="last" role="status">{notice}</div>}
@@ -214,7 +220,7 @@ export default function Home() {
         {levelMsg !== null && <div className="lvlup" role="status">🏆 {t("fin.lvl", { tier: t(STATIONS[levelMsg]) })}</div>}
         <div className="row" style={{ marginTop: 8 }}>
           <b>{t("fin.steps", { a: Math.min(state.totalKm, state.goalKm), b: state.goalKm })}</b>
-          <span className="mut">{t(tier(state.totalKm, state.goalKm))}{state.streak > 0 ? ` · 🔥 ${state.streak}` : ""}</span>
+          <span className="mut">{t(tier(state.totalKm, state.goalKm))}{state.streak > 0 && !arch ? ` · 🔥 ${state.streak}` : ""}</span>
         </div>
         <details className="legend">
           <summary>{t("fin.legend")}</summary>
@@ -287,6 +293,7 @@ export default function Home() {
 
 function End({ state, name, setName, report, nudge }: { state: State; name: string; setName: (n: string) => void; report: (pos: number) => Promise<void>; nudge?: boolean }) {
   const t = useT();
+  const arch = useArchive();
   const [board, setBoard] = useState<Board | null>(null);
   const [copied, setCopied] = useState(false);
   const [edit, setEdit] = useState(name);
@@ -316,14 +323,14 @@ function End({ state, name, setName, report, nudge }: { state: State; name: stri
         <p className="mut" style={{ marginTop: 12 }}>{t("fin.newQ")}</p>
       </div>
 
-      {nudge && (
+      {nudge && !arch && (
         <div className="card nudge">
           <p style={{ marginTop: 0 }}>{t("fin.nudge", { n: state.streak })}</p>
           <GoogleButton big />
         </div>
       )}
 
-      <div className="card">
+      {!arch && <div className="card">
         <h2>{t("fin.todayBoard")} {board ? `(${t("fin.players", { n: board.players })})` : ""}</h2>
         <ul className="list">
           {board?.top.map((r) => <li key={r.place + r.name} className={r.me ? "me" : ""}><span>{r.place}. {r.name}</span><b>{r.km}</b></li>)}
@@ -334,7 +341,7 @@ function End({ state, name, setName, report, nudge }: { state: State; name: stri
           <button className="small alt" onClick={rename}>{t("fin.rename")}</button>
         </div>
         {msg && <p className="mut">{msg}</p>}
-      </div>
+      </div>}
     </>
   );
 }

@@ -1,6 +1,8 @@
 "use client";
 import Link from "next/link";
 import { shareResult } from "@/lib/share";
+import { useArchive, withDate } from "@/lib/archiveClient";
+import ArchiveBanner from "../../ArchiveBanner";
 import { use, useCallback, useEffect, useRef, useState } from "react";
 import Board from "../../Board";
 import { useT } from "@/lib/i18n";
@@ -16,13 +18,14 @@ type State = {
 type Fb = { mine: number; correct: number; explanation: string | null };
 
 async function api<T>(url: string, body: unknown): Promise<{ ok: boolean; status: number; data: T }> {
-  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(withDate(body)) });
   return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
 }
 
 export default function QuizPlay({ params }: { params: Promise<{ liga: string }> }) {
   const { liga } = use(params);
   const t = useT();
+  const arch = useArchive();
   const [st, setSt] = useState<State | null>(null);
   const [intro, setIntro] = useState<number | null>(null);
   const [none, setNone] = useState(false);
@@ -87,8 +90,9 @@ export default function QuizPlay({ params }: { params: Promise<{ liga: string }>
     return () => clearInterval(id);
   }, [st, fb, submit]);
 
-  const title = <h1>{t("quiz.h1a")} <span>{t("quiz.h1b")}</span></h1>;
-  const head = <p className="sub"><Link href="/kviz">← {t("quiz.back")}</Link> · <b>{name}</b></p>;
+  const back = arch ? `/kviz?datum=${arch}` : "/kviz";
+  const title = <><h1>{t("quiz.h1a")} <span>{t("quiz.h1b")}</span></h1><ArchiveBanner /></>;
+  const head = <p className="sub"><Link href={back}>← {t("quiz.back")}</Link> · <b>{name}</b></p>;
 
   if (!st && intro !== null) return (
     <main className="narrow">
@@ -159,9 +163,9 @@ export default function QuizPlay({ params }: { params: Promise<{ liga: string }>
             {l.explanation && <div className="mut" style={{ marginTop: 4 }}>{l.explanation}</div>}
           </div>
         ))}
-        <Link href="/kviz"><button className="alt">{t("quiz.back")}</button></Link>
+        <Link href={back}><button className="alt">{t("quiz.back")}</button></Link>
       </div>
-      <Board game={`kviz_${liga}`} refresh={`${st.correct}${st.finished}`} />
+      {!arch && <Board game={`kviz_${liga}`} refresh={`${st.correct}${st.finished}`} />}
     </main>
   );
 }

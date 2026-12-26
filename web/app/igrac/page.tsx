@@ -1,6 +1,8 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import { shareResult } from "@/lib/share";
+import { useArchive, withDate } from "@/lib/archiveClient";
+import ArchiveBanner from "../ArchiveBanner";
 import Board from "../Board";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
@@ -17,7 +19,7 @@ type State = {
 };
 
 async function post<T>(url: string, body?: unknown) {
-  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body ?? {}) });
+  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(withDate(body ?? {})) });
   return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
 }
 function untilMidnight() {
@@ -29,6 +31,7 @@ function untilMidnight() {
 
 export default function Igrac() {
   const { t, country: cn, pos: pn } = useI18n();
+  const arch = useArchive();
   const [st, setSt] = useState<State | null>(null);
   const [err, setErr] = useState("");
   const [busy, setBusy] = useState(false);
@@ -75,10 +78,11 @@ export default function Igrac() {
     <main className="narrow">
       <h1>{t("player.h1a")} <span>{t("player.h1b")}</span></h1>
       <p className="sub">{t("player.sub")}</p>
+      <ArchiveBanner />
       <div className="pills">
-        <span className="pill">🔥 {t("c.streak")} <b>{st.streak}</b></span>
+        {!arch && <span className="pill">🔥 {t("c.streak")} <b>{st.streak}</b></span>}
         <span className="pill">🎯 {t("c.attempt")} <b>{Math.min(used + (st.finished ? 0 : 1), st.maxGuesses)}/{st.maxGuesses}</b></span>
-        {st.stats.players > 0 && <span className="pill">👥 {t("c.solvedToday")} <b>{st.stats.solved}/{st.stats.players}</b></span>}
+        {!arch && st.stats.players > 0 && <span className="pill">👥 {t("c.solvedToday")} <b>{st.stats.solved}/{st.stats.players}</b></span>}
       </div>
 
       {st.finished && st.answer && (
@@ -125,7 +129,7 @@ export default function Igrac() {
           </ul>
         </div>
       )}
-      <Board game="igrac" refresh={`${st.guesses.length}${st.finished}`} />
+      {!arch && <Board game="igrac" refresh={`${st.guesses.length}${st.finished}`} />}
     </main>
   );
 }

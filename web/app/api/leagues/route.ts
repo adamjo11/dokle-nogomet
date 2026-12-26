@@ -25,7 +25,7 @@ export async function GET(req: Request) {
               u.display_name as name, p.total_km as km, u.id = $3 as mine
          from league_members m
          join users u on u.id = m.user_id
-         left join plays p on p.user_id = m.user_id and p.game_date = $2::date and p.finished_at is not null
+         left join plays p on p.user_id = m.user_id and p.game_date = $2::date and not p.archive and p.finished_at is not null
               and ($4::int is null or p.edition_id = $4::int)
         where m.league_id = $1
         order by place nulls last, u.display_name`,

@@ -1,6 +1,8 @@
 "use client";
 import Board from "../Board";
 import { shareResult } from "@/lib/share";
+import { useArchive, withDate } from "@/lib/archiveClient";
+import ArchiveBanner from "../ArchiveBanner";
 import { readCache, writeCache } from "@/lib/clientCache";
 import PlayerCard from "../PlayerCard";
 import { Flag } from "@/lib/flags";
@@ -19,7 +21,7 @@ type State = {
 type Item = { id: number; name: string; country: string };
 
 async function post<T>(url: string, body?: unknown) {
-  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body ?? {}) });
+  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(withDate(body ?? {})) });
   return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
 }
 
@@ -32,6 +34,7 @@ function untilMidnight() {
 
 export default function Karijera() {
   const { t, country: cn, pos: pn } = useI18n();
+  const arch = useArchive();
   const [st, setSt] = useState<State | null>(null);
   const [err, setErr] = useState("");
   const [text, setText] = useState("");
@@ -101,11 +104,12 @@ export default function Karijera() {
     <main className="narrow">
       <h1>{t("career.h1a")} <span>{t("career.h1b")}</span></h1>
       <p className="sub">{t("career.sub")}</p>
+      <ArchiveBanner />
 
       <div className="pills">
-        <span className="pill">🔥 {t("c.streak")} <b>{st.streak}</b></span>
+        {!arch && <span className="pill">🔥 {t("c.streak")} <b>{st.streak}</b></span>}
         <span className="pill">🎯 {t("c.attempt")} <b>{Math.min(used + (st.finished ? 0 : 1), st.maxGuesses)}/{st.maxGuesses}</b></span>
-        {st.stats.players > 0 && <span className="pill">👥 {t("c.solvedToday")} <b>{st.stats.solved}/{st.stats.players}</b></span>}
+        {!arch && st.stats.players > 0 && <span className="pill">👥 {t("c.solvedToday")} <b>{st.stats.solved}/{st.stats.players}</b></span>}
       </div>
 
       {st.finished && (
@@ -192,7 +196,7 @@ export default function Karijera() {
           })}
         </div>
       )}
-      <Board game="karijera" refresh={`${st.guesses.length}${st.finished}`} />
+      {!arch && <Board game="karijera" refresh={`${st.guesses.length}${st.finished}`} />}
     </main>
   );
 }

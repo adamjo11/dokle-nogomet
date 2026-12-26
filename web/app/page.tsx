@@ -124,6 +124,7 @@ export default function Home() {
       </div>
 
       <a className="card" href="/lige" style={{ display: "block", textDecoration: "none", color: "inherit", margin: "16px 0" }}><b>👥 {t("lg.link")}</b><br /><span className="mut">{t("lg.linkSub")}</span></a>
+      <Link className="card" href="/arhiva" style={{ display: "block", textDecoration: "none", color: "inherit", margin: "0 0 16px" }}><b>📚 {t("arch.linkTitle")}</b><br /><span className="mut">{t("arch.linkSub")}</span></Link>
 
       <h2 className="sec">{t("hub.soon")}</h2>
       <div className="soon">

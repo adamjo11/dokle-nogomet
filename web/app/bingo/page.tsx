@@ -1,6 +1,8 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import { shareResult } from "@/lib/share";
+import { useArchive, withDate } from "@/lib/archiveClient";
+import ArchiveBanner from "../ArchiveBanner";
 import Board from "../Board";
 import { Flag } from "@/lib/flags";
 import { readCache, writeCache } from "@/lib/clientCache";
@@ -15,7 +17,7 @@ type State = {
 };
 
 async function post<T>(url: string, body?: unknown) {
-  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body ?? {}) });
+  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(withDate(body ?? {})) });
   return { ok: r.ok, status: r.status, data: (await r.json().catch(() => ({}))) as T };
 }
 function Label({ c }: { c: Crit }) {
@@ -26,6 +28,7 @@ function Label({ c }: { c: Crit }) {
 
 export default function Bingo() {
   const { t, country: cn0, lang } = useI18n();
+  const arch = useArchive();
   const cn = (v: string) => tagDef(v) ? tagLabel(v, lang) : cn0(v);
   const [st, setSt] = useState<State | null>(null);
   const [sel, setSel] = useState<number | null>(null);
@@ -75,7 +78,7 @@ export default function Bingo() {
     if (r.ok) { setSt(r.data.state); setSel(null); }
   }
 
-  const head = <><h1>{t("bingo.h1a")}<span>{t("bingo.h1b")}</span></h1></>;
+  const head = <><h1>{t("bingo.h1a")}<span>{t("bingo.h1b")}</span></h1><ArchiveBanner /></>;
   if (!st) return <main className="narrow">{head}<p className="sub">{err || t("c.loading")}</p></main>;
 
   if (!st.started && !st.finished) {
@@ -91,7 +94,7 @@ export default function Bingo() {
           <button disabled={busy} onClick={() => void start()}>{t("fin.start")}</button>
           {err && <div className="err">{err}</div>}
         </div>
-        <Board game="bingo" refresh="intro" />
+        {!arch && <Board game="bingo" refresh="intro" />}
       </main>
     );
   }
@@ -161,7 +164,7 @@ export default function Bingo() {
           </div>
         )}
       </div>
-      <Board game="bingo" refresh={`${st.score}${st.finished}`} />
+      {!arch && <Board game="bingo" refresh={`${st.score}${st.finished}`} />}
     </main>
   );
 }

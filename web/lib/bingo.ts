@@ -112,28 +112,30 @@ export type BingoState = {
 };
 
 const SEL = `select entries, score, finished, round, seed, play_date::text as date, started_at is not null as started,
-  coalesce(extract(epoch from now() - started_at), 0)::float as el from bingo_plays where user_id = $1 and play_date = today_hr() and round = 0 limit 1`;
+  coalesce(extract(epoch from now() - started_at), 0)::float as el from bingo_plays where user_id = $1 and play_date = coalesce($2::date, today_hr()) and round = $3 limit 1`;
 type Play = { entries: Record<string, number[]>; score: number; finished: boolean; round: number; seed: string | null; date: string; started: boolean; el: number };
-async function ensure(userId: string): Promise<Play> {
-  let [hit] = await q<Play>(SEL, [userId]);
+// date: arhivski datum (round 1, ne ulazi u bodovanje) ili null za današnju igru (round 0)
+async function ensure(userId: string, date: string | null): Promise<Play> {
+  const args = [userId, date, date ? 1 : 0];
+  let [hit] = await q<Play>(SEL, args);
   if (!hit) {
-    await q("insert into bingo_plays(user_id, play_date) values ($1, today_hr()) on conflict do nothing", [userId]);
-    [hit] = await q<Play>(SEL, [userId]);
+    await q("insert into bingo_plays(user_id, play_date, round) values ($1, coalesce($2::date, today_hr()), $3) on conflict do nothing", args);
+    [hit] = await q<Play>(SEL, args);
   }
   if (hit.started && !hit.finished && hit.el >= BOX_SECS) {
-    await q("update bingo_plays set finished = true, finished_at = started_at + make_interval(secs => $2) where user_id = $1 and play_date = today_hr() and round = 0 and not finished", [userId, BOX_SECS]);
+    await q("update bingo_plays set finished = true, finished_at = started_at + make_interval(secs => $2) where user_id = $1 and play_date = coalesce($3::date, today_hr()) and round = $4 and not finished", [userId, BOX_SECS, date, date ? 1 : 0]);
     hit.finished = true;
   }
   return hit;
 }
 
-export async function bingoStart(userId: string) {
-  await ensure(userId);
-  await q("update bingo_plays set started_at = now() where user_id = $1 and play_date = today_hr() and round = 0 and started_at is null", [userId]);
+export async function bingoStart(userId: string, date: string | null = null) {
+  await ensure(userId, date);
+  await q("update bingo_plays set started_at = now() where user_id = $1 and play_date = coalesce($2::date, today_hr()) and round = $3 and started_at is null", [userId, date, date ? 1 : 0]);
 }
 
-export async function bingoState(userId: string): Promise<BingoState> {
-  const play = await ensure(userId);
+export async function bingoState(userId: string, date: string | null = null): Promise<BingoState> {
+  const play = await ensure(userId, date);
   const base = { date: play.date, started: play.started, total: BOX_SECS, score: play.score, finished: play.finished };
   if (!play.started) return { ...base, secsLeft: BOX_SECS, rows: [], cols: [], entries: Array.from({ length: 9 }, () => []), totals: null };
   const g = await gridFor(play.seed ?? play.date);
@@ -146,8 +148,8 @@ export async function bingoState(userId: string): Promise<BingoState> {
   return { ...base, secsLeft: play.finished ? 0 : Math.max(0, Math.ceil(BOX_SECS - play.el)), rows: g.rows, cols: g.cols, entries, totals };
 }
 
-export async function bingoGuess(userId: string, cell: number, playerId: number): Promise<"ok" | "wrong" | "used" | "finished" | "unknown" | "notstarted" | "bad"> {
-  const play = await ensure(userId);
+export async function bingoGuess(userId: string, cell: number, playerId: number, date: string | null = null): Promise<"ok" | "wrong" | "used" | "finished" | "unknown" | "notstarted" | "bad"> {
+  const play = await ensure(userId, date);
   if (!play.started) return "notstarted";
   if (play.finished) return "finished";
   if (!Number.isInteger(cell) || cell < 0 || cell > 8) return "bad";
@@ -159,15 +161,15 @@ export async function bingoGuess(userId: string, cell: number, playerId: number)
   if (!(matches(p, g.rows[Math.floor(cell / 3)]) && matches(p, g.cols[cell % 3]))) return "wrong";
   const n = await q(
     `update bingo_plays set entries = jsonb_set(entries, array[$2::text], coalesce(entries->$2, '[]'::jsonb) || to_jsonb($3::int)), score = score + 1, last_at = now()
-      where user_id = $1 and play_date = today_hr() and round = 0 and not finished and started_at + interval '${BOX_SECS} seconds' > now()
+      where user_id = $1 and play_date = coalesce($4::date, today_hr()) and round = $5 and not finished and started_at + interval '${BOX_SECS} seconds' > now()
         and not coalesce(entries->$2, '[]'::jsonb) @> to_jsonb($3::int) returning 1`,
-    [userId, String(cell), playerId]);
+    [userId, String(cell), playerId, date, date ? 1 : 0]);
   return n.length ? "ok" : "used";
 }
 
-export async function bingoGiveUp(userId: string) {
-  await ensure(userId);
-  await q("update bingo_plays set finished = true, finished_at = now() where user_id = $1 and play_date = today_hr() and round = 0 and started_at is not null and not finished", [userId]);
+export async function bingoGiveUp(userId: string, date: string | null = null) {
+  await ensure(userId, date);
+  await q("update bingo_plays set finished = true, finished_at = now() where user_id = $1 and play_date = coalesce($2::date, today_hr()) and round = $3 and started_at is not null and not finished", [userId, date, date ? 1 : 0]);
 }
 
 // ---- Admin: provjera i opcije za ručno zadanu mrežu ----
