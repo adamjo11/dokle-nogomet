@@ -227,6 +227,47 @@ function DayUsers() {
   );
 }
 
+type LeagueRow = { id: string; code: string; name: string; owner: string; owner_google: boolean; created: string; members: number; names: string[] };
+function Leagues() {
+  const [data, setData] = useState<{ total: number; items: LeagueRow[] } | null>(null);
+  const [err, setErr] = useState("");
+  const load = useCallback(async () => {
+    const r = await fetch("/api/admin/leagues", { cache: "no-store" });
+    if (r.ok) { setData(await r.json()); setErr(""); } else setErr("Greška pri učitavanju liga.");
+  }, []);
+  useEffect(() => { void load(); }, [load]);
+  return (
+    <div className="card">
+      <h2>Lige</h2>
+      <div className="row" style={{ gap: 8, flexWrap: "wrap" }}>
+        <button className="small alt" style={{ width: "auto" }} onClick={() => void load()}>Osvježi</button>
+      </div>
+      {err && <p className="err">{err}</p>}
+      {data && <p className="mut">Ukupno liga: <b>{data.total}</b>{data.total > data.items.length ? ` (prikazano ${data.items.length})` : ""}</p>}
+      {data && !data.items.length && <p className="mut">Još nema napravljenih liga.</p>}
+      {data && data.items.length > 0 && (
+        <div style={{ overflowX: "auto" }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }}>
+            <thead><tr style={{ textAlign: "left" }}><th>Liga</th><th>Kod</th><th>Vlasnik</th><th>Članova</th><th>Napravljena</th><th>Članovi</th></tr></thead>
+            <tbody>
+              {data.items.map((l) => (
+                <tr key={l.id} style={{ borderTop: "1px solid rgba(255,255,255,.1)", verticalAlign: "top" }}>
+                  <td><b>{l.name}</b></td>
+                  <td><code>{l.code}</code></td>
+                  <td>{l.owner} <span className="mut">{l.owner_google ? "Google" : "gost"}</span></td>
+                  <td>{l.members}</td>
+                  <td>{l.created}</td>
+                  <td className="mut">{l.names.join(", ") || "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function PlayerPicks() {
   const tomorrow = () => { const d = new Date(Date.now() + 86400000); return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Zagreb" }).format(d); };
   const [date, setDate] = useState(tomorrow());
@@ -487,7 +528,7 @@ export default function Admin() {
   const [busy, setBusy] = useState(false);
   const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
   const [catKey, setCatKey] = useState(0);
-  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci" | "bingo" | "korisnici">("kategorije");
+  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci" | "bingo" | "korisnici" | "lige">("kategorije");
   useEffect(() => {
     void fetch("/api/admin/answers", { cache: "no-store" }).then(async (r) => { if (r.ok) setCats((await r.json()).categories); });
   }, [catKey]);
@@ -543,6 +584,7 @@ export default function Admin() {
         <button role="tab" aria-selected={tab === "kategorije"} className={"small" + (tab === "kategorije" ? "" : " alt")} onClick={() => setTab("kategorije")}>Dodaj kategoriju</button>
         <button role="tab" aria-selected={tab === "igraci"} className={"small" + (tab === "igraci" ? "" : " alt")} onClick={() => setTab("igraci")}>Igrači dana</button>
         <button role="tab" aria-selected={tab === "korisnici"} className={"small" + (tab === "korisnici" ? "" : " alt")} onClick={() => setTab("korisnici")}>Tko je igrao</button>
+        <button role="tab" aria-selected={tab === "lige"} className={"small" + (tab === "lige" ? "" : " alt")} onClick={() => setTab("lige")}>Lige</button>
         <button role="tab" aria-selected={tab === "bingo"} className={"small" + (tab === "bingo" ? "" : " alt")} onClick={() => setTab("bingo")}>Bingo</button>
         <button role="tab" aria-selected={tab === "kviz"} className={"small" + (tab === "kviz" ? "" : " alt")} onClick={() => setTab("kviz")}>Kvizovi</button>
         <button role="tab" aria-selected={tab === "odgovori"} className={"small" + (tab === "odgovori" ? "" : " alt")} onClick={() => setTab("odgovori")}>Pristigli odgovori{stats ? ` (${stats.pending})` : ""}</button>
@@ -557,6 +599,7 @@ export default function Admin() {
       {tab === "kviz" && <Quiz />}
       {tab === "igraci" && <PlayerPicks />}
       {tab === "korisnici" && <DayUsers />}
+      {tab === "lige" && <Leagues />}
       {tab === "bingo" && <BingoGrid />}
       {tab === "odgovori" && (
         <>
