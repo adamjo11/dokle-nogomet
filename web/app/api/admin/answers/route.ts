@@ -9,8 +9,10 @@ export const dynamic = "force-dynamic";
 export async function GET(req: Request) {
   if (!(await isAdmin())) return NextResponse.json({ error: "nije dopušteno" }, { status: 401 });
   const slug = new URL(req.url).searchParams.get("category");
-  const cats = await q<{ slug: string; name: string; n: number }>(
-    `select c.slug, c.name, (select count(*)::int from answers a where a.category_id = c.id and a.status = 'approved') as n
+  const cats = await q<{ slug: string; name: string; n: number; game_date: string | null }>(
+    `select c.slug, c.name, (select count(*)::int from answers a where a.category_id = c.id and a.status = 'approved') as n,
+            (select min(to_char(d.game_date, 'YYYY-MM-DD')) from daily_game_categories d
+              where d.category_id = c.id and d.edition_id = c.edition_id and d.game_date >= today_hr()) as game_date
        from categories c join editions e on e.id = c.edition_id where e.slug = 'nogomet' order by c.id`,
   );
   if (!slug) return NextResponse.json({ categories: cats });

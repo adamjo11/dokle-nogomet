@@ -66,7 +66,7 @@ function TierEditor({ slug, rows, onMsg, onSaved }: { slug: string; rows: AnsRow
 }
 
 function Lists({ onMsg }: { onMsg: (m: string) => void }) {
-  const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
+  const [cats, setCats] = useState<{ slug: string; name: string; n: number; game_date: string | null }[]>([]);
   const [sel, setSel] = useState("");
   const [rows, setRows] = useState<AnsRow[]>([]);
   const [busy, setBusy] = useState(false);
@@ -104,7 +104,14 @@ function Lists({ onMsg }: { onMsg: (m: string) => void }) {
       {report && <p className="mut">{report}</p>}
       <select value={sel} onChange={(e) => void pick(e.target.value)} aria-label="Kategorija" style={{ width: "100%", marginTop: 12, padding: 10, fontSize: 16 }}>
         <option value="">Odaberi kategoriju…</option>
-        {cats.map((c) => <option key={c.slug} value={c.slug}>{c.name} ({c.n})</option>)}
+        {[...new Set(cats.filter((c) => c.game_date).map((c) => c.game_date as string))].sort().map((d) => (
+          <optgroup key={d} label={"Igra " + d.slice(8) + "." + d.slice(5, 7) + "."}>
+            {cats.filter((c) => c.game_date === d).map((c) => <option key={c.slug} value={c.slug}>{c.name} ({c.n})</option>)}
+          </optgroup>
+        ))}
+        <optgroup label="Ostale kategorije">
+          {cats.filter((c) => !c.game_date).map((c) => <option key={c.slug} value={c.slug}>{c.name} ({c.n})</option>)}
+        </optgroup>
       </select>
       {rows.length > 0 && <TierEditor key={sel + rows.length} slug={sel} rows={rows} onMsg={onMsg} onSaved={() => void pick(sel)} />}
     </div>
