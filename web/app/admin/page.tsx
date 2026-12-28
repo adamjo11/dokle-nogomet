@@ -587,7 +587,7 @@ export default function Admin() {
   const [busy, setBusy] = useState(false);
   const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
   const [catKey, setCatKey] = useState(0);
-  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "igraci" | "bingo" | "korisnici" | "lige">("kategorije");
+  const [tab, setTab] = useState<"kategorije" | "odgovori" | "kviz" | "ljestvice" | "igraci" | "bingo" | "korisnici" | "lige">("kategorije");
   useEffect(() => {
     void fetch("/api/admin/answers", { cache: "no-store" }).then(async (r) => { if (r.ok) setCats((await r.json()).categories); });
   }, [catKey]);
@@ -641,6 +641,7 @@ export default function Admin() {
       {msg && <div className="err">{msg}</div>}
       <div className="inline" style={{ marginBottom: 12 }} role="tablist">
         <button role="tab" aria-selected={tab === "kategorije"} className={"small" + (tab === "kategorije" ? "" : " alt")} onClick={() => setTab("kategorije")}>Dodaj kategoriju</button>
+        <button role="tab" aria-selected={tab === "ljestvice"} className={"small" + (tab === "ljestvice" ? "" : " alt")} onClick={() => setTab("ljestvice")}>Ljestvice</button>
         <button role="tab" aria-selected={tab === "igraci"} className={"small" + (tab === "igraci" ? "" : " alt")} onClick={() => setTab("igraci")}>Igrači dana</button>
         <button role="tab" aria-selected={tab === "korisnici"} className={"small" + (tab === "korisnici" ? "" : " alt")} onClick={() => setTab("korisnici")}>Tko je igrao</button>
         <button role="tab" aria-selected={tab === "lige"} className={"small" + (tab === "lige" ? "" : " alt")} onClick={() => setTab("lige")}>Lige</button>
@@ -652,9 +653,9 @@ export default function Admin() {
         <>
           <AddCategory onDone={() => setCatKey((k) => k + 1)} />
           <Schedule cats={cats} />
-          <Lists key={catKey} onMsg={setMsg} />
         </>
       )}
+      {tab === "ljestvice" && <Lists key={catKey} onMsg={setMsg} />}
       {tab === "kviz" && <Quiz />}
       {tab === "igraci" && <PlayerPicks />}
       {tab === "korisnici" && <DayUsers />}
