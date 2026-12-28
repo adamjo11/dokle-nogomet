@@ -7,6 +7,64 @@ type Stats = { users: number; plays: number; finished: number; pending: number }
 
 type AnsRow = { id: string; display: string; hits: number; prior: number; km: number; percent: number };
 
+const TIER_LIST = [20, 40, 80, 120, 160, 200, 300];
+
+// Ručno uređivanje ljestvice: odgovore povlačiš (ili strelicama) između razina bodova pa spremiš.
+function TierEditor({ slug, rows, onMsg, onSaved }: { slug: string; rows: AnsRow[]; onMsg: (m: string) => void; onSaved: () => void }) {
+  const orig = Object.fromEntries(rows.map((r) => [r.id, r.km]));
+  const [asg, setAsg] = useState<Record<string, number>>(orig);
+  const [busy, setBusy] = useState(false);
+  const [drag, setDrag] = useState<string | null>(null);
+  const changed = rows.filter((r) => asg[r.id] !== orig[r.id]).length;
+  const empty = TIER_LIST.filter((t) => !rows.some((r) => asg[r.id] === t));
+  const move = (id: string, d: number) => setAsg((a) => {
+    const i = TIER_LIST.indexOf(a[id]) + d;
+    return i < 0 || i >= TIER_LIST.length ? a : { ...a, [id]: TIER_LIST[i] };
+  });
+
+  async function save() {
+    setBusy(true); onMsg("");
+    const r = await fetch("/api/admin/answers", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ category: slug, assign: asg }) });
+    const d = await r.json().catch(() => ({}));
+    setBusy(false);
+    if (!r.ok) { onMsg(d.error ?? "Spremanje nije uspjelo."); return; }
+    onMsg("Ljestvica je spremljena.");
+    onSaved();
+  }
+
+  return (
+    <div style={{ marginTop: 12 }}>
+      <p className="mut" style={{ marginTop: 0 }}>Povuci igrača u drugu razinu ili koristi strelice ◀ ▶. Pogoci igrača se ne brišu; promjena vrijedi odmah nakon spremanja.</p>
+      {TIER_LIST.map((t) => {
+        const items = rows.filter((r) => asg[r.id] === t);
+        return (
+          <div key={t}
+            onDragOver={(e) => e.preventDefault()}
+            onDrop={() => { if (drag) setAsg((a) => ({ ...a, [drag]: t })); setDrag(null); }}
+            style={{ border: "1px dashed var(--line, #444)", borderRadius: 10, padding: 8, marginBottom: 8, minHeight: 44 }}>
+            <b>{t} bodova</b> <span className="mut">({items.length})</span>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 6 }}>
+              {items.map((r) => (
+                <span key={r.id} draggable onDragStart={() => setDrag(r.id)}
+                  style={{ display: "inline-flex", alignItems: "center", gap: 4, padding: "4px 8px", borderRadius: 8, background: asg[r.id] !== orig[r.id] ? "rgba(255,200,0,.2)" : "rgba(255,255,255,.08)", cursor: "grab", fontSize: 14 }}>
+                  <button type="button" className="small alt" aria-label="Niža razina" onClick={() => move(r.id, -1)} style={{ padding: "0 6px" }}>◀</button>
+                  {r.display}
+                  <button type="button" className="small alt" aria-label="Viša razina" onClick={() => move(r.id, 1)} style={{ padding: "0 6px" }}>▶</button>
+                </span>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+      {empty.length > 0 && <p className="mut">Pazi: nema nijednog odgovora na {empty.join(", ")} (pravilo je da svaka razina ima barem jedan).</p>}
+      <div className="inline">
+        <button className="small" disabled={busy || changed === 0} onClick={save}>{busy ? "Spremam…" : `Spremi ljestvicu${changed ? ` (${changed} promjena)` : ""}`}</button>
+        <button className="small alt" disabled={busy || changed === 0} onClick={() => setAsg(orig)}>Poništi</button>
+      </div>
+    </div>
+  );
+}
+
 function Lists({ onMsg }: { onMsg: (m: string) => void }) {
   const [cats, setCats] = useState<{ slug: string; name: string; n: number }[]>([]);
   const [sel, setSel] = useState("");
@@ -48,13 +106,7 @@ function Lists({ onMsg }: { onMsg: (m: string) => void }) {
         <option value="">Odaberi kategoriju…</option>
         {cats.map((c) => <option key={c.slug} value={c.slug}>{c.name} ({c.n})</option>)}
       </select>
-      {rows.length > 0 && (
-        <ul className="list" style={{ marginTop: 10, maxHeight: 420, overflow: "auto" }}>
-          {rows.map((r, i) => (
-            <li key={r.id}><span>{i + 1}. {r.display}</span><span className="mut" style={{ marginLeft: "auto", marginRight: 12 }}>{r.percent}% · {r.hits}×</span><b>+{r.km}</b></li>
-          ))}
-        </ul>
-      )}
+      {rows.length > 0 && <TierEditor key={sel + rows.length} slug={sel} rows={rows} onMsg={onMsg} onSaved={() => void pick(sel)} />}
     </div>
   );
 }

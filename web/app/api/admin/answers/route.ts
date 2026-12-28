@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { isAdmin } from "@/lib/admin";
 import { q } from "@/lib/db";
+import { tierWeights, TIERS } from "@/lib/tierweights";
 
 export const dynamic = "force-dynamic";
 
@@ -24,4 +25,29 @@ export async function GET(req: Request) {
     [slug],
   );
   return NextResponse.json({ answers: rows.map((r) => ({ ...r, hits: Number(r.hits), percent: Number(r.percent) })) });
+}
+
+// Ručno premještanje odgovora među razinama bodova (20–300). Tijelo: { category, assign: { [answerId]: km } }.
+export async function POST(req: Request) {
+  if (!(await isAdmin())) return NextResponse.json({ error: "nije dopušteno" }, { status: 401 });
+  const body = await req.json().catch(() => ({}));
+  const slug = typeof body.category === "string" ? body.category : "";
+  const assign = body.assign && typeof body.assign === "object" ? (body.assign as Record<string, number>) : null;
+  if (!slug || !assign) return NextResponse.json({ error: "neispravan zahtjev" }, { status: 400 });
+  const rows = await q<{ id: string; hits: string }>(
+    `select a.id::text, a.hits::text from answers a join categories c on c.id = a.category_id
+      where c.slug = $1 and c.edition_id = (select id from editions where slug = 'nogomet') and a.status = 'approved'`,
+    [slug],
+  );
+  if (!rows.length) return NextResponse.json({ error: "kategorija nema odgovora" }, { status: 404 });
+  const tiers: Record<string, number> = {};
+  for (const r of rows) {
+    const km = Number(assign[r.id]);
+    if (!TIERS.includes(km)) return NextResponse.json({ error: "svaki odgovor mora imati razinu 20–300" }, { status: 400 });
+    tiers[r.id] = km;
+  }
+  const w = tierWeights(tiers);
+  if (!w) return NextResponse.json({ error: "ovu raspodjelu nije moguće izraziti bodovima (npr. previše odgovora na najvišim razinama ili nijedan na 20)" }, { status: 400 });
+  for (const r of rows) await q("update answers set prior_weight = $2 where id = $1", [r.id, Math.max(1, w[r.id] - Number(r.hits))]);
+  return NextResponse.json({ ok: true });
 }
