@@ -1,4 +1,5 @@
 "use client";
+import AdminInstall from "./AdminInstall";
 import { useCallback, useEffect, useState } from "react";
 import { tagLabel } from "@/lib/tags";
 
@@ -625,6 +626,7 @@ export default function Admin() {
   if (state === "login") return (
     <main>
       <h1>Admin</h1>
+      <AdminInstall />
       <form className="card" onSubmit={login}>
         <h2>Prijava</h2>
         <input type="password" value={token} onChange={(e) => setToken(e.target.value)} placeholder="Admin lozinka" aria-label="Admin lozinka" autoComplete="current-password" />
@@ -637,6 +639,7 @@ export default function Admin() {
   return (
     <main>
       <h1>Admin <span>moderacija</span></h1>
+      <AdminInstall />
       {stats && <p className="sub">{stats.users} igrača · {stats.plays} partija ({stats.finished} završenih) · {stats.pending} na čekanju</p>}
       {msg && <div className="err">{msg}</div>}
       <div className="inline" style={{ marginBottom: 12 }} role="tablist">
